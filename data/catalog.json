@@ -1,5 +1,61 @@
 [
   {
+    "slug": "membongkar-cara-kerja-algoritma-rekomendasi-digital-membaca-selera-kita",
+    "title": "Membongkar Cara Kerja Algoritma Rekomendasi Digital Membaca Selera Kita",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Platform digital modern memprediksi minat pengguna melalui kombinasi pembacaan sinyal perilaku mikro dan algoritma collaborative filtering secara real-time.",
+    "keywords": [
+      "collaborative filtering",
+      "recommendation system",
+      "machine learning",
+      "taste profile",
+      "feedback loop"
+    ],
+    "lead": "Pernahkah Anda bertanya-tanya bagaimana sebuah aplikasi streaming atau katalog belanja daring seolah tahu persis apa yang ingin Anda nikmati berikutnya? Di balik kurasi yang tampak intuitif ini, bekerja sistem komputasi canggih yang memetakan pola perilaku ribuan pengguna dalam hitungan milidetik.",
+    "page1Heading": "Sinyal Perilaku Mikro: Bahasa Rahasia Pengguna",
+    "page1Paragraphs": [
+      "Setiap kali Anda berinteraksi dengan antarmuka digital, sistem tidak hanya mencatat tombol mana yang Anda tekan. Platform modern mengukur sinyal implisit yang sangat halus: berapa detik Anda berhenti menggulir layar, apakah Anda menuntaskan sebuah materi hingga akhir, atau justru menutupnya hanya dalam tiga detik pertama. Bahkan tindakan sederhana seperti memutar ulang bagian tertentu atau melewati sebuah judul menjadi data berharga yang mencerminkan ketertarikan Anda.",
+      "Kumpulan interaksi mikro ini kemudian dikonversi menjadi sebuah 'taste profile' atau profil selera digital. Profil ini tidak bersifat kaku seperti formulir survei, melainkan matriks probabilitas dinamis yang terus mengukur bobot preferensi Anda terhadap berbagai topik, genre, dan format sajian."
+    ],
+    "imageSearchQuery": "digital neural network data flow machine learning concept",
+    "imageCaption": "Representasi visual pemrosesan data perilaku pengguna dalam model kecerdasan buatan.",
+    "analogyTitle": "Analogi Pustakawan yang Mengamati Gerak-Gerik",
+    "analogyBody": "Bayangkan Anda mengunjungi perpustakaan raksasa. Tanpa perlu Anda menyapa, sang pustakawan memperhatikan buku apa yang Anda pegang lama, halaman mana yang Anda lewati dengan cepat, dan buku apa yang Anda kembalikan ke rak hanya dalam hitungan detik. Dari pengamatan tanpa suara itulah ia tahu buku berikutnya yang pasti akan Anda sukai.",
+    "page2Heading": "Collaborative Filtering dan Lingkaran Umpan Balik Real-Time",
+    "page2Paragraphs": [
+      "Setelah membangun profil selera individu, langkah krusial berikutnya adalah menemukan kemiripan pola lintas pengguna melalui teknik yang dikenal sebagai *collaborative filtering*. Sistem memindai jutaan profil lain untuk mengidentifikasi 'kembaran selera'—orang-orang yang memiliki rekam jejak konsumsi dan reaksi yang 90% hingga 99% serupa dengan Anda. Jika pengguna yang mirip dengan Anda sangat menyukai sebuah materi yang belum pernah Anda ketahui, sistem akan memunculkannya di halaman utama Anda sebagai kandidat rekomendasi teratas.",
+      "Kekuatan utama arsitektur modern terletak pada *real-time feedback loop*. Model rekomendasi tidak menunggu pembaruan mingguan atau harian; setiap kali Anda mengklik, menonton, atau memilih opsi seperti 'tidak tertarik', bobot matriks profil Anda langsung disesuaikan seketika itu juga. Responsivitas ini menciptakan siklus tertutup: apa yang Anda konsumsi memperbarui profil Anda, yang kemudian melahirkan pilihan baru, memicu interaksi berikutnya tanpa henti.",
+      "Mekanisme serupa kini menjadi fondasi utama di balik efisiensi berbagai platform hiburan musik, e-commerce, hingga jaringan media sosial global. Dengan memadukan pemrosesan data berskala raksasa (*big data*) dan pembelajaran mesin (*machine learning*), sistem mampu memilah miliaran kemungkinan item menjadi segelintir rekomendasi yang terasa sangat personal bagi masing-masing individu."
+    ],
+    "svgCaption": "Perbandingan Alur Rekomendasi: Kurasi Statis Tradisional vs Mesin Rekomendasi Adaptif Real-Time",
+    "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.txt{font-family:system-ui,-apple-system,sans-serif;fill:#f8fafc;font-size:12px}.head{font-weight:700;font-size:13px;letter-spacing:0.5px}.sub{font-size:11px;fill:#94a3b8}.card{rx:8px;stroke-width:1.5px}.svg-flow-slow{stroke-dasharray:6 6;animation:flowSlow 4s linear infinite}.svg-flow-fast{stroke-dasharray:5 4;animation:flowFast 1.5s linear infinite}.svg-pulse{animation:pulse 2s ease-in-out infinite}@keyframes flowSlow{to{stroke-dashoffset:-24}}@keyframes flowFast{to{stroke-dashoffset:-27}}@keyframes pulse{0%,100%{opacity:0.85;transform:scale(1)}50%{opacity:1;transform:scale(1.02)}}</style><rect width=\"680\" height=\"315\" fill=\"#0b1120\" rx=\"12\"/><g transform=\"translate(25, 20)\"><text class=\"txt head\" fill=\"#94a3b8\">SISTEM LAMA: KURASI POPULARITAS &amp; RIWAYAT STATIS</text><rect y=\"20\" width=\"170\" height=\"80\" fill=\"#1e293b\" stroke=\"#475569\" class=\"card\"/><text x=\"85\" y=\"52\" text-anchor=\"middle\" class=\"txt\" font-weight=\"600\">Data Riwayat Pasif</text><text x=\"85\" y=\"72\" text-anchor=\"middle\" class=\"sub\">Klik &amp; pencarian manual</text><path d=\"M 170 60 L 235 60\" stroke=\"#64748b\" stroke-width=\"2\" class=\"svg-flow-slow\"/><rect x=\"235\" y=\"20\" width=\"170\" height=\"80\" fill=\"#1e293b\" stroke=\"#475569\" class=\"card\"/><text x=\"320\" y=\"52\" text-anchor=\"middle\" class=\"txt\" font-weight=\"600\">Peringkat Global</text><text x=\"320\" y=\"72\" text-anchor=\"middle\" class=\"sub\">Sama untuk semua orang</text><path d=\"M 405 60 L 470 60\" stroke=\"#64748b\" stroke-width=\"2\" class=\"svg-flow-slow\"/><rect x=\"470\" y=\"20\" width=\"160\" height=\"80\" fill=\"#1e293b\" stroke=\"#475569\" class=\"card\"/><text x=\"550\" y=\"52\" text-anchor=\"middle\" class=\"txt\" font-weight=\"600\">Hasil Statis</text><text x=\"550\" y=\"72\" text-anchor=\"middle\" class=\"sub\">Minim relevansi personal</text></g><g transform=\"translate(25, 150)\"><text class=\"txt head\" fill=\"#38bdf8\">SISTEM MODERN: COLLABORATIVE FILTERING &amp; REAL-TIME FEEDBACK</text><rect y=\"25\" width=\"170\" height=\"95\" fill=\"#0f172a\" stroke=\"#1d4ed8\" class=\"card svg-pulse\"/><text x=\"85\" y=\"58\" text-anchor=\"middle\" class=\"txt\" fill=\"#60a5fa\" font-weight=\"600\">Sinyal Mikro Anda</text><text x=\"85\" y=\"76\" text-anchor=\"middle\" class=\"sub\">Durasi, skip, rewatch</text><text x=\"85\" y=\"94\" text-anchor=\"middle\" class=\"sub\" fill=\"#38bdf8\">Taste Profile dinamis</text><path d=\"M 170 72 L 235 72\" stroke=\"#1d4ed8\" stroke-width=\"2.5\" class=\"svg-flow-fast\"/><rect x=\"235\" y=\"25\" width=\"170\" height=\"95\" fill=\"#0f172a\" stroke=\"#0f766e\" class=\"card svg-pulse\"/><text x=\"320\" y=\"58\" text-anchor=\"middle\" class=\"txt\" fill=\"#2dd4bf\" font-weight=\"600\">Taste Matching</text><text x=\"320\" y=\"76\" text-anchor=\"middle\" class=\"sub\">Jutaan profil serupa</text><text x=\"320\" y=\"94\" text-anchor=\"middle\" class=\"sub\" fill=\"#34d399\">Collaborative filtering</text><path d=\"M 405 72 L 470 72\" stroke=\"#0f766e\" stroke-width=\"2.5\" class=\"svg-flow-fast\"/><rect x=\"470\" y=\"25\" width=\"160\" height=\"95\" fill=\"#0f172a\" stroke=\"#1d4ed8\" class=\"card svg-pulse\"/><text x=\"550\" y=\"58\" text-anchor=\"middle\" class=\"txt\" fill=\"#60a5fa\" font-weight=\"600\">Rekomendasi Akurat</text><text x=\"550\" y=\"76\" text-anchor=\"middle\" class=\"sub\">Dipilih khusus untuk Anda</text><text x=\"550\" y=\"94\" text-anchor=\"middle\" class=\"sub\" fill=\"#a5b4fc\">Pembaruan seketika</text><path d=\"M 550 120 C 550 145, 85 145, 85 120\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"1.8\" class=\"svg-flow-fast\"/><text x=\"317\" y=\"145\" text-anchor=\"middle\" class=\"sub\" fill=\"#38bdf8\" font-weight=\"500\">Loop Umpan Balik Real-Time</text></g></svg>",
+    "closingHeading": "Gambaran Besar: Kendali di Tangan Pengguna",
+    "closingBody": "Meskipun kecerdasan buatan bekerja di balik layar dengan model matematika rumit, arah algoritma sesungguhnya ditentukan sepenuhnya oleh tindakan Anda. Algoritma rekomendasi tidak memiliki kesadaran maupun preferensi sendiri; ia hanyalah cermin pantulan dari perilaku kolektif. Memanfaatkan fitur seperti menolak saran yang tidak relevan ('not interested') atau membersihkan riwayat interaksi secara sadar merupakan cara efektif untuk merestrukturisasi profil komputasi Anda, memastikan ekosistem digital tetap melayani kebutuhan wawasan Anda dan bukan sebaliknya.",
+    "references": [
+      {
+        "title": "Google Developers — Machine Learning: Recommendation Systems",
+        "url": "https://developers.google.com/machine-learning/recommendation"
+      },
+      {
+        "title": "MIT Technology Review — How Recommendation Algorithms Work and Why They Shape What We See",
+        "url": "https://www.technologyreview.com/"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "5oBXzKepGGM",
+        "title": "How YouTube Knows What You'll Watch Next 📱 #AI #YouTubeAlgorithm #MachineLearning #Shorts",
+        "channel": "Intelevo",
+        "publishedAt": "2026-11-28T02:57:58Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-28",
+    "updatedAt": "2026-11-28"
+  },
+  {
     "slug": "dampak-kecerdasan-buatan-terhadap-kognisi-manusia-benarkah-ai-membuat-ki",
     "title": "Dampak Kecerdasan Buatan terhadap Kognisi Manusia: Benarkah AI Membuat Kita Lebih Bodoh?",
     "category": "Teknologi",

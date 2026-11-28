@@ -160,15 +160,14 @@ Balas HANYA JSON: {"redrawSvg": "<svg viewBox=\\"0 0 320 190\\" width=\\"100%\\"
   return null;
 }
 
-async function callGemini({ model, parts, useSearchGrounding = false, expectJson = true }) {
+async function callGemini({ model, parts, useSearchGrounding = false, expectJson = true, attempt = 1 }) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
   const body = {
     contents: [{ role: 'user', parts }],
     generationConfig: {
       temperature: 0.35,
-      ...(expectJson && !useSearchGrounding ? { responseMimeType: 'application/json' } : {}),
+      ...(expectJson ? { responseMimeType: 'application/json' } : {}),
     },
-    ...(useSearchGrounding ? { tools: [{ google_search: {} }] } : {}),
   };
 
   const res = await fetch(endpoint, {
@@ -179,27 +178,29 @@ async function callGemini({ model, parts, useSearchGrounding = false, expectJson
 
   if (!res.ok) {
     const errText = await res.text();
-    if (useSearchGrounding && (res.status === 400 || res.status === 403 || res.status === 429)) {
-      console.warn('Google Search grounding tidak tersedia di kuota saat ini, beralih ke mode standar...');
-      return callGemini({ model, parts, useSearchGrounding: false, expectJson });
+    // Auto-retry hingga 3 kali jika server sibuk (503) atau kena batas per menit (429)
+    if ((res.status === 503 || res.status === 429) && attempt <= 3) {
+      const waitSec = attempt * 15;
+      console.warn(`Model ${model} sibuk (${res.status}), coba ulang #${attempt} dalam ${waitSec} detik...`);
+      await new Promise((r) => setTimeout(r, waitSec * 1000));
+      return callGemini({ model, parts, useSearchGrounding: false, expectJson, attempt: attempt + 1 });
+    }
+    // Jika gemini-3.8-flash masih 503 setelah 3x retry, otomatis pindah ke gemini-3.6-flash (gratis)
+    if (res.status === 503 && model === 'gemini-3.8-flash') {
+      console.warn('gemini-3.8-flash masih padat, beralih otomatis ke gemini-3.6-flash...');
+      return callGemini({ model: 'gemini-3.6-flash', parts, useSearchGrounding: false, expectJson, attempt: 1 });
     }
     throw new Error(`Gemini API (${model}) error ${res.status}: ${errText}`);
   }
 
   const data = await res.json();
   const rawText = data.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('\n') || '';
-  const groundingChunks = data.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
-  const groundingLinks = groundingChunks
-    .map((c) => ({ title: c.web?.title || '', url: c.web?.uri || '' }))
-    .filter((l) => l.url.startsWith('http'));
-
-  if (!expectJson) return { text: rawText, groundingLinks };
+  if (!expectJson) return { text: rawText, groundingLinks: [] };
 
   const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
   const jsonStart = cleaned.indexOf('{');
   const jsonEnd = cleaned.lastIndexOf('}');
-  const parsed = JSON.parse(cleaned.slice(jsonStart, jsonEnd + 1));
-  return { data: parsed, groundingLinks };
+  return { data: JSON.parse(cleaned.slice(jsonStart, jsonEnd + 1)), groundingLinks: [] };
 }
 
 async function checkSimilarity(newAnalysis, catalog) {

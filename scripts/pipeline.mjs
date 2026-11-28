@@ -500,12 +500,7 @@ async function main() {
   const pendingFromBacklog = backlog.filter((v) => v.status === 'QUEUE' && !processedIds.has(v.videoId));
   const queue = [...pendingFromPlaylist, ...pendingFromBacklog].slice(0, MAX_VIDEOS);
 
-  if (!queue.length) {
-    console.log('Tidak ada topik baru atau antrean backlog yang perlu diproses.');
-    return;
-  }
-
-  console.log(`Memproses ${queue.length} topik (model: ${MODEL_ANALYSIS})...`);
+   console.log(`Memproses ${queue.length} topik (model: ${MODEL_ANALYSIS})...`);
 
   for (const video of queue) {
     try {
@@ -549,7 +544,13 @@ async function main() {
       console.error(`Gagal memproses ${video.videoId}:`, err.message);
     }
   }
-
+// Perbarui tampilan HTML semua artikel yang sudah ada dari catalog.json (tanpa memanggil Gemini API)
+  for (const item of catalog) {
+    if (item.page1Heading && item.slug) {
+      fs.writeFileSync(path.join(ARTICLES_DIR, `${item.slug}.html`), renderFlipbookHtml(item), 'utf8');
+    }
+  }
+  
   writeJson(CATALOG_PATH, catalog);
   writeJson(BACKLOG_PATH, backlog);
 }

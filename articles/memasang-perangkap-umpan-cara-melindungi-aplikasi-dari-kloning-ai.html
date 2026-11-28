@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memasang Perangkap Umpan: Cara Melindungi Aplikasi dari Kloning AI — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { color:var(--accent); text-decoration:none; font-size:13px; font-weight:600; margin-right:6px; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:16.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 22px; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:19px; margin:22px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:20px 0 22px; border-radius:10px; overflow:hidden; border:1px solid var(--hair); background:#FAF9F6; }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; } .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:13px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:14px 16px; margin:18px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:15px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:14.5px; }
+  .diagram-box { margin:18px 0 20px; padding:16px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:10px; }
+  .refs { margin-top:auto; padding-top:16px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--mute); }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; } .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Memasang Perangkap Umpan: Cara Melindungi Aplikasi dari Kloning AI</h1>
+        <p class="lead">Ledakan kemampuan kecerdasan buatan memicu kekhawatiran baru di kalangan pengembang perangkat lunak, terutama maraknya bot otomatis yang mampu membongkar kode dan meniru aplikasi dalam sekejap.</p>
+        <h2>Ancaman Reverse Engineering Berbasis Kecerdasan Buatan</h2>
+        <p>Di dunia rekayasa perangkat lunak, proses reverse engineering mengacu pada tindakan membongkar aplikasi jadi untuk memahami alur kerja, menemukan rahasia komersial, atau menduplikasi fitur tanpa izin. Dahulu, proses ini membutuhkan keahlian teknis tingkat tinggi dan waktu berminggu-minggu dari seorang peretas.</p>
+<p>Kini, hadirnya model bahasa besar (LLM) dan coding agent otomatis seperti Claude Code atau Cursor memungkinkan analisis ribuan baris kode biner atau JavaScript selesai dalam hitungan menit. Kondisi ini menuntut pendekatan pertahanan baru yang tidak hanya menyembunyikan kode, melainkan aktif menyerang balik kelemahan mendasar model kecerdasan buatan.</p>
+        
+        <div class="analogy-box"><strong>Analogi Rumah Umpan Labirin</strong><p>Mencegah agen AI membaca kode ibarat membiarkan pencuri masuk ke rumah palsu yang penuh pintu tanpa ujung. Setiap langkah memeriksa pintu palsu menghabiskan tenaga dan biaya sang pencuri tanpa pernah menemukan brankas yang sebenarnya.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Referensi Video:</strong> <a href="https://www.youtube.com/watch?v=BFfuiv6OxC8" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">BLA adds decoy code to deter AI reverse-engineering #AI #Cybersecurity #AppSecurity</a> (Maty Park)</div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Menjebak Agen AI dengan Konsep Honeypot dan Pemborosan Token</h2>
+        <p>Alat pertahanan modern seperti perkakas Blind LLM Agents (BLA) menerapkan strategi defensif yang cerdik sebelum aplikasi dirilis ke publik. Alih-alih hanya mengaburkan kode (obfuscation) biasa, perkakas ini menyusupkan variabel kunci API palsu, fungsi tiruan, dan percabangan logika rumit yang berfungsi sebagai honeypot di dalam bundel aplikasi.</p>
+<p>Ketika pengembang nakal menggunakan AI untuk meneliti struktur aplikasi tersebut, agen AI akan terpancing menelusuri percabangan kode jebakan yang tak berujung. Setiap iterasi pembacaan memicu pembengkakan context window model AI, menghabiskan jutaan kuota token serta tagihan komputasi pengguna tanpa membuahkan hasil fungsi yang dapat dijalankan.</p>
+<p>Hebatnya, seluruh struktur umpan ini disematkan pada lapisan yang diabaikan oleh mesin eksekusi utama aplikasi. Pengguna asli tetap menikmati fungsionalitas dan performa 100% tanpa penurunan kecepatan, sementara pihak yang mencoba mencuri aset intelektual justru merugi akibat jebakan token yang mahal.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Alur: Agen AI Membongkar Kode Standar vs Kode dengan Proteksi Honeypot</div><svg viewBox="0 0 680 230" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.box{fill:#F8FAFC;stroke:#CBD5E1;stroke-width:1.5;rx:6}.header-bg1{fill:#1D4ED8}.header-bg2{fill:#0F766E}.txt-title{font-family:sans-serif;font-size:12px;font-weight:bold;fill:#FFFFFF}.txt-body{font-family:sans-serif;font-size:11px;fill:#334155}.txt-alert{font-family:sans-serif;font-size:11px;font-weight:bold;fill:#DC2626}.svg-pulse{animation:pulse 2s infinite ease-in-out}@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}</style><rect x="20" y="20" width="300" height="190" class="box"/><rect x="20" y="20" width="300" height="30" class="header-bg1" rx="6"/><text x="35" y="40" class="txt-title">KODE STANDAR (RAW / MINIFIED)</text><text x="35" y="75" class="txt-body">• Agen AI membaca struktur aplikasi</text><text x="35" y="105" class="txt-body">• Token terpakai: Rendah (~5.000 token)</text><text x="35" y="135" class="txt-body">• Logika inti mudah direkonstruksi</text><rect x="35" y="155" width="270" height="35" fill="#FEE2E2" rx="4"/><text x="45" y="177" class="txt-alert">HASIL: Aplikasi Berhasil Dikloning</text><rect x="360" y="20" width="300" height="190" class="box"/><rect x="360" y="20" width="300" height="30" class="header-bg2" rx="6"/><text x="375" y="40" class="txt-title">KODE TERPROTEKSI (HONEYPOT BLA)</text><text x="375" y="75" class="txt-body">• Agen AI terjebak fungsi decoy &amp; kunci palsu</text><text x="375" y="105" class="txt-body">• Token terkuras: Jutaan (Biaya membengkak)</text><text x="375" y="135" class="txt-body">• Context window AI penuh oleh data sampah</text><rect x="375" y="155" width="270" height="35" fill="#DCFCE7" rx="4"/><text x="385" y="177" style="font-family:sans-serif;font-size:11px;font-weight:bold;fill:#15803D" class="svg-pulse">HASIL: Ekstraksi Gagal &amp; Token Ludes</text></svg></figure>
+        <h2>Gambaran Besar Pertahanan Siber Berbasis Biaya Ekonomi</h2>
+        <p>Penggunaan honeypot anti-AI menandai evolusi baru dalam keamanan siber: asymmetric economic defense. Strategi ini tidak berupaya membuat enkripsi yang mustahil ditembus secara matematis, melainkan memanfaatkan model penagihan token API pada sistem AI generatif. Dengan memaksa LLM membaca dan mengolah kode umpan tanpa henti, biaya operasional penyerang melonjak drastis hingga tak lagi layak secara finansial, sekaligus menjaga aset intelektual pengembang tetap aman.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://www.computer.org/csdl/magazine/co/2021/04/09419812/1t3c4Jm6f5m" target="_blank" rel="noopener noreferrer">IEEE Computer Society — Software Protection and Obfuscation Techniques</a></li>
+<li><a href="https://mas.owasp.org/MASTG/General/0x04e-Testing-Anti-Reversing-Defenses/" target="_blank" rel="noopener noreferrer">OWASP — Automated Reverse Engineering and Anti-Analysis Defense</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

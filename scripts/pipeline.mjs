@@ -305,7 +305,7 @@ Balas HANYA dalam JSON valid berikut:
       mergedRefs.push(g);
     }
   }
-  data.references = mergedRefs.filter((r) => r.url && r.url.startsWith('http'));
+  data.references = mergedRefs.filter((r) => r.url && r.url.startsWith('http') && !/youtube\.com|youtu\.be/i.test(r.url));
 
   const img = await fetchFreeIllustration(data.imageSearchQuery || data.keywords?.[0] || data.title);
   if (img) {
@@ -340,8 +340,15 @@ function renderFlipbookHtml(article) {
     .join('\n');
 
   const videosHtml = (article.sourceVideos || [])
-    .map((v) => `<a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${esc(v.title || v.videoId)}</a>${v.channel ? ` (${esc(v.channel)})` : ''}`)
-    .join(' &middot; ');
+    .map((v) => `
+      <a href="https://www.youtube.com/watch?v=${esc(v.videoId)}&list=${esc(YOUTUBE_PLAYLIST_ID)}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/${esc(v.videoId)}/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">${esc(v.title || v.videoId)}</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">${esc(v.channel || 'Playlist Anda')} &middot; Buka di Playlist</span>
+        </span>
+      </a>`)
+    .join(' ');
   
   const illustrationHtml = article.illustrationSvg
     ? `<figure class="hero-figure">
@@ -445,7 +452,7 @@ function renderFlipbookHtml(article) {
         ${p1Html}
         ${illustrationHtml}
         <div class="analogy-box"><strong>${esc(article.analogyTitle)}</strong><p>${esc(article.analogyBody)}</p></div>
-        ${videosHtml ? `<div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Referensi Video:</strong> ${videosHtml}</div>` : ''}
+        ${videosHtml ? `<div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong> ${videosHtml}</div>` : ''}
         <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
       <section class="page" data-page="2">

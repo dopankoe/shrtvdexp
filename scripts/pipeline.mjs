@@ -339,6 +339,10 @@ function renderFlipbookHtml(article) {
     .map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title || r.url)}</a></li>`)
     .join('\n');
 
+  const videosHtml = (article.sourceVideos || [])
+    .map((v) => `<a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">${esc(v.title || v.videoId)}</a>${v.channel ? ` (${esc(v.channel)})` : ''}`)
+    .join(' &middot; ');
+  
   const illustrationHtml = article.illustrationSvg
     ? `<figure class="hero-figure">
         ${article.illustrationSvg}
@@ -441,6 +445,7 @@ function renderFlipbookHtml(article) {
         ${p1Html}
         ${illustrationHtml}
         <div class="analogy-box"><strong>${esc(article.analogyTitle)}</strong><p>${esc(article.analogyBody)}</p></div>
+        ${videosHtml ? `<div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Referensi Video:</strong> ${videosHtml}</div>` : ''}
         <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
       <section class="page" data-page="2">

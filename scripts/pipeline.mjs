@@ -135,7 +135,7 @@ async function redrawIllustrationFromReference(refImg, topicTitle) {
     const prompt = `Pelajari struktur, konsep, dan komponen pada gambar referensi resmi terlampir terkait topik "${topicTitle}".
 Buat ulang (redraw) menjadi SATU infografis SVG vektor bergaya editorial perbandingan dua kolom ("Pola Lama / Masalah Dasar" di kiri dengan header #FEF3C7 melawan "Solusi / Paradigma Baru" di kanan dengan header #DBEAFE, viewBox="0 0 760 238", latar #FAFBFD, aksen #1D4ED8 dan #0F766E). Sertakan blok komponen dengan panah alur beranimasi ("svg-flow-slow" vs "svg-flow-fast") serta 3 poin keterangan singkat yang mudah dipahami awam dalam Bahasa Indonesia natural sambil mempertahankan istilah teknis asli bahasa Inggris.
 JANGAN menyalin mentah atau menjiplak logo/merek; fokuslah merekonstruksi diagram/konsep ilmiahnya secara akurat dan mudah dipahami.
-Balas HANYA JSON: {"redrawSvg": "<svg viewBox=\\"0 0 320 190\\" width=\\"100%\\" xmlns=\\"http://www.w3.org/2000/svg\\">...</svg>", "redrawCaption": "Keterangan singkat 1 kalimat"}`;
+Balas HANYA JSON: {"redrawSvg": "<svg viewBox=\\"0 0 760 238\\" width=\\"100%\\" xmlns=\\"http://www.w3.org/2000/svg\\">...</svg>", "redrawCaption": "Keterangan singkat 1 kalimat"}`;
 
     const { data } = await callGemini({
       model: MODEL_ANALYSIS,
@@ -424,7 +424,7 @@ function renderFlipbookHtml(article) {
 <body>
   <nav class="reader-bar">
     <div class="bar-left">
-      <a class="back-link" href="../index.html">&larr; Katalog</a>
+      <a class="back-link" href="../index.html">&larr; Home</a>
       <span class="cat-pill">${esc(article.category)}</span>
       <span class="badge ${st.cls}">${esc(st.text)}</span>
     </div>
@@ -544,6 +544,7 @@ async function main() {
 
       const bItem = backlog.find((b) => b.videoId === video.videoId);
       if (bItem) bItem.status = 'DONE';
+        await new Promise((r) => setTimeout(r, 15000));
     } catch (err) {
       console.error(`Gagal memproses ${video.videoId}:`, err.message);
     }

@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mengapa Chip AI Membutuhkan HBM (High Bandwidth Memory), Bukan RAM Biasa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF1F5;
+    --paper: #FFFFFF;
+    --ink: #111827;
+    --ink2: #374151;
+    --mute: #4B5563;
+    --hair: #E5E7EB;
+    --accent: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --accent-2: #0F766E;
+    --warn: #B45309;
+    --shadow: 0 18px 42px rgba(15, 23, 42, 0.10);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    font-size: 11pt;
+    line-height: 1.15;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 14px 40px;
+  }
+
+  /* Reader Top Control Bar */
+  .reader-bar {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 9px 14px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border: 1px solid #DCE2EA;
+    border-radius: 10px;
+  }
+
+  .bar-left, .bar-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .cat-pill {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--ink2);
+    background: #F3F4F6;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #ECFDF5;
+    color: #065F46;
+  }
+
+  .badge::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10B981;
+    animation: pulseDot 2.4s ease-in-out infinite;
+  }
+
+  .ctrl-btn {
+    appearance: none;
+    border: 1px solid #D1D5DB;
+    background: #FFFFFF;
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s, opacity 0.15s;
+  }
+
+  .ctrl-btn:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .ctrl-btn.active {
+    background: var(--ink);
+    color: #FFFFFF;
+    border-color: var(--ink);
+  }
+
+  .ctrl-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .page-indicator {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--mute);
+    padding: 0 5px;
+    white-space: nowrap;
+  }
+
+  /* Flipbook Stage */
+  .stage {
+    width: 100%;
+    max-width: 900px;
+    perspective: 1800px;
+  }
+
+  .stage.spread-mode {
+    max-width: 1320px;
+  }
+
+  .book {
+    position: relative;
+    width: 100%;
+  }
+
+  .page {
+    background: var(--paper);
+    border-top: 4px solid var(--accent);
+    border-radius: 4px 10px 10px 4px;
+    box-shadow: var(--shadow);
+    padding: clamp(22px, 3.8vw, 38px);
+    transform-origin: left center;
+    backface-visibility: hidden;
+  }
+
+  .book[data-mode="flip"] .page { display: none; }
+  .book[data-mode="flip"] .page.is-active {
+    display: block;
+    animation: flipIn 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .book[data-mode="flip"] .page.is-active-prev {
+    display: block;
+    animation: flipBack 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .book[data-mode="spread"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: var(--shadow);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .book[data-mode="spread"] .page {
+    display: flex !important;
+    flex-direction: column;
+    box-shadow: none;
+    border-radius: 0;
+    animation: none !important;
+    padding: clamp(20px, 2.5vw, 32px);
+  }
+
+  .book[data-mode="spread"] .page:first-child {
+    border-right: 1px solid #D8DEE6;
+    background: linear-gradient(to left, #F8FAFC 0%, #FFFFFF 30px);
+  }
+
+  .book[data-mode="spread"] .page:last-child {
+    background: linear-gradient(to right, #F8FAFC 0%, #FFFFFF 30px);
+  }
+
+  /* Editorial Content — 11pt, 1.15 line-height */
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--mute);
+    padding-bottom: 9px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--hair);
+  }
+
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(21px, 2.6vw, 27px);
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+
+  .lead {
+    font-size: 11.5pt;
+    line-height: 1.25;
+    color: var(--ink2);
+    border-left: 3px solid var(--accent-2);
+    padding: 3px 0 3px 12px;
+    margin: 0 0 15px;
+  }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14pt;
+    line-height: 1.2;
+    color: var(--ink);
+    margin: 15px 0 7px;
+  }
+
+  p {
+    margin: 0 0 10px;
+    font-size: 11pt;
+    line-height: 1.15;
+    color: var(--ink2);
+  }
+
+  p strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Compact Inline Media Row (image takes modest space beside prose) */
+  .media-split {
+    display: grid;
+    grid-template-columns: 235px 1fr;
+    gap: 16px;
+    align-items: start;
+    margin: 13px 0 14px;
+  }
+
+  .compact-figure {
+    margin: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--hair);
+    background: #FAF9F6;
+  }
+
+  .compact-figure img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .compact-figure figcaption {
+    font-size: 9.5pt;
+    line-height: 1.2;
+    color: var(--mute);
+    padding: 7px 9px;
+    background: #FFFFFF;
+    border-top: 1px solid var(--hair);
+  }
+
+  .callout-box {
+    background: #F8FAFC;
+    border-left: 3px solid var(--accent);
+    padding: 11px 14px;
+    margin: 13px 0;
+    border-radius: 0 7px 7px 0;
+  }
+
+  .callout-box strong {
+    display: block;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11.5pt;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 5px;
+  }
+
+  .callout-box p {
+    margin: 0;
+    font-size: 10.5pt;
+    line-height: 1.15;
+  }
+
+  .diagram-box {
+    margin: 14px 0 15px;
+    padding: 12px 0;
+    border-top: 1px solid var(--hair);
+    border-bottom: 1px solid var(--hair);
+  }
+
+  .diagram-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11.5pt;
+    line-height: 1.2;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .refs {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--hair);
+    font-size: 9.5pt;
+    line-height: 1.25;
+    color: var(--mute);
+  }
+
+  .refs h3 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    color: var(--ink);
+    margin: 0 0 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .refs ul {
+    margin: 0;
+    padding-left: 16px;
+  }
+
+  .refs li {
+    margin-bottom: 4px;
+  }
+
+  .refs a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .page-footer {
+    margin-top: 16px;
+    padding-top: 11px;
+    border-top: 1px solid var(--hair);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10pt;
+    color: var(--mute);
+  }
+
+  .turn-hint {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 10.5pt;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 2px 0;
+  }
+
+  .turn-hint:hover { text-decoration: underline; }
+  .book[data-mode="spread"] .turn-hint { display: none; }
+
+  .bottom-hint {
+    margin-top: 12px;
+    font-size: 10pt;
+    color: var(--mute);
+    text-align: center;
+  }
+
+  /* Animations */
+  @keyframes flipIn {
+    0% { opacity: 0.25; transform: rotateY(-10deg) translateX(14px); }
+    100% { opacity: 1; transform: rotateY(0deg) translateX(0); }
+  }
+
+  @keyframes flipBack {
+    0% { opacity: 0.25; transform: rotateY(10deg) translateX(-14px); }
+    100% { opacity: 1; transform: rotateY(0deg) translateX(0); }
+  }
+
+  @keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.45; transform: scale(0.85); }
+  }
+
+  @keyframes dashSlow {
+    to { stroke-dashoffset: -24; }
+  }
+
+  @keyframes dashFast {
+    to { stroke-dashoffset: -24; }
+  }
+
+  .svg-pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+  .svg-flow-slow { stroke-dasharray: 5 7; animation: dashSlow 3.2s linear infinite; }
+  .svg-flow-fast { stroke-dasharray: 6 6; animation: dashFast 0.85s linear infinite; }
+
+  @media (max-width: 860px) {
+    #spreadToggle { display: none; }
+    .book[data-mode="spread"] { display: block; }
+    .page { border-radius: 10px; }
+  }
+
+  @media (max-width: 600px) {
+    .media-split {
+      grid-template-columns: 1fr;
+    }
+    .compact-figure img {
+      height: 170px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <nav class="reader-bar" aria-label="Navigasi Flipbook">
+    <div class="bar-left">
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+
+      <!-- HALAMAN 1: KONSEP DASAR & ILUSTRASI RINGKAS -->
+      <section class="page is-active" data-page="1" aria-label="Halaman 1: Konsep Dasar">
+        <div class="page-header">
+          <span>Bagian 1 — Fondasi Konsep Dasar</span>
+          <span>01</span>
+        </div>
+
+        <h1>Mengapa Chip AI Membutuhkan HBM (High Bandwidth Memory), Bukan RAM Biasa</h1>
+        <p class="lead">Kinerja kecerdasan buatan modern tidak hanya ditentukan oleh seberapa cepat prosesornya menghitung, melainkan seberapa cepat memori mampu menyuplai data tanpa membuat prosesor menunggu.</p>
+
+        <h2>Memulai dari Dasar: Cara Kerja Prosesor dan RAM</h2>
+        <p>Di dalam setiap komputer, laptop, atau server, selalu ada dua komponen inti yang bekerja berpasangan: <strong>prosesor (CPU/GPU)</strong> dan <strong>RAM</strong>. Prosesor bertugas melakukan seluruh perhitungan, sedangkan RAM menyimpan data yang sedang aktif dipakai agar bisa diakses seketika.</p>
+        <p>Untuk memahami hubungannya, bayangkan seorang koki yang sanggup memotong bahan masakan sangat cepat, sementara bahan-bahannya disimpan di lemari dapur. Kecepatan memasak tidak hanya ditentukan oleh keahlian sang koki, tetapi juga oleh seberapa dekat lemari tersebut dan seberapa banyak bahan yang bisa diambil sekaligus. Dalam dunia komputer, kapasitas angkut data per detik inilah yang disebut <strong>bandwidth</strong>.</p>
+
+        <p>Pada komputer biasa, kepingan RAM jenis <strong>DDR</strong> atau <strong>GDDR</strong> dipasang mendatar dan terpisah cukup jauh dari prosesor di atas papan sirkuit (<em>motherboard</em>). Untuk tugas sehari-hari seperti membuka peramban atau mengolah dokumen, desain datar ini sudah sangat memadai dan murah diproduksi. Namun, saat masuk ke era AI modern dengan miliaran parameter, <em>on-chip cache</em> yang sangat cepat tetapi berkapasitas kecil tidak lagi cukup—data harus terus mengalir bolak-balik dari DDR atau storage sehingga memicu lonjakan waktu tunggu dan konsumsi energi.</p>
+
+        <figure class="compact-figure" style="margin: 12px 0 14px; background:#FAFBFD;">
+          <svg viewBox="0 0 760 238" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Infografis perbandingan era compute-centric vs memory-centric diadaptasi dari SK hynix Newsroom">
+            <rect width="760" height="238" fill="#FAFBFD"/>
+
+            <!-- Kolom Kiri: Compute-Centric -->
+            <rect x="16" y="14" width="346" height="210" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <rect x="16" y="14" width="346" height="30" rx="8" fill="#FEF3C7"/>
+            <text x="30" y="34" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#92400E">Pola Lama: Compute-Centric</text>
+
+            <rect x="34" y="64" width="84" height="44" rx="5" fill="#64748B"/>
+            <text x="76" y="84" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#FFFFFF" text-anchor="middle">DDR /</text>
+            <text x="76" y="98" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#FFFFFF" text-anchor="middle">Storage</text>
+
+            <line x1="122" y1="86" x2="232" y2="86" stroke="#D97706" stroke-width="2.5" class="svg-flow-slow"/>
+            <text x="177" y="76" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#92400E" text-anchor="middle">Data bolak-balik jauh</text>
+
+            <rect x="236" y="64" width="108" height="44" rx="5" fill="#475569"/>
+            <text x="290" y="90" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">CPU / GPU</text>
+
+            <text x="34" y="136" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600" fill="#111827">Hambatan Utama di Era AI:</text>
+            <text x="34" y="154" font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="#374151">&bull; On-chip cache cepat tetapi kapasitas sangat kecil</text>
+            <text x="34" y="172" font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="#374151">&bull; Streaming berulang dari DDR memicu memory wall</text>
+            <text x="34" y="190" font-family="IBM Plex Sans, sans-serif" font-size="10.5" fill="#374151">&bull; Energi lebih banyak habis untuk memindah data</text>
+
+            <!-- Panah Tengah -->
+            <line x1="367" y1="119" x2="391" y2="119" stroke="#1D4ED8" stroke-width="2.4"/>
+            <polygon points="389,114 399,119 389,124" fill="#1D4ED8"/>
+
+            <!-- Kolom Kanan: Memory-Centric -->
+            <rect x="402" y="14" width="342" height="210" rx="8" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+            <rect x="402" y="14" width="342" height="30" rx="8" fill="#DBEAFE"/>
+            <text x="416" y="34" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#1E3A8A">Pola Baru AI: Memory-Centric</text>
+
+            <rect x="418" y="58" width="310" height="46" rx="5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1"/>
+            <text x="430" y="76" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700" fill="#115E59">1. HBM (High Bandwidth Memory)</text>
+            <text x="430" y="93" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#374151">Menyuplai data sangat dekat ke GPU dengan bus super lebar</text>
+
+            <rect x="418" y="112" width="310" height="46" rx="5" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1"/>
+            <text x="430" y="130" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">2. Advanced Packaging &amp; Hybrid Bonding</text>
+            <text x="430" y="147" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#374151">Koneksi memori–komputasi jauh lebih padat dalam satu paket</text>
+
+            <rect x="418" y="166" width="310" height="46" rx="5" fill="#F8FAFC" stroke="#475569" stroke-width="1"/>
+            <text x="430" y="184" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700" fill="#111827">3. PIM (Processing-in-Memory)</text>
+            <text x="430" y="201" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#0F766E">Mengolah data di tempatnya — hemat energi 10–100&times;</text>
+          </svg>
+          <figcaption>Perbandingan pola lama (<em>compute-centric</em>) melawan pendekatan baru AI (<em>memory-centric</em>). Diadaptasi dari <a href="https://news.skhynix.com/en/ai-ecosystem-series-ep4/" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;">SK hynix Newsroom (2026)</a>.</figcaption>
+        </figure>
+
+        <h2>Mengenal Masalah "Memory Wall"</h2>
+        <p>Ketika prosesor GPU berkembang jauh lebih cepat daripada kemampuan jalur RAM biasa dalam mengirim data, terjadilah kemacetan yang dikenal sebagai <strong>memory wall</strong>. Akibatnya, chip AI yang berharga ratusan juta rupiah justru menghabiskan sebagian besar waktunya untuk menganggur sambil menunggu kiriman data tiba dari RAM.</p>
+
+        <div class="callout-box">
+          <strong>Inti Tantangannya</strong>
+          <p>Menambah kecepatan hitung GPU tidak akan banyak membantu jika jalur pengantar datanya tetap sempit dan panjang. Industri semikonduktor membutuhkan cara baru untuk mendekatkan memori sedekat mungkin ke GPU sekaligus melebarkan jalur transfernya berkali-kali lipat.</p>
+        </div>
+
+        <div class="page-footer">
+          <span>Halaman 1 dari 2</span>
+          <button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2: Cara Kerja HBM &amp; Perbandingannya &rarr;</button>
+        </div>
+      </section>
+
+      <!-- HALAMAN 2: PEMBAHASAN UTUH, ANIMASI PERBANDINGAN NYATA & REFERENSI -->
+      <section class="page" data-page="2" aria-label="Halaman 2: Pembahasan Utuh dan Referensi">
+        <div class="page-header">
+          <span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span>
+          <span>02</span>
+        </div>
+
+        <h2>Bagaimana HBM (High Bandwidth Memory) Memecahkan Kemacetan</h2>
+        <p><strong>HBM (High Bandwidth Memory)</strong> yang pertama kali distandardisasi oleh JEDEC pada 2013 mengatasi masalah jarak dan lebar jalur dengan dua perubahan fisik utama. Pertama, alih-alih menyebar kepingan DRAM secara mendatar, HBM menyusun 4 hingga 16 lapis chip DRAM secara vertikal (<em>3D stacking</em>). Setiap lapisan dihubungkan lurus dari atas ke bawah oleh ribuan saluran mikro bernama <strong>TSV (Through-Silicon Via)</strong>.</p>
+        <p>Kedua, tumpukan HBM tersebut tidak lagi diletakkan berjauhan di atas papan sirkuit, melainkan ditempelkan sangat rapat tepat di samping GPU pada satu landasan silikon khusus bernama <strong>silicon interposer</strong>. Jarak fisik yang terpangkas drastis ini memungkinkan lebar bus data mencapai 1.024 bit hingga 2.048 bit pada generasi HBM4—jauh lebih lebar dibanding jalur memori konvensional—sambil menekan konsumsi daya listrik per bit data.</p>
+
+        <figure class="diagram-box">
+          <div class="diagram-title">Perbandingan alur data: RAM datar konvensional (jalur panjang &amp; sempit) vs HBM (dekat, vertikal &amp; paralel)</div>
+          <svg viewBox="0 0 680 315" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Perbandingan animasi alur kerja RAM konvensional yang jauh dan sempit dengan arsitektur HBM yang vertikal dan paralel">
+
+            <!-- PANEL ATAS: KONVENSIONAL (DDR / GDDR) -->
+            <text x="16" y="20" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#92400E">1. Arsitektur Konvensional (DDR / GDDR Datar)</text>
+            <text x="664" y="20" font-family="IBM Plex Mono, monospace" font-size="11" fill="#92400E" text-anchor="end">Jarak jauh · Jalur sempit · Antre</text>
+
+            <!-- PCB panjang -->
+            <rect x="16" y="96" width="648" height="22" rx="4" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+            <text x="340" y="111" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4B5563" text-anchor="middle">Papan Sirkuit Standar (PCB) — Jarak Tempuh Panjang</text>
+
+            <!-- 2 Chip RAM Datar -->
+            <rect x="28" y="42" width="66" height="50" rx="4" fill="#6B7280"/>
+            <text x="61" y="71" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFFFFF" text-anchor="middle">RAM 1</text>
+            <rect x="104" y="42" width="66" height="50" rx="4" fill="#6B7280"/>
+            <text x="137" y="71" font-family="IBM Plex Mono, monospace" font-size="11" fill="#FFFFFF" text-anchor="middle">RAM 2</text>
+
+            <!-- Jalur Sempit & Lambat (1 jalur tipis) -->
+            <line x1="172" y1="68" x2="492" y2="68" stroke="#FDE68A" stroke-width="8" stroke-linecap="round"/>
+            <line x1="172" y1="68" x2="492" y2="68" stroke="#D97706" stroke-width="2.5" class="svg-flow-slow"/>
+            <text x="332" y="55" font-family="IBM Plex Sans, sans-serif" font-size="11.5" fill="#92400E" text-anchor="middle">Jalur bus sempit — aliran data lambat (bottleneck)</text>
+
+            <!-- GPU menunggu -->
+            <rect x="496" y="36" width="156" height="56" rx="5" fill="#475569"/>
+            <text x="574" y="61" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU / Prosesor</text>
+            <text x="574" y="78" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#E2E8F0" text-anchor="middle">Sering menunggu data</text>
+
+            <!-- Garis Pemisah -->
+            <line x1="16" y1="138" x2="664" y2="138" stroke="#E5E7EB" stroke-width="1" stroke-dasharray="4 4"/>
+
+            <!-- PANEL BAWAH: HBM (3D STACKED + SILICON INTERPOSER) -->
+            <text x="16" y="162" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" fill="#0F766E">2. Arsitektur HBM (3D Stacked + Silicon Interposer)</text>
+            <text x="664" y="162" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E3A8A" text-anchor="end">Sangat dekat · Bus 1024–2048 bit · Paralel</text>
+
+            <!-- Silicon Interposer -->
+            <rect x="130" y="276" width="430" height="26" rx="4" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+            <text x="345" y="293" font-family="IBM Plex Mono, monospace" font-size="11" fill="#1E3A8A" text-anchor="middle">Silicon Interposer (Satu Paket Silikon Bersama)</text>
+
+            <!-- HBM Vertical Stack -->
+            <rect x="148" y="182" width="132" height="18" rx="2" fill="#0F766E"/>
+            <rect x="148" y="204" width="132" height="18" rx="2" fill="#0F766E" opacity="0.86"/>
+            <rect x="148" y="226" width="132" height="18" rx="2" fill="#0F766E" opacity="0.72"/>
+            <rect x="148" y="248" width="132" height="24" rx="2" fill="#115E59"/>
+            <text x="214" y="195" font-family="IBM Plex Mono, monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">DRAM Layer 4</text>
+            <text x="214" y="217" font-family="IBM Plex Mono, monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">DRAM Layer 3</text>
+            <text x="214" y="239" font-family="IBM Plex Mono, monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">DRAM Layer 2</text>
+            <text x="214" y="264" font-family="IBM Plex Mono, monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">Base Die + TSV</text>
+
+            <!-- Vertical TSV fast lines -->
+            <line x1="164" y1="200" x2="164" y2="274" stroke="#FFFFFF" stroke-width="1.8" class="svg-flow-fast"/>
+            <line x1="264" y1="200" x2="264" y2="274" stroke="#FFFFFF" stroke-width="1.8" class="svg-flow-fast"/>
+
+            <!-- 4 Jalur Paralel Super Cepat & Pendek -->
+            <line x1="282" y1="216" x2="386" y2="216" stroke="#1D4ED8" stroke-width="2.6" class="svg-flow-fast"/>
+            <line x1="282" y1="230" x2="386" y2="230" stroke="#0F766E" stroke-width="2.6" class="svg-flow-fast"/>
+            <line x1="282" y1="244" x2="386" y2="244" stroke="#1D4ED8" stroke-width="2.6" class="svg-flow-fast"/>
+            <line x1="282" y1="258" x2="386" y2="258" stroke="#0F766E" stroke-width="2.6" class="svg-flow-fast"/>
+            <text x="334" y="203" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A" text-anchor="middle">4× Jalur Paralel</text>
+
+            <!-- GPU AI Aktif -->
+            <rect x="390" y="186" width="154" height="86" rx="6" fill="#1D4ED8"/>
+            <circle cx="528" cy="202" r="5" fill="#93C5FD" class="svg-pulse"/>
+            <text x="467" y="226" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">GPU / Chip AI</text>
+            <text x="467" y="245" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#DBEAFE" text-anchor="middle">Bandwidth hingga</text>
+            <text x="467" y="260" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#DBEAFE" text-anchor="middle">~1–2 TB/s per stack</text>
+          </svg>
+        </figure>
+
+        <h2>Gambaran Besar: Mengapa Pasokan HBM Menentukan Harga Perangkat AI</h2>
+        <p>Menumpuk belasan lapisan silikon ultra-tipis dan menyambungkan ribuan jalur TSV dengan presisi mikrometer menuntut teknik pengemasan lanjutan seperti <em>2.5D packaging</em>. Jika satu lapisan DRAM saja cacat saat perakitan, seluruh stack berisiko gagal uji. Karena produksinya sangat rumit dan hanya dikuasai segelintir produsen seperti SK Hynix, Samsung, dan Micron—serta memakan kapasitas wafer tiga kali lebih besar dibanding DDR5—ketersediaan HBM kini menjadi faktor penentu utama kelangkaan dan mahalnya akselerator AI di pasar global.</p>
+
+        <footer class="refs">
+          <h3>Sumber Referensi Kredibel</h3>
+          <ul>
+            <li><a href="https://news.skhynix.com/en/ai-ecosystem-series-ep4/" target="_blank" rel="noopener noreferrer">SK hynix Newsroom — The Semiconductor Paradigm Shifts Toward Memory (2026)</a></li>
+            <li><a href="https://www.rambus.com/blogs/hbm2-gets-an-upgrade-as-semiconductor-industry-eyes-hbm3/" target="_blank" rel="noopener noreferrer">Rambus — Arsitektur High Bandwidth Memory, 2.5D Packaging, dan Silicon Interposer</a></li>
+            <li><a href="https://community.cadence.com/cadence_blogs_8/b/fv/posts/high-bandwidth-memory-evolution-from-first-generation-hbm-to-the-latest-hbm4" target="_blank" rel="noopener noreferrer">Cadence Design Systems — Evolusi Standar HBM dari Generasi Pertama hingga HBM4</a></li>
+            <li><a href="https://www.techpowerup.com/250715/jedec-updates-groundbreaking-high-bandwidth-memory-hbm-standard" target="_blank" rel="noopener noreferrer">TechPowerUp — Pembaruan Standar JEDEC JESD235 untuk Arsitektur HBM</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/High_Bandwidth_Memory" target="_blank" rel="noopener noreferrer">Wikipedia — Ikhtisar Teknis, Generasi HBM3E/HBM4, dan Dampak Pasokan DRAM</a></li>
+          </ul>
+        </footer>
+
+        <div class="page-footer">
+          <button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button>
+          <span>Halaman 2 dari 2</span>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div class="bottom-hint">Tips: Gunakan tombol panah keyboard (&larr; / &rarr;) atau geser layar di ponsel untuk membalik halaman.</div>
+
+<script>
+  (function () {
+    const book = document.getElementById('book');
+    const stage = document.getElementById('stage');
+    const pages = Array.from(book.querySelectorAll('.page'));
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const indicator = document.getElementById('pageIndicator');
+    const spreadToggle = document.getElementById('spreadToggle');
+
+    let current = 1;
+    let mode = 'flip';
+    let touchStartX = 0;
+
+    function updateUI(direction) {
+      if (mode === 'spread') {
+        book.setAttribute('data-mode', 'spread');
+        stage.classList.add('spread-mode');
+        spreadToggle.classList.add('active');
+        spreadToggle.textContent = 'Mode Flip 1 Halaman';
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        indicator.textContent = 'Halaman 1–2 (Terbuka)';
+        return;
+      }
+
+      book.setAttribute('data-mode', 'flip');
+      stage.classList.remove('spread-mode');
+      spreadToggle.classList.remove('active');
+      spreadToggle.textContent = 'Mode Buku Terbuka';
+
+      pages.forEach((p) => {
+        const num = Number(p.dataset.page);
+        p.classList.remove('is-active', 'is-active-prev');
+        if (num === current) {
+          p.classList.add(direction === 'back' ? 'is-active-prev' : 'is-active');
+        }
+      });
+
+      prevBtn.disabled = current <= 1;
+      nextBtn.disabled = current >= pages.length;
+      indicator.textContent = `Halaman ${current} / ${pages.length}`;
+    }
+
+    function goTo(target) {
+      if (mode !== 'flip') return;
+      const clamped = Math.max(1, Math.min(pages.length, target));
+      if (clamped === current) return;
+      const dir = clamped < current ? 'back' : 'forward';
+      current = clamped;
+      updateUI(dir);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    prevBtn.addEventListener('click', () => goTo(current - 1));
+    nextBtn.addEventListener('click', () => goTo(current + 1));
+
+    document.querySelectorAll('[data-goto]').forEach((btn) => {
+      btn.addEventListener('click', () => goTo(Number(btn.dataset.goto)));
+    });
+
+    spreadToggle.addEventListener('click', () => {
+      mode = mode === 'flip' ? 'spread' : 'flip';
+      updateUI('forward');
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (mode !== 'flip') return;
+      if (e.key === 'ArrowRight') goTo(current + 1);
+      if (e.key === 'ArrowLeft') goTo(current - 1);
+    });
+
+    book.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    book.addEventListener('touchend', (e) => {
+      if (mode !== 'flip') return;
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (dx < -50) goTo(current + 1);
+      if (dx > 50) goTo(current - 1);
+    }, { passive: true });
+
+    updateUI('forward');
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "contoh-artikel-a4",
+    "title": "Mengapa Chip AI Membutuhkan Memori HBM Bertumpuk, Bukan RAM Biasa",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Penjelasan utuh bagaimana tumpukan vertikal HBM dan silicon interposer mengatasi kemacetan transfer data pada akselerator AI modern.",
+    "keywords": [
+      "HBM",
+      "High Bandwidth Memory",
+      "GPU AI",
+      "Silicon Interposer",
+      "TSV"
+    ],
+    "sourceVideos": [],
+    "createdAt": "2026-11-27",
+    "updatedAt": "2026-11-27"
+  }
+]

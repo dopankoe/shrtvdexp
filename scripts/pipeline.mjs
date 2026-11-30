@@ -6,10 +6,19 @@ const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY;
 const YOUTUBE_PLAYLIST_ID = process.env.YOUTUBE_PLAYLIST_ID;
 const MODEL_ANALYSIS = process.env.GEMINI_MODEL_ANALYSIS || 'gemini-3.8-flash';
 const MODEL_LITE = process.env.GEMINI_MODEL_LITE || 'gemini-3.5-flash-lite';
+const MODEL_FALLBACK = process.env.GEMINI_MODEL_FALLBACK || 'gemini-3.6-flash';
 const MAX_VIDEOS = Number(process.env.MAX_VIDEOS_PER_RUN || 5);
+// Setelah sekian kali gagal karena masalah pada videonya sendiri, video dilewati permanen.
+const MAX_ATTEMPTS_PER_VIDEO = Number(process.env.MAX_ATTEMPTS_PER_VIDEO || 3);
+const MAX_PLAYLIST_PAGES = 20; // 20 halaman x 50 = 1000 video
+const MAX_CALL_ATTEMPTS = 5; // percobaan per panggilan Gemini
+const CALL_TIMEOUT_MS = Number(process.env.GEMINI_TIMEOUT_MS || 240000);
+const RETRY_BASE_MS = Number(process.env.RETRY_BASE_MS ?? 15000);
+const VIDEO_DELAY_MS = Number(process.env.VIDEO_DELAY_MS ?? 15000);
 
 const CATALOG_PATH = path.resolve('data/catalog.json');
 const BACKLOG_PATH = path.resolve('data/backlog.json');
+const FAILURES_PATH = path.resolve('data/failures.json');
 const ARTICLES_DIR = path.resolve('articles');
 
 if (!GEMINI_API_KEY || !YOUTUBE_API_KEY || !YOUTUBE_PLAYLIST_ID) {
@@ -17,22 +26,33 @@ if (!GEMINI_API_KEY || !YOUTUBE_API_KEY || !YOUTUBE_PLAYLIST_ID) {
   process.exit(1);
 }
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 const readJson = (file, fallback) =>
   fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : fallback;
 
+// Tulis ke file sementara lalu ganti nama: file JSON tidak akan setengah tertulis jika proses terhenti.
 const writeJson = (file, data) => {
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  const tmp = `${file}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmp, file);
 };
 
-const slugify = (text) =>
-  String(text || 'artikel')
+// Slug maksimal 72 karakter, dipotong di batas kata, tanpa tanda hubung di ujung.
+const slugify = (text) => {
+  const base = String(text || 'artikel')
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/(^-|-$)/g, '')
-    .slice(0, 72);
+    .replace(/^-+|-+$/g, '');
+  if (!base) return 'artikel';
+  if (base.length <= 72) return base;
+  const cut = base.slice(0, 72);
+  const lastDash = cut.lastIndexOf('-');
+  return (lastDash > 40 ? cut.slice(0, lastDash) : cut).replace(/-+$/, '');
+};
 
 const esc = (str) =>
   String(str || '')
@@ -42,25 +62,43 @@ const esc = (str) =>
     .replace(/"/g, '&quot;');
 
 async function fetchPlaylistVideos() {
-  const url = new URL('https://www.googleapis.com/youtube/v3/playlistItems');
-  url.searchParams.set('part', 'snippet');
-  url.searchParams.set('playlistId', YOUTUBE_PLAYLIST_ID);
-  url.searchParams.set('maxResults', '50');
-  url.searchParams.set('key', YOUTUBE_API_KEY);
+  const videos = [];
+  let pageToken = '';
+  let pages = 0;
 
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`YouTube playlistItems error: ${res.status} ${await res.text()}`);
-  const data = await res.json();
+  for (; pages < MAX_PLAYLIST_PAGES; pages++) {
+    const url = new URL('https://www.googleapis.com/youtube/v3/playlistItems');
+    url.searchParams.set('part', 'snippet');
+    url.searchParams.set('playlistId', YOUTUBE_PLAYLIST_ID);
+    url.searchParams.set('maxResults', '50');
+    url.searchParams.set('key', YOUTUBE_API_KEY);
+    if (pageToken) url.searchParams.set('pageToken', pageToken);
 
-  return (data.items || [])
-    .map((item) => ({
-      videoId: item.snippet?.resourceId?.videoId,
-      title: item.snippet?.title || '',
-      channel: item.snippet?.videoOwnerChannelTitle || '',
-      publishedAt: item.snippet?.publishedAt || '',
-      source: 'playlist',
-    }))
-    .filter((v) => v.videoId && v.title !== 'Deleted video' && v.title !== 'Private video');
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`YouTube playlistItems error: ${res.status} ${await res.text()}`);
+    const data = await res.json();
+
+    for (const item of data.items || []) {
+      const v = {
+        videoId: item.snippet?.resourceId?.videoId,
+        title: item.snippet?.title || '',
+        channel: item.snippet?.videoOwnerChannelTitle || '',
+        publishedAt: item.snippet?.publishedAt || '',
+        source: 'playlist',
+      };
+      if (v.videoId && v.title !== 'Deleted video' && v.title !== 'Private video') videos.push(v);
+    }
+
+    pageToken = data.nextPageToken || '';
+    if (!pageToken) {
+      pages++;
+      break;
+    }
+  }
+
+  if (pageToken) console.warn(`Playlist melebihi ${MAX_PLAYLIST_PAGES} halaman; sisanya diabaikan.`);
+  console.log(`Playlist: ${videos.length} video terbaca (${pages} halaman).`);
+  return videos;
 }
 
 // Ambil foto/ilustrasi asli kredibel dari internet (Wikimedia Commons API + cadangan Openverse CC, 100% gratis tanpa API Key)
@@ -160,47 +198,92 @@ Balas HANYA JSON: {"redrawSvg": "<svg viewBox=\\"0 0 760 238\\" width=\\"100%\\"
   return null;
 }
 
-async function callGemini({ model, parts, useSearchGrounding = false, expectJson = true, attempt = 1 }) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-  const body = {
-    contents: [{ role: 'user', parts }],
-    generationConfig: {
-      temperature: 0.35,
-      ...(expectJson ? { responseMimeType: 'application/json' } : {}),
-    },
-  };
+const RETRYABLE_STATUS = new Set([429, 500, 502, 503, 504]);
 
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-
-  if (!res.ok) {
-    const errText = await res.text();
-    // Auto-retry hingga 3 kali jika server sibuk (503) atau kena batas per menit (429)
-    if ((res.status === 503 || res.status === 429) && attempt <= 3) {
-      const waitSec = attempt * 15;
-      console.warn(`Model ${model} sibuk (${res.status}), coba ulang #${attempt} dalam ${waitSec} detik...`);
-      await new Promise((r) => setTimeout(r, waitSec * 1000));
-      return callGemini({ model, parts, useSearchGrounding: false, expectJson, attempt: attempt + 1 });
-    }
-    // Jika gemini-3.8-flash masih 503 setelah 3x retry, otomatis pindah ke gemini-3.6-flash (gratis)
-    if (res.status === 503 && model === 'gemini-3.8-flash') {
-      console.warn('gemini-3.8-flash masih padat, beralih otomatis ke gemini-3.6-flash...');
-      return callGemini({ model: 'gemini-3.6-flash', parts, useSearchGrounding: false, expectJson, attempt: 1 });
-    }
-    throw new Error(`Gemini API (${model}) error ${res.status}: ${errText}`);
+function parseJsonLoose(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/^```json\s*/i, '')
+    .replace(/```\s*$/i, '')
+    .trim();
+  const start = cleaned.indexOf('{');
+  const end = cleaned.lastIndexOf('}');
+  if (start === -1 || end <= start) {
+    const err = new Error('Respons Gemini tidak berisi objek JSON');
+    err.isParseError = true;
+    throw err;
   }
+  try {
+    return JSON.parse(cleaned.slice(start, end + 1));
+  } catch (e) {
+    const err = new Error(`JSON dari Gemini tidak valid: ${e.message}`);
+    err.isParseError = true;
+    throw err;
+  }
+}
 
-  const data = await res.json();
-  const rawText = data.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('\n') || '';
-  if (!expectJson) return { text: rawText, groundingLinks: [] };
+async function callGemini({ model, parts, expectJson = true }) {
+  let currentModel = model;
+  let lastErr;
 
-  const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
-  const jsonStart = cleaned.indexOf('{');
-  const jsonEnd = cleaned.lastIndexOf('}');
-  return { data: JSON.parse(cleaned.slice(jsonStart, jsonEnd + 1)), groundingLinks: [] };
+  for (let attempt = 1; attempt <= MAX_CALL_ATTEMPTS; attempt++) {
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${currentModel}:generateContent`;
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_API_KEY },
+        body: JSON.stringify({
+          contents: [{ role: 'user', parts }],
+          generationConfig: {
+            temperature: 0.35,
+            ...(expectJson ? { responseMimeType: 'application/json' } : {}),
+          },
+        }),
+        signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
+      });
+
+      if (!res.ok) {
+        const errText = (await res.text()).slice(0, 500);
+        const err = new Error(`Gemini API (${currentModel}) error ${res.status}: ${errText}`);
+        err.status = res.status;
+        err.retryable = RETRYABLE_STATUS.has(res.status);
+        throw err;
+      }
+
+      const data = await res.json();
+      const rawText = data.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('\n') || '';
+      if (!expectJson) return { text: rawText, groundingLinks: [] };
+      return { data: parseJsonLoose(rawText), groundingLinks: [] };
+    } catch (e) {
+      lastErr = e;
+      const isNetwork =
+        (e.name === 'TypeError' && /fetch failed/i.test(e.message)) ||
+        e.name === 'TimeoutError' ||
+        e.name === 'AbortError';
+      if (isNetwork) e.transient = true;
+
+      const retryable = e.retryable || e.isParseError || isNetwork;
+      if (!retryable || attempt === MAX_CALL_ATTEMPTS) break;
+
+      // Model utama terus 503: pindah ke model cadangan untuk percobaan berikutnya.
+      if (
+        e.status === 503 &&
+        attempt >= 3 &&
+        currentModel === MODEL_ANALYSIS &&
+        MODEL_FALLBACK &&
+        MODEL_FALLBACK !== MODEL_ANALYSIS
+      ) {
+        console.warn(`${MODEL_ANALYSIS} masih padat, beralih ke ${MODEL_FALLBACK}.`);
+        currentModel = MODEL_FALLBACK;
+      }
+
+      const waitMs = Math.min(attempt, 4) * RETRY_BASE_MS;
+      console.warn(
+        `Panggilan Gemini gagal (${e.message.slice(0, 120)}), percobaan ${attempt}/${MAX_CALL_ATTEMPTS}; ulang dalam ${Math.round(waitMs / 1000)} dtk...`
+      );
+      await sleep(waitMs);
+    }
+  }
+  throw lastErr;
 }
 
 async function checkSimilarity(newAnalysis, catalog) {
@@ -492,74 +575,187 @@ function renderFlipbookHtml(article) {
 </html>`;
 }
 
+// Pengaman minimum agar artikel yang jelas rusak tidak terbit. Validasi lengkap (SVG, referensi) ada di Tahap 2.
+function assertMinimalArticle(a) {
+  const missing = [];
+  if (!a || typeof a !== 'object') missing.push('objek artikel');
+  else {
+    if (!a.title || typeof a.title !== 'string') missing.push('title');
+    if (!a.category || typeof a.category !== 'string') missing.push('category');
+    if (!['VERIFIED', 'DEBATED', 'HALLUCINATION'].includes(a.status)) missing.push('status');
+    if (!Array.isArray(a.page1Paragraphs) || !a.page1Paragraphs.length) missing.push('page1Paragraphs');
+    if (!Array.isArray(a.page2Paragraphs) || !a.page2Paragraphs.length) missing.push('page2Paragraphs');
+  }
+  if (missing.length) {
+    const err = new Error(`Artikel tidak lengkap/tidak valid: ${missing.join(', ')}`);
+    err.isValidationError = true;
+    throw err;
+  }
+}
+
+// Masalah sementara (bukan salah videonya): tidak dihitung sebagai kegagalan video.
+const isQuotaError = (e) => e?.status === 429;
+const isTransientError = (e) => e?.status === 429 || e?.status >= 500 || e?.transient === true;
+
 async function main() {
   fs.mkdirSync(ARTICLES_DIR, { recursive: true });
   const catalog = readJson(CATALOG_PATH, []);
   const backlog = readJson(BACKLOG_PATH, []);
+  const failures = readJson(FAILURES_PATH, {});
+  const persist = () => {
+    writeJson(CATALOG_PATH, catalog);
+    writeJson(BACKLOG_PATH, backlog);
+    writeJson(FAILURES_PATH, failures);
+  };
 
   const processedIds = new Set();
   for (const item of catalog) {
     for (const v of item.sourceVideos || []) processedIds.add(v.videoId);
   }
 
+  // Gabungkan playlist + backlog tanpa duplikat (playlist diutamakan).
   const playlistVideos = await fetchPlaylistVideos();
-  const pendingFromPlaylist = playlistVideos.filter((v) => !processedIds.has(v.videoId));
-  const pendingFromBacklog = backlog.filter((v) => v.status === 'QUEUE' && !processedIds.has(v.videoId));
-  const queue = [...pendingFromPlaylist, ...pendingFromBacklog].slice(0, MAX_VIDEOS);
+  const candidates = new Map();
+  for (const v of playlistVideos) if (!candidates.has(v.videoId)) candidates.set(v.videoId, v);
+  for (const v of backlog) {
+    if (v.status === 'QUEUE' && !candidates.has(v.videoId)) candidates.set(v.videoId, v);
+  }
 
-   console.log(`Memproses ${queue.length} topik (model: ${MODEL_ANALYSIS})...`);
+  const pending = [...candidates.values()].filter((v) => !processedIds.has(v.videoId));
+  const attemptsOf = (id) => failures[id]?.attempts || 0;
+  const blocked = pending.filter((v) => attemptsOf(v.videoId) >= MAX_ATTEMPTS_PER_VIDEO);
+  const fresh = pending.filter((v) => attemptsOf(v.videoId) === 0);
+  const retry = pending.filter(
+    (v) => attemptsOf(v.videoId) > 0 && attemptsOf(v.videoId) < MAX_ATTEMPTS_PER_VIDEO
+  );
+  // Video baru didahulukan; video yang pernah gagal masuk antrean belakang agar tidak menyumbat.
+  const queue = [...fresh, ...retry].slice(0, MAX_VIDEOS);
 
-  for (const video of queue) {
+  console.log(
+    `Antrean: ${queue.length} video (baru ${fresh.length}, ulang ${retry.length}); dilewati karena gagal permanen: ${blocked.length}. Model: ${MODEL_ANALYSIS}`
+  );
+  for (const b of blocked) {
+    console.log(`  - dilewati ${b.videoId}: ${failures[b.videoId]?.lastError || 'tanpa keterangan'}`);
+  }
+
+  const today = new Date().toISOString().slice(0, 10);
+  let ok = 0;
+  let failed = 0;
+  let consecutiveTransient = 0;
+  let stoppedEarly = '';
+
+  for (let i = 0; i < queue.length; i++) {
+    const video = queue[i];
     try {
       const analysis = await analyzeVideo(video);
-      const sim = await checkSimilarity(analysis, catalog);
+      assertMinimalArticle(analysis);
 
-      if (sim.mergeTargetSlug) {
-        const target = catalog.find((c) => c.slug === sim.mergeTargetSlug);
-        if (target) {
-          target.sourceVideos = [...(target.sourceVideos || []), video];
-          target.page2Paragraphs = [
-            ...(target.page2Paragraphs || []),
-            ...(analysis.page2Paragraphs || []).slice(0, 1),
-          ];
-          const existingRefUrls = new Set((target.references || []).map((r) => r.url));
-          for (const r of analysis.references || []) {
-            if (!existingRefUrls.has(r.url)) target.references.push(r);
+      // Kegagalan cek kemiripan tidak boleh menggugurkan hasil analisis yang sudah dibayar kuota.
+      let sim = { mergeTargetSlug: null, similarityScore: 0 };
+      try {
+        sim = await checkSimilarity(analysis, catalog.filter((c) => c.page1Heading));
+      } catch (e) {
+        console.warn(`Cek kemiripan dilewati: ${e.message}`);
+      }
+
+      // Hanya artikel lengkap (punya page1Heading) yang boleh jadi target penggabungan.
+      const target = sim.mergeTargetSlug
+        ? catalog.find((c) => c.slug === sim.mergeTargetSlug && c.page1Heading)
+        : null;
+
+      if (target) {
+        const refs = [...(target.references || [])];
+        const seen = new Set(refs.map((r) => r.url));
+        for (const r of analysis.references || []) {
+          if (r?.url && !seen.has(r.url)) {
+            seen.add(r.url);
+            refs.push(r);
           }
-          target.updatedAt = new Date().toISOString().slice(0, 10);
-          fs.writeFileSync(path.join(ARTICLES_DIR, `${target.slug}.html`), renderFlipbookHtml(target), 'utf8');
         }
+        target.sourceVideos = [...(target.sourceVideos || []), video];
+        target.page2Paragraphs = [
+          ...(target.page2Paragraphs || []),
+          ...(analysis.page2Paragraphs || []).slice(0, 1),
+        ];
+        target.references = refs;
+        target.updatedAt = today;
+        fs.writeFileSync(path.join(ARTICLES_DIR, `${target.slug}.html`), renderFlipbookHtml(target), 'utf8');
+        console.log(`OK ${video.videoId}: digabung ke ${target.slug}`);
       } else {
         let slug = slugify(analysis.title);
         if (catalog.some((c) => c.slug === slug)) slug = `${slug}-${video.videoId.slice(0, 5).toLowerCase()}`;
-
         const record = {
           slug,
           ...analysis,
           sourceVideos: [video],
-          createdAt: new Date().toISOString().slice(0, 10),
-          updatedAt: new Date().toISOString().slice(0, 10),
+          createdAt: today,
+          updatedAt: today,
         };
         catalog.unshift(record);
         fs.writeFileSync(path.join(ARTICLES_DIR, `${slug}.html`), renderFlipbookHtml(record), 'utf8');
+        console.log(`OK ${video.videoId}: artikel baru ${slug}`);
       }
 
+      processedIds.add(video.videoId);
       const bItem = backlog.find((b) => b.videoId === video.videoId);
       if (bItem) bItem.status = 'DONE';
-        await new Promise((r) => setTimeout(r, 15000));
+      delete failures[video.videoId];
+      ok++;
+      consecutiveTransient = 0;
+      persist(); // simpan setelah SETIAP video, bukan hanya di akhir
     } catch (err) {
-      console.error(`Gagal memproses ${video.videoId}:`, err.message);
+      failed++;
+      console.error(`GAGAL ${video.videoId}: ${err.message}`);
+
+      if (isTransientError(err)) {
+        consecutiveTransient++;
+        if (isQuotaError(err)) {
+          stoppedEarly = 'kuota/rate limit Gemini habis';
+          persist();
+          break;
+        }
+        if (consecutiveTransient >= 2) {
+          stoppedEarly = 'layanan Gemini bermasalah (2 kegagalan berturut-turut)';
+          persist();
+          break;
+        }
+      } else {
+        consecutiveTransient = 0;
+        const attempts = attemptsOf(video.videoId) + 1;
+        failures[video.videoId] = {
+          attempts,
+          lastError: String(err.message).slice(0, 300),
+          lastAt: new Date().toISOString(),
+        };
+        if (attempts >= MAX_ATTEMPTS_PER_VIDEO) {
+          const bItem = backlog.find((b) => b.videoId === video.videoId);
+          if (bItem) bItem.status = 'FAILED';
+          console.warn(`  -> ${video.videoId} ditandai gagal permanen setelah ${attempts} percobaan.`);
+        }
+        persist();
+      }
     }
+
+    if (i < queue.length - 1 && VIDEO_DELAY_MS > 0) await sleep(VIDEO_DELAY_MS);
   }
-// Perbarui tampilan HTML semua artikel yang sudah ada dari catalog.json (tanpa memanggil Gemini API)
+
+  // Render ulang semua artikel dari catalog.json (tanpa memanggil Gemini); satu data rusak tidak menghentikan yang lain.
   for (const item of catalog) {
     if (item.page1Heading && item.slug) {
-      fs.writeFileSync(path.join(ARTICLES_DIR, `${item.slug}.html`), renderFlipbookHtml(item), 'utf8');
+      try {
+        fs.writeFileSync(path.join(ARTICLES_DIR, `${item.slug}.html`), renderFlipbookHtml(item), 'utf8');
+      } catch (e) {
+        console.warn(`Render ulang ${item.slug} dilewati: ${e.message}`);
+      }
     }
   }
-  
-  writeJson(CATALOG_PATH, catalog);
-  writeJson(BACKLOG_PATH, backlog);
+
+  persist();
+  console.log(
+    `Selesai: ${ok} berhasil, ${failed} gagal${stoppedEarly ? `, dihentikan lebih awal: ${stoppedEarly}` : ''}.`
+  );
+  // Run ditandai merah hanya jika ada yang dicoba tetapi tidak satu pun berhasil.
+  if (queue.length > 0 && ok === 0) process.exitCode = 1;
 }
 
 main().catch((err) => {

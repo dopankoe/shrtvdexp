@@ -117,7 +117,10 @@ const html = `<!DOCTYPE html>
 <body>
   <header>
     <h1>Katalog Pengetahuan YouTube</h1>
-    <p class="sub">Halaman ini digunakan untuk menampilkan artikel tambahan atas topik yang dibahas di video short Youtube</p>
+    <p class="sub">Menampilkan artikel tambahan yang membahas lebih lanjut atas topik yang diulas di video short Youtube
+    <br>Artikel yang ditampilkan membahas hal-hal yang berkaitan dengan sains (eksakta/non-eksakta) dan juga... 
+    
+    </p>
   </header>
 
   <div class="controls">

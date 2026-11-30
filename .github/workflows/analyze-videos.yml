@@ -26,22 +26,31 @@ jobs:
           node-version: '20'
 
       - name: Jalankan pipeline analisa dan cek fakta
+        id: pipeline
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_PLAYLIST_ID: ${{ secrets.YOUTUBE_PLAYLIST_ID }}
           GEMINI_MODEL_ANALYSIS: 'gemini-3.8-flash'
           GEMINI_MODEL_LITE: 'gemini-3.5-flash-lite'
+          GEMINI_MODEL_FALLBACK: 'gemini-3.6-flash'
           MAX_VIDEOS_PER_RUN: ${{ github.event.inputs.max_videos || '5' }}
         run: node scripts/pipeline.mjs
 
       - name: Bangun ulang katalog index.html
+        if: always()
         run: node scripts/build-index.mjs
 
-      - name: Simpan hasil ke repositori
+      - name: Simpan hasil dan catatan failures.json ke repositori
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/ articles/ index.html
-          git diff --staged --quiet || git commit -m "chore: terbitkan artikel analisa video terbaru"
+          git diff --staged --quiet || git commit -m "chore: perbarui artikel dan status antrean"
           git push
+
+      - name: Tandai run gagal jika seluruh video gagal diproses
+        if: steps.pipeline.outcome == 'failure'
+        run: exit 1

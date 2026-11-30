@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rumor Terobosan AI dalam Kriptografi: Apakah Enkripsi RSA di Ujung Tanduk? — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { color:var(--accent); text-decoration:none; font-size:13px; font-weight:600; margin-right:6px; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:16.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 22px; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:19px; margin:22px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:20px 0 22px; border-radius:10px; overflow:hidden; border:1px solid var(--hair); background:#FAF9F6; }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; } .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:13px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:14px 16px; margin:18px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:15px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:14.5px; }
+  .diagram-box { margin:18px 0 20px; padding:16px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:10px; }
+  .refs { margin-top:auto; padding-top:16px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--mute); }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; } .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-warn">Masih Diperdebatkan</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Rumor Terobosan AI dalam Kriptografi: Apakah Enkripsi RSA di Ujung Tanduk?</h1>
+        <p class="lead">Kabar burung mengenai ditemukannya metode faktorisasi cepat oleh kecerdasan buatan memicu diskusi sengit mengenai masa depan ketahanan enkripsi standar global.</p>
+        <h2>Mengenal Enkripsi RSA dan Fondasi Matematikanya</h2>
+        <p>Hampir seluruh transaksi digital modern, mulai dari perbankan daring, komunikasi surel, hingga protokol HTTPS pada peramban web, bergantung pada sistem kriptografi kunci publik seperti RSA. Keamanan RSA didasarkan pada masalah matematika murni yang sangat sulit: mengalikan dua bilangan prima raksasa sangatlah mudah bagi komputer, tetapi membalikkan proses tersebut—yakni mencari dua faktor prima dari perkalian bilangan raksasa—membutuhkan waktu ribuan hingga jutaan tahun bagi superkomputer konvensional.</p>
+<p>Kekuatan kriptografi ini bertumpu pada asimetri komputasi tersebut. Selama belum ada algoritma efisien yang mampu melakukan faktorisasi prima dalam waktu singkat, data rahasia di seluruh dunia tetap aman terunci di balik gembok matematika ini.</p>
+        
+        <div class="analogy-box"><strong>Analogi Padanan: Gembok Kombinasi Raksasa</strong><p>Membuat enkripsi RSA mirip seperti mengunci gembok otomatis yang sangat mudah ditekan. Namun untuk membukanya tanpa kunci asli, seseorang harus mencoba triliunan kombinasi angka secara acak. Jika AI menemukan pola tersembunyi untuk membuka gembok tersebut dalam hitungan detik, seluruh sistem keamanan fisik dunia akan goyah.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong> 
+      <a href="https://www.youtube.com/watch?v=RdR5Ymu0ec0&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/RdR5Ymu0ec0/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">AI Labs Hiding an Encryption Bombshell? #Shorts</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">Everest Technologies &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Spekulasi Terobosan AI dan Respons Industri Keuangan</h2>
+        <p>Pakar ilmu komputer Scott Aaronson baru-baru ini mengangkat rumor yang beredar di kalangan peneliti AI senior, di mana beberapa laboratorium besar seperti OpenAI dan Anthropic disinyalir mendapatkan hasil mengejutkan dalam eksperimen matematika mutakhir. Rumor tersebut menyebutkan bahwa model AI tertentu mungkin telah menemukan pintasan matematis baru untuk memfaktorkan bilangan besar jauh lebih cepat dari perkiraan sebelumnya.</p>
+<p>Meskipun demikian, hingga saat ini belum ada publikasi ilmiah resmi maupun bukti kunci RSA yang berhasil dipecahkan secara terbuka. Banyak peneliti bersikap skeptis dan menekankan bahwa klaim spektakuler semacam ini memerlukan verifikasi ketat melalui proses peninjauan sejawat (peer review) sebelum dapat diterima secara ilmiah.</p>
+<p>Kendati statusnya masih sebatas spekulasi yang belum terkonfirmasi, institusi keuangan internasional seperti Bank of England mulai mengambil langkah antisipasi. Bank sentral tersebut mengimbau lembaga keuangan untuk mempercepat migrasi menuju enkripsi tahan-kuantum (quantum-safe cryptography) demi mengantisipasi potensi runtuhnya enkripsi konvensional di masa depan.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Jalur Enkripsi Tradisional dengan Risiko Pintasan Faktorisasi AI</div><svg viewBox="0 0 680 315" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.svg-bg{fill:#0f172a;rx:12px;}.svg-title{fill:#f8fafc;font-family:sans-serif;font-size:14px;font-weight:bold;}.svg-text{fill:#94a3b8;font-family:sans-serif;font-size:11px;}.svg-box{fill:#1e293b;stroke:#334155;stroke-width:1.5;rx:8px;}.svg-box-accent1{fill:#1e1b4b;stroke:#1D4ED8;stroke-width:1.5;rx:8px;}.svg-box-accent2{fill:#064e3b;stroke:#0F766E;stroke-width:1.5;rx:8px;}.svg-flow-slow{stroke:#1D4ED8;stroke-dasharray:6,6;animation:dash 20s linear infinite;}.svg-flow-fast{stroke:#0F766E;stroke-dasharray:4,4;animation:dash 3s linear infinite;}.svg-pulse{animation:pulse 2s cubic-bezier(0.4,0,0.6,1) infinite;}@keyframes dash{to{stroke-dashoffset:-100;}}@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.4;}}</style><rect width="680" height="315" class="svg-bg"/><text x="20" y="30" class="svg-title">Simulasi Komputasi: Faktorisasi Klasik vs Rumor Pintasan AI</text><rect x="30" y="60" width="180" height="80" class="svg-box-accent1"/><text x="45" y="85" fill="#60a5fa" font-family="sans-serif" font-size="12" font-weight="bold">Enkripsi RSA Klasik</text><text x="45" y="105" class="svg-text">Perkalian Dua Prima</text><text x="45" y="122" class="svg-text">Proses Sangat Cepat</text><path d="M 210 100 L 460 100" stroke="#1D4ED8" stroke-width="2" class="svg-flow-slow"/><rect x="460" y="60" width="190" height="80" class="svg-box"/><text x="475" y="85" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="bold">Faktorisasi Terbalik</text><text x="475" y="105" class="svg-text">Butuh Ribuan Tahun</text><text x="475" y="122" fill="#ef4444" font-family="sans-serif" font-size="11">Aman Secara Teoritis</text><rect x="30" y="190" width="180" height="80" class="svg-box-accent2"/><text x="45" y="215" fill="#2dd4bf" font-family="sans-serif" font-size="12" font-weight="bold">Rumor Algoritma AI</text><text x="45" y="235" class="svg-text">Deteksi Pola Matematis</text><text x="45" y="252" class="svg-text">Analisis Non-Konvensional</text><path d="M 210 230 L 460 230" stroke="#0F766E" stroke-width="2.5" class="svg-flow-fast"/><rect x="460" y="190" width="190" height="80" class="svg-box"/><text x="475" y="215" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="bold">Pintasan Faktorisasi</text><text x="475" y="235" class="svg-text">Eksperimen Belum Rilis</text><text x="475" y="252" fill="#f59e0b" font-family="sans-serif" font-size="11" class="svg-pulse">Perlu Peninjauan Sejawat</text></svg></figure>
+        <h2>Sudut Pandang Peneliti &amp; Klarifikasi Fakta</h2>
+        <p>Penting untuk membedakan antara rumor dalam komunitas sains dan penemuan terbukti. Scott Aaronson menekankan bahwa meskipun informasi mengenai potensi kemajuan kriptografi AI berasal dari sumber yang kredibel, belum ada makalah akademis resmi yang membuktikan kegagalan RSA. Komunitas peneliti kriptografi global tetap memegang teguh standar pembuktian matematis yang ketat: suatu kerentanan enkripsi belum dapat dianggap valid sebelum dapat direproduksi secara mandiri dan diverifikasi melalui publikasi terbuka.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://scottaaronson.blog/" target="_blank" rel="noopener noreferrer">Shtetl-Optimized (Scott Aaronson's Blog) — Rumors about AI and Cryptography</a></li>
+<li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener noreferrer">NIST — Post-Quantum Cryptography Standardization</a></li>
+<li><a href="https://www.bankofengland.co.uk/" target="_blank" rel="noopener noreferrer">Bank of England — Quantum Threat and Financial Sector Readiness</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

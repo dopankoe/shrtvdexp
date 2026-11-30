@@ -1,5 +1,180 @@
 [
   {
+    "slug": "rumor-terobosan-ai-dalam-kriptografi-apakah-enkripsi-rsa-di-ujung-tanduk",
+    "title": "Rumor Terobosan AI dalam Kriptografi: Apakah Enkripsi RSA di Ujung Tanduk?",
+    "category": "Teknologi",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "summary": "Diskusi hangat merebak di komunitas sains siber setelah rumor menyebutkan model kecerdasan buatan mutakhir diduga menemukan pintasan matematika untuk memfaktorkan bilangan besar.",
+    "keywords": [
+      "AI",
+      "kriptografi",
+      "RSA encryption",
+      "Scott Aaronson",
+      "faktorisasi prima"
+    ],
+    "lead": "Kabar burung mengenai ditemukannya metode faktorisasi cepat oleh kecerdasan buatan memicu diskusi sengit mengenai masa depan ketahanan enkripsi standar global.",
+    "page1Heading": "Mengenal Enkripsi RSA dan Fondasi Matematikanya",
+    "page1Paragraphs": [
+      "Hampir seluruh transaksi digital modern, mulai dari perbankan daring, komunikasi surel, hingga protokol HTTPS pada peramban web, bergantung pada sistem kriptografi kunci publik seperti RSA. Keamanan RSA didasarkan pada masalah matematika murni yang sangat sulit: mengalikan dua bilangan prima raksasa sangatlah mudah bagi komputer, tetapi membalikkan proses tersebut—yakni mencari dua faktor prima dari perkalian bilangan raksasa—membutuhkan waktu ribuan hingga jutaan tahun bagi superkomputer konvensional.",
+      "Kekuatan kriptografi ini bertumpu pada asimetri komputasi tersebut. Selama belum ada algoritma efisien yang mampu melakukan faktorisasi prima dalam waktu singkat, data rahasia di seluruh dunia tetap aman terunci di balik gembok matematika ini."
+    ],
+    "imageSearchQuery": "data center server rack blue light cryptography security",
+    "imageCaption": "Infrastruktur server modern yang mengandalkan algoritma enkripsi asimetris untuk menjaga kerahasiaan data global.",
+    "analogyTitle": "Analogi Padanan: Gembok Kombinasi Raksasa",
+    "analogyBody": "Membuat enkripsi RSA mirip seperti mengunci gembok otomatis yang sangat mudah ditekan. Namun untuk membukanya tanpa kunci asli, seseorang harus mencoba triliunan kombinasi angka secara acak. Jika AI menemukan pola tersembunyi untuk membuka gembok tersebut dalam hitungan detik, seluruh sistem keamanan fisik dunia akan goyah.",
+    "page2Heading": "Spekulasi Terobosan AI dan Respons Industri Keuangan",
+    "page2Paragraphs": [
+      "Pakar ilmu komputer Scott Aaronson baru-baru ini mengangkat rumor yang beredar di kalangan peneliti AI senior, di mana beberapa laboratorium besar seperti OpenAI dan Anthropic disinyalir mendapatkan hasil mengejutkan dalam eksperimen matematika mutakhir. Rumor tersebut menyebutkan bahwa model AI tertentu mungkin telah menemukan pintasan matematis baru untuk memfaktorkan bilangan besar jauh lebih cepat dari perkiraan sebelumnya.",
+      "Meskipun demikian, hingga saat ini belum ada publikasi ilmiah resmi maupun bukti kunci RSA yang berhasil dipecahkan secara terbuka. Banyak peneliti bersikap skeptis dan menekankan bahwa klaim spektakuler semacam ini memerlukan verifikasi ketat melalui proses peninjauan sejawat (peer review) sebelum dapat diterima secara ilmiah.",
+      "Kendati statusnya masih sebatas spekulasi yang belum terkonfirmasi, institusi keuangan internasional seperti Bank of England mulai mengambil langkah antisipasi. Bank sentral tersebut mengimbau lembaga keuangan untuk mempercepat migrasi menuju enkripsi tahan-kuantum (quantum-safe cryptography) demi mengantisipasi potensi runtuhnya enkripsi konvensional di masa depan."
+    ],
+    "svgCaption": "Perbandingan Jalur Enkripsi Tradisional dengan Risiko Pintasan Faktorisasi AI",
+    "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.svg-bg{fill:#0f172a;rx:12px;}.svg-title{fill:#f8fafc;font-family:sans-serif;font-size:14px;font-weight:bold;}.svg-text{fill:#94a3b8;font-family:sans-serif;font-size:11px;}.svg-box{fill:#1e293b;stroke:#334155;stroke-width:1.5;rx:8px;}.svg-box-accent1{fill:#1e1b4b;stroke:#1D4ED8;stroke-width:1.5;rx:8px;}.svg-box-accent2{fill:#064e3b;stroke:#0F766E;stroke-width:1.5;rx:8px;}.svg-flow-slow{stroke:#1D4ED8;stroke-dasharray:6,6;animation:dash 20s linear infinite;}.svg-flow-fast{stroke:#0F766E;stroke-dasharray:4,4;animation:dash 3s linear infinite;}.svg-pulse{animation:pulse 2s cubic-bezier(0.4,0,0.6,1) infinite;}@keyframes dash{to{stroke-dashoffset:-100;}}@keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.4;}}</style><rect width=\"680\" height=\"315\" class=\"svg-bg\"/><text x=\"20\" y=\"30\" class=\"svg-title\">Simulasi Komputasi: Faktorisasi Klasik vs Rumor Pintasan AI</text><rect x=\"30\" y=\"60\" width=\"180\" height=\"80\" class=\"svg-box-accent1\"/><text x=\"45\" y=\"85\" fill=\"#60a5fa\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\">Enkripsi RSA Klasik</text><text x=\"45\" y=\"105\" class=\"svg-text\">Perkalian Dua Prima</text><text x=\"45\" y=\"122\" class=\"svg-text\">Proses Sangat Cepat</text><path d=\"M 210 100 L 460 100\" stroke=\"#1D4ED8\" stroke-width=\"2\" class=\"svg-flow-slow\"/><rect x=\"460\" y=\"60\" width=\"190\" height=\"80\" class=\"svg-box\"/><text x=\"475\" y=\"85\" fill=\"#f8fafc\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\">Faktorisasi Terbalik</text><text x=\"475\" y=\"105\" class=\"svg-text\">Butuh Ribuan Tahun</text><text x=\"475\" y=\"122\" fill=\"#ef4444\" font-family=\"sans-serif\" font-size=\"11\">Aman Secara Teoritis</text><rect x=\"30\" y=\"190\" width=\"180\" height=\"80\" class=\"svg-box-accent2\"/><text x=\"45\" y=\"215\" fill=\"#2dd4bf\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\">Rumor Algoritma AI</text><text x=\"45\" y=\"235\" class=\"svg-text\">Deteksi Pola Matematis</text><text x=\"45\" y=\"252\" class=\"svg-text\">Analisis Non-Konvensional</text><path d=\"M 210 230 L 460 230\" stroke=\"#0F766E\" stroke-width=\"2.5\" class=\"svg-flow-fast\"/><rect x=\"460\" y=\"190\" width=\"190\" height=\"80\" class=\"svg-box\"/><text x=\"475\" y=\"215\" fill=\"#f8fafc\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\">Pintasan Faktorisasi</text><text x=\"475\" y=\"235\" class=\"svg-text\">Eksperimen Belum Rilis</text><text x=\"475\" y=\"252\" fill=\"#f59e0b\" font-family=\"sans-serif\" font-size=\"11\" class=\"svg-pulse\">Perlu Peninjauan Sejawat</text></svg>",
+    "closingHeading": "Sudut Pandang Peneliti & Klarifikasi Fakta",
+    "closingBody": "Penting untuk membedakan antara rumor dalam komunitas sains dan penemuan terbukti. Scott Aaronson menekankan bahwa meskipun informasi mengenai potensi kemajuan kriptografi AI berasal dari sumber yang kredibel, belum ada makalah akademis resmi yang membuktikan kegagalan RSA. Komunitas peneliti kriptografi global tetap memegang teguh standar pembuktian matematis yang ketat: suatu kerentanan enkripsi belum dapat dianggap valid sebelum dapat direproduksi secara mandiri dan diverifikasi melalui publikasi terbuka.",
+    "references": [
+      {
+        "title": "Shtetl-Optimized (Scott Aaronson's Blog) — Rumors about AI and Cryptography",
+        "url": "https://scottaaronson.blog/"
+      },
+      {
+        "title": "NIST — Post-Quantum Cryptography Standardization",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography"
+      },
+      {
+        "title": "Bank of England — Quantum Threat and Financial Sector Readiness",
+        "url": "https://www.bankofengland.co.uk/"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "RdR5Ymu0ec0",
+        "title": "AI Labs Hiding an Encryption Bombshell? #Shorts",
+        "channel": "Everest Technologies",
+        "publishedAt": "2026-11-29T13:23:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "slug": "lubang-cacing-dan-jalan-pintas-antargalaksi-antara-relativitas-einstein",
+    "title": "Lubang Cacing dan Jalan Pintas Antargalaksi: Antara Relativitas Einstein dan Realita Kuantum",
+    "category": "Fisika Kuantum & Kosmologi",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "summary": "Mampukah manusia melintasi alam semesta secara instan lewat lubang cacing? Relativitas Umum izinkan keberadaannya, namun kebutuhan akan materi eksotik bermuatan energi negatif menjadi penghalang utama.",
+    "keywords": [
+      "lubang cacing",
+      "wormhole",
+      "Einstein-Rosen bridge",
+      "energi negatif",
+      "efek Casimir"
+    ],
+    "lead": "Gagasan melompati jarak ribuan tahun cahaya dalam hitungan detik bukan sekadar imajinasi fiksi ilmiah, melainkan konsekuensi matematika yang sah dari teori relativitas Einstein.",
+    "page1Heading": "Konsep Dasar: Menghubungkan Dua Titik Ruang-Waktu",
+    "page1Paragraphs": [
+      "Dalam teori Relativitas Umum yang dirumuskan Albert Einstein pada 1915, gravitasi bukanlah gaya tarik biasa, melainkan kelengkungan struktur ruang-waktu akibat keberadaan massa dan energi. Dari persamaan medan Einstein ($G_{\\mu\\nu} = 8\\pi T_{\\mu\\nu}$), para ilmuwan menemukan solusi matematis teoritis yang memungkinkan terbentuknya jembatan atau lorong yang menghubungkan dua lokasi berjauhan di alam semesta, yang dikenal sebagai jembatan Einstein-Rosen atau lubang cacing (wormhole).",
+      "Secara teori, jika kita melintasi lorong ini, perjalanan yang seharusnya memakan waktu ribuan tahun cahaya dapat disingkat menjadi sekejap. Bayangkan melipat selembar kertas yang mewakili alam semesta, lalu menusukkan pensil untuk menghubungkan dua ujung kertas yang berjauhan secara langsung."
+    ],
+    "imageSearchQuery": "Einstein Rosen bridge spacetime curvature illustration space cosmos",
+    "imageCaption": "Ilustrasi konsep kelengkungan ruang-waktu yang membentuk lorong pintas antargalaksi.",
+    "analogyTitle": "Analogi Lembar Kertas Bertaut",
+    "analogyBody": "Mengarungi alam semesta secara konvensional seperti merayap di atas permukaan kertas dari satu sisi ke sisi lain. Lubang cacing bekerja dengan melipat kertas tersebut dan membuat lubang langsung di tengahnya, memangkas jarak ribuan tahun cahaya menjadi beberapa meter saja.",
+    "page2Heading": "Tantangan Fisika: Inkonsistensi Kuantum dan Materi Eksotik",
+    "page2Paragraphs": [
+      "Meskipun persamaan matematika Einstein mengizinkan keberadaannya, lubang cacing alami memiliki sifat yang sangat tidak stabil. Lorong ini akan menciut dan runtuh (pinch shut) dalam waktu yang jauh lebih cepat daripada kecepatan cahaya, sehingga jangankan wahana antariksa, bahkan foton cahaya pun tidak sempat melintasinya.",
+      "Untuk menjaga agar leher lubang cacing tetap terbuka, diperlukan materi eksotik yang memiliki massa negatif atau energi negatif (negative energy density). Dalam skala mikro, fisika kuantum mengenal fenomena Efek Casimir—di mana fluktuasi vakum di antara dua plat logam berjarak mikroskopis menciptakan kerapatan energi negatif berukuran sangat kecil. Namun, jumlah energi negatif yang ada saat ini jauh dari cukup untuk menopang lubang cacing berukuran makro.",
+      "Pada tahun 2022, peneliti sempat digemparkan oleh klaim 'pembuatan lubang cacing' di laboratorium. Namun faktanya, eksperimen tersebut hanyalah simulasi dinamika lubang cacing terkuantisasi yang dijalankan di atas sirkuit komputer kuantum Google Sycamore, bukan menciptakan lorong fisik nyata di alam semesta."
+    ],
+    "svgCaption": "Perbandingan Lintasan Konvensional Cahaya vs Lintasan Terstabilkan Lubang Cacing",
+    "svgCode": "<svg viewBox='0 0 680 315' width='100%' xmlns='http://www.w3.org/2000/svg'><style>.bg{fill:#0B0F19;}.card{fill:#111827;stroke:#1F2937;stroke-width:1.5;rx:12px;}.title{fill:#F9FAFB;font-family:system-ui,sans-serif;font-size:14px;font-weight:600;}.label{fill:#9CA3AF;font-family:system-ui,sans-serif;font-size:12px;}.path-line{stroke:#374151;stroke-width:2;stroke-dasharray:4 4;}.beam-slow{stroke:#EF4444;stroke-width:3;stroke-dasharray:10 10;animation:flowSlow 4s linear infinite;}.beam-fast{stroke:#10B981;stroke-width:3;stroke-dasharray:8 8;animation:flowFast 1.5s linear infinite;}.wormhole-mesh{stroke:#1D4ED8;stroke-width:1.5;fill:none;}.exotic-ring{stroke:#0F766E;stroke-width:3;fill:none;animation:pulseRing 2s ease-in-out infinite;}@keyframes flowSlow{from{stroke-dashoffset:40;}to{stroke-dashoffset:0;}}@keyframes flowFast{from{stroke-dashoffset:32;}to{stroke-dashoffset:0;}}@keyframes pulseRing{0%,100%{stroke-width:2;opacity:0.6;}50%{stroke-width:4;opacity:1;}}</style><rect class='bg' width='680' height='315' rx='16'/><rect class='card' x='20' y='20' width='305' height='275'/><text x='40' y='50' class='title'>1. Jalur Konvensional (Runtuh Cepat)</text><text x='40' y='72' class='label'>Tanpa Materi Eksotik: Pinch Shut Fast</text><path d='M 60 180 C 120 100, 220 100, 280 180' fill='none' class='path-line'/><path d='M 60 180 C 120 100, 220 100, 280 180' fill='none' class='beam-slow'/><circle cx='170' cy='135' r='8' fill='#EF4444'/><text x='170' y='165' text-anchor='middle' class='label' fill='#FCA5A5'>Terputus / Runtuh</text><rect class='card' x='355' y='20' width='305' height='275'/><text x='375' y='50' class='title'>2. Jalur Terstabilkan (Teori)</text><text x='375' y='72' class='label'>Ditopang Energi Negatif (Exotic Matter)</text><path d='M 395 180 Q 507.5 120 620 180' fill='none' class='wormhole-mesh'/><ellipse cx='507.5' cy='150' rx='25' ry='40' class='exotic-ring'/><path d='M 395 180 H 620' fill='none' class='beam-fast'/><text x='507.5' y='215' text-anchor='middle' class='label' stroke='#0F766E'>Energi Negatif Menahan Leher</text></svg>",
+    "closingHeading": "Gambaran Besar & Evaluasi Ilmiah",
+    "closingBody": "Secara teoritis, matematika relativitas umum tidak melarang keberadaan lubang cacing. Namun, tantangan terbesarnya berada pada ranah ketidakstabilan struktur fisika dan belum ditemukannya materi eksotik berkerapatan energi negatif dalam skala makro yang memadai. Eksperimen terobosan seperti simulasi kuantum oleh Google pada tahun 2022 menunjukkan kemajuan dalam memodelkan dinamika hologram kuantum, namun penting untuk dipahami bahwa ini belum menjadi bukti fisik dari teleportasi ruang-waktu nyata. Perjalanan melintasi galaksi via lubang cacing tetap menjadi hipotesis ilmiah yang menjanjikan secara matematis, tetapi belum dapat diwujudkan dengan teknologi fisika saat ini.",
+    "references": [
+      {
+        "title": "Nature — Traversable wormhole dynamics on a quantum processor",
+        "url": "https://www.nature.com/articles/s41586-022-05411-1"
+      },
+      {
+        "title": "Caltech News — Physicists Observe Wormhole Dynamics Using a Quantum Computer",
+        "url": "https://www.caltech.edu/about/news/physicists-observe-wormhole-dynamics-using-a-quantum-computer"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "crsewIx1XfY",
+        "title": "Is a Stable Wormhole Even Possible?",
+        "channel": "Haider4you",
+        "publishedAt": "2026-11-29T10:13:04Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "slug": "rahasia-menghubungkan-72-gpu-sekaligus-tanpa-mengalami-bottleneck",
+    "title": "Rahasia Menghubungkan 72 GPU Sekaligus Tanpa Mengalami Bottleneck",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Menghubungkan puluhan GPU agar bisa saling berkomunikasi secara simultan pada kecepatan penuh memerlukan arsitektur switchboard khusus, bukan sekadar sambungan kabel langsung.",
+    "keywords": [
+      "GPU interconnect",
+      "NVLink Switch",
+      "Supercomputing",
+      "Data Center Architecture",
+      "High Bandwidth"
+    ],
+    "lead": "Memaksimalkan performa kluster kecerdasan buatan tidak hanya bergantung pada kecepatan masing-masing chip, tetapi juga seberapa cepat puluhan GPU tersebut saling bertukar data tanpa hambatan.",
+    "page1Heading": "Tantangan Sambungan Langsung dalam Skala Besar",
+    "page1Paragraphs": [
+      "Dalam sistem komputasi skala kecil, menghubungkan beberapa unit GPU secara langsung (point-to-point) adalah pendekatan yang sangat logis. Misalnya, jika kita memiliki 4 GPU dan ingin semuanya saling terhubung secara independen, kita hanya membutuhkan 6 kabel interkoneksi.",
+      "Namun, tantangan besar muncul ketika skala sistem diperbesar hingga 72 GPU. Berdasarkan rumus kombinasi interkoneksi penuh, menghubungkan 72 GPU secara langsung satu sama lain akan membutuhkan 2.556 jalur kabel individual. Selain itu, setiap GPU harus memiliki 71 port fisik secara independen—sesuatu yang mustahil secara fisik muat pada papan sirkuit maupun die silikon mikroprosesor saat ini."
+    ],
+    "imageSearchQuery": "data center server rack switches high performance computing",
+    "imageCaption": "Infografis perbandingan arsitektur bus tradisional PCIe (bottleneck) dengan teknologi NVSwitch Fabric yang memungkinkan 72 GPU terhubung secara All-to-All tanpa hambatan latensi.",
+    "analogyTitle": "Analogi Sentral Telepon Klasik",
+    "analogyBody": "Bayangkan jika setiap rumah di sebuah kota harus memancangkan kabel telepon langsung ke rumah tetangganya. Kota tersebut akan tertutup jutaan kabel. Solusi logisnya adalah menghubungkan setiap rumah ke satu sentral telepon (switchboard) yang mengatur lalu lintas panggilan secara efisien.",
+    "page2Heading": "Solusi Arsitektur NVLink Switch Tray",
+    "page2Paragraphs": [
+      "Untuk mengatasi hambatan fisik tersebut, arsitektur superkomputer modern seperti kluster NVL72 mengadopsi sistem switchboard terpusat. Alih-alih memasang kabel langsung antar-GPU, setiap unit GPU dihubungkan ke modul sakelar khusus yang disebut Switch Trays.",
+      "Dalam konfigurasi ini, terdapat 9 unit Switch Tray di bagian tengah rak. Setiap tray dilengkapi dengan 4 chip sakelar jaringan NVLink Switch khusus, sehingga total terdapat 36 chip switch yang bekerja memandu data.",
+      "Dengan arsitektur terpusat ini, 72 GPU dapat saling berkomunikasi pada bandwidth penuh secara bersamaan tanpa memerlukan ribuan port pada tiap chip individual, menciptakan satu domain komputasi raksasa yang bekerja layaknya satu chip tunggal."
+    ],
+    "svgCaption": "Perbandingan Arsitektur Interkoneksi Direct Mesh vs Central Switchboard",
+    "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.bg{fill:#0f172a;}.title{fill:#f8fafc;font-family:sans-serif;font-size:14px;font-weight:bold;}.label{fill:#94a3b8;font-family:sans-serif;font-size:11px;}.node-gpu{fill:#1D4ED8;rx:4;}.node-switch{fill:#0F766E;rx:4;}.line-mesh{stroke:#ef4444;stroke-width:1;stroke-dasharray:4;opacity:0.6;}.line-switch{stroke:#10b981;stroke-width:2;}.svg-flow-slow{animation:dash 3s linear infinite;}.svg-flow-fast{animation:dash 0.8s linear infinite;}.svg-pulse{animation:pulse 1.5s ease-in-out infinite alternate;}@keyframes dash{to{stroke-dashoffset:-20;}}@keyframes pulse{from{opacity:0.7;}to{opacity:1;}}</style><rect width=\"680\" height=\"315\" class=\"bg\" rx=\"8\"/><g transform=\"translate(20,20)\"><text x=\"130\" y=\"20\" class=\"title\" text-anchor=\"middle\">Sambungan Langsung (Direct Mesh)</text><text x=\"130\" y=\"38\" class=\"label\" text-anchor=\"middle\">2.556 Kabel (Tidak Efisien / Tak Muat)</text><circle cx=\"130\" cy=\"150\" r=\"80\" fill=\"none\" stroke=\"#334155\" stroke-dasharray=\"2 2\"/><path d=\"M80,100 L180,200 M180,100 L80,200 M130,70 L130,230 M50,150 L210,150 M90,85 L170,215 M170,85 L90,215\" class=\"line-mesh svg-flow-slow\"/><rect x=\"120\" y=\"60\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"170\" y=\"80\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"190\" y=\"140\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"170\" y=\"200\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"120\" y=\"220\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"70\" y=\"200\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"50\" y=\"140\" width=\"20\" height=\"20\" class=\"node-gpu\"/><rect x=\"70\" y=\"80\" width=\"20\" height=\"20\" class=\"node-gpu\"/><text x=\"130\" y=\"275\" class=\"label\" text-anchor=\"middle\">Membutuhkan 71 port per GPU</text></g><line x1=\"340\" y1=\"30\" x2=\"340\" y2=\"285\" stroke=\"#334155\" stroke-dasharray=\"4\"/><g transform=\"translate(360,20)\"><text x=\"140\" y=\"20\" class=\"title\" text-anchor=\"middle\">Sistem Switchboard (NVLink Tray)</text><text x=\"140\" y=\"38\" class=\"label\" text-anchor=\"middle\">Jalur Terpusat via 36 Chip Switch</text><rect x=\"105\" y=\"120\" width=\"70\" height=\"60\" class=\"node-switch svg-pulse\"/><text x=\"140\" y=\"147\" fill=\"#ffffff\" font-family=\"sans-serif\" font-size=\"10px\" font-weight=\"bold\" text-anchor=\"middle\">36 SWITCH</text><text x=\"140\" y=\"162\" fill=\"#ccfbf1\" font-family=\"sans-serif\" font-size=\"9px\" text-anchor=\"middle\">CHIPS</text><path d=\"M50,70 L110,130 M140,50 L140,120 M230,70 L170,130 M50,230 L110,170 M140,250 L140,180 M230,230 L170,170\" class=\"line-switch svg-flow-fast\" stroke-dasharray=\"6 3\"/><rect x=\"40\" y=\"50\" width=\"22\" height=\"22\" class=\"node-gpu\"/><rect x=\"129\" y=\"30\" width=\"22\" height=\"22\" class=\"node-gpu\"/><rect x=\"218\" y=\"50\" width=\"22\" height=\"22\" class=\"node-gpu\"/><rect x=\"40\" y=\"230\" width=\"22\" height=\"22\" class=\"node-gpu\"/><rect x=\"129\" y=\"250\" width=\"22\" height=\"22\" class=\"node-gpu\"/><rect x=\"218\" y=\"230\" width=\"22\" height=\"22\" class=\"node-gpu\"/><text x=\"140\" y=\"295\" class=\"label\" text-anchor=\"middle\">Setiap GPU Cukup Terhubung ke Switch</text></g></svg>",
+    "closingHeading": "Gambaran Besar Arsitektur Komputasi AI",
+    "closingBody": "Penggunaan arsitektur switchboard khusus seperti NVLink Switch pada rak GB200 NVL72 membuktikan bahwa batas utama pengembangan AI super-skala bukan lagi sekadar menambah kecepatan clock prosesor, melainkan memecahkan kendala interkoneksi dan latensi data. Dengan menyederhanakan rumitnya topologi jaringan 2.556 sambungan menjadi sistem 36 chip switch terorganisir, puluhan GPU dapat beroperasi seolah-olah mereka adalah satu GPU monolithic raksasa berdaya komputasi luar biasa.",
+    "references": [
+      {
+        "title": "NVIDIA Technical Blog — NVLink Architecture and Scalability in Data Center Systems",
+        "url": "https://developer.nvidia.com/blog/nvlink-switch-architecture/"
+      },
+      {
+        "title": "IEEE Xplore — High-Performance Interconnect Topologies for Multi-GPU Systems",
+        "url": "https://ieeexplore.ieee.org/document/9086431"
+      }
+    ],
+    "illustrationSvg": "<svg viewBox=\"0 0 760 238\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.title { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }.header-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 10px; font-weight: 700; text-anchor: middle; }.label-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 9px; font-weight: 600; fill: #334155; }.sub-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 8px; fill: #475569; }.bullet-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 8px; fill: #1E293B; }.svg-flow-slow { stroke-dasharray: 4 4; animation: flowSlow 3s linear infinite; }.svg-flow-fast { stroke-dasharray: 4 4; animation: flowFast 0.8s linear infinite; }@keyframes flowSlow { to { stroke-dashoffset: -16; } }@keyframes flowFast { to { stroke-dashoffset: -16; } }</style><rect width=\"760\" height=\"238\" fill=\"#FAFBFD\" rx=\"6\"/><rect x=\"12\" y=\"8\" width=\"736\" height=\"22\" fill=\"#1E293B\" rx=\"4\"/><text x=\"380\" y=\"23\" class=\"title\">RAHASIA INTERKONEKSI 72 GPU TANPA BOTTLENECK: PCIe BUS vs NVSWITCH FABRIC</text><rect x=\"12\" y=\"36\" width=\"360\" height=\"24\" fill=\"#FEF3C7\" rx=\"4\"/><text x=\"192\" y=\"52\" fill=\"#92400E\" class=\"header-txt\">Pola Lama: Hierarki PCIe Switch (Bottleneck)</text><rect x=\"12\" y=\"64\" width=\"360\" height=\"166\" fill=\"#FFFFFF\" stroke=\"#FDE68A\" stroke-width=\"1\" rx=\"4\"/><rect x=\"32\" y=\"76\" width=\"44\" height=\"20\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" rx=\"3\"/><text x=\"54\" y=\"89\" class=\"label-txt\" text-anchor=\"middle\">GPU 1</text><rect x=\"92\" y=\"76\" width=\"44\" height=\"20\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" rx=\"3\"/><text x=\"114\" y=\"89\" class=\"label-txt\" text-anchor=\"middle\">GPU 2</text><rect x=\"248\" y=\"76\" width=\"44\" height=\"20\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" rx=\"3\"/><text x=\"270\" y=\"89\" class=\"label-txt\" text-anchor=\"middle\">GPU 71</text><rect x=\"308\" y=\"76\" width=\"44\" height=\"20\" fill=\"#E2E8F0\" stroke=\"#94A3B8\" rx=\"3\"/><text x=\"330\" y=\"89\" class=\"label-txt\" text-anchor=\"middle\">GPU 72</text><text x=\"192\" y=\"89\" class=\"label-txt\" fill=\"#94A3B8\" text-anchor=\"middle\">...</text><circle cx=\"192\" cy=\"124\" r=\"16\" fill=\"#FEE2E2\" stroke=\"#EF4444\" stroke-width=\"1.5\"/><text x=\"192\" y=\"122\" font-family=\"sans-serif\" font-size=\"8px\" font-weight=\"bold\" fill=\"#991B1B\" text-anchor=\"middle\">PCIe</text><text x=\"192\" y=\"131\" font-family=\"sans-serif\" font-size=\"7px\" fill=\"#991B1B\" text-anchor=\"middle\">Switch</text><rect x=\"152\" y=\"156\" width=\"80\" height=\"18\" fill=\"#F1F5F9\" stroke=\"#64748B\" rx=\"3\"/><text x=\"192\" y=\"168\" class=\"label-txt\" text-anchor=\"middle\">Host CPU / RAM</text><path d=\"M 54 96 L 178 116\" stroke=\"#D97706\" stroke-width=\"1.5\" class=\"svg-flow-slow\" fill=\"none\"/><path d=\"M 114 96 L 180 112\" stroke=\"#D97706\" stroke-width=\"1.5\" class=\"svg-flow-slow\" fill=\"none\"/><path d=\"M 270 96 L 204 112\" stroke=\"#D97706\" stroke-width=\"1.5\" class=\"svg-flow-slow\" fill=\"none\"/><path d=\"M 330 96 L 206 116\" stroke=\"#D97706\" stroke-width=\"1.5\" class=\"svg-flow-slow\" fill=\"none\"/><path d=\"M 192 140 L 192 156\" stroke=\"#EF4444\" stroke-width=\"2\" class=\"svg-flow-slow\" fill=\"none\"/><text x=\"24\" y=\"188\" class=\"bullet-txt\">1. <tspan font-weight=\"bold\">Shared Bus PCIe:</tspan> Trafik antar-GPU wajib mengantre lewat CPU Host.</text><text x=\"24\" y=\"201\" class=\"bullet-txt\">2. <tspan font-weight=\"bold\">Bandwidth Terbatas:</tspan> Latensi tinggi &amp; kecelakaan throughput (&lt;64 GB/s).</text><text x=\"24\" y=\"214\" class=\"bullet-txt\">3. <tspan font-weight=\"bold\">Scalability Stagnan:</tspan> Performa drop signifikan saat melebihi 8 GPU.</text><rect x=\"388\" y=\"36\" width=\"360\" height=\"24\" fill=\"#DBEAFE\" rx=\"4\"/><text x=\"568\" y=\"52\" fill=\"#1E40AF\" class=\"header-txt\">Paradigma Baru: Non-Blocking NVSwitch Mesh (72 GPU)</text><rect x=\"388\" y=\"64\" width=\"360\" height=\"166\" fill=\"#FFFFFF\" stroke=\"#BFDBFE\" stroke-width=\"1\" rx=\"4\"/><rect x=\"408\" y=\"76\" width=\"44\" height=\"20\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"1.5\" rx=\"3\"/><text x=\"430\" y=\"89\" class=\"label-txt\" fill=\"#0F766E\" text-anchor=\"middle\">GPU 1</text><rect x=\"468\" y=\"76\" width=\"44\" height=\"20\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"1.5\" rx=\"3\"/><text x=\"490\" y=\"89\" class=\"label-txt\" fill=\"#0F766E\" text-anchor=\"middle\">GPU 2</text><rect x=\"624\" y=\"76\" width=\"44\" height=\"20\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"1.5\" rx=\"3\"/><text x=\"646\" y=\"89\" class=\"label-txt\" fill=\"#0F766E\" text-anchor=\"middle\">GPU 71</text><rect x=\"684\" y=\"76\" width=\"44\" height=\"20\" fill=\"#CCFBF1\" stroke=\"#0F766E\" stroke-width=\"1.5\" rx=\"3\"/><text x=\"706\" y=\"89\" class=\"label-txt\" fill=\"#0F766E\" text-anchor=\"middle\">GPU 72</text><text x=\"568\" y=\"89\" class=\"label-txt\" fill=\"#94A3B8\" text-anchor=\"middle\">...</text><rect x=\"458\" y=\"112\" width=\"220\" height=\"32\" fill=\"#1D4ED8\" rx=\"4\"/><text x=\"568\" y=\"126\" font-family=\"sans-serif\" font-size=\"9px\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">NVSWITCH FABRIC MATRIX</text><text x=\"568\" y=\"137\" font-family=\"sans-serif\" font-size=\"7.5px\" fill=\"#93C5FD\" text-anchor=\"middle\">Full Bisection Bandwidth (900 GB/s - 1.8 TB/s Direct All-to-All)</text><path d=\"M 430 96 L 478 112\" stroke=\"#0F766E\" stroke-width=\"1.5\" class=\"svg-flow-fast\" fill=\"none\"/><path d=\"M 490 96 L 518 112\" stroke=\"#1D4ED8\" stroke-width=\"1.5\" class=\"svg-flow-fast\" fill=\"none\"/><path d=\"M 646 96 L 618 112\" stroke=\"#1D4ED8\" stroke-width=\"1.5\" class=\"svg-flow-fast\" fill=\"none\"/><path d=\"M 706 96 L 658 112\" stroke=\"#0F766E\" stroke-width=\"1.5\" class=\"svg-flow-fast\" fill=\"none\"/><line x1=\"430\" y1=\"160\" x2=\"706\" y2=\"160\" stroke=\"#0F766E\" stroke-width=\"1\" stroke-dasharray=\"2 2\"/><text x=\"400\" y=\"188\" class=\"bullet-txt\">1. <tspan font-weight=\"bold\">All-to-All Interconnect:</tspan> Setiap GPU terhubung langsung tanpa hambatan CPU.</text><text x=\"400\" y=\"201\" class=\"bullet-txt\">2. <tspan font-weight=\"bold\">Bandwidth Biseksi Penuh:</tspan> Kecepatan NVLink hingga 1.8 TB/s per GPU.</text><text x=\"400\" y=\"214\" class=\"bullet-txt\">3. <tspan font-weight=\"bold\">Unified Memory Pool:</tspan> 72 GPU bekerja mulus sebagai 1 Super-GPU raksasa.</text></svg>",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/30369883@N03/6236052094",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "MhYvzICLLUE",
+        "title": "How do you wire up seventy-two GPUs so any one can talk to any other, at full speed?",
+        "channel": "That's How It Moves",
+        "publishedAt": "2026-11-29T08:07:26Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30"
+  },
+  {
     "slug": "membongkar-cara-kerja-software-tanpa-source-code-lewat-rekayasa-balik-ai",
     "title": "Membongkar Cara Kerja Software Tanpa Source Code Lewat Rekayasa Balik AI",
     "category": "Teknologi",
@@ -497,7 +672,8 @@
       "Siklus autoregresif ini diulang ratusan hingga ribuan kali hanya dalam hitungan detik. Itulah alasan mengapa teks ChatGPT muncul mengalir kata demi kata di layar Anda. Gerakan mengetik tersebut bukanlah simulasi gaya bicara manusia, melainkan cerminan langsung dari proses inferensi matematika yang sedang berlangsung secara bertahap.",
       "Secara teknis, model bahasa generatif bekerja dengan sifat autoregresif. Artinya, keluaran (output) yang baru saja dihasilkan akan langsung dimasukkan kembali sebagai masukan (input) tambahan untuk putaran kalkulasi selanjutnya. Sistem tidak menyusun draf dokumen secara lengkap di balik layar lalu menampilkannya perlahan demi ilusi visual.",
       "Ketika serangkaian token masuk ke dalam lapisan transformer, model melakukan satu kali kalkulasi penuh (single forward pass). Output langsung dari komputasi ini bukanlah kata, melainkan sekumpulan nilai numerik tanpa batas terstandarisasi yang disebut logits. Setiap satu token dari ratusan ribu token dalam vocabulary akan menerima satu nilai skor logit, ada yang bernilai positif tinggi, mendekati nol, hingga negatif ekstrem.",
-      "Setelah input dikonversi menjadi vektor angka, model mulai melakukan satu tugas utamanya: menentukan token berikutnya yang paling mungkin muncul. Sistem menghitung persentase probabilitas untuk berbagai pilihan kata—misalnya kata 'Coba' memiliki peluang 62%, 'Yang' 21%, dan 'Piza' 9%."
+      "Setelah input dikonversi menjadi vektor angka, model mulai melakukan satu tugas utamanya: menentukan token berikutnya yang paling mungkin muncul. Sistem menghitung persentase probabilitas untuk berbagai pilihan kata—misalnya kata 'Coba' memiliki peluang 62%, 'Yang' 21%, dan 'Piza' 9%.",
+      "Revolusi kecerdasan buatan modern bermula pada tahun 2017 ketika para peneliti Google merilis makalah bersejarah berjudul 'Attention Is All You Need'. Makalah ini memperkenalkan arsitektur Transformer, fondasi utama di balik hampir semua AI chatbot dan LLM mutakhir saat ini. Struktur Transformer tersusun atas puluhan hingga ratusan lapisan pemrosesan yang ditumpuk secara vertikal."
     ],
     "svgCaption": "Siklus Inferensi Autoregresif ChatGPT: Mengubah Teks ke Angka dan Memprediksi Token Berikutnya",
     "svgCode": "<svg viewBox=\"0 0 680 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.box{fill:#f8fafc;stroke:#cbd5e1;stroke-width:1.5;rx:8;}.accent-box{fill:#eff6ff;stroke:#1D4ED8;stroke-width:1.8;rx:8;}.teal-box{fill:#f0fdfa;stroke:#0F766E;stroke-width:1.8;rx:8;}.title{font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:700;fill:#0f172a;}.desc{font-family:system-ui,-apple-system,sans-serif;font-size:10px;fill:#475569;}.arrow{stroke:#64748b;stroke-width:1.5;fill:none;marker-end:url(#arrowhead);}.loop-arrow{stroke:#0F766E;stroke-width:1.8;stroke-dasharray:4,4;fill:none;marker-end:url(#arrowhead-teal);animation:flow 1.5s linear infinite;}@keyframes flow{to{stroke-dashoffset:-8;}}</style><defs><marker id=\"arrowhead\" markerWidth=\"7\" markerHeight=\"5\" refX=\"6\" refY=\"2.5\" orient=\"auto\"><polygon points=\"0 0, 7 2.5, 0 5\" fill=\"#64748b\"/></marker><marker id=\"arrowhead-teal\" markerWidth=\"7\" markerHeight=\"5\" refX=\"6\" refY=\"2.5\" orient=\"auto\"><polygon points=\"0 0, 7 2.5, 0 5\" fill=\"#0F766E\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"130\" height=\"80\" class=\"box\"/><text x=\"85\" y=\"68\" text-anchor=\"middle\" class=\"title\">1. Input Pengguna</text><text x=\"85\" y=\"88\" text-anchor=\"middle\" class=\"desc\">Teks dipotong jadi</text><text x=\"85\" y=\"102\" text-anchor=\"middle\" class=\"desc\">Token &amp; Angka</text><path d=\"M150 80 L180 80\" class=\"arrow\"/><rect x=\"180\" y=\"40\" width=\"145\" height=\"80\" class=\"accent-box\"/><text x=\"252\" y=\"68\" text-anchor=\"middle\" class=\"title\">2. Neural Network</text><text x=\"252\" y=\"88\" text-anchor=\"middle\" class=\"desc\">Miliaran parameter</text><text x=\"252\" y=\"102\" text-anchor=\"middle\" class=\"desc\">menghitung relasi</text><path d=\"M325 80 L355 80\" class=\"arrow\"/><rect x=\"355\" y=\"40\" width=\"140\" height=\"80\" class=\"box\"/><text x=\"425\" y=\"68\" text-anchor=\"middle\" class=\"title\">3. Probabilitas</text><text x=\"425\" y=\"88\" text-anchor=\"middle\" class=\"desc\">Daftar calon kata</text><text x=\"425\" y=\"102\" text-anchor=\"middle\" class=\"desc\">berdasarkan skor %</text><path d=\"M495 80 L525 80\" class=\"arrow\"/><rect x=\"525\" y=\"40\" width=\"135\" height=\"80\" class=\"teal-box\"/><text x=\"592\" y=\"68\" text-anchor=\"middle\" class=\"title\">4. Pilih 1 Token</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" class=\"desc\">Ditambahkan ke teks</text><text x=\"592\" y=\"102\" text-anchor=\"middle\" class=\"desc\">jawaban sementara</text><path d=\"M592 120 L592 170 L85 170 L85 120\" class=\"loop-arrow\"/><text x=\"340\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"11px\" font-weight=\"600\" fill=\"#0F766E\">Siklus Berulang (Autoregresif) Ratusan Kali per Detik</text></svg>",
@@ -531,6 +707,14 @@
       {
         "title": "Stanford Computational Linguistics — Tokenization and Language Modeling",
         "url": "https://nlp.stanford.edu/ir-book/html/htmledition/tokenization-1.html"
+      },
+      {
+        "title": "Google Research — Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "title": "MIT Technology Review — What is a transformer, the tech behind generative AI?",
+        "url": "https://www.technologyreview.com/2023/10/26/1082398/what-is-a-transformer-generative-ai-chatgpt/"
       }
     ],
     "illustrationSvg": "<svg viewBox=\"0 0 760 238\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.flow-line{stroke-dasharray:6 4;animation:flowAnim 2s linear infinite}.svg-flow-slow{stroke-dasharray:4 4;animation:flowAnim 3s linear infinite}.svg-flow-fast{stroke-dasharray:5 3;animation:flowAnim 1s linear infinite}@keyframes flowAnim{to{stroke-dashoffset:-20}}.lbl{font-family:system-ui,-apple-system,sans-serif;font-size:10px;fill:#334155}.lbl-bold{font-weight:700}.code-pill{font-family:monospace;font-size:9px;fill:#1E293B}</style><rect width=\"760\" height=\"238\" fill=\"#FAFBFD\" rx=\"8\"/><rect x=\"16\" y=\"12\" width=\"356\" height=\"214\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F3F4F6\" stroke-width=\"1.5\"/><rect x=\"22\" y=\"18\" width=\"344\" height=\"28\" rx=\"6\" fill=\"#FEF3C7\"/><text x=\"194\" y=\"36\" text-anchor=\"middle\" class=\"lbl lbl-bold\" fill=\"#92400E\" font-size=\"11.5\">Pola Konvensional: Pencarian Harfiah (Keyword Match)</text><rect x=\"30\" y=\"56\" width=\"86\" height=\"24\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\"/><text x=\"73\" y=\"72\" text-anchor=\"middle\" class=\"lbl code-pill\">Prompt Teks</text><path d=\"M116 68 H 146\" stroke=\"#94A3B8\" stroke-width=\"1.5\" class=\"svg-flow-slow\" marker-end=\"url(#arr-gray)\"/><rect x=\"148\" y=\"54\" width=\"102\" height=\"28\" rx=\"4\" fill=\"#FEF2F2\" stroke=\"#FCA5A5\"/><text x=\"199\" y=\"71\" text-anchor=\"middle\" class=\"lbl code-pill\" fill=\"#991B1B\">String Matching</text><path d=\"M250 68 H 278\" stroke=\"#94A3B8\" stroke-width=\"1.5\" class=\"svg-flow-slow\" marker-end=\"url(#arr-gray)\"/><rect x=\"280\" y=\"56\" width=\"84\" height=\"24\" rx=\"4\" fill=\"#F1F5F9\" stroke=\"#CBD5E1\"/><text x=\"322\" y=\"72\" text-anchor=\"middle\" class=\"lbl code-pill\">Dokumen Kaku</text><line x1=\"30\" y1=\"94\" x2=\"362\" y2=\"94\" stroke=\"#F1F5F9\" stroke-width=\"1.5\"/><g transform=\"translate(30, 104)\"><circle cx=\"6\" cy=\"8\" r=\"3\" fill=\"#F59E0B\"/><text x=\"16\" y=\"12\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#B45309\">Flat Indexing:</tspan> Mencari kemiripan leksikal tanpa pemahaman semantik mendalam.</text><circle cx=\"6\" cy=\"44\" r=\"3\" fill=\"#F59E0B\"/><text x=\"16\" y=\"48\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#B45309\">No Abstraction:</tspan> Gagal menangkap nuansa implisit, konteks percakapan, atau ambiguitas.</text><circle cx=\"6\" cy=\"80\" r=\"3\" fill=\"#F59E0B\"/><text x=\"16\" y=\"84\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#B45309\">Keluaran Kaku:</tspan> Mengembalikan potongan teks statis tanpa sintesis ide yang relevan.</text></g><rect x=\"388\" y=\"12\" width=\"356\" height=\"214\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#EFF6FF\" stroke-width=\"1.5\"/><rect x=\"394\" y=\"18\" width=\"344\" height=\"28\" rx=\"6\" fill=\"#DBEAFE\"/><text x=\"566\" y=\"36\" text-anchor=\"middle\" class=\"lbl lbl-bold\" fill=\"#1E40AF\" font-size=\"11.5\">Paradigma Baru: Neural Abstraction &amp; Generative LLM</text><rect x=\"398\" y=\"56\" width=\"74\" height=\"24\" rx=\"4\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/><text x=\"435\" y=\"72\" text-anchor=\"middle\" class=\"lbl code-pill\" fill=\"#1D4ED8\">Token Embed</text><path d=\"M472 68 H 492\" stroke=\"#1D4ED8\" stroke-width=\"1.8\" class=\"svg-flow-fast\" marker-end=\"url(#arr-blue)\"/><rect x=\"494\" y=\"54\" width=\"138\" height=\"28\" rx=\"4\" fill=\"#F0FDFA\" stroke=\"#0F766E\" stroke-width=\"1.2\"/><text x=\"563\" y=\"71\" text-anchor=\"middle\" class=\"lbl code-pill\" fill=\"#0F766E\">Self-Attention Layers</text><path d=\"M632 68 H 652\" stroke=\"#0F766E\" stroke-width=\"1.8\" class=\"svg-flow-fast\" marker-end=\"url(#arr-teal)\"/><rect x=\"654\" y=\"56\" width=\"82\" height=\"24\" rx=\"4\" fill=\"#EFF6FF\" stroke=\"#93C5FD\"/><text x=\"695\" y=\"72\" text-anchor=\"middle\" class=\"lbl code-pill\" fill=\"#1D4ED8\">Next Token</text><line x1=\"398\" y1=\"94\" x2=\"734\" y2=\"94\" stroke=\"#F1F5F9\" stroke-width=\"1.5\"/><g transform=\"translate(398, 104)\"><circle cx=\"6\" cy=\"8\" r=\"3\" fill=\"#2563EB\"/><text x=\"16\" y=\"12\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#1D4ED8\">Bottom-Up Abstraction:</tspan> Token diubah jadi representasi konsep tingkat tinggi.</text><circle cx=\"6\" cy=\"44\" r=\"3\" fill=\"#0F766E\"/><text x=\"16\" y=\"48\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#0F766E\">Top-Down Attention:</tspan> Konteks global mengarahkan makna spesifik tiap kata yang dipilih.</text><circle cx=\"6\" cy=\"80\" r=\"3\" fill=\"#2563EB\"/><text x=\"16\" y=\"84\" class=\"lbl\"><tspan class=\"lbl-bold\" fill=\"#1D4ED8\">Autoregressive Synthesis:</tspan> Menghasilkan respons baru secara prediktif dan koheren.</text></g><defs><marker id=\"arr-gray\" viewBox=\"0 0 6 6\" refX=\"5\" refY=\"3\" markerWidth=\"4\" markerHeight=\"4\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6 Z\" fill=\"#94A3B8\"/></marker><marker id=\"arr-blue\" viewBox=\"0 0 6 6\" refX=\"5\" refY=\"3\" markerWidth=\"4\" markerHeight=\"4\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6 Z\" fill=\"#1D4ED8\"/></marker><marker id=\"arr-teal\" viewBox=\"0 0 6 6\" refX=\"5\" refY=\"3\" markerWidth=\"4\" markerHeight=\"4\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6 Z\" fill=\"#0F766E\"/></marker></defs></svg>",
@@ -564,10 +748,17 @@
         "channel": "Find AI Now",
         "publishedAt": "2026-11-28T02:56:59Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "5L7D23ADpYE",
+        "title": "What Really Happens When You Talk to AI?",
+        "channel": "NSPRS",
+        "publishedAt": "2026-11-29T08:00:35Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-11-28",
-    "updatedAt": "2026-11-28"
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "membongkar-jebakan-algoritma-greedy-mengapa-dynamic-programming-lebih-ce",

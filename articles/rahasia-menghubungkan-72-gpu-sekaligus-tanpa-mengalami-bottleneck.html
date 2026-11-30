@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahasia Menghubungkan 72 GPU Sekaligus Tanpa Mengalami Bottleneck — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { color:var(--accent); text-decoration:none; font-size:13px; font-weight:600; margin-right:6px; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:16.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 22px; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:19px; margin:22px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:20px 0 22px; border-radius:10px; overflow:hidden; border:1px solid var(--hair); background:#FAF9F6; }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; } .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:13px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:14px 16px; margin:18px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:15px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:14.5px; }
+  .diagram-box { margin:18px 0 20px; padding:16px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:10px; }
+  .refs { margin-top:auto; padding-top:16px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--mute); }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; } .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Rahasia Menghubungkan 72 GPU Sekaligus Tanpa Mengalami Bottleneck</h1>
+        <p class="lead">Memaksimalkan performa kluster kecerdasan buatan tidak hanya bergantung pada kecepatan masing-masing chip, tetapi juga seberapa cepat puluhan GPU tersebut saling bertukar data tanpa hambatan.</p>
+        <h2>Tantangan Sambungan Langsung dalam Skala Besar</h2>
+        <p>Dalam sistem komputasi skala kecil, menghubungkan beberapa unit GPU secara langsung (point-to-point) adalah pendekatan yang sangat logis. Misalnya, jika kita memiliki 4 GPU dan ingin semuanya saling terhubung secara independen, kita hanya membutuhkan 6 kabel interkoneksi.</p>
+<p>Namun, tantangan besar muncul ketika skala sistem diperbesar hingga 72 GPU. Berdasarkan rumus kombinasi interkoneksi penuh, menghubungkan 72 GPU secara langsung satu sama lain akan membutuhkan 2.556 jalur kabel individual. Selain itu, setiap GPU harus memiliki 71 port fisik secara independen—sesuatu yang mustahil secara fisik muat pada papan sirkuit maupun die silikon mikroprosesor saat ini.</p>
+        <figure class="hero-figure">
+        <svg viewBox="0 0 760 238" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.title { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }.header-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 10px; font-weight: 700; text-anchor: middle; }.label-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 9px; font-weight: 600; fill: #334155; }.sub-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 8px; fill: #475569; }.bullet-txt { font-family: system-ui, -apple-system, sans-serif; font-size: 8px; fill: #1E293B; }.svg-flow-slow { stroke-dasharray: 4 4; animation: flowSlow 3s linear infinite; }.svg-flow-fast { stroke-dasharray: 4 4; animation: flowFast 0.8s linear infinite; }@keyframes flowSlow { to { stroke-dashoffset: -16; } }@keyframes flowFast { to { stroke-dashoffset: -16; } }</style><rect width="760" height="238" fill="#FAFBFD" rx="6"/><rect x="12" y="8" width="736" height="22" fill="#1E293B" rx="4"/><text x="380" y="23" class="title">RAHASIA INTERKONEKSI 72 GPU TANPA BOTTLENECK: PCIe BUS vs NVSWITCH FABRIC</text><rect x="12" y="36" width="360" height="24" fill="#FEF3C7" rx="4"/><text x="192" y="52" fill="#92400E" class="header-txt">Pola Lama: Hierarki PCIe Switch (Bottleneck)</text><rect x="12" y="64" width="360" height="166" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1" rx="4"/><rect x="32" y="76" width="44" height="20" fill="#E2E8F0" stroke="#94A3B8" rx="3"/><text x="54" y="89" class="label-txt" text-anchor="middle">GPU 1</text><rect x="92" y="76" width="44" height="20" fill="#E2E8F0" stroke="#94A3B8" rx="3"/><text x="114" y="89" class="label-txt" text-anchor="middle">GPU 2</text><rect x="248" y="76" width="44" height="20" fill="#E2E8F0" stroke="#94A3B8" rx="3"/><text x="270" y="89" class="label-txt" text-anchor="middle">GPU 71</text><rect x="308" y="76" width="44" height="20" fill="#E2E8F0" stroke="#94A3B8" rx="3"/><text x="330" y="89" class="label-txt" text-anchor="middle">GPU 72</text><text x="192" y="89" class="label-txt" fill="#94A3B8" text-anchor="middle">...</text><circle cx="192" cy="124" r="16" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.5"/><text x="192" y="122" font-family="sans-serif" font-size="8px" font-weight="bold" fill="#991B1B" text-anchor="middle">PCIe</text><text x="192" y="131" font-family="sans-serif" font-size="7px" fill="#991B1B" text-anchor="middle">Switch</text><rect x="152" y="156" width="80" height="18" fill="#F1F5F9" stroke="#64748B" rx="3"/><text x="192" y="168" class="label-txt" text-anchor="middle">Host CPU / RAM</text><path d="M 54 96 L 178 116" stroke="#D97706" stroke-width="1.5" class="svg-flow-slow" fill="none"/><path d="M 114 96 L 180 112" stroke="#D97706" stroke-width="1.5" class="svg-flow-slow" fill="none"/><path d="M 270 96 L 204 112" stroke="#D97706" stroke-width="1.5" class="svg-flow-slow" fill="none"/><path d="M 330 96 L 206 116" stroke="#D97706" stroke-width="1.5" class="svg-flow-slow" fill="none"/><path d="M 192 140 L 192 156" stroke="#EF4444" stroke-width="2" class="svg-flow-slow" fill="none"/><text x="24" y="188" class="bullet-txt">1. <tspan font-weight="bold">Shared Bus PCIe:</tspan> Trafik antar-GPU wajib mengantre lewat CPU Host.</text><text x="24" y="201" class="bullet-txt">2. <tspan font-weight="bold">Bandwidth Terbatas:</tspan> Latensi tinggi &amp; kecelakaan throughput (&lt;64 GB/s).</text><text x="24" y="214" class="bullet-txt">3. <tspan font-weight="bold">Scalability Stagnan:</tspan> Performa drop signifikan saat melebihi 8 GPU.</text><rect x="388" y="36" width="360" height="24" fill="#DBEAFE" rx="4"/><text x="568" y="52" fill="#1E40AF" class="header-txt">Paradigma Baru: Non-Blocking NVSwitch Mesh (72 GPU)</text><rect x="388" y="64" width="360" height="166" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1" rx="4"/><rect x="408" y="76" width="44" height="20" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5" rx="3"/><text x="430" y="89" class="label-txt" fill="#0F766E" text-anchor="middle">GPU 1</text><rect x="468" y="76" width="44" height="20" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5" rx="3"/><text x="490" y="89" class="label-txt" fill="#0F766E" text-anchor="middle">GPU 2</text><rect x="624" y="76" width="44" height="20" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5" rx="3"/><text x="646" y="89" class="label-txt" fill="#0F766E" text-anchor="middle">GPU 71</text><rect x="684" y="76" width="44" height="20" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5" rx="3"/><text x="706" y="89" class="label-txt" fill="#0F766E" text-anchor="middle">GPU 72</text><text x="568" y="89" class="label-txt" fill="#94A3B8" text-anchor="middle">...</text><rect x="458" y="112" width="220" height="32" fill="#1D4ED8" rx="4"/><text x="568" y="126" font-family="sans-serif" font-size="9px" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NVSWITCH FABRIC MATRIX</text><text x="568" y="137" font-family="sans-serif" font-size="7.5px" fill="#93C5FD" text-anchor="middle">Full Bisection Bandwidth (900 GB/s - 1.8 TB/s Direct All-to-All)</text><path d="M 430 96 L 478 112" stroke="#0F766E" stroke-width="1.5" class="svg-flow-fast" fill="none"/><path d="M 490 96 L 518 112" stroke="#1D4ED8" stroke-width="1.5" class="svg-flow-fast" fill="none"/><path d="M 646 96 L 618 112" stroke="#1D4ED8" stroke-width="1.5" class="svg-flow-fast" fill="none"/><path d="M 706 96 L 658 112" stroke="#0F766E" stroke-width="1.5" class="svg-flow-fast" fill="none"/><line x1="430" y1="160" x2="706" y2="160" stroke="#0F766E" stroke-width="1" stroke-dasharray="2 2"/><text x="400" y="188" class="bullet-txt">1. <tspan font-weight="bold">All-to-All Interconnect:</tspan> Setiap GPU terhubung langsung tanpa hambatan CPU.</text><text x="400" y="201" class="bullet-txt">2. <tspan font-weight="bold">Bandwidth Biseksi Penuh:</tspan> Kecepatan NVLink hingga 1.8 TB/s per GPU.</text><text x="400" y="214" class="bullet-txt">3. <tspan font-weight="bold">Unified Memory Pool:</tspan> 72 GPU bekerja mulus sebagai 1 Super-GPU raksasa.</text></svg>
+        <figcaption>Infografis perbandingan arsitektur bus tradisional PCIe (bottleneck) dengan teknologi NVSwitch Fabric yang memungkinkan 72 GPU terhubung secara All-to-All tanpa hambatan latensi. Diadaptasi dari <a href="https://www.flickr.com/photos/30369883@N03/6236052094" target="_blank" rel="noopener noreferrer">flickr</a>.</figcaption>
+      </figure>
+        <div class="analogy-box"><strong>Analogi Sentral Telepon Klasik</strong><p>Bayangkan jika setiap rumah di sebuah kota harus memancangkan kabel telepon langsung ke rumah tetangganya. Kota tersebut akan tertutup jutaan kabel. Solusi logisnya adalah menghubungkan setiap rumah ke satu sentral telepon (switchboard) yang mengatur lalu lintas panggilan secara efisien.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong> 
+      <a href="https://www.youtube.com/watch?v=MhYvzICLLUE&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/MhYvzICLLUE/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">How do you wire up seventy-two GPUs so any one can talk to any other, at full speed?</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">That's How It Moves &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Solusi Arsitektur NVLink Switch Tray</h2>
+        <p>Untuk mengatasi hambatan fisik tersebut, arsitektur superkomputer modern seperti kluster NVL72 mengadopsi sistem switchboard terpusat. Alih-alih memasang kabel langsung antar-GPU, setiap unit GPU dihubungkan ke modul sakelar khusus yang disebut Switch Trays.</p>
+<p>Dalam konfigurasi ini, terdapat 9 unit Switch Tray di bagian tengah rak. Setiap tray dilengkapi dengan 4 chip sakelar jaringan NVLink Switch khusus, sehingga total terdapat 36 chip switch yang bekerja memandu data.</p>
+<p>Dengan arsitektur terpusat ini, 72 GPU dapat saling berkomunikasi pada bandwidth penuh secara bersamaan tanpa memerlukan ribuan port pada tiap chip individual, menciptakan satu domain komputasi raksasa yang bekerja layaknya satu chip tunggal.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Arsitektur Interkoneksi Direct Mesh vs Central Switchboard</div><svg viewBox="0 0 680 315" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.bg{fill:#0f172a;}.title{fill:#f8fafc;font-family:sans-serif;font-size:14px;font-weight:bold;}.label{fill:#94a3b8;font-family:sans-serif;font-size:11px;}.node-gpu{fill:#1D4ED8;rx:4;}.node-switch{fill:#0F766E;rx:4;}.line-mesh{stroke:#ef4444;stroke-width:1;stroke-dasharray:4;opacity:0.6;}.line-switch{stroke:#10b981;stroke-width:2;}.svg-flow-slow{animation:dash 3s linear infinite;}.svg-flow-fast{animation:dash 0.8s linear infinite;}.svg-pulse{animation:pulse 1.5s ease-in-out infinite alternate;}@keyframes dash{to{stroke-dashoffset:-20;}}@keyframes pulse{from{opacity:0.7;}to{opacity:1;}}</style><rect width="680" height="315" class="bg" rx="8"/><g transform="translate(20,20)"><text x="130" y="20" class="title" text-anchor="middle">Sambungan Langsung (Direct Mesh)</text><text x="130" y="38" class="label" text-anchor="middle">2.556 Kabel (Tidak Efisien / Tak Muat)</text><circle cx="130" cy="150" r="80" fill="none" stroke="#334155" stroke-dasharray="2 2"/><path d="M80,100 L180,200 M180,100 L80,200 M130,70 L130,230 M50,150 L210,150 M90,85 L170,215 M170,85 L90,215" class="line-mesh svg-flow-slow"/><rect x="120" y="60" width="20" height="20" class="node-gpu"/><rect x="170" y="80" width="20" height="20" class="node-gpu"/><rect x="190" y="140" width="20" height="20" class="node-gpu"/><rect x="170" y="200" width="20" height="20" class="node-gpu"/><rect x="120" y="220" width="20" height="20" class="node-gpu"/><rect x="70" y="200" width="20" height="20" class="node-gpu"/><rect x="50" y="140" width="20" height="20" class="node-gpu"/><rect x="70" y="80" width="20" height="20" class="node-gpu"/><text x="130" y="275" class="label" text-anchor="middle">Membutuhkan 71 port per GPU</text></g><line x1="340" y1="30" x2="340" y2="285" stroke="#334155" stroke-dasharray="4"/><g transform="translate(360,20)"><text x="140" y="20" class="title" text-anchor="middle">Sistem Switchboard (NVLink Tray)</text><text x="140" y="38" class="label" text-anchor="middle">Jalur Terpusat via 36 Chip Switch</text><rect x="105" y="120" width="70" height="60" class="node-switch svg-pulse"/><text x="140" y="147" fill="#ffffff" font-family="sans-serif" font-size="10px" font-weight="bold" text-anchor="middle">36 SWITCH</text><text x="140" y="162" fill="#ccfbf1" font-family="sans-serif" font-size="9px" text-anchor="middle">CHIPS</text><path d="M50,70 L110,130 M140,50 L140,120 M230,70 L170,130 M50,230 L110,170 M140,250 L140,180 M230,230 L170,170" class="line-switch svg-flow-fast" stroke-dasharray="6 3"/><rect x="40" y="50" width="22" height="22" class="node-gpu"/><rect x="129" y="30" width="22" height="22" class="node-gpu"/><rect x="218" y="50" width="22" height="22" class="node-gpu"/><rect x="40" y="230" width="22" height="22" class="node-gpu"/><rect x="129" y="250" width="22" height="22" class="node-gpu"/><rect x="218" y="230" width="22" height="22" class="node-gpu"/><text x="140" y="295" class="label" text-anchor="middle">Setiap GPU Cukup Terhubung ke Switch</text></g></svg></figure>
+        <h2>Gambaran Besar Arsitektur Komputasi AI</h2>
+        <p>Penggunaan arsitektur switchboard khusus seperti NVLink Switch pada rak GB200 NVL72 membuktikan bahwa batas utama pengembangan AI super-skala bukan lagi sekadar menambah kecepatan clock prosesor, melainkan memecahkan kendala interkoneksi dan latensi data. Dengan menyederhanakan rumitnya topologi jaringan 2.556 sambungan menjadi sistem 36 chip switch terorganisir, puluhan GPU dapat beroperasi seolah-olah mereka adalah satu GPU monolithic raksasa berdaya komputasi luar biasa.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://developer.nvidia.com/blog/nvlink-switch-architecture/" target="_blank" rel="noopener noreferrer">NVIDIA Technical Blog — NVLink Architecture and Scalability in Data Center Systems</a></li>
+<li><a href="https://ieeexplore.ieee.org/document/9086431" target="_blank" rel="noopener noreferrer">IEEE Xplore — High-Performance Interconnect Topologies for Multi-GPU Systems</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

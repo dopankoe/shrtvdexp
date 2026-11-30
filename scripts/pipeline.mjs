@@ -60,13 +60,94 @@ const esc = (str) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-// Sanitasi ringan untuk SVG/HTML yang dihasilkan AI sebelum disematkan ke halaman publik.
+// Sanitasi ringan untuk kompatibilitas artikel lama yang masih menyimpan SVG mentah.
 const sanitizeEmbed = (markup) =>
   String(markup || '')
     .replace(/<\s*(script|iframe|object|embed)[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, '')
     .replace(/<\s*(script|iframe|object|embed)[^>]*\/?>/gi, '')
     .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
     .replace(/javascript\s*:/gi, '');
+
+// Renderer 3 template visual HTML+CSS terstruktur (100% auto-wrap, bebas teks terpotong/tertumpuk).
+function renderStructuredDiagram(d) {
+  if (!d || typeof d !== 'object') return '';
+
+  // Template 1: Perbandingan 2 Kolom (Pola Lama vs Solusi / Konsep A vs B)
+  if (d.type === 'comparison' || (d.leftTitle && d.rightTitle)) {
+    const renderSteps = (steps, fast) =>
+      (steps || [])
+        .slice(0, 3)
+        .map(
+          (s, idx, arr) =>
+            `<span class="vis-chip ${fast ? 'vis-chip-fast' : 'vis-chip-slow'}">${esc(s)}</span>` +
+            (idx < arr.length - 1
+              ? `<span class="vis-arrow ${fast ? 'vis-arrow-fast' : 'vis-arrow-slow'}" aria-hidden="true"></span>`
+              : '')
+        )
+        .join('');
+
+    const renderPts = (pts, accentClass) =>
+      (pts || [])
+        .slice(0, 4)
+        .map(
+          (pt) =>
+            `<li><strong class="${accentClass}">${esc(pt.label)}:</strong> ${esc(pt.desc)}</li>`
+        )
+        .join('');
+
+    return `<div class="vis-comp">
+      <div class="vis-col vis-col-left">
+        <div class="vis-col-head vis-head-left">${esc(d.leftTitle || 'Pola Lama')}</div>
+        ${(d.leftSteps || []).length ? `<div class="vis-steps">${renderSteps(d.leftSteps, false)}</div>` : ''}
+        <ul class="vis-pts">${renderPts(d.leftPoints, 'vis-lbl-warn')}</ul>
+      </div>
+      <div class="vis-col vis-col-right">
+        <div class="vis-col-head vis-head-right">${esc(d.rightTitle || 'Pendekatan Baru')}</div>
+        ${(d.rightSteps || []).length ? `<div class="vis-steps">${renderSteps(d.rightSteps, true)}</div>` : ''}
+        <ul class="vis-pts">${renderPts(d.rightPoints, 'vis-lbl-accent')}</ul>
+      </div>
+    </div>`;
+  }
+
+  // Template 2: Alur Proses / Lini Masa (3–5 tahap berurutan dengan konektor animasi)
+  if (d.type === 'flow' && Array.isArray(d.steps) && d.steps.length) {
+    const items = d.steps
+      .slice(0, 5)
+      .map(
+        (st, idx, arr) => `
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">${String(idx + 1).padStart(2, '0')}</span>
+            ${idx < arr.length - 1 ? '<span class="vis-flow-line" aria-hidden="true"></span>' : ''}
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">${esc(st.title || st.label)}</div>
+            <p class="vis-flow-desc">${esc(st.desc)}</p>
+          </div>
+        </div>`
+      )
+      .join('');
+    return `<div class="vis-flow">${items}</div>`;
+  }
+
+  // Template 3: Hierarki / Lapisan Bertingkat (3–5 lapisan)
+  if (d.type === 'layers' && Array.isArray(d.layers) && d.layers.length) {
+    const tones = ['vis-tier-1', 'vis-tier-2', 'vis-tier-3', 'vis-tier-4', 'vis-tier-5'];
+    const rows = d.layers
+      .slice(0, 5)
+      .map(
+        (ly, idx) => `
+        <div class="vis-layer ${tones[idx % tones.length]}">
+          <div class="vis-layer-tag">${esc(ly.label || ly.title)}</div>
+          <div class="vis-layer-desc">${esc(ly.desc)}</div>
+        </div>`
+      )
+      .join('');
+    return `<div class="vis-layers">${rows}</div>`;
+  }
+
+  return '';
+}
 
 async function fetchPlaylistVideos() {
   const videos = [];
@@ -108,7 +189,7 @@ async function fetchPlaylistVideos() {
   return videos;
 }
 
-// Ambil foto/ilustrasi referensi kredibel dari Wikimedia Commons API + cadangan Openverse CC (100% gratis).
+// Ambil gambar/ilustrasi referensi dari Wikimedia Commons API + cadangan Openverse CC (100% gratis).
 async function fetchFreeIllustration(query) {
   if (!query) return null;
   try {
@@ -130,7 +211,7 @@ async function fetchFreeIllustration(query) {
       for (const p of pages) {
         const info = p.imageinfo?.[0];
         const imgUrl = info?.thumburl || info?.url;
-        if (imgUrl && /\.(jpg|jpeg|png|webp)(\?|$)/i.test(imgUrl)) {
+        if (imgUrl && /\.(jpg|jpeg|png|webp|gif)(\?|$)/i.test(imgUrl)) {
           const credit = info?.extmetadata?.Artist?.value?.replace(/<[^>]+>/g, '').trim() || 'Wikimedia Commons';
           const sourceUrl = info?.descriptionurl || 'https://commons.wikimedia.org/';
           return { url: imgUrl, credit, sourceUrl, provider: 'Wikimedia Commons' };
@@ -164,7 +245,7 @@ async function fetchFreeIllustration(query) {
   return null;
 }
 
-// Buat ulang infografis perbandingan 2 kolom berbasis referensi resmi (HTML+CSS Grid+SVG panah agar teks 100% auto-wrap).
+// Rekonstruksi infografis 2 kolom HTML+CSS berbasis gambar referensi resmi (100% auto-wrap).
 async function redrawIllustrationFromReference(refImg, topicTitle) {
   if (!refImg?.url) return null;
   try {
@@ -179,6 +260,7 @@ async function redrawIllustrationFromReference(refImg, topicTitle) {
 Ekstrak menjadi data infografis perbandingan 2 kolom (Pola Lama / Masalah Dasar vs Solusi / Paradigma Baru) dalam Bahasa Indonesia yang natural sambil mempertahankan istilah teknis asli bahasa Inggris.
 Balas HANYA JSON valid:
 {
+  "type": "comparison",
   "leftTitle": "Judul kolom kiri (Pola Lama / Masalah)",
   "leftSteps": ["Langkah 1", "Langkah 2", "Langkah 3"],
   "leftPoints": [
@@ -206,42 +288,8 @@ Balas HANYA JSON valid:
     });
 
     if (data?.leftTitle && data?.rightTitle) {
-      const renderSteps = (steps, fast) =>
-        (steps || [])
-          .slice(0, 3)
-          .map(
-            (s, idx, arr) =>
-              `<span style="padding:5px 8px;border-radius:6px;border:1px solid ${fast ? '#93C5FD' : '#CBD5E1'};background:${fast ? '#EFF6FF' : '#F8FAFC'};font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#111827;text-align:center;">${esc(s)}</span>` +
-              (idx < arr.length - 1
-                ? `<svg width="24" height="12" viewBox="0 0 24 12" style="flex-shrink:0;"><line x1="0" y1="6" x2="18" y2="6" stroke="${fast ? '#1D4ED8' : '#94A3B8'}" stroke-width="2" class="${fast ? 'svg-flow-fast' : 'svg-flow-slow'}"/><polygon points="17,2 24,6 17,10" fill="${fast ? '#1D4ED8' : '#94A3B8'}"/></svg>`
-                : '')
-          )
-          .join('');
-
-      const renderPts = (pts, color) =>
-        (pts || [])
-          .slice(0, 3)
-          .map(
-            (pt) =>
-              `<li style="margin-bottom:7px;font-size:10pt;line-height:1.25;color:#374151;"><strong style="color:${color};">${esc(pt.label)}:</strong> ${esc(pt.desc)}</li>`
-          )
-          .join('');
-
-      const htmlCard = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;padding:12px;background:#FAFBFD;">
-        <div style="background:#FFF;border:1px solid #E5E7EB;border-radius:8px;overflow:hidden;">
-          <div style="background:#FEF3C7;color:#92400E;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12.5px;padding:8px 12px;">${esc(data.leftTitle)}</div>
-          <div style="display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 10px 8px;border-bottom:1px solid #F1F5F9;">${renderSteps(data.leftSteps, false)}</div>
-          <ul style="margin:0;padding:10px 12px 6px 24px;">${renderPts(data.leftPoints, '#B45309')}</ul>
-        </div>
-        <div style="background:#FFF;border:1px solid #93C5FD;border-radius:8px;overflow:hidden;">
-          <div style="background:#DBEAFE;color:#1E3A8A;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:12.5px;padding:8px 12px;">${esc(data.rightTitle)}</div>
-          <div style="display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 10px 8px;border-bottom:1px solid #EFF6FF;">${renderSteps(data.rightSteps, true)}</div>
-          <ul style="margin:0;padding:10px 12px 6px 24px;">${renderPts(data.rightPoints, '#1D4ED8')}</ul>
-        </div>
-      </div>`;
-
       return {
-        svg: htmlCard,
+        diagram: { ...data, type: 'comparison' },
         caption: data.redrawCaption || topicTitle,
         sourceUrl: refImg.sourceUrl,
         provider: refImg.provider,
@@ -392,8 +440,11 @@ ATURAN PENULISAN WAJIB:
    - "DEBATED": Khusus topik misteri/hipotesis ilmiah belum final; sajikan fakta terkonfirmasi berdampingan dengan perdebatan peneliti.
    - "HALLUCINATION": Klaim keliru atau rekayasa AI; pasang label khusus dan berikan klarifikasi serta koreksi berbasis sumber valid.
 4. STRUKTUR 2 HALAMAN:
-   - HALAMAN 1 (Fondasi Konsep Dasar): Mulai dengan menjelaskan konsep-konsep dasar yang melatarbelakangi topik agar pembaca awam memiliki pijakan kuat, lengkap dengan 1 kotak analogi sederhana dan kata kunci pencarian ilustrasi gambar berbahasa Inggris (untuk Wikimedia Commons).
-   - HALAMAN 2 (Pembahasan Utuh): Baru bahas inti topik secara utuh dan mendalam, sertakan 1 diagram/infografis SVG inline (viewBox="0 0 680 315", gaya bersih dengan aksen #1D4ED8 & #0F766E). JIKA diagram memuat perbandingan (misal sistem lama vs baru), WAJIB gambarkan KEDUA sisi secara berdampingan/atas-bawah dengan kecepatan animasi yang kontras (class "svg-flow-slow" untuk jalur lambat/lama dan "svg-flow-fast" untuk jalur cepat/baru, plus "svg-pulse"). Pastikan setiap elemen <text> di dalam SVG maksimal 32 karakter per baris (gunakan <tspan> untuk baris kedua) agar tidak terpotong.
+   - HALAMAN 1 (Fondasi Konsep Dasar): Jelaskan konsep dasar yang melatarbelakangi topik agar pembaca awam punya pijakan kuat, lengkap dengan 1 kotak analogi sederhana dan kata kunci pencarian gambar referensi berbahasa Inggris (untuk Wikimedia Commons).
+   - HALAMAN 2 (Pembahasan Utuh): Bahas inti topik secara mendalam, lalu susun objek "diagram" terstruktur (BUKAN kode SVG mentah!) dengan memilih SALAH SATU tipe yang paling cocok:
+     * "flow": alur proses / kronologi sejarah / cara kerja 3-5 langkah -> {"type":"flow", "steps":[{"title":"Tahap","desc":"Penjelasan 1 kalimat"}]}
+     * "comparison": perbandingan sistem lama vs baru atau dua teori -> {"type":"comparison", "leftTitle":"...", "leftSteps":["A","B"], "leftPoints":[{"label":"...","desc":"..."}], "rightTitle":"...", "rightSteps":["A","B"], "rightPoints":[{"label":"...","desc":"..."}]}
+     * "layers": hierarki / lapisan bertingkat 3-5 tingkat -> {"type":"layers", "layers":[{"label":"Lapisan","desc":"Penjelasan 1 kalimat"}]}
 5. TAKSONOMI DINAMIS: Pilih dari 6 kategori prioritas ("Teknologi", "Sejarah", "Arkeologi", "Filsafat", "Paleontologi", "Misteri") jika cocok; jika topiknya di luar 6 kategori itu, buat label kategori baru yang singkat dan akurat.
 6. REFERENSI KREDIBEL: Wajib menyertakan minimal 2 tautan artikel dari situs kredibel SELAIN Wikipedia (misal situs universitas, jurnal, museum, lembaga riset, atau media sains/teknologi terpercaya berbahasa Inggris/Indonesia), boleh ditambah Wikipedia sebagai pelengkap. Jangan mencantumkan tautan YouTube.
 
@@ -409,13 +460,20 @@ Balas HANYA dalam JSON valid berikut:
   "page1Heading": "Subjudul konsep dasar",
   "page1Paragraphs": ["Paragraf dasar 1 (natural, ramah awam)", "Paragraf dasar 2 dengan analogi sehari-hari"],
   "imageSearchQuery": "English search keywords for Wikimedia Commons illustration",
-  "imageCaption": "Keterangan singkat ilustrasi gambar untuk Halaman 1",
+  "imageCaption": "Keterangan singkat ilustrasi untuk Halaman 1",
   "analogyTitle": "Judul kotak ringkas/analogi (misal: Akar Masalahnya)",
   "analogyBody": "Penjelasan 2-3 kalimat yang menjembatani konsep dasar ke Halaman 2",
   "page2Heading": "Subjudul pembahasan utuh topik utama",
   "page2Paragraphs": ["Paragraf pembahasan utuh 1", "Paragraf pembahasan utuh 2", "Paragraf pembahasan utuh 3"],
-  "svgCaption": "Judul kesimpulan singkat untuk diagram SVG",
-  "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">...</svg>",
+  "diagramCaption": "Judul kesimpulan singkat untuk visualisasi Halaman 2",
+  "diagram": {
+    "type": "flow",
+    "steps": [
+      {"title": "Langkah 1", "desc": "Penjelasan singkat langkah pertama."},
+      {"title": "Langkah 2", "desc": "Penjelasan singkat langkah kedua."},
+      {"title": "Langkah 3", "desc": "Penjelasan singkat langkah ketiga."}
+    ]
+  },
   "closingHeading": "Gambaran Besar | Sudut Pandang Peneliti | Klarifikasi & Koreksi Fakta",
   "closingBody": "Paragraf konteks lanjutan atau koreksi faktual yang jernih (80-130 kata)",
   "references": [
@@ -440,7 +498,7 @@ Balas HANYA dalam JSON valid berikut:
   if (img) {
     const redrawn = await redrawIllustrationFromReference(img, data.title);
     if (redrawn) {
-      data.illustrationSvg = redrawn.svg;
+      data.illustrationDiagram = redrawn.diagram;
       data.imageCaption = redrawn.caption;
       data.illustrationSourceUrl = redrawn.sourceUrl;
       data.illustrationProvider = redrawn.provider;
@@ -479,17 +537,27 @@ function renderFlipbookHtml(article) {
       </a>`)
     .join(' ');
 
-  const illustrationHtml = article.illustrationSvg
+  // Ilustrasi Halaman 1: prioritas HTML+CSS terstruktur -> fallback SVG lama -> fallback gambar asli
+  const illustrationBody = article.illustrationDiagram
+    ? renderStructuredDiagram(article.illustrationDiagram)
+    : article.illustrationSvg
+      ? sanitizeEmbed(article.illustrationSvg)
+      : article.illustrationUrl
+        ? `<img src="${esc(article.illustrationUrl)}" alt="${esc(article.imageCaption || article.title)}" loading="lazy">`
+        : '';
+
+  const illustrationHtml = illustrationBody
     ? `<figure class="hero-figure">
-        ${sanitizeEmbed(article.illustrationSvg)}
-        <figcaption>${esc(article.imageCaption || article.title)}${article.illustrationSourceUrl ? ` Diadaptasi dari <a href="${esc(article.illustrationSourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(article.illustrationProvider || 'Referensi Resmi')}</a>.` : ''}</figcaption>
+        ${illustrationBody}
+        <figcaption>${esc(article.imageCaption || article.title)}${article.illustrationSourceUrl ? ` ${article.illustrationDiagram || article.illustrationSvg ? 'Diadaptasi dari' : 'Sumber:'} <a href="${esc(article.illustrationSourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(article.illustrationProvider || 'Referensi Resmi')}</a>.` : ''}</figcaption>
       </figure>`
-    : article.illustrationUrl
-      ? `<figure class="hero-figure">
-          <img src="${esc(article.illustrationUrl)}" alt="${esc(article.imageCaption || article.title)}" loading="lazy">
-          <figcaption>${esc(article.imageCaption || article.title)}${article.illustrationSourceUrl ? ` Sumber: <a href="${esc(article.illustrationSourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(article.illustrationProvider || 'Sumber Asli')}</a>.` : ''}</figcaption>
-        </figure>`
-      : '';
+    : '';
+
+  // Visualisasi Halaman 2: prioritas HTML+CSS terstruktur -> fallback SVG lama
+  const page2DiagramBody = article.diagram
+    ? renderStructuredDiagram(article.diagram)
+    : sanitizeEmbed(article.svgCode || '');
+  const page2DiagramCaption = article.diagramCaption || article.svgCaption || '';
 
   return `<!DOCTYPE html>
 <html lang="id">
@@ -529,17 +597,60 @@ function renderFlipbookHtml(article) {
   .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
   .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
   h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
-  .lead { font-size:16px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 20px; line-height:1.3; }
-  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:20px 0 8px; }
+  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.3; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; }
   p { margin:0 0 10px; font-size:11pt; line-height:1.55; color:var(--ink2); }
   .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
   .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
   .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.3; }
-  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:16px 0; border-radius:0 8px 8px 0; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
   .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
   .analogy-box p { margin:0; font-size:10.5pt; line-height:1.2; }
-  .diagram-box { margin:16px 0 18px; padding:14px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
-  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14.5px; font-weight:600; margin-bottom:10px; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+
+  /* 3 Template Visual HTML+CSS Terstruktur (Auto-Wrap & Responsif) */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.25; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:11pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.25; color:var(--ink2); }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; }
+  .vis-tier-2 { border-left-color:#0F766E; }
+  .vis-tier-3 { border-left-color:#0284C7; }
+  .vis-tier-4 { border-left-color:#475569; }
+  .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.25; color:var(--ink2); }
+
   .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.35; }
   .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
   .refs ul { margin:0; padding-left:18px; }
@@ -550,12 +661,15 @@ function renderFlipbookHtml(article) {
   .book[data-mode="spread"] .turn-hint { display:none; }
   @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
   @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
-  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
   @keyframes dashFlow { to{stroke-dashoffset:-24;} }
   .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
   .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; }
   .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
   @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} }
 </style>
 </head>
 <body>
@@ -589,7 +703,7 @@ function renderFlipbookHtml(article) {
         <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
         <h2>${esc(article.page2Heading)}</h2>
         ${p2Html}
-        <figure class="diagram-box"><div class="diagram-title">${esc(article.svgCaption)}</div>${sanitizeEmbed(article.svgCode || '')}</figure>
+        ${page2DiagramBody ? `<figure class="diagram-box"><div class="diagram-title">${esc(page2DiagramCaption)}</div>${page2DiagramBody}</figure>` : ''}
         <h2>${esc(article.closingHeading)}</h2>
         <p>${esc(article.closingBody)}</p>
         <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul>${refsHtml || '<li>Referensi sedang dilengkapi.</li>'}</ul></footer>
@@ -789,15 +903,3 @@ async function main() {
       }
     }
   }
-
-  persist();
-  console.log(
-    `Selesai: ${ok} berhasil, ${failed} gagal${stoppedEarly ? `, dihentikan lebih awal: ${stoppedEarly}` : ''}.`
-  );
-  if (queue.length > 0 && ok === 0) process.exitCode = 1;
-}
-
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});

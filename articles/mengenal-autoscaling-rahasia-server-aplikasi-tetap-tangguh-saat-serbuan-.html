@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mengenal Autoscaling: Rahasia Server Aplikasi Tetap Tangguh Saat Serbuan Pengunjung — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { color:var(--accent); text-decoration:none; font-size:13px; font-weight:600; margin-right:6px; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:16.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 22px; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:19px; margin:22px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:20px 0 22px; border-radius:10px; overflow:hidden; border:1px solid var(--hair); background:#FAF9F6; }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; } .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:13px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:14px 16px; margin:18px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:15px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:14.5px; }
+  .diagram-box { margin:18px 0 20px; padding:16px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:10px; }
+  .refs { margin-top:auto; padding-top:16px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--mute); }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; } .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Mengenal Autoscaling: Rahasia Server Aplikasi Tetap Tangguh Saat Serbuan Pengunjung</h1>
+        <p class="lead">Lonjakan ribuan pengunjung secara tiba-tiba saat promosi kilat kerap menjadi mimpi buruk bagi pengembang aplikasi, memicu server tumbang seketika. Solusinya bertumpu pada mekanisme otomatisasi cerdas bernama autoscaling yang bekerja fleksibel di balik layar infrastruktur komputasi awan.</p>
+        <h2>Mengapa Server Bisa Tumbang Saat Serbuan Trafik?</h2>
+        <p>Setiap aplikasi digital berjalan di atas unit server yang memiliki batas komputasi fisik terbatas, seperti kapasitas CPU, RAM, dan throughput jaringan. Ketika puluhan ribu pengunjung mengakses aplikasi secara bersamaan, setiap permintaan data (request) berebut antrean memori. Jika kapasitas komputasi terlampaui hingga 100%, sistem akan mengalami kemacetan parah, memicu galat koneksi (timeout), hingga akhirnya aplikasi lumpuh total.</p>
+<p>Tantangan terbesar dalam arsitektur digital adalah fluktuasi beban yang tidak selalu konstan setiap hari. Membeli atau menyewa puluhan server berkapasitas raksasa secara permanen hanya untuk mengantisipasi momen tertentu merupakan pemborosan dana yang besar. Di sinilah konsep skalabilitas elastis menjadi kebutuhan mutlak bagi infrastruktur modern.</p>
+        
+        <div class="analogy-box"><strong>Analogi Meja Kasir Supermarket</strong><p>Ketika toko sedang sepi, cukup satu meja kasir yang beroperasi demi menghemat tenaga dan listrik. Namun saat antrean pembeli mengular panjang di akhir pekan, manajer toko segera membuka kasir tambahan agar antrean cepat terurai, lalu menutupnya kembali begitu pelanggan berangsur normal.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong> 
+      <a href="https://www.youtube.com/watch?v=WaMoE81SBE0&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/WaMoE81SBE0/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">What is autoscaling? Extra checkout counters for your app</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">Architect's Notebook &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Mekanisme Autoscaling: Menyesuaikan Sumber Daya Secara Real-Time</h2>
+        <p>Secara teknis, autoscaling bekerja dengan memonitor metrik performa server secara berkelanjutan melalui agen telemetri. Saat indikator beban seperti utilitas CPU melewati batas ambang toleransi (misalnya menyentuh 80% secara konsisten), sistem orkestrator secara otomatis meluncurkan instance server virtual atau kontainer baru (scale out) dan mengarahkan beban lalu lintas melalui load balancer.</p>
+<p>Efisiensi finansial tercapai berkat proses kebalikannya, yaitu scale in. Begitu periode lonjakan mereda dan penggunaan CPU kembali tenang di batas normal, sistem akan menghentikan dan menghapus server cadangan tersebut. Pengelola aplikasi pun hanya membayar biaya sewa komputasi cloud untuk detik atau menit di mana server tambahan itu benar-benar menyala.</p>
+<p>Agar operasional tetap terkendali, perekayasa sistem menentukan konfigurasi batas minimum (min) dan batas maksimum (max). Batas minimum memastikan aplikasi tidak pernah kehilangan ketersediaan dasar, sedangkan batas maksimum mencegah tagihan membengkak jika terjadi anomali trafik tak wajar. Bahkan, integrasi kecerdasan buatan kini memungkinkan sistem memprediksi pola serbuan sebelum antrean sempat menumpuk.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Perilaku Infrastruktur Statis (Overload) vs Infrastruktur Adaptif dengan Autoscaling</div><svg viewBox="0 0 680 315" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.label{font-family:sans-serif;font-size:12px;font-weight:600;fill:#334155;}.title{font-family:sans-serif;font-size:13px;font-weight:bold;fill:#0F172A;}.desc{font-family:sans-serif;font-size:11px;fill:#64748B;}@keyframes flowSlow{0%{stroke-dashoffset:40;}100%{stroke-dashoffset:0;}}@keyframes flowFast{0%{stroke-dashoffset:30;}100%{stroke-dashoffset:0;}}@keyframes pulseWarn{0%,100%{opacity:0.35;}50%{opacity:0.85;}}@keyframes pulseGood{0%,100%{stroke-width:1.5;}50%{stroke-width:2.8;}}.svg-flow-slow{stroke-dasharray:6 4;animation:flowSlow 2.8s linear infinite;}.svg-flow-fast{stroke-dasharray:5 3;animation:flowFast 0.9s linear infinite;}.svg-pulse{animation:pulseWarn 1.6s ease-in-out infinite;}.svg-good-pulse{animation:pulseGood 1.8s ease-in-out infinite;}</style><rect width="680" height="315" fill="#F8FAFC" rx="10"/><line x1="20" y1="157" x2="660" y2="157" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4"/><g transform="translate(30, 25)"><text class="title" x="0" y="0">SISTEM STATIS (TANPA AUTOSCALING)</text><text class="desc" x="0" y="16">Trafik tinggi melebihi daya tampung 1 server tunggal</text><rect x="0" y="32" width="120" height="55" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/><text class="label" x="60" y="56" text-anchor="middle">10.000 User</text><text class="desc" x="60" y="72" text-anchor="middle">Trafik Membludak</text><path d="M125 59 L255 59" fill="none" stroke="#DC2626" stroke-width="2.5" class="svg-flow-slow" marker-end="url(#arrow-red)"/><rect x="260" y="30" width="130" height="60" rx="6" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/><circle cx="278" cy="48" r="8" fill="#EF4444" class="svg-pulse"/><text class="label" x="330" y="54" fill="#991B1B">Server Tunggal</text><text class="desc" x="330" y="72" fill="#B91C1C">CPU 100% (Crash)</text><rect x="435" y="32" width="190" height="55" rx="6" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.2"/><text class="label" x="445" y="54" fill="#BE123C">Dampak: Layanan Down</text><text class="desc" x="445" y="71" fill="#881337">Pengguna ditolak (503 Service Error)</text></g><g transform="translate(30, 180)"><text class="title" x="0" y="0">SISTEM ELASTIS (DENGAN AUTOSCALING)</text><text class="desc" x="0" y="16">Kapasitas bertambah otomatis, beban terbagi seimbang via Load Balancer</text><rect x="0" y="32" width="120" height="55" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/><text class="label" x="60" y="56" text-anchor="middle">10.000 User</text><text class="desc" x="60" y="72" text-anchor="middle">Trafik Terdistribusi</text><path d="M125 59 L195 59" fill="none" stroke="#1D4ED8" stroke-width="2.5" class="svg-flow-fast"/><rect x="200" y="32" width="95" height="55" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8"/><text class="label" x="247" y="55" text-anchor="middle" fill="#1D4ED8">Load</text><text class="label" x="247" y="70" text-anchor="middle" fill="#1D4ED8">Balancer</text><path d="M300 45 L345 32" fill="none" stroke="#0F766E" stroke-width="2" class="svg-flow-fast"/><path d="M300 59 L345 59" fill="none" stroke="#0F766E" stroke-width="2" class="svg-flow-fast"/><path d="M300 73 L345 86" fill="none" stroke="#0F766E" stroke-width="2" class="svg-flow-fast"/><rect x="350" y="17" width="115" height="24" rx="4" fill="#F0FDFA" stroke="#0F766E" class="svg-good-pulse"/><text class="label" x="407" y="33" text-anchor="middle" fill="#0F766E" font-size="10">Server 1 (Aktif)</text><rect x="350" y="47" width="115" height="24" rx="4" fill="#F0FDFA" stroke="#0F766E" class="svg-good-pulse"/><text class="label" x="407" y="63" text-anchor="middle" fill="#0F766E" font-size="10">Server 2 (Baru)</text><rect x="350" y="77" width="115" height="24" rx="4" fill="#F0FDFA" stroke="#0F766E" class="svg-good-pulse"/><text class="label" x="407" y="93" text-anchor="middle" fill="#0F766E" font-size="10">Server 3 (Baru)</text><rect x="495" y="32" width="155" height="55" rx="6" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.2"/><text class="label" x="505" y="54" fill="#15803D">Hasil: Aplikasi Lancar</text><text class="desc" x="505" y="71" fill="#166534">Beban per server stabil &lt; 60%</text></g></svg></figure>
+        <h2>Gambaran Besar</h2>
+        <p>Penerapan autoscaling kini menjadi standar baku dalam arsitektur komputasi modern, mulai dari mesin virtual (virtual machine) hingga klaster kontainer seperti Kubernetes. Di samping menjaga kenyamanan pengalaman pengguna dari waktu tunggu (latency) dan kegagalan transaksi, autoscaling membebaskan tim pengembang dari kerumitan estimasi kapasitas perangkat keras secara manual. Dengan disiplin menetapkan ambang batas atas dan bawah, perusahaan rintisan maupun korporasi besar dapat mempertahankan performa puncak sistem tanpa kekhawatiran tagihan infrastruktur cloud membengkak di luar kendali.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://aws.amazon.com/autoscaling/" target="_blank" rel="noopener noreferrer">Amazon Web Services — What is Auto Scaling?</a></li>
+<li><a href="https://cloud.google.com/compute/docs/autoscaler" target="_blank" rel="noopener noreferrer">Google Cloud Documentation — Overview of Autoscaling on Compute Engine</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

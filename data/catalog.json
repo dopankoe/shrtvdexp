@@ -1,5 +1,117 @@
 [
   {
+    "slug": "membongkar-cara-kerja-software-tanpa-source-code-lewat-rekayasa-balik-ai",
+    "title": "Membongkar Cara Kerja Software Tanpa Source Code Lewat Rekayasa Balik AI",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Eksplorasi teknik rekayasa balik modern yang memadukan decompiler profesional seperti Ghidra dengan AI agent untuk membedah dan merekonstruksi fitur aplikasi.",
+    "keywords": [
+      "reverse engineering",
+      "Ghidra",
+      "AI agent",
+      "Claude Code",
+      "decompiler"
+    ],
+    "lead": "Bagaimana sebuah aplikasi perangkat lunak dapat dipelajari perilakunya hingga ke akar tanpa pernah memegang baris kode sumber aslinya? Melalui perpaduan decompiler profesional dan AI agent, proses rekayasa balik biner kini memasuki babak baru yang serba otomatis.",
+    "page1Heading": "Fondasi Biner: Ketika Mesin Hanya Mengenal Angka Heksadesimal",
+    "page1Paragraphs": [
+      "Ketika para pengembang merilis aplikasi ke publik, kode program yang ditulis dalam bahasa manusiawi seperti Swift, C++, atau Rust akan dikompilasi menjadi instruksi biner. Komputer hanya mengeksekusi deretan nol dan satu, menyembunyikan logika asli, struktur variabel, hingga nama fungsi yang sebelumnya tersusun rapi di lingkungan kerja pengembang.",
+      "Proses rekayasa balik (reverse engineering) hadir sebagai jembatan untuk membongkar kembali biner tersebut. Alat decompiler tradisional membaca instruksi mesin berformat heksadesimal dan menerjemahkannya kembali menjadi representasi kode semu (pseudocode), meski hasilnya kerap kali rumit, abstrak, dan sulit dipahami oleh programmer biasa tanpa analisis manual yang memakan waktu berhari-hari."
+    ],
+    "imageSearchQuery": "Ghidra reverse engineering software decompilation",
+    "imageCaption": "Antarmuka analisis dekompilasi kode mesin menjadi kode semu logika program.",
+    "analogyTitle": "Analogi Buku Resep Rahasia",
+    "analogyBody": "Membongkar aplikasi terkompilasi ibarat mencicipi masakan jadi di restoran berbintang, lalu mencoba menebak takaran bumbu dan urutan memasak dari rasa serta teksturnya. Decompiler menyediakan daftar dugaan bahan mentah, sementara AI bertindak sebagai koki ahli yang menyusun ulang instruksi memasaknya menjadi resep utuh.",
+    "page2Heading": "Sinergi Agentic AI dan Decompiler dalam Merekonstruksi Fitur",
+    "page2Paragraphs": [
+      "Integrasi perkakas modern mempertemukan agen otonom berbasis model bahasa besar, seperti Claude Code, dengan mesin decompiler canggih seperti Ghidra. Alih-alih mengharuskan insinyur menelusuri puluhan ribu baris assembly secara manual, agen kecerdasan buatan dapat diarahkan langsung ke fungsi spesifik, memetakan alur pemanggilan memori, serta mengenali pola manipulasi canvas atau antarmuka visual.",
+      "Dalam demonstrasi praktis alur kerja ini, AI mengamati panggilan fungsi grafis pada aplikasi biner, mengidentifikasi kalkulasi koordinat, lalu menuliskan kembali implementasi serupa dalam framework modern. Eksperimen komunitas berhasil mereplikasi fungsionalitas UI seperti overlay kamera gelembung milik platform perekam layar hingga penampil dokumen dokumen vektor sederhana.",
+      "Namun, pendekatan ini memiliki batas arsitektural yang tegas. Alat otomasi ini tidak mengekstrak source code asli yang dilindungi hak cipta, melainkan membaca jejak eksekusi dan mereka ulang (re-implementing) logika perilaku di sisi klien. Logika server-side yang tersembunyi di cloud tetap tidak tersentuh dan berada di luar jangkauan pembedahan lokal."
+    ],
+    "svgCaption": "Perbandingan Alur Rekayasa Balik: Metode Konvensional vs Integrasi AI Agent",
+    "svgCode": "<svg viewBox=\"0 0 680 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.box{fill:#0F172A;stroke:#334155;stroke-width:1.5;rx:6}.title{font-size:12px;font-family:system-ui,sans-serif;font-weight:700;fill:#94A3B8;letter-spacing:1px}.node-txt{font-size:11px;font-family:system-ui,sans-serif;fill:#F8FAFC;text-anchor:middle;font-weight:600}.sub-txt{font-size:9px;font-family:system-ui,sans-serif;fill:#64748B;text-anchor:middle}.flow-line{stroke:#334155;stroke-width:2;stroke-dasharray:4 4;fill:none}.svg-flow-slow{stroke:#1D4ED8;animation:flowSlow 3s linear infinite}.svg-flow-fast{stroke:#0F766E;animation:flowFast 1.2s linear infinite}.svg-pulse{animation:pulseGlow 2s ease-in-out infinite alternate}@keyframes flowSlow{to{stroke-dashoffset:-16}}@keyframes flowFast{to{stroke-dashoffset:-16}}@keyframes pulseGlow{from{opacity:0.6}to{opacity:1}}</style><rect width=\"100%\" height=\"100%\" fill=\"#020617\" rx=\"8\"/><text x=\"20\" y=\"28\" class=\"title\">ALUR KERJA REKAYASA BALIK PERANGKAT LUNAK</text><g transform=\"translate(20, 45)\"><rect width=\"640\" height=\"75\" class=\"box\"/><text x=\"15\" y=\"20\" font-size=\"10\" font-family:system-ui font-weight=\"bold\" fill=\"#38BDF8\">METODE MANUAL KONVENSIONAL</text><rect x=\"15\" y=\"32\" width=\"130\" height=\"32\" rx=\"4\" fill=\"#1E293B\" stroke=\"#475569\"/><text x=\"80\" y=\"48\" class=\"node-txt\">Biner Aplikasi</text><text x=\"80\" y=\"58\" class=\"sub-txt\">Heksadesimal/EXE</text><path d=\"M 145 48 L 225 48\" class=\"flow-line svg-flow-slow\"/><rect x=\"225\" y=\"32\" width=\"150\" height=\"32\" rx=\"4\" fill=\"#1E293B\" stroke=\"#1D4ED8\"/><text x=\"300\" y=\"48\" class=\"node-txt\">Decompiler (Ghidra)</text><text x=\"300\" y=\"58\" class=\"sub-txt\">Assembly &amp; Pseudocode</text><path d=\"M 375 48 L 475 48\" class=\"flow-line svg-flow-slow\"/><rect x=\"475\" y=\"32\" width=\"150\" height=\"32\" rx=\"4\" fill=\"#1E293B\" stroke=\"#475569\"/><text x=\"550\" y=\"48\" class=\"node-txt\">Analisis Manual</text><text x=\"550\" y=\"58\" class=\"sub-txt\">Butuh Waktu Mingguan</text></g><g transform=\"translate(20, 135)\"><rect width=\"640\" height=\"75\" class=\"box\"/><text x=\"15\" y=\"20\" font-size=\"10\" font-family:system-ui font-weight=\"bold\" fill=\"#2DD4BF\">METODE AGENTIC AI (DECOMPILER + AI AGENT)</text><rect x=\"15\" y=\"32\" width=\"130\" height=\"32\" rx=\"4\" fill=\"#1E293B\" stroke=\"#475569\"/><text x=\"80\" y=\"48\" class=\"node-txt\">Target Fitur</text><text x=\"80\" y=\"58\" class=\"sub-txt\">Seleksi Fungsi Biner</text><path d=\"M 145 48 L 210 48\" class=\"flow-line svg-flow-fast\"/><rect x=\"210\" y=\"32\" width=\"180\" height=\"32\" rx=\"4\" fill=\"#042F2E\" stroke=\"#0F766E\" class=\"svg-pulse\"/><text x=\"300\" y=\"48\" class=\"node-txt\">Claude Code + Ghidra API</text><text x=\"300\" y=\"58\" class=\"sub-txt\" fill=\"#5EEAD4\">Trace Perilaku &amp; Inferensi</text><path d=\"M 390 48 L 475 48\" class=\"flow-line svg-flow-fast\"/><rect x=\"475\" y=\"32\" width=\"150\" height=\"32\" rx=\"4\" fill=\"#134E4A\" stroke=\"#2DD4BF\"/><text x=\"550\" y=\"48\" class=\"node-txt\">Kode Tiruan Baru</text><text x=\"550\" y=\"58\" class=\"sub-txt\" fill=\"#99F6E4\">Rekonstruksi Otomatis</text></g></svg>",
+    "closingHeading": "Klarifikasi Faktual & Batasan Etika Rekayasa Balik",
+    "closingBody": "Klaim sensasional di media sosial yang menggembar-gemborkan ratusan ribu tanda bintang di repositori GitHub sering kali merupakan taktik pemasaran promosi atau hiperbola komunitas. Repository resmi Ghidra milik NSA sendiri memiliki puluhan ribu bintang dan tetap menjadi tolok ukur riset keamanan dunia. Selain persoalan validitas metrik popularitas, hukum kekayaan intelektual menetapkan batasan yang sangat jelas: rekayasa balik diperbolehkan untuk keperluan interoperabilitas, riset kerentanan keamanan siber, dan analisis akademik. Mengkloning perangkat lunak komersial secara identik untuk tujuan kompetisi pasar tanpa izin dapat melanggar lisensi penggunaan akhir dan hukum hak cipta.",
+    "references": [
+      {
+        "title": "National Security Agency (NSA) Research Directorate — Ghidra Software Reverse Engineering Framework",
+        "url": "https://ghidra-sre.org/"
+      },
+      {
+        "title": "Electronic Frontier Foundation (EFF) — Reverse Engineering FAQ: Legal Dimensions",
+        "url": "https://www.eff.org/issues/coders/reverse-engineering-faq"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "SRx-6mk8h8A",
+        "title": "This AI Can Take Apart Any App 🤯 #shorts",
+        "channel": "AI Decoded",
+        "publishedAt": "2026-11-29T09:58:54Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "slug": "mengenal-autoscaling-rahasia-server-aplikasi-tetap-tangguh-saat-serbuan-",
+    "title": "Mengenal Autoscaling: Rahasia Server Aplikasi Tetap Tangguh Saat Serbuan Pengunjung",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Autoscaling memungkinkan sistem cloud menambah dan mengurangi kapasitas server secara otomatis sesuai lonjakan pengunjung, menjaga stabilitas aplikasi sekaligus menekan biaya operasional.",
+    "keywords": [
+      "Autoscaling",
+      "Cloud Computing",
+      "Kapasitas Server",
+      "Arsitektur Cloud",
+      "High Availability"
+    ],
+    "lead": "Lonjakan ribuan pengunjung secara tiba-tiba saat promosi kilat kerap menjadi mimpi buruk bagi pengembang aplikasi, memicu server tumbang seketika. Solusinya bertumpu pada mekanisme otomatisasi cerdas bernama autoscaling yang bekerja fleksibel di balik layar infrastruktur komputasi awan.",
+    "page1Heading": "Mengapa Server Bisa Tumbang Saat Serbuan Trafik?",
+    "page1Paragraphs": [
+      "Setiap aplikasi digital berjalan di atas unit server yang memiliki batas komputasi fisik terbatas, seperti kapasitas CPU, RAM, dan throughput jaringan. Ketika puluhan ribu pengunjung mengakses aplikasi secara bersamaan, setiap permintaan data (request) berebut antrean memori. Jika kapasitas komputasi terlampaui hingga 100%, sistem akan mengalami kemacetan parah, memicu galat koneksi (timeout), hingga akhirnya aplikasi lumpuh total.",
+      "Tantangan terbesar dalam arsitektur digital adalah fluktuasi beban yang tidak selalu konstan setiap hari. Membeli atau menyewa puluhan server berkapasitas raksasa secara permanen hanya untuk mengantisipasi momen tertentu merupakan pemborosan dana yang besar. Di sinilah konsep skalabilitas elastis menjadi kebutuhan mutlak bagi infrastruktur modern."
+    ],
+    "imageSearchQuery": "cloud computing server rack datacenter technology",
+    "imageCaption": "Jajaran rak server di pusat data yang menyediakan daya komputasi terdistribusi untuk arsitektur cloud.",
+    "analogyTitle": "Analogi Meja Kasir Supermarket",
+    "analogyBody": "Ketika toko sedang sepi, cukup satu meja kasir yang beroperasi demi menghemat tenaga dan listrik. Namun saat antrean pembeli mengular panjang di akhir pekan, manajer toko segera membuka kasir tambahan agar antrean cepat terurai, lalu menutupnya kembali begitu pelanggan berangsur normal.",
+    "page2Heading": "Mekanisme Autoscaling: Menyesuaikan Sumber Daya Secara Real-Time",
+    "page2Paragraphs": [
+      "Secara teknis, autoscaling bekerja dengan memonitor metrik performa server secara berkelanjutan melalui agen telemetri. Saat indikator beban seperti utilitas CPU melewati batas ambang toleransi (misalnya menyentuh 80% secara konsisten), sistem orkestrator secara otomatis meluncurkan instance server virtual atau kontainer baru (scale out) dan mengarahkan beban lalu lintas melalui load balancer.",
+      "Efisiensi finansial tercapai berkat proses kebalikannya, yaitu scale in. Begitu periode lonjakan mereda dan penggunaan CPU kembali tenang di batas normal, sistem akan menghentikan dan menghapus server cadangan tersebut. Pengelola aplikasi pun hanya membayar biaya sewa komputasi cloud untuk detik atau menit di mana server tambahan itu benar-benar menyala.",
+      "Agar operasional tetap terkendali, perekayasa sistem menentukan konfigurasi batas minimum (min) dan batas maksimum (max). Batas minimum memastikan aplikasi tidak pernah kehilangan ketersediaan dasar, sedangkan batas maksimum mencegah tagihan membengkak jika terjadi anomali trafik tak wajar. Bahkan, integrasi kecerdasan buatan kini memungkinkan sistem memprediksi pola serbuan sebelum antrean sempat menumpuk."
+    ],
+    "svgCaption": "Perbandingan Perilaku Infrastruktur Statis (Overload) vs Infrastruktur Adaptif dengan Autoscaling",
+    "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.label{font-family:sans-serif;font-size:12px;font-weight:600;fill:#334155;}.title{font-family:sans-serif;font-size:13px;font-weight:bold;fill:#0F172A;}.desc{font-family:sans-serif;font-size:11px;fill:#64748B;}@keyframes flowSlow{0%{stroke-dashoffset:40;}100%{stroke-dashoffset:0;}}@keyframes flowFast{0%{stroke-dashoffset:30;}100%{stroke-dashoffset:0;}}@keyframes pulseWarn{0%,100%{opacity:0.35;}50%{opacity:0.85;}}@keyframes pulseGood{0%,100%{stroke-width:1.5;}50%{stroke-width:2.8;}}.svg-flow-slow{stroke-dasharray:6 4;animation:flowSlow 2.8s linear infinite;}.svg-flow-fast{stroke-dasharray:5 3;animation:flowFast 0.9s linear infinite;}.svg-pulse{animation:pulseWarn 1.6s ease-in-out infinite;}.svg-good-pulse{animation:pulseGood 1.8s ease-in-out infinite;}</style><rect width=\"680\" height=\"315\" fill=\"#F8FAFC\" rx=\"10\"/><line x1=\"20\" y1=\"157\" x2=\"660\" y2=\"157\" stroke=\"#E2E8F0\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><g transform=\"translate(30, 25)\"><text class=\"title\" x=\"0\" y=\"0\">SISTEM STATIS (TANPA AUTOSCALING)</text><text class=\"desc\" x=\"0\" y=\"16\">Trafik tinggi melebihi daya tampung 1 server tunggal</text><rect x=\"0\" y=\"32\" width=\"120\" height=\"55\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#93C5FD\" stroke-width=\"1.5\"/><text class=\"label\" x=\"60\" y=\"56\" text-anchor=\"middle\">10.000 User</text><text class=\"desc\" x=\"60\" y=\"72\" text-anchor=\"middle\">Trafik Membludak</text><path d=\"M125 59 L255 59\" fill=\"none\" stroke=\"#DC2626\" stroke-width=\"2.5\" class=\"svg-flow-slow\" marker-end=\"url(#arrow-red)\"/><rect x=\"260\" y=\"30\" width=\"130\" height=\"60\" rx=\"6\" fill=\"#FEF2F2\" stroke=\"#DC2626\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"48\" r=\"8\" fill=\"#EF4444\" class=\"svg-pulse\"/><text class=\"label\" x=\"330\" y=\"54\" fill=\"#991B1B\">Server Tunggal</text><text class=\"desc\" x=\"330\" y=\"72\" fill=\"#B91C1C\">CPU 100% (Crash)</text><rect x=\"435\" y=\"32\" width=\"190\" height=\"55\" rx=\"6\" fill=\"#FFF1F2\" stroke=\"#F43F5E\" stroke-width=\"1.2\"/><text class=\"label\" x=\"445\" y=\"54\" fill=\"#BE123C\">Dampak: Layanan Down</text><text class=\"desc\" x=\"445\" y=\"71\" fill=\"#881337\">Pengguna ditolak (503 Service Error)</text></g><g transform=\"translate(30, 180)\"><text class=\"title\" x=\"0\" y=\"0\">SISTEM ELASTIS (DENGAN AUTOSCALING)</text><text class=\"desc\" x=\"0\" y=\"16\">Kapasitas bertambah otomatis, beban terbagi seimbang via Load Balancer</text><rect x=\"0\" y=\"32\" width=\"120\" height=\"55\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#93C5FD\" stroke-width=\"1.5\"/><text class=\"label\" x=\"60\" y=\"56\" text-anchor=\"middle\">10.000 User</text><text class=\"desc\" x=\"60\" y=\"72\" text-anchor=\"middle\">Trafik Terdistribusi</text><path d=\"M125 59 L195 59\" fill=\"none\" stroke=\"#1D4ED8\" stroke-width=\"2.5\" class=\"svg-flow-fast\"/><rect x=\"200\" y=\"32\" width=\"95\" height=\"55\" rx=\"6\" fill=\"#EFF6FF\" stroke=\"#1D4ED8\" stroke-width=\"1.8\"/><text class=\"label\" x=\"247\" y=\"55\" text-anchor=\"middle\" fill=\"#1D4ED8\">Load</text><text class=\"label\" x=\"247\" y=\"70\" text-anchor=\"middle\" fill=\"#1D4ED8\">Balancer</text><path d=\"M300 45 L345 32\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" class=\"svg-flow-fast\"/><path d=\"M300 59 L345 59\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" class=\"svg-flow-fast\"/><path d=\"M300 73 L345 86\" fill=\"none\" stroke=\"#0F766E\" stroke-width=\"2\" class=\"svg-flow-fast\"/><rect x=\"350\" y=\"17\" width=\"115\" height=\"24\" rx=\"4\" fill=\"#F0FDFA\" stroke=\"#0F766E\" class=\"svg-good-pulse\"/><text class=\"label\" x=\"407\" y=\"33\" text-anchor=\"middle\" fill=\"#0F766E\" font-size=\"10\">Server 1 (Aktif)</text><rect x=\"350\" y=\"47\" width=\"115\" height=\"24\" rx=\"4\" fill=\"#F0FDFA\" stroke=\"#0F766E\" class=\"svg-good-pulse\"/><text class=\"label\" x=\"407\" y=\"63\" text-anchor=\"middle\" fill=\"#0F766E\" font-size=\"10\">Server 2 (Baru)</text><rect x=\"350\" y=\"77\" width=\"115\" height=\"24\" rx=\"4\" fill=\"#F0FDFA\" stroke=\"#0F766E\" class=\"svg-good-pulse\"/><text class=\"label\" x=\"407\" y=\"93\" text-anchor=\"middle\" fill=\"#0F766E\" font-size=\"10\">Server 3 (Baru)</text><rect x=\"495\" y=\"32\" width=\"155\" height=\"55\" rx=\"6\" fill=\"#F0FDF4\" stroke=\"#16A34A\" stroke-width=\"1.2\"/><text class=\"label\" x=\"505\" y=\"54\" fill=\"#15803D\">Hasil: Aplikasi Lancar</text><text class=\"desc\" x=\"505\" y=\"71\" fill=\"#166534\">Beban per server stabil &lt; 60%</text></g></svg>",
+    "closingHeading": "Gambaran Besar",
+    "closingBody": "Penerapan autoscaling kini menjadi standar baku dalam arsitektur komputasi modern, mulai dari mesin virtual (virtual machine) hingga klaster kontainer seperti Kubernetes. Di samping menjaga kenyamanan pengalaman pengguna dari waktu tunggu (latency) dan kegagalan transaksi, autoscaling membebaskan tim pengembang dari kerumitan estimasi kapasitas perangkat keras secara manual. Dengan disiplin menetapkan ambang batas atas dan bawah, perusahaan rintisan maupun korporasi besar dapat mempertahankan performa puncak sistem tanpa kekhawatiran tagihan infrastruktur cloud membengkak di luar kendali.",
+    "references": [
+      {
+        "title": "Amazon Web Services — What is Auto Scaling?",
+        "url": "https://aws.amazon.com/autoscaling/"
+      },
+      {
+        "title": "Google Cloud Documentation — Overview of Autoscaling on Compute Engine",
+        "url": "https://cloud.google.com/compute/docs/autoscaler"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "WaMoE81SBE0",
+        "title": "What is autoscaling? Extra checkout counters for your app",
+        "channel": "Architect's Notebook",
+        "publishedAt": "2026-11-29T08:05:43Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-29",
+    "updatedAt": "2026-11-29"
+  },
+  {
     "slug": "membongkar-cara-kerja-algoritma-rekomendasi-digital-membaca-selera-kita",
     "title": "Membongkar Cara Kerja Algoritma Rekomendasi Digital Membaca Selera Kita",
     "category": "Teknologi",

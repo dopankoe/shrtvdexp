@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membongkar Cara Kerja Software Tanpa Source Code Lewat Rekayasa Balik AI — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { color:var(--accent); text-decoration:none; font-size:13px; font-weight:600; margin-right:6px; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:16.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 22px; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:19px; margin:22px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:20px 0 22px; border-radius:10px; overflow:hidden; border:1px solid var(--hair); background:#FAF9F6; }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; } .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:13px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:14px 16px; margin:18px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:15px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:14.5px; }
+  .diagram-box { margin:18px 0 20px; padding:16px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:600; margin-bottom:10px; }
+  .refs { margin-top:auto; padding-top:16px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--mute); }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:22px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.45;transform:scale(.85);} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; } .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Membongkar Cara Kerja Software Tanpa Source Code Lewat Rekayasa Balik AI</h1>
+        <p class="lead">Bagaimana sebuah aplikasi perangkat lunak dapat dipelajari perilakunya hingga ke akar tanpa pernah memegang baris kode sumber aslinya? Melalui perpaduan decompiler profesional dan AI agent, proses rekayasa balik biner kini memasuki babak baru yang serba otomatis.</p>
+        <h2>Fondasi Biner: Ketika Mesin Hanya Mengenal Angka Heksadesimal</h2>
+        <p>Ketika para pengembang merilis aplikasi ke publik, kode program yang ditulis dalam bahasa manusiawi seperti Swift, C++, atau Rust akan dikompilasi menjadi instruksi biner. Komputer hanya mengeksekusi deretan nol dan satu, menyembunyikan logika asli, struktur variabel, hingga nama fungsi yang sebelumnya tersusun rapi di lingkungan kerja pengembang.</p>
+<p>Proses rekayasa balik (reverse engineering) hadir sebagai jembatan untuk membongkar kembali biner tersebut. Alat decompiler tradisional membaca instruksi mesin berformat heksadesimal dan menerjemahkannya kembali menjadi representasi kode semu (pseudocode), meski hasilnya kerap kali rumit, abstrak, dan sulit dipahami oleh programmer biasa tanpa analisis manual yang memakan waktu berhari-hari.</p>
+        
+        <div class="analogy-box"><strong>Analogi Buku Resep Rahasia</strong><p>Membongkar aplikasi terkompilasi ibarat mencicipi masakan jadi di restoran berbintang, lalu mencoba menebak takaran bumbu dan urutan memasak dari rasa serta teksturnya. Decompiler menyediakan daftar dugaan bahan mentah, sementara AI bertindak sebagai koki ahli yang menyusun ulang instruksi memasaknya menjadi resep utuh.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong> 
+      <a href="https://www.youtube.com/watch?v=SRx-6mk8h8A&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/SRx-6mk8h8A/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">This AI Can Take Apart Any App 🤯 #shorts</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">AI Decoded &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Sinergi Agentic AI dan Decompiler dalam Merekonstruksi Fitur</h2>
+        <p>Integrasi perkakas modern mempertemukan agen otonom berbasis model bahasa besar, seperti Claude Code, dengan mesin decompiler canggih seperti Ghidra. Alih-alih mengharuskan insinyur menelusuri puluhan ribu baris assembly secara manual, agen kecerdasan buatan dapat diarahkan langsung ke fungsi spesifik, memetakan alur pemanggilan memori, serta mengenali pola manipulasi canvas atau antarmuka visual.</p>
+<p>Dalam demonstrasi praktis alur kerja ini, AI mengamati panggilan fungsi grafis pada aplikasi biner, mengidentifikasi kalkulasi koordinat, lalu menuliskan kembali implementasi serupa dalam framework modern. Eksperimen komunitas berhasil mereplikasi fungsionalitas UI seperti overlay kamera gelembung milik platform perekam layar hingga penampil dokumen dokumen vektor sederhana.</p>
+<p>Namun, pendekatan ini memiliki batas arsitektural yang tegas. Alat otomasi ini tidak mengekstrak source code asli yang dilindungi hak cipta, melainkan membaca jejak eksekusi dan mereka ulang (re-implementing) logika perilaku di sisi klien. Logika server-side yang tersembunyi di cloud tetap tidak tersentuh dan berada di luar jangkauan pembedahan lokal.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Alur Rekayasa Balik: Metode Konvensional vs Integrasi AI Agent</div><svg viewBox="0 0 680 230" width="100%" xmlns="http://www.w3.org/2000/svg"><style>.box{fill:#0F172A;stroke:#334155;stroke-width:1.5;rx:6}.title{font-size:12px;font-family:system-ui,sans-serif;font-weight:700;fill:#94A3B8;letter-spacing:1px}.node-txt{font-size:11px;font-family:system-ui,sans-serif;fill:#F8FAFC;text-anchor:middle;font-weight:600}.sub-txt{font-size:9px;font-family:system-ui,sans-serif;fill:#64748B;text-anchor:middle}.flow-line{stroke:#334155;stroke-width:2;stroke-dasharray:4 4;fill:none}.svg-flow-slow{stroke:#1D4ED8;animation:flowSlow 3s linear infinite}.svg-flow-fast{stroke:#0F766E;animation:flowFast 1.2s linear infinite}.svg-pulse{animation:pulseGlow 2s ease-in-out infinite alternate}@keyframes flowSlow{to{stroke-dashoffset:-16}}@keyframes flowFast{to{stroke-dashoffset:-16}}@keyframes pulseGlow{from{opacity:0.6}to{opacity:1}}</style><rect width="100%" height="100%" fill="#020617" rx="8"/><text x="20" y="28" class="title">ALUR KERJA REKAYASA BALIK PERANGKAT LUNAK</text><g transform="translate(20, 45)"><rect width="640" height="75" class="box"/><text x="15" y="20" font-size="10" font-family:system-ui font-weight="bold" fill="#38BDF8">METODE MANUAL KONVENSIONAL</text><rect x="15" y="32" width="130" height="32" rx="4" fill="#1E293B" stroke="#475569"/><text x="80" y="48" class="node-txt">Biner Aplikasi</text><text x="80" y="58" class="sub-txt">Heksadesimal/EXE</text><path d="M 145 48 L 225 48" class="flow-line svg-flow-slow"/><rect x="225" y="32" width="150" height="32" rx="4" fill="#1E293B" stroke="#1D4ED8"/><text x="300" y="48" class="node-txt">Decompiler (Ghidra)</text><text x="300" y="58" class="sub-txt">Assembly &amp; Pseudocode</text><path d="M 375 48 L 475 48" class="flow-line svg-flow-slow"/><rect x="475" y="32" width="150" height="32" rx="4" fill="#1E293B" stroke="#475569"/><text x="550" y="48" class="node-txt">Analisis Manual</text><text x="550" y="58" class="sub-txt">Butuh Waktu Mingguan</text></g><g transform="translate(20, 135)"><rect width="640" height="75" class="box"/><text x="15" y="20" font-size="10" font-family:system-ui font-weight="bold" fill="#2DD4BF">METODE AGENTIC AI (DECOMPILER + AI AGENT)</text><rect x="15" y="32" width="130" height="32" rx="4" fill="#1E293B" stroke="#475569"/><text x="80" y="48" class="node-txt">Target Fitur</text><text x="80" y="58" class="sub-txt">Seleksi Fungsi Biner</text><path d="M 145 48 L 210 48" class="flow-line svg-flow-fast"/><rect x="210" y="32" width="180" height="32" rx="4" fill="#042F2E" stroke="#0F766E" class="svg-pulse"/><text x="300" y="48" class="node-txt">Claude Code + Ghidra API</text><text x="300" y="58" class="sub-txt" fill="#5EEAD4">Trace Perilaku &amp; Inferensi</text><path d="M 390 48 L 475 48" class="flow-line svg-flow-fast"/><rect x="475" y="32" width="150" height="32" rx="4" fill="#134E4A" stroke="#2DD4BF"/><text x="550" y="48" class="node-txt">Kode Tiruan Baru</text><text x="550" y="58" class="sub-txt" fill="#99F6E4">Rekonstruksi Otomatis</text></g></svg></figure>
+        <h2>Klarifikasi Faktual &amp; Batasan Etika Rekayasa Balik</h2>
+        <p>Klaim sensasional di media sosial yang menggembar-gemborkan ratusan ribu tanda bintang di repositori GitHub sering kali merupakan taktik pemasaran promosi atau hiperbola komunitas. Repository resmi Ghidra milik NSA sendiri memiliki puluhan ribu bintang dan tetap menjadi tolok ukur riset keamanan dunia. Selain persoalan validitas metrik popularitas, hukum kekayaan intelektual menetapkan batasan yang sangat jelas: rekayasa balik diperbolehkan untuk keperluan interoperabilitas, riset kerentanan keamanan siber, dan analisis akademik. Mengkloning perangkat lunak komersial secara identik untuk tujuan kompetisi pasar tanpa izin dapat melanggar lisensi penggunaan akhir dan hukum hak cipta.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://ghidra-sre.org/" target="_blank" rel="noopener noreferrer">National Security Agency (NSA) Research Directorate — Ghidra Software Reverse Engineering Framework</a></li>
+<li><a href="https://www.eff.org/issues/coders/reverse-engineering-faq" target="_blank" rel="noopener noreferrer">Electronic Frontier Foundation (EFF) — Reverse Engineering FAQ: Legal Dimensions</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

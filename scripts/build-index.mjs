@@ -117,7 +117,7 @@ const html = `<!DOCTYPE html>
 <body>
   <header>
     <h1>Katalog Pengetahuan YouTube</h1>
-    <p class="sub">Arsip artikel satu halaman A4 hasil verifikasi fakta dan pendalaman dari video pendek pilihan.</p>
+    <p class="sub">Halaman ini digunakan untuk menampilkan artikel tambahan atas topik yang dibahas di video short Youtube</p>
   </header>
 
   <div class="controls">

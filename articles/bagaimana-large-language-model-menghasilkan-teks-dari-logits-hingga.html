@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bagaimana Large Language Model Menghasilkan Teks: Dari Logits hingga Probabilitas Token — Katalog Pengetahuan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; padding:4px 11px; border-radius:999px; }
+  .badge::before { content:""; width:8px; height:8px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:7px 13px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--mute); padding:0 6px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1280px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4.5vw,48px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .48s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:flex!important; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(24px,3vw,40px); }
+  .book[data-mode="spread"] .page:first-child { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding-bottom:12px; margin-bottom:18px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.3; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
+  .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.3; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
+  .analogy-box p { margin:0; font-size:10.5pt; line-height:1.2; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+
+  /* 3 Template Visual HTML+CSS Terstruktur (Auto-Wrap & Responsif) */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.25; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:11pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.25; color:var(--ink2); }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; }
+  .vis-tier-2 { border-left-color:#0F766E; }
+  .vis-tier-3 { border-left-color:#0284C7; }
+  .vis-tier-4 { border-left-color:#475569; }
+  .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.25; color:var(--ink2); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.35; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13.5px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-12deg) translateX(18px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(12deg) translateX(-18px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @keyframes dashFlow { to{stroke-dashoffset:-24;} }
+  .svg-pulse { animation:pulseDot 2.4s ease-in-out infinite; }
+  .svg-flow, .svg-flow-fast { stroke-dasharray:6 6; animation:dashFlow .85s linear infinite; }
+  .svg-flow-slow { stroke-dasharray:5 7; animation:dashFlow 3.2s linear infinite; }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Kecerdasan Buatan &amp; Ilmu Komputer</span>
+      <span class="badge badge-ok">Terverifikasi Secara Ilmiah</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Hal 1</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 2</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Hal 2 &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01</span></div>
+        <h1>Bagaimana Large Language Model Menghasilkan Teks: Dari Logits hingga Probabilitas Token</h1>
+        <p class="lead">Ketika kita mengetikkan pertanyaan ke dalam sistem kecerdasan buatan berbasis teks, sistem tersebut tampak seperti langsung merangkai jawaban yang utuh dan bermakna. Namun secara matematis, Large Language Model (LLM) sebenarnya tidak pernah mengeluarkan sebuah jawaban jadi sekaligus, melainkan menghitung peluang bagi setiap potongan kata yang mungkin muncul berikutnya.</p>
+        <h2>Fondasi Prediksi Token dan Peran Logits</h2>
+        <p>Sebelum dapat memproses sebuah kalimat, Large Language Model (LLM)—model jaringan saraf tiruan berskala besar yang dilatih untuk memodelkan pola bahasa—harus memecah teks masukan menjadi unit-unit kecil yang disebut token. Satu token tidak selalu sama dengan satu kata utuh; ia bisa berupa satu kata umum, potongan kata (subword), tanda baca, atau karakter tunggal. Misalnya, potongan frasa &quot;Teh hangat paling cocok dengan...&quot; akan diubah terlebih dahulu menjadi barisan token yang masing-masing dikenali melalui nomor indeks di dalam kamus kosakata model.</p>
+<p>Dalam satu kali pemrosesan maju (forward pass), model membaca seluruh urutan token masukan tersebut dan menghasilkan satu nilai skor mentah untuk setiap token yang ada di dalam kosakatanya. Pada model bahasa modern, ukuran kosakata ini sering kali melampaui 100.000 token—misalnya sekitar 100 ribu hingga lebih dari 200 ribu entri. Skor mentah yang belum dinormalisasi ini disebut logits. Nilai logit dapat berupa angka positif maupun negatif, di mana angka yang lebih tinggi menunjukkan kecocokan kontekstual yang lebih kuat menurut pola statistik yang dipelajari model, sedangkan angka negatif yang sangat rendah menandakan kandidat token yang tidak relevan dengan konteks kalimat.</p>
+        
+        <div class="analogy-box"><strong>Seperti Menimbang Semua Pilihan Kata di Kepala Sebelum Mengucapkan Satu Kata</strong><p>Bayangkan seseorang mendengar awal kalimat &quot;Teh hangat paling nikmat disajikan bersama...&quot; dan seketika memberi nilai spontan pada setiap kata di kamusnya: &quot;biskuit&quot; mendapat nilai tinggi, &quot;gorengan&quot; sedikit lebih rendah, sedangkan kata &quot;zebra&quot; mendapat nilai sangat minus karena tidak nyambung. Model bahasa bekerja serupa dalam skala raksasa—ia menilai ratusan ribu kandidat sekaligus dalam satu langkah matematis sebelum memutuskan kata mana yang paling masuk akal untuk diucapkan pertama kali.</p></div>
+        <div style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--hair);font-size:9.5pt;color:var(--mute);"><strong>Sumber dari Playlist Anda:</strong><br>
+      <a href="https://www.youtube.com/watch?v=EYQ7fRQbQZE&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#F8FAFC;border:1px solid var(--hair);border-radius:8px;padding:6px 10px;margin-top:6px;">
+        <img src="https://i.ytimg.com/vi/EYQ7fRQbQZE/mqdefault.jpg" alt="" style="width:68px;height:38px;object-fit:cover;border-radius:4px;flex-shrink:0;">
+        <span style="font-size:9.5pt;line-height:1.25;">
+          <strong style="color:var(--accent);display:block;">An LLM doesn't output answers. It outputs probabilities #aiengineering #llm #aiinterview</strong>
+          <span style="color:var(--mute);font-size:8.5pt;">Shubham Ranjan &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 2</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Pembahasan Utuh &amp; Gambaran Besar</span><span>02</span></div>
+        <h2>Dari Skor Mentah ke Distribusi Probabilitas Melalui Softmax</h2>
+        <p>Karena logits hanyalah skor mentah yang rentangnya tidak terbatas, angka-angka tersebut belum bisa langsung dibaca sebagai peluang. Untuk mengubahnya menjadi probabilitas yang terukur, model menerapkan fungsi matematis bernama softmax. Fungsi ini bekerja dengan memangkatkan bilangan dasar eksponensial terhadap setiap nilai logit, lalu membaginya dengan jumlah total seluruh hasil eksponensial tersebut. Sifat eksponensial ini mempertegas perbedaan antara kandidat yang kuat dan yang lemah, sekaligus menjamin seluruh nilai keluaran berada di antara 0 hingga 1 dan jika dijumlahkan tepat bernilai 100 persen.</p>
+<p>Sebagai ilustrasi sederhana—dengan menganggap satu kata mewakili satu token—kelanjutan kalimat tentang minuman hangat tadi mungkin menghasilkan probabilitas sebesar 35 persen untuk kata &quot;biskuit&quot;, 20 persen untuk &quot;gorengan&quot;, dan 10 persen untuk &quot;teman&quot;. Sementara itu, puluhan ribu token lain di dalam kosakata seperti &quot;zebra&quot; atau kata-kata yang tidak berkaitan tetap menerima nilai probabilitas, tetapi angkanya nyaris mendekati nol. Dengan demikian, keluaran murni dari jaringan saraf model pada tahap ini adalah sebuah daftar distribusi peluang lengkap atas seluruh kamusnya.</p>
+<p>Memahami konsep ini penting untuk meluruskan cara kerja LLM secara utuh. Model tidak mengambil jawaban dari pangkalan data siap pakai, dan satu kali komputasi belum menghasilkan kalimat lengkap. Setelah distribusi probabilitas terbentuk, sistem menggunakan algoritma pemilihan token (seperti greedy decoding atau top-p sampling) untuk memilih satu token berikutnya. Token terpilih itu kemudian ditempelkan kembali ke akhir teks masukan, lalu seluruh proses perhitungan logits dan softmax diulang lagi satu per satu secara autoregresif hingga model mengeluarkan token penanda berhenti.</p>
+        <figure class="diagram-box"><div class="diagram-title">Alur Pemrosesan Satu Langkah Prediksi Token pada LLM</div><div class="vis-flow">
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">01</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">1. Tokenisasi Masukan</div>
+            <p class="vis-flow-desc">Teks awal dipecah menjadi barisan token agar dapat diproses secara numerik oleh model.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">02</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">2. Pemrosesan Model (Forward Pass)</div>
+            <p class="vis-flow-desc">Jaringan saraf LLM memproses konteks urutan token dalam satu kali lintasan komputasi.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">03</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">3. Perhitungan Logits</div>
+            <p class="vis-flow-desc">Lapisan keluaran menghasilkan satu skor mentah (positif atau negatif) untuk setiap dari 100.000+ token di kosakata.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">04</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">4. Fungsi Softmax</div>
+            <p class="vis-flow-desc">Seluruh nilai logits dikonversi menjadi distribusi probabilitas bernilai positif dengan jumlah total tepat 100%.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">05</span>
+            
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">5. Seleksi &amp; Pengulangan</div>
+            <p class="vis-flow-desc">Satu token dipilih dari distribusi tersebut lalu ditambahkan ke konteks untuk mengulang prediksi token selanjutnya.</p>
+          </div>
+        </div></div></figure>
+        <h2>Kesimpulan dan Batasan Konseptual</h2>
+        <p>Pada tingkat fundamental, keluaran langsung dari sebuah Large Language Model bukanlah jawaban final, melainkan distribusi probabilitas atas seluruh token dalam kosakatanya yang diturunkan dari skor logits melalui fungsi softmax. Namun, perlu dicatat bahwa penjelasan satu lintasan ini baru menggambarkan mekanisme prediksi satu token; kualitas, kreativitas, dan konsistensi jawaban utuh yang diterima pengguna juga sangat dipengaruhi oleh parameter pemilihan token seperti temperature serta pengulangan autoregresif di setiap langkah pembangkitan teks.</p>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://web.stanford.edu/~jurafsky/slp3/" target="_blank" rel="noopener noreferrer">Speech and Language Processing (3rd ed. draft) — Transformers and Large Language Models</a></li>
+<li><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">Attention Is All You Need (Vaswani et al., 2017)</a></li>
+<li><a href="https://arxiv.org/abs/2005.14165" target="_blank" rel="noopener noreferrer">Language Models are Few-Shot Learners (Brown et al., 2020)</a></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Kembali ke Halaman 1</button><span>Halaman 2 dari 2</span></div>
+      </section>
+    </div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){book.setAttribute('data-mode','spread');stage.classList.add('spread-mode');spreadToggle.classList.add('active');spreadToggle.textContent='Mode Flip 1 Halaman';prevBtn.disabled=true;nextBtn.disabled=true;indicator.textContent='Halaman 1–2 (Terbuka)';return;}
+    book.setAttribute('data-mode','flip');stage.classList.remove('spread-mode');spreadToggle.classList.remove('active');spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{const n=Number(p.dataset.page);p.classList.remove('is-active','is-active-prev');if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');});
+    prevBtn.disabled=current<=1;nextBtn.disabled=current>=pages.length;indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){if(mode!=='flip')return;const c=Math.max(1,Math.min(pages.length,t));if(c===current)return;const d=c<current?'back':'forward';current=c;render(d);window.scrollTo({top:0,behavior:'smooth'});}
+  prevBtn.addEventListener('click',()=>go(current-1));
+  nextBtn.addEventListener('click',()=>go(current+1));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';render('forward');});
+  document.addEventListener('keydown',e=>{if(mode!=='flip')return;if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1);});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{if(mode!=='flip')return;const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+1);if(dx>50)go(current-1);},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

@@ -571,7 +571,7 @@ function renderFlipbookHtml(article) {
 <style>
   :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
   * { box-sizing:border-box; }
-  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.15; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
   .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; padding:10px 16px; background:rgba(255,255,255,.9); border:1px solid #DCE2EA; border-radius:12px; }
   .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
   .back-link { text-decoration:none; }
@@ -599,7 +599,7 @@ function renderFlipbookHtml(article) {
   h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(24px,3.2vw,34px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
   .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.3; }
   h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; }
-  p { margin:0 0 10px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  p { margin:0 0 10px; font-size:11pt; line-height:1.15; color:var(--ink2); }
   .hero-figure { margin:12px 0 14px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
   .hero-figure img { display:block; width:100%; height:auto; max-height:240px; object-fit:cover; }
   .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.3; }
@@ -903,3 +903,15 @@ async function main() {
       }
     }
   }
+
+  persist();
+  console.log(
+    `Selesai: ${ok} berhasil, ${failed} gagal${stoppedEarly ? `, dihentikan lebih awal: ${stoppedEarly}` : ''}.`
+  );
+  if (queue.length > 0 && ok === 0) process.exitCode = 1;
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

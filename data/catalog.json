@@ -1,5 +1,61 @@
 [
   {
+    "slug": "mengenal-generative-ai-bagaimana-kecerdasan-buatan-menciptakan-karya",
+    "title": "Mengenal Generative AI: Bagaimana Kecerdasan Buatan Menciptakan Karya Baru",
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "summary": "Generative AI adalah cabang kecerdasan buatan yang tidak sekadar mengelompokkan data, melainkan mampu menghasilkan konten orisinal baru seperti teks, gambar, hingga musik berdasarkan instruksi perintah.",
+    "keywords": [
+      "Generative AI",
+      "Artificial Intelligence",
+      "Prompt",
+      "Machine Learning",
+      "Sintesis Konten"
+    ],
+    "lead": "Kecerdasan buatan kini tidak sebatas sistem otomatisasi untuk memfilter atau mengelompokkan data. Melalui Generative AI, komputer mampu merangkai kalimat, menggambar ilustrasi, hingga menyusun lagu baru yang belum pernah ada sebelumnya.",
+    "page1Heading": "Memahami Perbedaan AI Pemilah dan Generative AI",
+    "page1Paragraphs": [
+      "Selama bertahun-tahun, mayoritas kecerdasan buatan (Artificial Intelligence) bekerja layaknya penyortir otomatis yang sangat cepat. Sistem AI konvensional mengidentifikasi dan mengelompokkan data yang sudah tersedia—seperti mengenali wajah pada galeri foto ponsel atau memisahkan surel penting dari folder spam.",
+      "Berbeda dari AI pemilah tersebut, Generative AI mengambil pendekatan yang jauh lebih kreatif. Daripada sekadar menganalisis dan mengategorikan data lama, sistem ini mempelajari pola laten dari kumpulan data raksasa untuk menciptakan karya orisinal baru yang sebelumnya tidak pernah diproduksi."
+    ],
+    "imageSearchQuery": "Generative AI neural network creating art concept illustration",
+    "imageCaption": "Generative AI mempelajari pola data raksasa untuk menghasilkan teks, gambar, dan audio baru.",
+    "analogyTitle": "Analogi: Imajinasi Anak Kecil dan Ribuan Foto Anjing",
+    "analogyBody": "Bayangkan seorang anak yang pernah melihat ribuan gambar anjing. Ketika diminta menggambar anjing, anak tersebut tidak menjiplak satu foto tertentu, melainkan memadukan seluruh ingatannya untuk membuat lukisan anjing versi baru. Seperti itulah Generative AI memanfaatkan data latihannya.",
+    "page2Heading": "Prinsip Kerja Prompt dan Pentingnya Verifikasi Hasil",
+    "page2Paragraphs": [
+      "Proses kreasi pada Generative AI dimulai dari instruksi teks yang disebut 'prompt'. Saat pengguna memasukkan perintah spesifik seperti 'gambarkan anjing menaiki sepeda', arsitektur model AI akan memproses struktur kalimat tersebut dan menerjemahkannya menjadi visual atau teks yang relevan.",
+      "Berdasarkan algoritma pembelajaran mendalam (deep learning), AI memprediksi susunan kata, piksel, atau nada berikutnya yang paling cocok. Hasilnya, Anda bisa mendapatkan draf email profesional, rencana perjalanan, hingga ilustrasi visual hanya dalam hitungan detik.",
+      "Meskipun menawarkan efisiensi tinggi, Generative AI bukanlah sistem yang tanpa celah. Karena bekerja atas dasar perhitungan probabilitas data, sistem ini terkadang dapat membuat kesalahan faktual atau 'halusinasi'. Oleh karena itu, pengujian dan konfirmasi ulang terhadap hasil luaran AI tetap menjadi langkah yang sangat krusial."
+    ],
+    "svgCaption": "Perbandingan Alur Kerja: AI Konvensional Pemilah vs Generative AI",
+    "svgCode": "<svg viewBox=\"0 0 680 315\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><style>.bg { fill: #0f172a; rx: 12px; }.card { fill: #1e293b; stroke: #334155; stroke-width: 1.5; rx: 8px; }.text-title { fill: #f8fafc; font-family: system-ui, sans-serif; font-size: 14px; font-weight: 600; }.text-desc { fill: #94a3b8; font-family: system-ui, sans-serif; font-size: 12px; }.badge-blue { fill: #1D4ED8; rx: 4px; }.badge-teal { fill: #0F766E; rx: 4px; }.badge-text { fill: #ffffff; font-family: system-ui, sans-serif; font-size: 11px; font-weight: 500; text-anchor: middle; }.line-flow { stroke-dasharray: 6,6; animation: dash 20s linear infinite; }.svg-flow-slow { animation-duration: 4s; }.svg-flow-fast { animation-duration: 1.5s; }@keyframes dash { to { stroke-dashoffset: -120; } }</style><rect width=\"680\" height=\"315\" class=\"bg\" /><rect x=\"30\" y=\"35\" width=\"620\" height=\"115\" class=\"card\" /><rect x=\"45\" y=\"48\" width=\"130\" height=\"24\" class=\"badge-blue\" /><text x=\"110\" y=\"64\" class=\"badge-text\">AI KONVENSIONAL</text><rect x=\"50\" y=\"85\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#334155\" /><text x=\"120\" y=\"104\" class=\"text-title\" text-anchor=\"middle\">Galeri Foto</text><text x=\"120\" y=\"120\" class=\"text-desc\" text-anchor=\"middle\">Kumpulan Data</text><path d=\"M 190 107 L 290 107\" stroke=\"#3b82f6\" stroke-width=\"2\" class=\"line-flow svg-flow-slow\" /><rect x=\"290\" y=\"85\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#1e3a8a\" stroke=\"#3b82f6\" /><text x=\"360\" y=\"104\" class=\"text-title\" text-anchor=\"middle\">Sistem Pemilah</text><text x=\"360\" y=\"120\" class=\"text-desc\" text-anchor=\"middle\">Memilah &amp; Sortir</text><path d=\"M 430 107 L 530 107\" stroke=\"#3b82f6\" stroke-width=\"2\" class=\"line-flow svg-flow-slow\" /><rect x=\"530\" y=\"85\" width=\"100\" height=\"45\" rx=\"6\" fill=\"#334155\" /><text x=\"580\" y=\"104\" class=\"text-title\" text-anchor=\"middle\">Kategori</text><text x=\"580\" y=\"120\" class=\"text-desc\" text-anchor=\"middle\">Data Terpilih</text><rect x=\"30\" y=\"165\" width=\"620\" height=\"115\" class=\"card\" /><rect x=\"45\" y=\"178\" width=\"130\" height=\"24\" class=\"badge-teal\" /><text x=\"110\" y=\"194\" class=\"badge-text\">GENERATIVE AI</text><rect x=\"50\" y=\"215\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#334155\" /><text x=\"120\" y=\"234\" class=\"text-title\" text-anchor=\"middle\">Input Prompt</text><text x=\"120\" y=\"250\" class=\"text-desc\" text-anchor=\"middle\">Teks Perintah Usr</text><path d=\"M 190 237 L 290 237\" stroke=\"#14b8a6\" stroke-width=\"2.5\" class=\"line-flow svg-flow-fast\" /><rect x=\"290\" y=\"215\" width=\"140\" height=\"45\" rx=\"6\" fill=\"#0f766e\" stroke=\"#14b8a6\" /><text x=\"360\" y=\"234\" class=\"text-title\" text-anchor=\"middle\">Generative Model</text><text x=\"360\" y=\"250\" class=\"text-desc\" text-anchor=\"middle\">Sintesis &amp; Prediksi</text><path d=\"M 430 237 L 530 237\" stroke=\"#14b8a6\" stroke-width=\"2.5\" class=\"line-flow svg-flow-fast\" /><rect x=\"530\" y=\"215\" width=\"100\" height=\"45\" rx=\"6\" fill=\"#134e4a\" stroke=\"#2dd4bf\" /><text x=\"580\" y=\"234\" class=\"text-title\" text-anchor=\"middle\">Karya Baru</text><text x=\"580\" y=\"250\" class=\"text-desc\" text-anchor=\"middle\">Teks, Gambar, Lagu</text></svg>",
+    "closingHeading": "Gambaran Besar",
+    "closingBody": "Generative AI telah menggeser fungsi kecerdasan buatan dari sekadar instrumen pengolah data pasif menjadi mitra sintesis konten yang aktif. Perubahan ini membuka ruang efisiensi besar untuk penulisan, ideasi visual, dan perencanaan. Namun demikian, pengguna tetap memegang peran penting dalam memverifikasi akurasi serta kelayakan faktual dari setiap luaran yang dihasilkan.",
+    "references": [
+      {
+        "title": "IBM — What is Generative AI?",
+        "url": "https://www.ibm.com/topics/generative-ai"
+      },
+      {
+        "title": "MIT Technology Review — What is generative AI?",
+        "url": "https://www.technologyreview.com/2023/03/27/1070267/generative-ai-chatgpt-explained/"
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "3uti-jVBvqw",
+        "title": "What is generative AI? AI explained in 60 seconds #Shorts",
+        "channel": "Marius Decodes",
+        "publishedAt": "2026-11-29T10:09:35Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-11-30",
+    "updatedAt": "2026-11-30"
+  },
+  {
     "slug": "rumor-terobosan-ai-dalam-kriptografi-apakah-enkripsi-rsa-di-ujung-tanduk",
     "title": "Rumor Terobosan AI dalam Kriptografi: Apakah Enkripsi RSA di Ujung Tanduk?",
     "category": "Teknologi",

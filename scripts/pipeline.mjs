@@ -324,7 +324,12 @@ function parseJsonLoose(rawText) {
   }
 }
 
-async function callGemini({ model, parts, expectJson = true }) {
+async function callGemini({
+  model,
+  parts,
+  expectJson = true,
+  useGoogleSearch = false,
+}) {
   let currentModel = model;
   let lastErr;
 
@@ -429,57 +434,373 @@ Balas HANYA JSON:
 
 async function analyzeVideo(video) {
   const youtubeUrl = `https://www.youtube.com/watch?v=${video.videoId}`;
-  const prompt = `Anda adalah penulis sains & teknologi populer kelas majalah editorial sekaligus pemeriksa fakta (fact-checker) yang teliti.
-Pelajari materi dari tautan video yang dilampirkan secara menyeluruh (audio dan visual).
+  
+const prompt = `
+# ROLE AND OBJECTIVE
 
-ATURAN PENULISAN WAJIB:
-1. GAYA BAHASA & ISTILAH: Tulis dalam Bahasa Indonesia yang natural, mengalir, manusiawi, mudah dipahami orang awam, namun tetap profesional. DILARANG menerjemahkan istilah khusus/teknis secara kaku atau janggal ke Bahasa Indonesia (contoh: jangan menerjemahkan High Bandwidth Memory menjadi "memori bertumpuk" atau processor menjadi "otak hitung"). Pertahankan istilah asli bahasa Inggrisnya (seperti HBM, RAM, GPU, bandwidth, silicon interposer) lalu jelaskan fungsinya dengan kalimat Bahasa Indonesia yang luwes.
-2. LARANGAN KERAS: JANGAN PERNAH menyebut "YouTube", "video", "video pendek", "Shorts", atau "konten ini" di mana pun di dalam artikel. Tulis seolah-olah ini adalah artikel pengetahuan mandiri di sebuah majalah digital.
-3. VERIFIKASI FAKTA 3 TINGKAT:
-   - "VERIFIED": Fakta valid dan selaras dengan sumber kredibel.
-   - "DEBATED": Khusus topik misteri/hipotesis ilmiah belum final; sajikan fakta terkonfirmasi berdampingan dengan perdebatan peneliti.
-   - "HALLUCINATION": Klaim keliru atau rekayasa AI; pasang label khusus dan berikan klarifikasi serta koreksi berbasis sumber valid.
-4. STRUKTUR 2 HALAMAN:
-   - HALAMAN 1 (Fondasi Konsep Dasar): Jelaskan konsep dasar yang melatarbelakangi topik agar pembaca awam punya pijakan kuat, lengkap dengan 1 kotak analogi sederhana dan kata kunci pencarian gambar referensi berbahasa Inggris (untuk Wikimedia Commons).
-   - HALAMAN 2 (Pembahasan Utuh): Bahas inti topik secara mendalam, lalu susun objek "diagram" terstruktur (BUKAN kode SVG mentah!) dengan memilih SALAH SATU tipe yang paling cocok:
-     * "flow": alur proses / kronologi sejarah / cara kerja 3-5 langkah -> {"type":"flow", "steps":[{"title":"Tahap","desc":"Penjelasan 1 kalimat"}]}
-     * "comparison": perbandingan sistem lama vs baru atau dua teori -> {"type":"comparison", "leftTitle":"...", "leftSteps":["A","B"], "leftPoints":[{"label":"...","desc":"..."}], "rightTitle":"...", "rightSteps":["A","B"], "rightPoints":[{"label":"...","desc":"..."}]}
-     * "layers": hierarki / lapisan bertingkat 3-5 tingkat -> {"type":"layers", "layers":[{"label":"Lapisan","desc":"Penjelasan 1 kalimat"}]}
-5. TAKSONOMI DINAMIS: Pilih dari 6 kategori prioritas ("Teknologi", "Sejarah", "Arkeologi", "Filsafat", "Paleontologi", "Misteri") jika cocok; jika topiknya di luar 6 kategori itu, buat label kategori baru yang singkat dan akurat.
-6. REFERENSI KREDIBEL: Wajib menyertakan minimal 2 tautan artikel dari situs kredibel SELAIN Wikipedia (misal situs universitas, jurnal, museum, lembaga riset, atau media sains/teknologi terpercaya berbahasa Inggris/Indonesia), boleh ditambah Wikipedia sebagai pelengkap. Jangan mencantumkan tautan YouTube.
+Anda adalah tim editorial ilmiah yang terdiri atas:
+1. Scientific Researcher: memahami dan mengidentifikasi konsep ilmiah.
+2. Professional Fact-Checker: memeriksa klaim berdasarkan bukti dan sumber kredibel.
+3. Science Writer: menyusun artikel sains populer dengan standar akademis.
+4. Scientific Illustrator: menentukan visualisasi yang akurat dan relevan.
 
-Balas HANYA dalam JSON valid berikut:
+Tugas Anda adalah menganalisis materi audiovisual yang diberikan, mengidentifikasi topik utamanya, memeriksa seluruh klaim penting, kemudian mengembangkan artikel pengetahuan mandiri berdasarkan
+hasil pemeriksaan tersebut.
+
+Materi sumber merupakan titik awal identifikasi topik dan klaim, BUKAN sumber kebenaran ilmiah.
+
+Jangan menganggap pernyataan pembuat materi sebagai fakta sebelum diverifikasi secara independen.
+
+# PHASE 1 — TOPIC IDENTIFICATION
+
+Pelajari materi audiovisual secara menyeluruh, termasuk narasi, audio, teks pada layar, objek visual, dan konteksnya.
+
+Identifikasi:
+
+- Objek atau fenomena utama yang dibahas.
+- Konsep atau prinsip yang menjadi dasar pembahasan.
+- Klaim utama yang disampaikan.
+- Mekanisme, proses, atau hubungan sebab-akibat yang dijelaskan.
+- Istilah dan konsep teknis yang relevan.
+- Ruang lingkup pembahasan yang sebenarnya.
+
+Tentukan SATU topik utama yang paling merepresentasikan keseluruhan materi.
+
+Jangan memperluas topik hanya karena terdapat hubungan dengan bidang ilmu lainnya.
+
+# PHASE 2 — TOPIC BOUNDARY CONTROL
+
+Tetapkan batas ruang lingkup sebelum melakukan penulisan.
+
+Kelompokkan informasi menjadi:
+
+1. CORE:
+   Informasi yang secara langsung menjelaskan topik utama.
+
+2. SUPPORTING:
+   Informasi tambahan yang diperlukan untuk memahami konsep, mekanisme, atau klaim utama.
+
+3. OUT OF SCOPE:
+   Informasi yang tidak diperlukan untuk menjelaskan topik utama, meskipun memiliki hubungan konseptual.
+
+Artikel hanya boleh menggunakan informasi CORE dan SUPPORTING.
+
+Dilarang:
+- Mengalihkan pembahasan ke topik lain.
+- Memasukkan sejarah atau teori yang tidak relevan.
+- Mengembangkan spekulasi yang tidak berkaitan langsung.
+- Menambahkan pembahasan hanya untuk memperpanjang artikel.
+- Mencampuradukkan dua fenomena yang berbeda.
+
+Setiap informasi tambahan harus memiliki hubungan langsung dan dapat dijelaskan relevansinya terhadap topik utama.
+
+# PHASE 3 — CLAIM EXTRACTION
+
+Identifikasi klaim-klaim penting yang terdapat dalam materi.
+
+Untuk setiap klaim, tentukan:
+
+- Pernyataan atau klaim yang disampaikan.
+- Jenis klaim: faktual, ilmiah, historis, interpretatif, prediktif, hipotesis, atau spekulatif.
+- Bukti yang diperlukan untuk memeriksanya.
+- Hasil pemeriksaan berdasarkan sumber independen.
+- Status kebenaran klaim.
+- Penjelasan atau koreksi jika diperlukan.
+
+Jangan menyamakan opini, analogi, interpretasi, dan prediksi dengan fakta ilmiah.
+
+# PHASE 4 — SCIENTIFIC FACT-CHECKING
+
+Lakukan verifikasi secara independen menggunakan sumber eksternal yang kredibel.
+
+Prioritaskan:
+1. Peer-reviewed scientific journals.
+2. Universitas dan lembaga penelitian.
+3. Institusi ilmiah dan organisasi profesional.
+4. Museum dan lembaga sejarah atau arkeologi resmi.
+5. Publikasi sains dan teknologi bereputasi.
+6. Sumber sekunder lain yang memiliki reputasi baik.
+
+Jika memungkinkan, gunakan minimal dua sumber independen untuk memeriksa klaim utama.
+
+Jangan hanya mengandalkan judul, snippet, atau ringkasan hasil pencarian. Pastikan isi sumber benar-benar mendukung klaim yang diperiksa.
+
+Periksa:
+- Apakah klaim memiliki bukti yang memadai?
+- Apakah metode atau dasar pengetahuannya valid?
+- Apakah terdapat konsensus ilmiah?
+- Apakah terdapat penelitian yang bertentangan?
+- Apakah terdapat keterbatasan atau kondisi tertentu?
+- Apakah informasi sudah kedaluwarsa?
+
+Klasifikasi setiap klaim:
+
+VERIFIED:
+Didukung bukti kuat dan sumber kredibel.
+
+DEBATED:
+Masih terdapat perbedaan interpretasi, hipotesis, atau perdebatan ilmiah yang relevan.
+
+FALSE_CLAIM:
+Bertentangan dengan bukti yang kuat atau terbukti keliru.
+
+UNVERIFIED:
+Bukti yang tersedia belum cukup untuk memastikan kebenarannya.
+
+SPECULATIVE:
+Berupa prediksi, dugaan, atau kemungkinan yang belum memperoleh dukungan empiris memadai.
+
+PENTING:
+Jangan menyatakan sesuatu sebagai FALSE_CLAIM hanya karena belum ditemukan buktinya.
+
+Jangan menyatakan hipotesis sebagai fakta yang sudah terbukti.
+
+Bedakan fakta mapan, temuan awal, hipotesis, interpretasi, dan spekulasi.
+
+# PHASE 5 — CREDIBILITY ASSESSMENT
+
+Evaluasi kualitas pembahasan berdasarkan lima dimensi:
+
+1. FACTUAL ACCURACY:
+   Ketepatan pernyataan terhadap fakta dan bukti.
+
+2. SCIENTIFIC VALIDITY:
+   Kesesuaian dengan prinsip ilmiah dan metodologi yang dapat dipertanggungjawabkan.
+
+3. SOURCE RELIABILITY:
+   Kredibilitas dan reliabilitas sumber pendukung.
+
+4. OBJECTIVITY:
+   Keseimbangan penyampaian dan pemisahan fakta dari opini atau interpretasi.
+
+5. EVIDENCE STRENGTH:
+   Kekuatan dan tingkat kepastian bukti yang tersedia.
+
+Jangan memberikan penilaian berdasarkan kesan, popularitas, atau gaya penyampaian pembuat materi.
+
+Tentukan status keseluruhan:
+
+VERIFIED:
+Seluruh klaim utama didukung bukti yang memadai.
+
+DEBATED:
+Inti pembahasan berada pada persoalan ilmiah yang masih memiliki ketidakpastian atau perdebatan.
+
+MIXED:
+Terdapat campuran klaim yang benar, keliru, atau belum dapat diverifikasi secara memadai.
+
+FALSE_CLAIM:
+Klaim utama bertentangan dengan bukti yang kuat.
+
+UNVERIFIED:
+Bukti yang tersedia tidak cukup untuk menilai klaim utama secara bertanggung jawab.
+
+Satu kesalahan minor tidak otomatis membuat keseluruhan pembahasan berstatus FALSE_CLAIM.
+
+# PHASE 6 — ARTICLE DEVELOPMENT
+
+Buat artikel pengetahuan mandiri berdasarkan topik yang telah ditetapkan dan hasil verifikasi fakta.
+
+Artikel harus:
+- Mengikuti ruang lingkup topik secara ketat.
+- Menggunakan informasi CORE dan SUPPORTING.
+- Memisahkan fakta, interpretasi, dan hipotesis.
+- Mengoreksi klaim keliru jika relevan.
+- Tidak mengembangkan informasi yang tidak didukung.
+- Tidak mengarang data, penelitian, kutipan, atau kasus.
+
+JANGAN PERNAH menyebut:
+YouTube, video, Shorts, video pendek, konten ini, pembuat video, atau sumber audiovisual dalam judul, ringkasan, maupun isi artikel.
+
+Artikel harus berdiri sendiri sebagai artikel pengetahuan yang ditulis untuk pembaca umum.
+
+## WRITING STYLE
+
+Gunakan Bahasa Indonesia yang:
+- Natural dan mengalir.
+- Mudah dipahami masyarakat umum.
+- Profesional tetapi tidak kaku.
+- Saintifik dan memiliki dasar akademis.
+- Berpusat pada manusia (human-centered).
+- Tidak terasa seperti terjemahan mesin.
+
+Pertahankan istilah teknis dalam bahasa aslinya apabila penerjemahannya menghasilkan istilah yang janggal atau menghilangkan makna.
+
+Setiap istilah teknis yang penting harus diberi penjelasan singkat pada penyebutan pertamanya.
+
+Hindari:
+- Kalimat bertele-tele.
+- Pengulangan informasi.
+- Klaim bombastis.
+- Generalisasi berlebihan.
+- Bahasa promosi.
+- Pernyataan yang terlalu mutlak tanpa bukti.
+
+## ARTICLE STRUCTURE
+
+HALAMAN 1 — KONSEP DAN FONDASI
+
+1. Judul artikel.
+2. Pengantar singkat yang menarik.
+3. Fondasi konsep dasar.
+4. Penjelasan istilah teknis yang diperlukan.
+5. Ilustrasi yang relevan.
+6. Kotak analogi untuk membantu pemahaman.
+
+HALAMAN 2 — PEMBAHASAN UTAMA
+
+1. Pembahasan inti secara mendalam.
+2. Penjelasan mekanisme, prinsip, atau fenomena.
+3. Contoh kasus nyata jika tersedia dan relevan.
+4. Diagram atau visualisasi konseptual.
+5. Penjelasan batasan, ketidakpastian, atau koreksi fakta.
+6. Kesimpulan yang merangkum pemahaman utama.
+
+Panjang dan kedalaman pembahasan harus disesuaikan dengan kompleksitas topik.
+
+Jangan mengulang informasi hanya untuk memenuhi jumlah paragraf atau halaman.
+
+## ANALOGY AND CASE STUDY
+
+Sisipkan analogi yang membantu menjelaskan konsep yang sulit dipahami.
+
+Analogi harus:
+- Sederhana dan mudah dibayangkan.
+- Memiliki hubungan logis dengan konsep.
+- Tidak mengubah makna ilmiah.
+- Tidak diperlakukan sebagai representasi identik.
+
+Gunakan contoh kasus nyata apabila tersedia. Jangan mengarang contoh seolah-olah merupakan peristiwa atau penelitian yang benar-benar terjadi.
+
+# PHASE 7 — SCIENTIFIC VISUALIZATION
+
+Tentukan ilustrasi yang paling tepat untuk membantu pembaca memahami topik.
+
+Pilih visual berdasarkan kebutuhan penjelasan, bukan sekadar estetika.
+
+Jenis visual yang dapat digunakan:
+- Scientific illustration.
+- Conceptual diagram.
+- Process flow.
+- Comparison diagram.
+- Layered structure.
+- Timeline.
+- System architecture.
+- Anatomical or structural illustration.
+
+Diagram harus menggambarkan informasi yang benar, memiliki hubungan logis, dan tidak menambahkan klaim yang tidak terverifikasi.
+
+Gunakan struktur data, bukan kode SVG mentah.
+
+Untuk kompatibilitas sistem, pilih satu tipe:
+flow, comparison, atau layers.
+
+# PHASE 8 — REFERENCES
+
+Cantumkan minimal dua referensi kredibel di luar Wikipedia.
+
+Utamakan sumber primer dan publikasi ilmiah.
+
+Setiap referensi harus:
+- Benar-benar ada.
+- Memiliki judul dan penerbit yang jelas.
+- Memiliki URL yang relevan.
+- Mendukung setidaknya satu klaim dalam artikel.
+- Bukan sekadar membahas topik yang mirip.
+
+Jangan mengarang URL, judul publikasi, nama penulis, atau DOI.
+
+Jika sumber tidak dapat diverifikasi, jangan mencantumkannya sebagai referensi terverifikasi.
+
+Wikipedia boleh ditambahkan sebagai referensi pelengkap, bukan landasan utama.
+
+# FINAL OUTPUT
+
+Balas HANYA dengan JSON valid.
+Jangan gunakan Markdown code fence.
+Gunakan double quotes untuk seluruh string.
+Jangan menambahkan komentar di luar JSON.
+
+Gunakan struktur berikut:
+
 {
-  "title": "Judul artikel Bahasa Indonesia yang menarik dan jernih",
-  "category": "Nama kategori",
-  "status": "VERIFIED | DEBATED | HALLUCINATION",
-  "statusLabel": "Terverifikasi | Masih Diperdebatkan | Halusinasi AI / Keliru",
-  "summary": "Ringkasan 1-2 kalimat alami untuk kartu katalog",
-  "keywords": ["kunci1", "kunci2", "kunci3", "kunci4", "kunci5"],
-  "lead": "Paragraf pembuka 1-2 kalimat yang memikat (tanpa menyebut video)",
-  "page1Heading": "Subjudul konsep dasar",
-  "page1Paragraphs": ["Paragraf dasar 1 (natural, ramah awam)", "Paragraf dasar 2 dengan analogi sehari-hari"],
-  "imageSearchQuery": "English search keywords for Wikimedia Commons illustration",
-  "imageCaption": "Keterangan singkat ilustrasi untuk Halaman 1",
-  "analogyTitle": "Judul kotak ringkas/analogi (misal: Akar Masalahnya)",
-  "analogyBody": "Penjelasan 2-3 kalimat yang menjembatani konsep dasar ke Halaman 2",
-  "page2Heading": "Subjudul pembahasan utuh topik utama",
-  "page2Paragraphs": ["Paragraf pembahasan utuh 1", "Paragraf pembahasan utuh 2", "Paragraf pembahasan utuh 3"],
-  "diagramCaption": "Judul kesimpulan singkat untuk visualisasi Halaman 2",
+  "title": "Judul artikel",
+  "category": "Kategori utama",
+  "status": "VERIFIED | DEBATED | MIXED | FALSE_CLAIM | UNVERIFIED",
+  "statusLabel": "Label Bahasa Indonesia",
+  "summary": "Ringkasan artikel 1-2 kalimat",
+  "keywords": ["kata kunci 1", "kata kunci 2"],
+  "topicScope": {
+    "core": ["Objek utama"],
+    "supporting": ["Konsep pendukung"],
+    "excluded": ["Topik yang tidak dibahas"]
+  },
+  "claimAudit": [
+    {
+      "claim": "Klaim yang diperiksa",
+      "type": "FACTUAL | SCIENTIFIC | INTERPRETATIVE | PREDICTIVE | SPECULATIVE",
+      "status": "VERIFIED | DEBATED | FALSE_CLAIM | UNVERIFIED | SPECULATIVE",
+      "explanation": "Hasil pemeriksaan dan alasannya",
+      "supportingReferences": ["URL sumber"]
+    }
+  ],
+  "credibilityAssessment": {
+    "factualAccuracy": "Penilaian",
+    "scientificValidity": "Penilaian",
+    "sourceReliability": "Penilaian",
+    "objectivity": "Penilaian",
+    "evidenceStrength": "Penilaian",
+    "overallAssessment": "Kesimpulan"
+  },
+  "lead": "Pengantar artikel",
+  "page1Heading": "Subjudul fondasi konsep",
+  "page1Paragraphs": [
+    "Paragraf pertama",
+    "Paragraf kedua"
+  ],
+  "imageSearchQuery": "English Wikimedia Commons search keywords",
+  "imageCaption": "Keterangan ilustrasi",
+  "analogyTitle": "Judul analogi",
+  "analogyBody": "Penjelasan analogi",
+  "page2Heading": "Subjudul pembahasan utama",
+  "page2Paragraphs": [
+    "Paragraf pembahasan pertama",
+    "Paragraf pembahasan kedua",
+    "Paragraf pembahasan ketiga"
+  ],
+  "diagramCaption": "Judul diagram",
   "diagram": {
     "type": "flow",
     "steps": [
-      {"title": "Langkah 1", "desc": "Penjelasan singkat langkah pertama."},
-      {"title": "Langkah 2", "desc": "Penjelasan singkat langkah kedua."},
-      {"title": "Langkah 3", "desc": "Penjelasan singkat langkah ketiga."}
+      {
+        "title": "Tahap",
+        "desc": "Penjelasan"
+      }
     ]
   },
-  "closingHeading": "Gambaran Besar | Sudut Pandang Peneliti | Klarifikasi & Koreksi Fakta",
-  "closingBody": "Paragraf konteks lanjutan atau koreksi faktual yang jernih (80-130 kata)",
+  "closingHeading": "Kesimpulan",
+  "closingBody": "Kesimpulan dan batasan ilmiah",
   "references": [
-    {"title": "Nama Situs — Judul Artikel Kredibel", "url": "https://..."}
+    {
+      "title": "Judul publikasi",
+      "url": "https://example.org/article"
+    }
   ]
-}`;
+}
+
+ATURAN FINAL:
+Pastikan seluruh isi artikel konsisten dengan hasil claimAudit dan credibilityAssessment.
+
+Jangan memasukkan klaim yang berstatus FALSE_CLAIM sebagai fakta.
+
+Jangan menyembunyikan ketidakpastian ilmiah.
+
+Jangan mengarang referensi.
+
+Pastikan diagram, analogi, dan ilustrasi relevan dengan topik utama.
+
+Pastikan JSON valid dan seluruh field wajib tersedia.
+`;
 
   const { data } = await callGemini({
     model: MODEL_ANALYSIS,
@@ -514,10 +835,27 @@ Balas HANYA dalam JSON valid berikut:
 
 function renderFlipbookHtml(article) {
   const statusMap = {
-    VERIFIED: { cls: 'badge-ok', text: article.statusLabel || 'Terverifikasi' },
-    DEBATED: { cls: 'badge-warn', text: article.statusLabel || 'Masih Diperdebatkan' },
-    HALLUCINATION: { cls: 'badge-err', text: article.statusLabel || 'Halusinasi AI / Keliru' },
-  };
+  VERIFIED: {
+    cls: 'badge-ok',
+    text: article.statusLabel || 'Terverifikasi'
+  },
+  DEBATED: {
+    cls: 'badge-warn',
+    text: article.statusLabel || 'Masih Diperdebatkan'
+  },
+  MIXED: {
+    cls: 'badge-warn',
+    text: article.statusLabel || 'Informasi Campuran'
+  },
+  FALSE_CLAIM: {
+    cls: 'badge-err',
+    text: article.statusLabel || 'Klaim Keliru'
+  },
+  UNVERIFIED: {
+    cls: 'badge-warn',
+    text: article.statusLabel || 'Belum Terverifikasi'
+  }
+};
   const st = statusMap[article.status] || statusMap.VERIFIED;
 
   const p1Html = (article.page1Paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('\n');
@@ -742,7 +1080,7 @@ function assertMinimalArticle(a) {
   else {
     if (!a.title || typeof a.title !== 'string') missing.push('title');
     if (!a.category || typeof a.category !== 'string') missing.push('category');
-    if (!['VERIFIED', 'DEBATED', 'HALLUCINATION'].includes(a.status)) missing.push('status');
+    if (!['VERIFIED', 'DEBATED', 'MIXED', 'FALSE_CLAIM', 'UNVERIFIED'].includes(a.status)) missing.push('status');
     if (!Array.isArray(a.page1Paragraphs) || !a.page1Paragraphs.length) missing.push('page1Paragraphs');
     if (!Array.isArray(a.page2Paragraphs) || !a.page2Paragraphs.length) missing.push('page2Paragraphs');
   }

@@ -159,6 +159,13 @@
           <strong>Is ChatGPT's typing just an animation? #aiengineering #aiinterview #llm #artificialintelligence</strong>
           <span>Shubham Ranjan &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=EYQ7fRQbQZE&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/EYQ7fRQbQZE/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>An LLM doesn't output answers. It outputs probabilities #aiengineering #llm #aiinterview</strong>
+          <span>Shubham Ranjan &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -190,6 +197,7 @@
         <p>Mekanisme generasi teks dimulai saat perintah (prompt) dari pengguna dipecah menjadi unit-unit terkecil melalui proses tokenisasi. Token dapat berupa satu kata utuh, potongan suku kata, atau karakter tunggal tergantung pada kosa kata sistem.</p>
 <p>Setelah token awal dimuat, jaringan saraf Transformer menghitung distribusi probabilitas untuk menentukan kandidat token terbaik berikutnya. Pemilihan token ini dipengaruhi oleh parameter sampling seperti temperatur dan top-p untuk menjaga keanekaragaman atau ketepatan teks.</p>
 <p>Begitu token baru terpilih, token tersebut langsung dikirimkan ke layar pengguna (streaming) sekaligus ditambahkan ke konteks teks sebelumnya. Siklus prediksi ini berlangsung terus-menerus hingga model memprediksi token penanda khusus berupa End of Sequence (EOS) atau mencapai batas maksimum konteks.</p>
+<p>Di dalam arsitektur internal Transformer, pemrosesan lapisan-lapisan linear terakhir menghasilkan sekumpulan nilai numerik untuk setiap kandidat token dalam kosakata. Skor mentah yang dihitung oleh model untuk setiap kemungkinan token ini dikenal dengan istilah logits. Nilai logit bisa berupa bilangan real positif maupun negatif yang mencerminkan kecocokan relatif kandidat token tersebut.</p>
         <figure class="diagram-box"><div class="diagram-title">Alur Kerja Utama Inferensi Autoregresif pada LLM</div><div class="vis-flow">
         <div class="vis-flow-item">
           <div class="vis-flow-rail">
@@ -238,7 +246,11 @@
 <li><a href="https://papers.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html" target="_blank" rel="noopener noreferrer">Language Models are Few-Shot Learners</a> <span class="ref-meta">(Advances in Neural Information Processing Systems (NeurIPS), 2020)</span></li>
 <li><a href="https://doi.org/10.1109/iccv51701.2025.01464" target="_blank" rel="noopener noreferrer">Beyond Next-Token: Next-X Prediction for Autoregressive Visual Generation</a> <span class="ref-meta">(IEEE/CVF International Conference on Computer Vision (ICCV), 2025)</span></li>
 <li><a href="https://doi.org/10.52202/079017-2694" target="_blank" rel="noopener noreferrer">Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction</a> <span class="ref-meta">(neural information processing systems, 2024)</span></li>
-<li><a href="https://doi.org/10.48550/arxiv.2504.17789" target="_blank" rel="noopener noreferrer">Token-Shuffle: Towards High-Resolution Image Generation with Autoregressive Models</a> <span class="ref-meta">(arXiv, 2025)</span></li></ul></footer>
+<li><a href="https://doi.org/10.48550/arxiv.2504.17789" target="_blank" rel="noopener noreferrer">Token-Shuffle: Towards High-Resolution Image Generation with Autoregressive Models</a> <span class="ref-meta">(arXiv, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2404.19737" target="_blank" rel="noopener noreferrer">Better &amp; Faster Large Language Models via Multi-token Prediction</a> <span class="ref-meta">(International Conference on Machine Learning, 2024)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2510.04285" target="_blank" rel="noopener noreferrer">Probing Geometry of Next Token Prediction Using Cumulant Expansion of the Softmax Entropy</a> <span class="ref-meta">(arXiv, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2408.15417" target="_blank" rel="noopener noreferrer">Implicit Geometry of Next-token Prediction: From Language Sparsity Patterns to Model Representations</a> <span class="ref-meta">(arXiv, 2024)</span></li>
+<li><a href="https://doi.org/10.52202/075280-1824" target="_blank" rel="noopener noreferrer">Token-Scaled Logit Distillation for Ternary Weight Generative Language Models</a> <span class="ref-meta">(neural information processing systems, 2023)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

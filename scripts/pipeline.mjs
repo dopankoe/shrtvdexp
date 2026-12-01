@@ -521,8 +521,13 @@ async function callGemini({ model, parts, expectJson = true }) {
       const retryable = e.retryable || e.isParseError || isNetwork;
       if (!retryable || attempt === MAX_CALL_ATTEMPTS) break;
 
-      if (
-        e.status === 503 &&
+      // Rantai cadangan otomatis saat model kena 503 atau 429
+      const fallbackChain = [MODEL_ANALYSIS, MODEL_FALLBACK, 'gemini-3.6-flash', MODEL_LITE].filter(Boolean);
+      const nextIdx = fallbackChain.indexOf(currentModel) + 1;
+      if ((e.status === 503 || e.status === 429) && attempt >= 2 && nextIdx > 0 && nextIdx < fallbackChain.length) {
+        currentModel = fallbackChain[nextIdx];
+        console.warn(`Model sebelumnya padat (${e.status}), beralih ke ${currentModel}.`);
+      }
         attempt >= 3 &&
         currentModel === MODEL_ANALYSIS &&
         MODEL_FALLBACK &&

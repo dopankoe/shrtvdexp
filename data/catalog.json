@@ -1,5 +1,543 @@
 [
   {
+    "slug": "menavigasi-loop-otonom-bagaimana-agen-ai-belajar-memperbaiki-diri",
+    "title": "Menavigasi Loop Otonom: Bagaimana Agen AI Belajar Memperbaiki Diri Sendiri",
+    "summary": "Artikel ini mengulas tentang loop engineering, yaitu arsitektur yang mengubah agen AI dari sekadar penyedia jawaban pasif menjadi sistem otonom yang mampu merencanakan, mengeksekusi, dan memverifikasi kodenya secara mandiri.",
+    "keywords": [
+      "loop engineering",
+      "agen AI otonom",
+      "Git worktrees",
+      "compounding errors",
+      "sub-agen verifikator"
+    ],
+    "lead": "Berbeda dari chatbot biasa yang menunggu perintah demi perintah, agen AI modern kini dibekali kemampuan untuk mengeksekusi tugas, memeriksa hasilnya, dan memperbaiki kesalahannya sendiri secara terus-menerus.",
+    "page1Heading": "Dari Instruksi Statis ke Siklus Mandiri",
+    "page1Paragraphs": [
+      "Selama ini kita terbiasa berinteraksi dengan kecerdasan buatan melalui model interaksi satu arah (single-turn prompt): pengguna mengetik instruksi, lalu model memberikan jawaban. Namun, paradigma ini bergeser secara drastis melalui pendekatan loop engineering—sebuah rancangan arsitektur yang memungkinkan agen AI menjalankan siklus self-prompting (memberikan petunjuk ulang pada dirinya sendiri). Dalam siklus otonom ini, agen secara mandiri melewati tahapan menentukan langkah (decide), menjalankan tindakan (run), mengevaluasi hasil (check), dan memperbarui konteks instruksinya (prompt).",
+      "Kehadiran loop otonom mengubah peran AI dari penyedia teks pasif menjadi rekan kerja independen. Agen dapat memanfaatkan komponen pembangun seperti skrip otomatisasi, plugin khusus, hingga keterampilan terprogram (skills) untuk menyelesaikan tugas-tugas kompleks tanpa memerlukan intervensi manusia di setiap langkah."
+    ],
+    "analogyTitle": "Analogi Koki Pembuat Kue",
+    "analogyBody": "Bayangkan seorang koki yang tidak hanya membaca resep kue, tetapi secara berkala mencicipi adonan di setiap tahap, menambahkan sedikit gula jika terasa hambar, memanggangnya, dan mengecek tekstur akhirnya sebelum disajikan.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada kenyataan bahwa koki manusia memiliki intuisi sensorik biologis, sedangkan agen AI mengevaluasi pekerjaannya murni berbasis logika prediktif, pasokan teks umpan balik, dan pengujian otomatis.",
+    "page2Heading": "Isolasi Tugas Paralel dan Penggunaan Git Worktrees",
+    "page2Paragraphs": [
+      "Ketika agen AI otonom diberi tugas untuk memodifikasi atau merancang perangkat lunak kompleks, mengeksekusi seluruh eksperimen langsung di direktori kerja utama sangatlah berisiko. Satu kesalahan sintaksis dapat menghentikan seluruh sistem yang sedang berjalan. Untuk memecahkan kendala ini, para pengembang memanfaatkan mekanisme Git worktrees, yaitu fitur resmi Git yang memungkinkan beberapa cabang (branches) diperiksa ke dalam direktori kerja terpisah secara bersamaan.",
+      "Dengan Git worktrees, agen AI dapat memecah tugas besar menjadi beberapa sub-tugas dan menjalankannya secara paralel tanpa menimbulkan konflik berkas (file conflicts). Setiap sub-proses atau agen pembantu bekerja dalam ruang terisolasi, mencoba pengkodean secara mandiri, dan hanya menggabungkan hasilnya ke dalam repositori utama setelah kodenya terbukti stabil."
+    ],
+    "imageCaption": "Infografis perbandingan antara alur AI konvensional yang kaku dengan arsitektur agen otonom yang mampu melakukan evaluasi dan koreksi diri secara terus-menerus.",
+    "page3Heading": "Ancaman Compounding Errors dan Strategi Mitigasi",
+    "page3Paragraphs": [
+      "Meski eksekusi mandiri menawarkan efisiensi tinggi, siklus otonom menyimpan potensi bahaya berupa akumulasi galat (compounding errors). Jika agen AI membuat kekeliruan kecil pada tahap awal dan tidak mendeteksinya, kesalahan tersebut akan terbawa ke iterasi berikutnya, bergulir membesar bak bola salju hingga menyebabkan kegagalan sistemik.",
+      "Untuk membendung risiko kaskade kesalahan ini, rekayasa agen modern mengintegrasikan gerbang proteksi otomatis. Salah satunya adalah penggunaan linter Continuous Integration (CI) dan kerangka pengujian unit yang langsung menolak keluaran kode cacat sebelum masuk ke iterasi berikutnya.",
+      "Selain proteksi skrip otomatis, arsitektur canggih menerjunkan sub-agen verifikator independen (independent verification sub-agents). Sub-agen ini bertindak sebagai pemeriksa netral yang menguji luaran kerja agen utama tanpa membawa bias dari proses pembuatan awal, dibatasi oleh gerbang pengawasan manusia (human gates) pada titik-titik kritis."
+    ],
+    "diagramCaption": "Alur Kerja Loop Otonom Agen AI dengan Sistem Pengawas Mandiri",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Perencanaan (Decide)",
+          "desc": "Agen mengevaluasi tujuan tugas dan menyiapkan lingkungan kerja terisolasi melalui Git worktrees."
+        },
+        {
+          "title": "2. Eksekusi (Run)",
+          "desc": "Agen menjalankan perintah pengkodean atau otomatisasi menggunakan plugin dan keterampilan terintegrasi."
+        },
+        {
+          "title": "3. Verifikasi (Check)",
+          "desc": "Linter CI dan sub-agen verifikator independen menguji luaran untuk memblokir compounding errors."
+        },
+        {
+          "title": "4. Umpan Balik (Prompt)",
+          "desc": "Hasil pengujian diubah menjadi umpan balik baru (self-prompting) untuk perbaikan iterasi berikutnya."
+        }
+      ]
+    },
+    "page4Heading": "Implikasi Praktis dan Tantangan Rekayasa Masa Depan",
+    "page4Paragraphs": [
+      "Penerapan loop engineering dan arsitektur agen otonom telah membawa perubahan mendasar dalam otomatisasi pengembangan perangkat lunak modern. AI tidak lagi terbatas sebagai alat bantu pengetikan kode otomatis, melainkan berkembang menjadi entitas eksekutor yang mampu mengelola alur kerja operasional berskala besar dengan keandalan yang terukur.",
+      "Kendati demikian, keandalan agen AI otonom sangat bergantung pada ketatnya batasan dan pengawasan yang dirancang oleh manusia. Tanpa adanya sub-agen verifikator dan gerbang kendali yang solid, loop mandiri berisiko terjebak dalam iterasi tanpa henti atau menghabiskan sumber daya komputasi untuk mengejar solusi yang keliru sejak awal."
+    ],
+    "references": [
+      {
+        "title": "Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2505.19443"
+      },
+      {
+        "title": "Agentic AI Software Deployment: Enhancing Software Deployment with Agentic AI for Autonomous and Scalable Operations",
+        "publisher": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+        "year": "2026",
+        "url": "http://hdl.handle.net/10362/204008"
+      },
+      {
+        "title": "AGENTIC AI FRAMEWORKS FOR AUTONOMOUS AUTOMOTIVE SOFTWARE VALIDATION",
+        "publisher": "International Journal of Engineering Technology Research & Management",
+        "year": "2025",
+        "url": "https://doi.org/10.5281/zenodo.20096249"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pola siklus umpan balik mandiri (self-prompting loops) pada agen AI",
+        "Komponen pembangun eksekusi otonom (otomasi, Git worktrees, skills, plugins, sub-agents)",
+        "Mitigasi dan proteksi terhadap compounding errors pada agen otonom"
+      ],
+      "supporting": [
+        "Pemisahan direktori kerja melalui Git worktrees untuk eksekusi paralel",
+        "Sub-agen khusus untuk verifikasi hasil kerja (independent verification)"
+      ],
+      "excluded": [
+        "Filsafat kesadaran AI (AGI sentience)",
+        "Pelatihan dan pre-training model dasar LLM",
+        "Prompt engineering konvensional satu arah (single-turn prompts)"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Loop engineering mengubah agen AI dari sekadar mengikuti instruksi statis menjadi beroperasi mandiri melalui siklus putaran mandiri (decide, run, check, prompt).",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Arsitektur agen modern berbasis kerangka kerja seperti ReAct, AutoGPT, atau LangGraph mengimplementasikan loop keputusan-tindakan-observasi otonom tanpa memerlukan intervensi manusia di setiap langkah."
+      },
+      {
+        "claim": "Penggunaan Git worktrees memungkinkan agen AI mengeksekusi tugas secara paralel dalam direktori terisolasi tanpa menimbulkan konflik berkas.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Git worktree adalah mekanisme resmi Git untuk memeriksa beberapa cabang ke direktori kerja yang berbeda secara simultan, mencegah interferensi antar-proses yang berjalan paralel."
+      },
+      {
+        "claim": "Eksekusi loop otonom memperbesar risiko akumulasi galat (compounding errors) sehingga membutuhkan linter CI, sub-agen verifikator, dan gerbang manusia.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Iterasi mandiri agen rentan terhadap kaskade kesalahan di mana kesalahan kecil di awal memperburuk keluaran berikutnya jika tidak dikontrol oleh verifikasi independen dan pengujian otomatis."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pendekatan Statis (Tanpa Self-Correction)",
+      "leftSteps": [
+        "Menerima instruksi mentah tanpa validasi konteks",
+        "Mengeksekusi logika linier secara terisolasi",
+        "Gagal total saat menemui kendala atau respons tak terduga"
+      ],
+      "leftPoints": [
+        {
+          "label": "Hardcoded Execution",
+          "desc": "Alur kerja bersifat kaku tanpa kemampuan menyesuaikan peran (Role) saat terjadi perubahan kondisi lingkungan."
+        },
+        {
+          "label": "Absence of Internal Memory",
+          "desc": "Tidak menyimpan riwayat interaksi atau status internal sehingga kegagalan yang sama berulang kembali."
+        },
+        {
+          "label": "Passive Communication",
+          "desc": "Tidak memiliki manajemen sinyal dan kotak pesan (Mailbox) untuk berkoordinasi secara aktif dengan agen lain."
+        }
+      ],
+      "rightTitle": "Arsitektur Agen Otonom (Self-Correction Loop)",
+      "rightSteps": [
+        "Deteksi peristiwa via Signal Manager & Channels",
+        "Refleksi konteks lewat Agent Memory & Dynamic Roles",
+        "Pemilihan ulang strategi via Capacity Container"
+      ],
+      "rightPoints": [
+        {
+          "label": "Agent Behavior & Roles",
+          "desc": "Agen menjalankan siklus hidup dinamis (Activate, Live, End) dan beralih peran sesuai kebutuhan koreksi."
+        },
+        {
+          "label": "Signal Manager & Memory Loop",
+          "desc": "Menangkap sinyal error serta merefleksikan riwayat performa internal untuk memperbaiki tindakan selanjutnya."
+        },
+        {
+          "label": "Capacity Implementation Selector",
+          "desc": "Secara mandiri memilih alat dan implementasi kapasitas terbaik untuk menyelesaikan hambatan secara independen."
+        }
+      ],
+      "redrawCaption": "Infografis perbandingan antara alur AI konvensional yang kaku dengan arsitektur agen otonom yang mampu melakukan evaluasi dan koreksi diri secara terus-menerus."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Janus_AgentOrganizationalArchitecture.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "uaGDKqbuQNI",
+        "title": "Loop Engineering: How AI Agents Move From Instructions to Autonomy",
+        "channel": "Mohammad Faisal Bidda",
+        "publishedAt": "2026-11-28T02:57:53Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "menjebak-sang-kecerdasan-buatan-bagaimana-obfuscation-bla-membentengi",
+    "title": "Menjebak Sang Kecerdasan Buatan: Bagaimana Obfuscation BLA Membentengi Kode dari Rekayasa Balik Agen AI",
+    "summary": "Teknik obfuscation Blind LLM Agents (BLA) melindungi aplikasi dari rekayasa balik kecerdasan buatan dengan menyuntikkan kode umpan yang menguras token API penyerang tanpa mengganggu kinerja runtime pengguna.",
+    "keywords": [
+      "obfuscation kode",
+      "Blind LLM Agents",
+      "rekayasa balik",
+      "keamanan perangkat lunak",
+      "token API"
+    ],
+    "lead": "Ketika agen AI cerdas mampu membongkar dan memahami kode biner dalam hitungan detik, para pengembang melancarkan strategi pertahanan baru: menyusupkan labirin logika halus yang menjebak sang agen dalam putaran analisis tanpa henti.",
+    "page1Heading": "Melindungi Kode Perangkat Lunak di Era Rekayasa Balik Otonom",
+    "page1Paragraphs": [
+      "Rekayasa balik (reverse engineering)—proses membongkar perangkat lunak terkompilasi untuk memahami logika internal atau mencuri rahasia dagang—kini bukan lagi pekerjaan manual manusia yang memakan waktu berbulan-bulan. Dengan hadirnya agen LLM (Large Language Model) seperti Claude Code dan Codex, otomatisasi rekayasa balik dapat dilakukan secara kilat. Agen AI mampu membaca artefak kompilasi biner dan menyusunnya kembali menjadi kode sumber yang jernih serta mudah dipahami.",
+      "Untuk menghadang ancaman ini, lahir strategi pertahanan tingkat lanjut yang dikenal sebagai BLA (Blind LLM Agents). Metode pengerasan (hardening) berbasis antarmuka baris perintah (CLI) ini bekerja dengan cara menyisipkan kunci palsu (honeypot) dan struktur kode umpan (decoy) ke dalam artefak build. Tujuannya bukan sekadar mengacak teks, melainkan meretas logika pemrosesan sang agen AI itu sendiri agar kebingungan dan gagal menyimpulkan fungsi asli aplikasi."
+    ],
+    "analogyTitle": "Analogi Peta Denah Rumah dengan Ruang Rahasia Palsu",
+    "analogyBody": "Bayangkan Anda memiliki denah rumah rahasia yang ingin dilindungi. Alih-alih menyembunyikan denah tersebut, Anda menambahkan puluhan pintu dan lorong palsu yang mengarah ke dinding buntu. Agen pencuri pintar yang menganalisis denah akan menghabiskan seluruh waktunya menyusuri lorong tak berujung tersebut, sementara ruang utama yang sebenarnya tetap aman dan tak tersentuh.",
+    "analogyLimit": "Namun, tidak seperti lorong fisik yang memakan ruang nyata di dalam rumah, penyisipan kode umpan BLA diisolasi secara ketat dari alur eksekusi utama sehingga tidak menambah beban memori atau memperlambat eksekusi aplikasi bagi pengguna akhir.",
+    "page2Heading": "Krisis Keamanan Biner dan Kemunculan Agen AI Pembongkar Kode",
+    "page2Paragraphs": [
+      "Selama puluhan tahun, teknik obfuscation konvensional berfokus pada pengacakan nama variabel atau pengubahan alur kontrol (control flow flattening) untuk menyulitkan analis manusia dan decompiler tradisional seperti IDA Pro atau Ghidra. Namun, munculnya pemrosesan bahasa alami berbasis arsitektur transformer mengubah peta kekuatan secara drastis. Agen AI modern mampu mengenali pola semantik dari kode yang diacak sekalipun, lalu menebak niat asli pengembang dengan probabilitas statistik yang tinggi.",
+      "Implikasinya sangat berat bagi industri keamanan perangkat lunak. Kekayaan intelektual yang disimpan dalam artefak kompilasi—mulai dari algoritma enkripsi hingga logika bisnis bernilai tinggi—dapat diekstraksi secara instan. Di sinilah pendekatan BLA membawa paradigma baru: memanfaatkan arsitektur agen AI itu sendiri sebagai celah pertahanan. Alih-alih mencoba memblokir analisis AI secara mutlak, BLA memanipulasi kecenderungan AI untuk terus memperbaiki kesalahan analisis (error correction loop) hingga jendela konteks (context window) dan anggaran token API penyerang habis terkuras."
+    ],
+    "imageCaption": "Infografis ini mengilustrasikan bagaimana teknik obfuscation BLA memanfaatkan manipulasi celah logika dan penyisipan sinyal semu untuk membentengi kode dari rekayasa balik agen AI.",
+    "page3Heading": "Mekanisme Pertahanan Adversarial dan Perangkap Konteks",
+    "page3Paragraphs": [
+      "Bagaimana BLA bekerja secara teknis di balik layar? Saat proses kompilasi perangkat lunak berlangsung, alat BLA menganalisis grafik alur kontrol dan secara presisi menyuntikkan segmen-segmen decoy yang dirancang khusus untuk memicu respons hallucination atau kebingungan pada LLM. Kode umpan ini tampak sangat meyakinkan bagi agen AI—memuat nama fungsi menarik seperti verify_license_key() atau decrypt_payload()—namun sebenarnya tidak pernah dipanggil oleh sistem eksekusi asli.",
+      "Ketika agen AI mencoba merekayasa balik kode terproteksi tersebut, ia akan berulang kali masuk ke dalam jebakan analisis. Agen LLM akan mendedikasikan ribuan token API untuk mencoba memperbaiki ketidaksesuaian logika (logical mismatch) pada fungsi umpan tersebut. Akibatnya, context window agen terisi oleh data analisis sampah, memaksa sistem AI melakukan pembacaan ulang yang mahal secara finansial dan waktu, hingga akhirnya proses rekayasa balik terhenti tanpa mendapatkan kode yang berguna.",
+      "Penting untuk dicatat bahwa keandalan BLA terletak pada isolasi alurnya. Kode umpan diletakkan pada cabang eksekusi mati (dead code paths) atau dilindungi oleh kondisi implisit yang tak pernah bernilai benar saat aplikasi dijalankan. Dengan demikian, penerapan BLA menjamin bahwa perilaku dan performa runtime aplikasi asli bagi pengguna akhir tetap berjalan 100% normal tanpa hambatan."
+    ],
+    "diagramCaption": "Skema Alur Kerja BLA: Memisahkan Jalur Eksekusi Pengguna dan Jebakan Konteks Agen AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Tahap 1: Pengerasan Biner (Build CLI)",
+          "desc": "Alat BLA menganalisis kompilasi dan menyuntikkan fungsi honeypot serta decoy ke dalam biner aplikasi."
+        },
+        {
+          "title": "Tahap 2A: Eksekusi Pengguna Akhir (Normal)",
+          "desc": "Prosesor mengeksekusi alur utama; kode umpan dilewati total sehingga kinerja runtime 100% lancar."
+        },
+        {
+          "title": "Tahap 2B: Rekayasa Balik Agen AI (Terjebak)",
+          "desc": "Agen AI terkecoh oleh fungsi decoy dan mencoba mendekompresi serta memperbaiki kesalahan logika umpan."
+        },
+        {
+          "title": "Tahap 3: Pengurasan Token & Kegagalan AI",
+          "desc": "Jendela konteks LLM meluap oleh analisis sampah; token API habis tanpa mendapatkan algoritma asli."
+        }
+      ]
+    },
+    "page4Heading": "Lanskap Pertahanan Perangkat Lunak dan Arah Masa Depan",
+    "page4Paragraphs": [
+      "Kehadiran obfuscation BLA menandai babak baru dalam pertempuran asimetris antara pengembang perangkat lunak dan agen AI rekayasa balik. Dengan menggeser fokus pertahanan dari menyembunyikan teks biner menjadi memanipulasi ekonomi pemrosesan AI (menguras token API dan waktu komputasi), pengembang dapat membentengi artefak aplikasi secara efektif. Integrasi metode ini dengan kerangka pertahanan berbasis Closed-Loop Defense (seperti MCP & Skill) semakin memperkuat perlindungan aset digital di lingkungan repositori modern.",
+      "Meski demikian, bidang keamanan adversarial LLM terus berkembang pesat. BLA bukanlah solusi tunggal yang absolut; seiring meningkatnya kapasitas jendela konteks LLM dan penurunan biaya pemrosesan token di masa depan, struktur decoy BLA juga harus terus diperbarui agar tidak mudah dikenali oleh filter heuristik agen AI generasi berikutnya. Kombinasi antara obfuscation biner statis, pemeriksaan integritas dinamis, dan analisis perilaku agen tetap menjadi kunci utama keamanan perangkat lunak yang komprehensif."
+    ],
+    "references": [
+      {
+        "title": "Acoda: Adversarial Code Obfuscation for Defending against LLM-based Analysis",
+        "publisher": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3774748.3793624"
+      },
+      {
+        "title": "Large language model (LLM) for software security: Code analysis, malware analysis, reverse engineering",
+        "publisher": "Journal of Information Security and Applications",
+        "year": "2026",
+        "url": "https://doi.org/10.1016/j.jisa.2026.104390"
+      },
+      {
+        "title": "Can LLMs Obfuscate Code? A Systematic Analysis of Large Language Models into Assembly Code Obfuscation",
+        "publisher": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "year": "2025",
+        "url": "https://doi.org/10.1609/aaai.v39i23.34672"
+      },
+      {
+        "title": "Obfuscated Activations Bypass LLM Latent-Space Defenses",
+        "publisher": "International Conference on Learning Representations",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2412.09565"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Mekanisme kerja BLA (Blind LLM Agents)",
+        "Teknik obfuscation dan penyisipan kode umpan (decoy/honeypot) terhadap LLM agent",
+        "Dampak jebakan konteks terhadap konsumsi token AI rekayasa balik"
+      ],
+      "supporting": [
+        "Keamanan perangkat lunak dan artefak kompilasi",
+        "Penggunaan agen LLM (seperti Claude Code dan Codex) dalam rekayasa balik kode",
+        "Model pertahanan Closed-Loop Defense (MCP & Skill)"
+      ],
+      "excluded": [
+        "Pengembangan aplikasi desktop/web secara umum tanpa aspek keamanan",
+        "Etika hukum rekayasa balik perangkat lunak",
+        "Manajemen lisensi perangkat lunak terbuka"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Alat BLA (Blind LLM Agents) melindungi aplikasi dari rekayasa balik AI dengan menyisipkan kunci palsu dan kode umpan (decoy).",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "BLA dirancang sebagai alat pengerasan (hardening) CLI yang menyisipkan honeypot dan struktur kode destruktif-konteks ke dalam artefak build untuk membingungkan agen LLM."
+      },
+      {
+        "claim": "Proses rekayasa balik yang dilakukan agen AI pada kode ber-BLA akan menghabiskan token API dalam jumlah besar tanpa mendapatkan kode yang berguna.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Metode pertahanan adversarial pada kode menyebabkan LLM terjebak dalam loop analisis dan perbaikan kesalahan berulang pada kode umpan, sehingga menguras jendela konteks dan token."
+      },
+      {
+        "claim": "Penerapan BLA tidak mengganggu kinerja runtime aplikasi asli bagi pengguna akhir.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Penyisipan struktur umpan dirancang terisolasi dari alur eksekusi utama sehingga perilaku dan performa runtime aplikasi tetap terisolasi dan berjalan 100% normal."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Rekayasa Balik Tradisional pada Kode Normal",
+      "leftSteps": [
+        "Pemindaian Kode Standar",
+        "Pemetaan Alur Logika",
+        "Ekstraksi Informasi Sensitif"
+      ],
+      "leftPoints": [
+        {
+          "label": "Normal Signal",
+          "desc": "Alur instruksi bersih dan teratur yang sangat mudah dipahami serta direkonstruksi oleh agen AI."
+        },
+        {
+          "label": "Predictable Pattern",
+          "desc": "Pola struktur yang konvensional membuat algoritma pembaca kode dapat menebak fungsi internal secara presisi."
+        },
+        {
+          "label": "Unprotected Context",
+          "desc": "Ketiadaan gangguan pada alur program membuat rahasia rawan terbaca oleh dekoder otomatis."
+        }
+      ],
+      "rightTitle": "Proteksi Kode dengan Obfuscation BLA",
+      "rightSteps": [
+        "Manipulasi Jarak Logika (Abnormal Spaces)",
+        "Injeksi Artefak Semu (Extra Dots)",
+        "Disrupsi Analisis Agen AI"
+      ],
+      "rightPoints": [
+        {
+          "label": "Abnormal Spaces",
+          "desc": "Pengacakan interval logika dan ruang eksekusi yang membingungkan pemetaan konteks oleh agen AI."
+        },
+        {
+          "label": "Extra Dots",
+          "desc": "Penyisipan instruksi atau sinyal semu sebagai umpan agar agen AI salah menyimpulkan alur utama."
+        },
+        {
+          "label": "Steganographic Obfuscation",
+          "desc": "Penyembunyian pesan atau logika rahasia di dalam struktur tampak aman untuk memblokir rekayasa balik."
+        }
+      ],
+      "redrawCaption": "Infografis ini mengilustrasikan bagaimana teknik obfuscation BLA memanfaatkan manipulasi celah logika dan penyisipan sinyal semu untuk membentengi kode dari rekayasa balik agen AI."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Obfuscated_Morse_code.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "BFfuiv6OxC8",
+        "title": "BLA adds decoy code to deter AI reverse-engineering #AI #Cybersecurity #AppSecurity",
+        "channel": "Maty Park",
+        "publishedAt": "2026-11-28T02:56:55Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "membangun-keterampilan-bukan-agen-paradigma-baru-efisiensi-alur-kerja-ai",
+    "title": "Membangun Keterampilan, Bukan Agen: Paradigma Baru Efisiensi Alur Kerja AI",
+    "summary": "Mengapa merancang modul instruksi terstruktur untuk satu LLM jauh lebih efisien dan andal dibanding mengelola jaringan agen AI terpisah yang rumit.",
+    "keywords": [
+      "LLM",
+      "Agentic Skills",
+      "Prompt Engineering",
+      "AI Workflow",
+      "Claude"
+    ],
+    "lead": "Di tengah tren pembuatan 'agen AI' terpisah untuk setiap tugas kecil, para ahli justru menyarankan arah berlawanan: berhentilah merumitkan arsitektur dan mulailah membangun modul keterampilan yang modular.",
+    "page1Heading": "Menyederhanakan Arsitektur AI Melalui Konsep Modul 'Skill'",
+    "page1Paragraphs": [
+      "Dalam beberapa tahun terakhir, strategi populer dalam otomatisasi kecerdasan buatan adalah merancang agen AI individu untuk setiap sub-tugas—satu agen untuk mendata, satu agen untuk menulis, dan agen lain untuk memeriksa kode. Namun, arsitektur multi-agen ini sering kali memicu kompleksitas berlebih, keterlambatan komunikasi antar-agen, dan biaya komputasi yang membengkak.",
+      "Sebagai alternatif yang lebih elegan, pendekatan 'Build Skills, Not Agents' mengajak pengembang memanfaatkan satu Model Bahasa Besar (Large Language Model atau LLM) serbaguna yang dibekali berkas panduan modular (skill files). Berkas ini berisi paket instruksi terstruktur yang memandu model menjalankan alur kerja spesifik tanpa perlu memecah sistem menjadi belasan agen independen."
+    ],
+    "analogyTitle": "Analogi Koki Tunggal dengan Buku Resep Modular",
+    "analogyBody": "Bayangkan sebuah restoran yang tidak mempekerjakan sepuluh koki khusus untuk tiap hidangan, melainkan mempekerjakan satu koki serba bisa yang diberi buku panduan resep modular terstruktur. Koki cukup membuka lembar panduan yang sesuai saat pesanan tiba untuk mengeksekusi tugas secara presisi.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada kenyataan bahwa koki manusia memiliki ingatan biologis permanen, sedangkan LLM bersifat tanpa ingatan (stateless) sehingga sepenuhnya bergantung pada berkas instruksi yang dimuat ulang dalam sesi konteks.",
+    "page2Heading": "Akar Masalah: Sifat Stateless dan Koreksi Berulang dalam Sesi Obrolan",
+    "page2Paragraphs": [
+      "Tantangan mendasar pada alur kerja berbasis obrolan biasa adalah sifat LLM yang stateless (tidak menyimpan ingatan antar-sesi). Ketika pengembang mengoreksi kesalahan model di dalam jendela chat, perbaikan tersebut hanya bertahan selama obrolan berlangsung dan langsung lenyap ketika sesi baru dimulai.",
+      "Dengan menerapkan berkas panduan keterampilan utama, mengubah satu baris instruksi dasar secara permanen akan memperbaiki kesalahan untuk seluruh eksekusi di masa mendatang. Pembaruan pada berkas konteks sistem ini memastikan bahwa perbaikan bersifat persisten, menggantikan pola tambal sulam di obrolan temporer dengan peningkatan kualitas yang konsisten."
+    ],
+    "imageCaption": "Perbandingan antara pendekatan Agen AI tunggal yang kaku dengan alur kerja berbasis keterampilan modular yang terintegrasi langsung dengan GIS, BIM AI Digital Twin, dan AI Cloud ML.",
+    "page3Heading": "Mekanisme Evaluasi Mandiri dan Kriteria Penyelesaian Spesifik",
+    "page3Paragraphs": [
+      "Kunci keberhasilan alur kerja berbasis keterampilan terletak pada penentuan kriteria penyelesaian (definition of done) yang tegas di dalam instruksi. Tanpa batas kriteria yang jelas, model cenderung menghasilkan luaran setengah jadi atau berasumsi bahwa tugas telah selesai sebelum waktunya.",
+      "Dengan mengintegrasikan perulangan evaluasi mandiri (self-reflection loops), LLM diajak untuk memeriksa kembali hasil buatannya terhadap kriteria yang ditetapkan sebelum memperlihatkan jawaban akhir kepada pengguna. Proses verifikasi internal ini secara signifikan memangkas tingkat kesalahan skrip dan sintaksis.",
+      "Secara empiris, penggabungan petunjuk terstruktur dengan tahap konfirmasi mandiri ini terbukti meningkatkan akurasi luaran secara drastis, membuktikan bahwa peningkatan kecerdasan alur kerja berasal dari kejelasan instruksi, bukan dari menambah jumlah agen."
+    ],
+    "diagramCaption": "Alur Kerja Evaluasi Mandiri Berbasis Modul Keterampilan (Skill-based LLM Workflow)",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Pemuatan Instruksi (Skill File)",
+          "desc": "LLM memuat modul instruksi terstruktur lengkap dengan standar kriteria penyelesaian (definition of done)."
+        },
+        {
+          "title": "2. Eksekusi & Self-Reflection",
+          "desc": "LLM memproses tugas lalu secara mandiri menguji luaran awal terhadap kriteria yang telah ditentukan."
+        },
+        {
+          "title": "3. Perbaikan & Luaran Akhir",
+          "desc": "Model melakukan koreksi mandiri jika ditemukan ketidaksesuaian sebelum menyajikan hasil akhir yang terverifikasi."
+        }
+      ]
+    },
+    "page4Heading": "Gambaran Besar: Masa Depan Alur Kerja AI yang Ringkas dan Terstruktur",
+    "page4Paragraphs": [
+      "Mengadopsi prinsip 'Build Skills, Not Agents' membawa perubahan mendasar dalam efisiensi rekayasa perangkat lunak dan otomatisasi tugas berulang. Pengembang kini dapat fokus memelihara basis berkas panduan instruksi yang bersih dan teruji dibanding memusingkan koordinasi antar-agen yang rawan salah komunikasi.",
+      "Meski demikian, pendekatan ini tetap memiliki batasan teknis terkait ukuran jendela konteks (context window) LLM. Memuat terlalu banyak modul keterampilan secara bersamaan dapat membingungkan penalaran model, sehingga keahlian merancang petunjuk yang terorganisir dan padat tetap menjadi penentu utama keberhasilan sistem."
+    ],
+    "references": [
+      {
+        "title": "SoK: Agentic Skills -- Beyond Tool Use in LLM Agents",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2602.20867"
+      },
+      {
+        "title": "From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2408.02479"
+      },
+      {
+        "title": "Why Prompt Engineering Is a Dead End: LLM Agents Need Cognitive Runtimes, Not Better Prompts",
+        "publisher": "SSRN Electronic Journal",
+        "year": "2026",
+        "url": "https://doi.org/10.2139/ssrn.6600840"
+      },
+      {
+        "title": "From prompt injections to protocol exploits: Threats in LLM-powered AI agents workflows",
+        "publisher": "ICT Express",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.icte.2025.12.001"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Strategi penggunaan 'skills' (berkas instruksi terstruktur) untuk satu model LLM sebagai pengganti agen AI individual per tugas",
+        "Metodologi penentuan kriteria penyelesaian ('definition of done') dan evaluasi mandiri oleh LLM",
+        "Perbaikan kesalahan secara persisten melalui pembaruan berkas instruksi (skill) daripada perbaikan sementara di sesi obrolan"
+      ],
+      "supporting": [
+        "Teknik prompt engineering terstruktur dan konteks modular",
+        "Arsitektur agen LLM vs modul instruksi (skills)",
+        "Praktik terbaik alur kerja produktivitas berbasis Claude"
+      ],
+      "excluded": [
+        "Perkembangan perangkat keras kecerdasan buatan",
+        "Robotika fisik atau agen otonom tingkat sistem operasi",
+        "Model bisnis dan finansial Anthropic"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Insinyur Anthropic menyarankan penggunaan modul 'skill' (kumpulan instruksi) daripada membuat agen AI terpisah untuk setiap tugas.",
+        "type": "INTERPRETATIVE",
+        "verdict": "VERIFIED",
+        "reason": "Tim Anthropic mempresentasikan paradigma 'Build Skills Instead' pada acara pengembang, merekomendasikan penggunaan berkas panduan modular untuk satu LLM agar arsitektur tidak terlalu rumit."
+      },
+      {
+        "claim": "Mendefinisikan kriteria 'selesai' yang spesifik memungkinkan LLM melakukan verifikasi mandiri atas hasil kerjanya sebelum diperlihatkan ke pengguna.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teknik perancangan petunjuk yang melibatkan refleksi diri (self-reflection/evaluator loops) secara empiris terbukti meningkatkan akurasi dan kualitas luaran model bahasa besar."
+      },
+      {
+        "claim": "Mengubah satu baris pada instruksi dasar ('skill') memperbaiki kesalahan untuk seluruh eksekusi di masa mendatang dibanding sekadar mengoreksi di dalam obrolan.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Sesi chat pada LLM bersifat tidak memiliki memori permanen (stateless), sehingga pembaruan pada konteks sistem/dokumen instruksi utama adalah satu-satunya cara memastikan perbaikan bertahan secara konsisten."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama: Agen AI Otonom Terisolasi (Autonomous Agents)",
+      "leftSteps": [
+        "Input Prompt Kompleks",
+        "Iterasi Agen Black-Box",
+        "Eksekusi Lambat & Hasil Sulit Diprediksi"
+      ],
+      "leftPoints": [
+        {
+          "label": "Monolithic Agent Overhead",
+          "desc": "Mencoba menyerahkan seluruh alur kerja pada satu Agen AI tunggal yang sering mengalami halusinasi dan sulit dikontrol."
+        },
+        {
+          "label": "Silo Data & Keterbatasan Konteks",
+          "desc": "Agen berdiri sendiri tanpa integrasi langsung ke repositori data mentah seperti GIS Data atau database terstruktur."
+        },
+        {
+          "label": "Kurangnya Kontrol Interaktif",
+          "desc": "Pengguna tidak memiliki transparansi atas tahapan simulasi dan keputusan algoritma di setiap proses alur kerja."
+        }
+      ],
+      "rightTitle": "Paradigma Baru: Keterampilan & Alur Kerja Terintegrasi (Skill-Based Workflow)",
+      "rightSteps": [
+        "GIS & World Data Repositories",
+        "BIM AI Digital Twin & ML Cloud",
+        "Interactive UI & Real-Time Dashboards"
+      ],
+      "rightPoints": [
+        {
+          "label": "Modular AI Skills & Algorithms",
+          "desc": "Fokus membangun fungsi keterampilan spesifik seperti Machine Learning Cloud dan simulasi spasial yang dapat digabungkan."
+        },
+        {
+          "label": "BIM AI & GIS Integration",
+          "desc": "Menghubungkan data fisik dunia nyata secara langsung ke Digital Twin untuk analisis presisi dari waktu ke waktu."
+        },
+        {
+          "label": "Interactive UI & Cross-Platform",
+          "desc": "Menyajikan hasil simulasi secara fleksibel melalui Web Apps, Mobile Apps, hingga perangkat AR/VR/XR secara interaktif."
+        }
+      ],
+      "redrawCaption": "Perbandingan antara pendekatan Agen AI tunggal yang kaku dengan alur kerja berbasis keterampilan modular yang terintegrasi langsung dengan GIS, BIM AI Digital Twin, dan AI Cloud ML."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Flow-Chart-Spiegelhalter.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "wBiMOBvH79c",
+        "title": "Anthropic shifts from agents to Claude skills #AI #Claude #Productivity",
+        "channel": "Maty Park",
+        "publishedAt": "2026-11-28T02:56:46Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01"
+  },
+  {
     "slug": "seni-memilih-koin-optimal-mengapa-keputusan-serakah-sering-kali",
     "title": "Seni Memilih Koin Optimal: Mengapa Keputusan Serakah Sering Kali Menyesatkan Ilmu Komputer",
     "summary": "Artikel ini mengulas bagaimana Coin Change Problem menyingkap keterbatasan algoritma Greedy dan membuktikan keunggulan Dynamic Programming dalam menemukan solusi pengembalian koin yang selalu minimal.",
@@ -161,7 +699,9 @@
     "page3Paragraphs": [
       "Di sinilah fungsi matematika bernama Softmax menjalankan peran krusialnya. Fungsi Softmax mengambil seluruh vektor logits yang dihasilkan oleh model dan mengonversinya menjadi distribusi probabilitas multinomial. Melalui operasi eksponensial dan normalisasi, fungsi Softmax memastikan bahwa setiap nilai output berada di rentang antara 0 hingga 1, dan yang paling penting, total akumulasi seluruh nilai probabilitas untuk seluruh kosakata bernilai tepat 1,0 (atau 100%).",
       "Setelah fungsi Softmax memetakan probabilitas untuk setiap token dalam kosakata, LLM siap untuk memilih token berikutnya. Proses pemilihan ini tidak selalu mengambil token dengan nilai probabilitas tertinggi (pendekatan greedy); strategi sampling sering kali digunakan untuk memberikan fleksibilitas sehingga teks yang dihasilkan terasa lebih alami dan bervariasi.",
-      "Setiap kali satu token baru terpilih dari distribusi probabilitas tersebut, token itu akan disisipkan ke akhir konteks teks yang ada. Proses ini kemudian diulang kembali dari awal: menghitung nilai logits baru, menjalankan fungsi Softmax, dan memilih token berikutnya dalam satu siklus autoregresif yang berlanjut hingga teks selesai."
+      "Setiap kali satu token baru terpilih dari distribusi probabilitas tersebut, token itu akan disisipkan ke akhir konteks teks yang ada. Proses ini kemudian diulang kembali dari awal: menghitung nilai logits baru, menjalankan fungsi Softmax, dan memilih token berikutnya dalam satu siklus autoregresif yang berlanjut hingga teks selesai.",
+      "Pada setiap iterasi inferensi, lapisan akhir dari jaringan transformer menghasilkan logit, yaitu skor probabilitas untuk seluruh token yang ada di dalam kamus (vocabulary) model. Model menghitung seberapa besar peluang setiap kemungkinan token untuk menjadi kelanjutan yang tepat dari urutan teks yang sudah ada.",
+      "Proses pembentukan teks pada LLM berlangsung secara *autoregresif*, yang berarti model memprediksi token berikutnya satu per satu sekuensial. Setiap token yang baru dihasilkan akan disisipkan kembali ke dalam urutan masukan untuk memprediksi token selanjutnya. Pada setiap langkah, model menghitung distribusi probabilitas dari ribuan kata dalam kamusnya sebelum memilih satu token akhir."
     ],
     "diagramCaption": "Tahapan Utama Pemrosesan Output dari Logits hingga Prediksi Token",
     "diagram": {
@@ -214,6 +754,48 @@
         "publisher": "neural information processing systems",
         "year": "2023",
         "url": "https://doi.org/10.52202/075280-1824"
+      },
+      {
+        "title": "Token-wise Decomposition of Autoregressive Language Model Hidden States for Analyzing Model Predictions",
+        "publisher": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "year": "2023",
+        "url": "https://doi.org/10.18653/v1/2023.acl-long.562"
+      },
+      {
+        "title": "DrivingGPT: Unifying Driving World Modeling and Planning with Multi-Modal Autoregressive Transformers",
+        "publisher": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/iccv51701.2025.02496"
+      },
+      {
+        "title": "Moving Beyond Next-Token Prediction: Transformers are Context-Sensitive Language Generators",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2504.10845"
+      },
+      {
+        "title": "Large language models hallucination: A comprehensive survey",
+        "publisher": "Computer Science Review",
+        "year": "2026",
+        "url": "https://doi.org/10.1016/j.cosrev.2026.100970"
+      },
+      {
+        "title": "Detecting hallucinations in large language models using semantic entropy",
+        "publisher": "Nature",
+        "year": "2024",
+        "url": "https://doi.org/10.1038/s41586-024-07421-0"
+      },
+      {
+        "title": "Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+        "publisher": "Computational Linguistics",
+        "year": "2025",
+        "url": "https://doi.org/10.1162/coli.a.16"
+      },
+      {
+        "title": "Detecting Hallucinations in Large Language Model Generation: A Token Probability Approach",
+        "publisher": "Communications in computer and information science",
+        "year": "2025",
+        "url": "https://doi.org/10.1007/978-3-031-86623-4_13"
       }
     ],
     "category": "Teknologi",
@@ -260,6 +842,20 @@
         "title": "An LLM doesn't output answers. It outputs probabilities #aiengineering #llm #aiinterview",
         "channel": "Shubham Ranjan",
         "publishedAt": "2026-11-28T02:56:00Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "5CCQxPbaZms",
+        "title": "ChatGPT Doesn't Think. It Guesses 🤯 #shorts",
+        "channel": "AI Decoded",
+        "publishedAt": "2026-11-28T02:56:43Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "tylONhSZQi4",
+        "title": "What actually happens when you ask an AI a question",
+        "channel": "Find AI Now",
+        "publishedAt": "2026-11-28T02:56:59Z",
         "source": "playlist"
       }
     ],

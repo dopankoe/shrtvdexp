@@ -159,6 +159,20 @@
           <strong>An LLM doesn't output answers. It outputs probabilities #aiengineering #llm #aiinterview</strong>
           <span>Shubham Ranjan &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=5CCQxPbaZms&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/5CCQxPbaZms/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>ChatGPT Doesn't Think. It Guesses 🤯 #shorts</strong>
+          <span>AI Decoded &middot; Buka di Playlist</span>
+        </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=tylONhSZQi4&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/tylONhSZQi4/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>What actually happens when you ask an AI a question</strong>
+          <span>Find AI Now &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -176,6 +190,8 @@
         <p>Di sinilah fungsi matematika bernama Softmax menjalankan peran krusialnya. Fungsi Softmax mengambil seluruh vektor logits yang dihasilkan oleh model dan mengonversinya menjadi distribusi probabilitas multinomial. Melalui operasi eksponensial dan normalisasi, fungsi Softmax memastikan bahwa setiap nilai output berada di rentang antara 0 hingga 1, dan yang paling penting, total akumulasi seluruh nilai probabilitas untuk seluruh kosakata bernilai tepat 1,0 (atau 100%).</p>
 <p>Setelah fungsi Softmax memetakan probabilitas untuk setiap token dalam kosakata, LLM siap untuk memilih token berikutnya. Proses pemilihan ini tidak selalu mengambil token dengan nilai probabilitas tertinggi (pendekatan greedy); strategi sampling sering kali digunakan untuk memberikan fleksibilitas sehingga teks yang dihasilkan terasa lebih alami dan bervariasi.</p>
 <p>Setiap kali satu token baru terpilih dari distribusi probabilitas tersebut, token itu akan disisipkan ke akhir konteks teks yang ada. Proses ini kemudian diulang kembali dari awal: menghitung nilai logits baru, menjalankan fungsi Softmax, dan memilih token berikutnya dalam satu siklus autoregresif yang berlanjut hingga teks selesai.</p>
+<p>Pada setiap iterasi inferensi, lapisan akhir dari jaringan transformer menghasilkan logit, yaitu skor probabilitas untuk seluruh token yang ada di dalam kamus (vocabulary) model. Model menghitung seberapa besar peluang setiap kemungkinan token untuk menjadi kelanjutan yang tepat dari urutan teks yang sudah ada.</p>
+<p>Proses pembentukan teks pada LLM berlangsung secara *autoregresif*, yang berarti model memprediksi token berikutnya satu per satu sekuensial. Setiap token yang baru dihasilkan akan disisipkan kembali ke dalam urutan masukan untuk memprediksi token selanjutnya. Pada setiap langkah, model menghitung distribusi probabilitas dari ribuan kata dalam kamusnya sebelum memilih satu token akhir.</p>
         <figure class="diagram-box"><div class="diagram-title">Tahapan Utama Pemrosesan Output dari Logits hingga Prediksi Token</div><div class="vis-flow">
         <div class="vis-flow-item">
           <div class="vis-flow-rail">
@@ -233,7 +249,14 @@
         <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.48550/arxiv.2404.19737" target="_blank" rel="noopener noreferrer">Better &amp; Faster Large Language Models via Multi-token Prediction</a> <span class="ref-meta">(International Conference on Machine Learning, 2024)</span></li>
 <li><a href="https://doi.org/10.48550/arxiv.2510.04285" target="_blank" rel="noopener noreferrer">Probing Geometry of Next Token Prediction Using Cumulant Expansion of the Softmax Entropy</a> <span class="ref-meta">(arXiv, 2025)</span></li>
 <li><a href="https://doi.org/10.48550/arxiv.2408.15417" target="_blank" rel="noopener noreferrer">Implicit Geometry of Next-token Prediction: From Language Sparsity Patterns to Model Representations</a> <span class="ref-meta">(arXiv, 2024)</span></li>
-<li><a href="https://doi.org/10.52202/075280-1824" target="_blank" rel="noopener noreferrer">Token-Scaled Logit Distillation for Ternary Weight Generative Language Models</a> <span class="ref-meta">(neural information processing systems, 2023)</span></li></ul></footer>
+<li><a href="https://doi.org/10.52202/075280-1824" target="_blank" rel="noopener noreferrer">Token-Scaled Logit Distillation for Ternary Weight Generative Language Models</a> <span class="ref-meta">(neural information processing systems, 2023)</span></li>
+<li><a href="https://doi.org/10.18653/v1/2023.acl-long.562" target="_blank" rel="noopener noreferrer">Token-wise Decomposition of Autoregressive Language Model Hidden States for Analyzing Model Predictions</a> <span class="ref-meta">(Proceedings of the conference - Association for Computational Linguistics. Meeting, 2023)</span></li>
+<li><a href="https://doi.org/10.1109/iccv51701.2025.02496" target="_blank" rel="noopener noreferrer">DrivingGPT: Unifying Driving World Modeling and Planning with Multi-Modal Autoregressive Transformers</a> <span class="ref-meta">(IEEE/CVF International Conference on Computer Vision (ICCV), 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2504.10845" target="_blank" rel="noopener noreferrer">Moving Beyond Next-Token Prediction: Transformers are Context-Sensitive Language Generators</a> <span class="ref-meta">(arXiv, 2025)</span></li>
+<li><a href="https://doi.org/10.1016/j.cosrev.2026.100970" target="_blank" rel="noopener noreferrer">Large language models hallucination: A comprehensive survey</a> <span class="ref-meta">(Computer Science Review, 2026)</span></li>
+<li><a href="https://doi.org/10.1038/s41586-024-07421-0" target="_blank" rel="noopener noreferrer">Detecting hallucinations in large language models using semantic entropy</a> <span class="ref-meta">(Nature, 2024)</span></li>
+<li><a href="https://doi.org/10.1162/coli.a.16" target="_blank" rel="noopener noreferrer">Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models</a> <span class="ref-meta">(Computational Linguistics, 2025)</span></li>
+<li><a href="https://doi.org/10.1007/978-3-031-86623-4_13" target="_blank" rel="noopener noreferrer">Detecting Hallucinations in Large Language Model Generation: A Token Probability Approach</a> <span class="ref-meta">(Communications in computer and information science, 2025)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

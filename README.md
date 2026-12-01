@@ -1,4 +1,4 @@
-# Katalog Pengetahuan YouTube Otomatis (100% Gratis, Tanpa Google Sheets)
+# Katalog Pengetahuan YouTube Otomatis
 
 Sistem otomasi tanpa server berbayar yang mengubah video pendek dari **Playlist YouTube** dan arsip **Liked Videos** lama Anda menjadi katalog web publik berformat artikel digital satu halaman A4—lengkap dengan verifikasi fakta tiga tingkat, taksonomi kategori dinamis, penggabungan video berkemiripan tinggi (>= 85%), diagram SVG, dan animasi CSS ringan.
 

@@ -649,11 +649,11 @@ KANDIDAT SUMBER NYATA DARI OPENALEX & WIKIPEDIA (prioritaskan memakai tautan nya
 ${JSON.stringify(externalSources)}
 
 ATURAN EDITORIAL WAJIB:
-1. GAYA BAHASA & ISTILAH: Bahasa Indonesia natural, mengalir, hangat, manusiawi, mudah dipahami orang awam, namun tetap akurat secara akademis. Pertahankan istilah teknis asli bahasa Inggris jika terjemahannya janggal (contoh: HBM, GPU, bandwidth, quantum entanglement) dan jelaskan maknanya secara ringkas saat pertama disebut.
+1. GAYA BAHASA & ISTILAH: Bahasa Indonesia natural,tidak kaku, tidak terkesan buatan robot, tidak generik, mengalir, hangat, manusiawi, mudah dipahami orang awam, namun tetap akurat secara akademis. Pertahankan istilah teknis asli bahasa Inggris jika terjemahannya janggal (contoh: HBM, GPU, bandwidth, quantum entanglement) dan jelaskan maknanya secara ringkas saat pertama disebut.
 2. LARANGAN KERAS: JANGAN PERNAH menyebut "YouTube", "video", "video pendek", "Shorts", "kreator", atau "konten ini" di dalam judul, ringkasan, maupun isi artikel.
 3. KONTROL RUANG LINGKUP: Hanya bahas materi di dalam "topicScope.core" dan "topicScope.supporting". Jangan melebar ke "excluded".
 4. ANALOGI: Sertakan 1 analogi sehari-hari di Halaman 1, DAN WAJIB sebutkan keterbatasan analogi tersebut dalam 1 kalimat agar tidak menyesatkan secara ilmiah.
-5. STRUKTUR 4 HALAMAN FLEKSIBEL (sesuaikan alur dengan jenis topik — teknologi, sejarah, arkeologi, filsafat, atau misteri):
+5. STRUKTUR 4 HALAMAN FLEKSIBEL (sesuaikan alur dengan jenis topik — teknologi, sains eksakta, sains non eksakta, sejarah, arkeologi, militer, filsafat, atau misteri):
    - HALAMAN 1 (Pengantar & Fondasi Konsep Dasar): Judul menarik, lead, 2-3 paragraf konsep dasar ramah awam, plus kotak analogi + keterbatasannya.
    - HALAMAN 2 (Konteks & Akar Masalah / Latar Belakang): 2-3 paragraf yang menjelaskan mengapa topik ini penting, konteks historis/ilmiahnya, atau masalah yang ingin dipecahkan (halaman ini juga akan memuat infografis perbandingan 2 kolom dari gambar referensi).
    - HALAMAN 3 (Pembahasan Utuh & Mekanisme Mendalam): 2-3 paragraf inti yang membahas mekanisme, bukti, atau argumen utama secara tuntas, disertai 1 objek "diagram" HTML+CSS terstruktur (BUKAN SVG mentah!) bertipe "flow", "comparison", atau "layers".

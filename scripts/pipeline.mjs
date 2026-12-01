@@ -528,14 +528,6 @@ async function callGemini({ model, parts, expectJson = true }) {
        currentModel = fallbackChain[nextIdx];
        console.warn(`Model sebelumnya kena ${e.status}, langsung beralih ke ${currentModel}.`);
       }
-        attempt >= 3 &&
-        currentModel === MODEL_ANALYSIS &&
-        MODEL_FALLBACK &&
-        MODEL_FALLBACK !== MODEL_ANALYSIS
-      ) {
-        console.warn(`${MODEL_ANALYSIS} masih padat, beralih ke ${MODEL_FALLBACK}.`);
-        currentModel = MODEL_FALLBACK;
-      }
 
       const waitMs = Math.min(attempt, 4) * RETRY_BASE_MS;
       console.warn(

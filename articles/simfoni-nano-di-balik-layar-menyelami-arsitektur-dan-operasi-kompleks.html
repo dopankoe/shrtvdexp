@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simfoni Nano di Balik Layar: Menyelami Arsitektur dan Operasi Kompleks DRAM — Selisik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; padding:10px 16px; background:rgba(255,255,255,.92); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge, .mini-badge { display:inline-flex; align-items:center; gap:6px; font-weight:600; border-radius:999px; }
+  .badge { font-size:12px; padding:4px 11px; }
+  .badge::before { content:""; width:7px; height:7px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .mini-badge { font-size:10.5px; padding:2px 8px; flex-shrink:0; margin-top:2px; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-mix { background:#EFF6FF; color:#1E40AF; } .badge-mix::before { background:#3B82F6; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .badge-mute { background:#F3F4F6; color:#374151; } .badge-mute::before { background:#6B7280; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:6px 12px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding:0 5px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1320px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4vw,44px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:none; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(22px,2.8vw,36px); }
+  .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
+  .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(23px,3vw,32px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; line-height:1.25; }
+  p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:260px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
+  .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
+  .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+  .src-vid-wrap { margin-top:16px; padding-top:10px; border-top:1px dashed var(--hair); font-size:9.5pt; color:var(--mute); }
+  .src-vid-card { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:6px 10px; margin-top:6px; }
+  .src-vid-thumb { width:68px; height:38px; object-fit:cover; border-radius:4px; flex-shrink:0; }
+  .src-vid-info { font-size:9.5pt; line-height:1.3; }
+  .src-vid-info strong { color:var(--accent); display:block; }
+  .src-vid-info span { color:var(--mute); font-size:8.5pt; }
+
+  /* Panel Hasil Pemeriksaan Klaim */
+  .audit-panel { margin:14px 0 16px; background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:12px 14px; }
+  .audit-head { font-family:'Space Grotesk',sans-serif; font-size:13.5px; font-weight:700; color:var(--ink); margin-bottom:10px; }
+  .audit-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .audit-list li { display:flex; align-items:flex-start; gap:10px; font-size:9.8pt; line-height:1.4; }
+  .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
+  .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
+
+  /* 3 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.35; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .ref-meta { color:var(--mute); font-size:11.5px; }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12.5px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-10deg) translateX(14px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(10deg) translateX(-14px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .audit-list li{flex-direction:column; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Sebelumnya</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 4</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Berikutnya &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01 / 04</span></div>
+        <h1>Simfoni Nano di Balik Layar: Menyelami Arsitektur dan Operasi Kompleks DRAM</h1>
+        <p class="lead">Setiap kali kita membuka aplikasi di gawai atau mengetik dokumen di komputer, miliaran transistor dan kapasitor mikroskopis bekerja dalam sinkronisasi sempurna, bernapas dalam siklus listrik yang begitu cepat hingga melampaui batas imajinasi manusia.</p>
+        <h2>Fondasi Mikroskopis: Menengok ke Dalam Sel Memori DRAM</h2>
+        <p>Di jantung setiap komputer modern terdapat memori kerja yang dikenal sebagai DRAM atau Dynamic Random-Access Memory. Berbeda dengan tempat penyimpanan permanen yang menyimpan file secara jangka panjang, DRAM dirancang khusus untuk kecepatan kilat, bertindak sebagai meja kerja sementara bagi CPU (Central Processing Unit) untuk mengolah data yang sedang aktif digunakan.</p>
+<p>Setiap sel memori dalam DRAM dibangun atas desain jenius yang sangat sederhana namun efisien, yang dikenal sebagai struktur 1T1C—artinya satu transistor dan satu kapasitor (1 transistor, 1 capacitor). Kapasitor bertindak layaknya ember kecil yang menampung muatan listrik untuk mewakili 1 bit data (angka 0 atau 1), sementara transistor berfungsi sebagai pintu gerbang yang mengatur kapan data tersebut boleh dibaca atau ditulis oleh sistem.</p>
+        <div class="analogy-box">
+        <strong>Analogi Sehari-hari: Ember Air yang Bocor</strong>
+        <p>Bayangkan DRAM seperti deretan ember air kecil di ladang. Ember yang terisi air mewakili angka '1' dan ember kosong mewakili '0'. Karena ember-ember tersebut memiliki sedikit kebocoran, seseorang harus berlari bolak-balik setiap beberapa saat untuk mengisi ulang airnya agar tidak surut.</p>
+        <p class="analogy-limit"><em>Batasan analogi:</em> Namun, analogi ini memiliki keterbatasan karena kapasitor DRAM kehilangan muatan listrik melalui kebocoran sub-threshold kuantum, bukan karena lubang fisik terbuka seperti ember sungguhan.</p>
+      </div>
+        <div class="src-vid-wrap"><strong>Sumber dari Playlist Anda:</strong><br>
+      <a href="https://www.youtube.com/watch?v=7J7X7aZvMXQ&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/7J7X7aZvMXQ/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>How does Computer Memory Work? 💻🛠</strong>
+          <span>Branch Education &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Latar Belakang &amp; Ilustrasi</span><span>02 / 04</span></div>
+        <h2>Kesenjangan Kecepatan dan Evolusi Arsitektur Modern</h2>
+        <p>Dunia penyimpanan data terbagi dalam dua dunia yang kontras: SSD (Solid State Drives) dan DRAM. SSD menyimpan data secara permanen dalam array tiga dimensi berukuran raksasa yang menampung triliunan sel memori, menghasilkan kapasitas terabyte. Sebaliknya, DRAM menyimpan data secara sementara dalam array dua dimensi berukuran miliaran sel, menghasilkan kapasitas gigabyte yang dioptimalkan murni untuk kecepatan.</p>
+<p>Perbedaan ini menciptakan jurang performa yang masif. Kecepatan baca dan tulis DRAM berada di kisaran 17 nanodetik, ribuan kali lebih cepat dibandingkan SSD yang berada di kisaran 50 mikrodetik. Guna memaksimalkan efisiensi transfer data yang luar biasa ini, arsitektur memori modern terus berevolusi. Spesifikasi DDR5, misalnya, kini membagi setiap channel memori menjadi dua subchannel 32-bit independen, menggantikan desain tunggal 64-bit pada generasi sebelumnya demi meningkatkan konkurensi.</p>
+        
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="3">
+        <div class="page-header"><span>Bagian 3 — Pembahasan Utuh &amp; Mekanisme</span><span>03 / 04</span></div>
+        <h2>Mekanisme Inti: Alamat Baris, Kolom, dan Penyegaran Berkelanjutan</h2>
+        <p>Operasi di dalam chip DRAM adalah sebuah mahakarya rekayasa semikonduktor. Ketika CPU meminta data, alamat memori dipecah menjadi dua bagian: RAS (Row Address Strobe) untuk memilih baris tertentu, dan CAS (Column Address Strobe) untuk menentukan kolom yang tepat di dalam matriks memori.</p>
+<p>Begitu baris yang dituju terpilih, muatan listrik yang sangat kecil dari kapasitor mengalir ke bitline. Di sinilah peran krusial dari sense amplifier (penguat indra). Karena sinyal listrik dari kapasitor sangat lemah dan langsung melemah begitu dibaca, sense amplifier bertugas mendeteksi perubahan tegangan sekecil apa pun, memperkuatnya kembali ke tingkat logika penuh, sekaligus mengembalikannya ke dalam kapasitor.</p>
+<p>Karena sifat kapasitor yang selalu mengalami kebocoran muatan listrik seiring waktu, sel-sel memori ini harus disegarkan secara berkala—biasanya setiap 64 milidetik. Siklus penyegaran (refresh cycle) ini sangat vital untuk mencegah hilangnya data akibat muatan listrik yang melarut, memastikan komputer tetap stabil dan bebas dari korupsi data.</p>
+        <figure class="diagram-box"><div class="diagram-title">Alur Operasi Pembacaan Data dalam Sel DRAM</div><div class="vis-flow">
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">01</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">1. Alamat RAS &amp; CAS</div>
+            <p class="vis-flow-desc">Controller mengirim sinyal baris dan kolom untuk menargetkan sel memori tertentu di dalam grid 2D.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">02</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">2. Pengaktifan Bitline</div>
+            <p class="vis-flow-desc">Transistor membuka pintu, mengizinkan muatan listrik dari kapasitor mengalir menuju bitline.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">03</span>
+            
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">3. Sense Amplifier</div>
+            <p class="vis-flow-desc">Sinyal listrik yang melemah dideteksi, diperkuat, dan dikembalikan ke kapasitor (refresh &amp; read).</p>
+          </div>
+        </div></div></figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="4">
+        <div class="page-header"><span>Bagian 4 — Pemeriksaan Fakta &amp; Referensi</span><span>04 / 04</span></div>
+        <h2>Gambaran Besar dan Tantangan Fisika Semikonduktor</h2>
+        <p>Memahami DRAM membawa kita pada apresiasi mendalam terhadap batas-batas fisika material. Ketika ukuran transistor semakin menyusut ke skala nanometer demi mengejar kapasitas yang lebih padat, masalah kebocoran kuantum dan interferensi antar-sel (seperti fenomena row hammer) menjadi tantangan ilmiah yang kian mendesak bagi para insinyur.</p>
+<p>Kendati teknologi penyimpanan alternatif terus bermunculan, hirarki memori yang menempatkan DRAM di antara cache CPU dan penyimpanan jangka panjang tetap menjadi fondasi tak tergantikan dalam komputasi modern. Keseimbangan antara volatilitas, kecepatan nanodetik, dan arsitektur pengalamatan yang presisi memastikan DRAM akan terus menjadi denyut nadi utama mesin digital di masa depan.</p>
+        <div class="audit-panel">
+        <div class="audit-head">Hasil Pemeriksaan Klaim Utama</div>
+        <ul class="audit-list">
+          <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Solid State Drives (SSDs) permanently store data in massive 3D arrays of trillion memory cells yielding terabytes, whereas DRAM temporarily stores data in 2D arrays of billion memory cells yielding gigabytes.</strong><p>NAND flash memory in SSDs uses non-volatile floating-gate or charge-trap transistors in 3D structures for high-density persistent storage, while DRAM uses volatile 1T1C capacitor cells in 2D grids optimized for speed.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>DRAM read and write speeds are approximately 17 nanoseconds, which is thousands of times faster than SSD read and write speeds around 50 microseconds.</strong><p>Standard DDR4/DDR5 memory access latency ranges from 10 to 20 nanoseconds, whereas NVMe SSD access latencies are typically in the 20 to 50 microsecond range.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Each 1T1C DRAM memory cell consists of a capacitor to store 1 bit of data as electrical charge and a transistor to access and read/write that data.</strong><p>The standard dynamic RAM cell design patented in 1968 by Robert Dennard uses one transistor and one capacitor (1T1C).</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Because DRAM capacitors leak electrical charge over time, memory cells must be periodically refreshed every 64 milliseconds to prevent data loss.</strong><p>Due to sub-threshold leakage through the access transistor, stored charges dissipate, requiring standard JEDEC-compliant refresh intervals (tREFI) typically around 64 ms.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>DDR5 memory architecture divides each memory channel into two independent 32-bit subchannels, improving access efficiency compared to DDR4's single 64-bit channel.</strong><p>JEDEC DDR5 specifications mandate dual independent 32-bit channels per DIMM module to increase concurrency and overall memory bus efficiency.</p></div></li>
+        </ul>
+      </div>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.3390/electronics12194024" target="_blank" rel="noopener noreferrer">Low-Power Single Bitline Load Sense Amplifier for DRAM</a> <span class="ref-meta">(Electronics, 2023)</span></li>
+<li><a href="https://doi.org/10.1109/4.799866" target="_blank" rel="noopener noreferrer">A 390-mm/sup 2/, 16-bank, 1-Gb DDR SDRAM with hybrid bitline architecture</a> <span class="ref-meta">(IEEE Journal of Solid-State Circuits, 1999)</span></li>
+<li><a href="https://doi.org/10.11591/ijeecs.v35.i3.pp1447-1455" target="_blank" rel="noopener noreferrer">Design and analysis of low power sense amplifier for static random access memory</a> <span class="ref-meta">(Indonesian Journal of Electrical Engineering and Computer Science, 2024)</span></li>
+<li><a href="https://doi.org/10.3233/jifs-223898" target="_blank" rel="noopener noreferrer">Spin orbit magnetic random access memory based binary CNN in-memory accelerator (BIMA) with sense amplifier</a> <span class="ref-meta">(Journal of Intelligent &amp; Fuzzy Systems, 2023)</span></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
+      </section></div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){
+      book.setAttribute('data-mode','spread');
+      stage.classList.add('spread-mode');
+      spreadToggle.classList.add('active');
+      spreadToggle.textContent='Mode Flip 1 Halaman';
+      const left=current%2===1?current:current-1;
+      const right=Math.min(pages.length,left+1);
+      pages.forEach(p=>{
+        const n=Number(p.dataset.page);
+        p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+        if(n===left||n===right){p.classList.add('is-spread-visible');if(n===left)p.classList.add('is-spread-left');}
+      });
+      prevBtn.disabled=left<=1;
+      nextBtn.disabled=right>=pages.length;
+      indicator.textContent='Halaman '+left+(right>left?'–'+right:'')+' / '+pages.length;
+      return;
+    }
+    book.setAttribute('data-mode','flip');
+    stage.classList.remove('spread-mode');
+    spreadToggle.classList.remove('active');
+    spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{
+      const n=Number(p.dataset.page);
+      p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+      if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');
+    });
+    prevBtn.disabled=current<=1;
+    nextBtn.disabled=current>=pages.length;
+    indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){
+    const step=mode==='spread'?2:1;
+    const clamped=Math.max(1,Math.min(pages.length,t));
+    if(clamped===current)return;
+    const d=clamped<current?'back':'forward';
+    current=mode==='spread'?(clamped%2===1?clamped:clamped-1):clamped;
+    render(d);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prevBtn.addEventListener('click',()=>go(current-(mode==='spread'?2:1)));
+  nextBtn.addEventListener('click',()=>go(current+(mode==='spread'?2:1)));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';if(mode==='spread'&&current%2===0)current--;render('forward');});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+(mode==='spread'?2:1));if(e.key==='ArrowLeft')go(current-(mode==='spread'?2:1));});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+(mode==='spread'?2:1));if(dx>50)go(current-(mode==='spread'?2:1));},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

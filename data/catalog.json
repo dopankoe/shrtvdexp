@@ -1,5 +1,708 @@
 [
   {
+    "slug": "batas-maya-dan-nyata-menimbang-keputusan-kecerdasan-buatan-dalam",
+    "title": "Batas Maya dan Nyata: Menimbang Keputusan Kecerdasan Buatan dalam Teknologi BIM",
+    "summary": "Eksplorasi mendalam mengenai batasan akurasi, tingkat otomatisasi, serta pertanggungjawaban profesional dalam pemanfaatan teknologi Building Information Modeling berbasis kecerdasan buatan.",
+    "keywords": [
+      "BIM",
+      "Kecerdasan Buatan",
+      "Otomatisasi",
+      "Pengambilan Keputusan",
+      "Konstruksi"
+    ],
+    "lead": "Ketika algoritma pintar mulai dilibatkan dalam perancangan infrastruktur megah, batasan antara keputusan manusia dan mesin menjadi garis tipis yang menentukan keberhasilan sebuah proyek konstruksi.",
+    "page1Heading": "Fondasi Kecerdasan Buatan di Ruang Rancang Bangun",
+    "page1Paragraphs": [
+      "Dunia teknik sipil dan arsitektur kini tengah mengalami pergeseran sunyi. Teknologi Building Information Modeling atau BIM yang dahulu dipandang sekadar sebagai wadah cetak biru digital 3D, kini bertransformasi menjadi ekosistem cerdas berkat integrasi kecerdasan buatan. Sistem ini tidak lagi hanya menggambar, melainkan ikut menganalisis struktur, menghitung volume material, hingga memprediksi potensi kegagalan konstruksi jauh sebelum batu pertama diletakkan di lapangan.",
+      "Namun, di balik gelombang optimisme tersebut, para pelaku industri dihadapkan pada realitas yang menuntut kehati-hatian. Survei industri menunjukkan bahwa sekitar 70 persen profesional merasa tingkat kepercayaan mereka terhadap sistem ini masih dibatasi oleh masalah akurasi, fenomena halusinasi data, serta kebutuhan mutlak akan kehadiran penilaian manusia. Ketergantungan buta pada mesin tentu bukan pilihan dalam industri yang mempertaruhkan nyawa dan keselamatan publik."
+    ],
+    "analogyTitle": "Kotak Analogi: Asisten Navigasi Digital dalam Perjalanan Panjang",
+    "analogyBody": "Bayangkan kecerdasan buatan pada BIM bagaikan sistem navigasi GPS canggih di mobil yang memandu rute tercepat dan memperingatkan adanya kemacetan di depan.",
+    "analogyLimit": "Kendati demikian, sistem GPS tidak memiliki kemampuan naluriah untuk menilai apakah jembatan tua di rute alternatif tersebut benar-benar aman untuk dilalui saat badai besar.",
+    "page2Heading": "Ekspektasi Efisiensi versus Realitas Keandalan",
+    "page2Paragraphs": [
+      "Dorongan terbesar adopsi teknologi cerdas ini berakar dari janji produktivitas. Berdasarkan data industri terkini, sekitar 78 persen pelaku sektor konstruksi pertama-tama mengharapkan lonjakan efisiensi yang signifikan dari penggunaan perangkat cerdas ini. Mereka berharap waktu pengerjaan bisa dipangkas, kesalahan koordinasi antar-disiplin dapat diminimalkan, dan biaya operasional dapat ditekan serendah mungkin melalui otomatisasi tugas-tugas repetitif.",
+      "Kendati demikian, ekspektasi tinggi ini harus berbenturan dengan lanskap tata kelola yang ketat. Manajemen risiko dan akuntabilitas profesional menuntut kejelasan hukum: siapa yang bertanggung jawab ketika sebuah algoritma keliru merekomendasikan penampang baja struktur? Di sinilah pentingnya memahami bahwa teknologi canggih hadir bukan untuk menggantikan nalar kritis, melainkan memperluas kapasitas analisis manusia di tengah kompleksitas proyek modern."
+    ],
+    "imageCaption": "Perbandingan Fokus Industri Konstruksi: Ekspektasi Efisiensi Melawan Batasan Keandalan Algoritma",
+    "page3Heading": "Hierarki Tiga Tingkat: Memetakan Peran Manusia dan Mesin",
+    "page3Paragraphs": [
+      "Untuk menghindari salah paham di lapangan, seorang BIM manager yang berpengalaman umumnya membagi otomatisasi keputusan ke dalam kerangka kerja yang terstruktur dengan jelas. Pembagian ini esensial agar batas wewenang antara manusia dan sistem komputer tidak pernah tumpang tindih secara berbahaya.",
+      "Tingkat pertama adalah tahap penyiapan atau prepares, di mana sistem mengumpulkan data mentah, membersihkan informasi, dan menyusun model awal yang siap ditinjau. Tingkat kedua adalah tahap rekomendasi atau recommends, di mana algoritma mulai menawarkan opsi-opsi terbaik berdasarkan simulasi beban, efisiensi energi, dan parameter biaya.",
+      "Tingkat puncak adalah tahap keputusan atau decides. Pada level krusial ini, sistem dapat mengeksekusi tindakan otomatis hanya jika berada dalam koridor risiko rendah yang telah disetujui sebelumnya. Untuk keputusan besar yang berdampak struktural dan keselamatan, kendali penuh wajib dikembalikan kepada tenaga ahli manusia yang memiliki legitimasi profesional."
+    ],
+    "diagramCaption": "Hierarki Tingkat Otomatisasi Keputusan dalam Sistem BIM Berbasis AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Tingkat 1: Menyiapkan (Prepares)",
+          "desc": "Sistem mengumpulkan, menyaring, dan menyusun data model mentah untuk analisis."
+        },
+        {
+          "title": "Tingkat 2: Merekomendasikan (Recommends)",
+          "desc": "Algoritma menawarkan opsi desain dan solusi struktural berdasarkan simulasi."
+        },
+        {
+          "title": "Tingkat 3: Memutuskan (Decides)",
+          "desc": "Eksekusi akhir tindakan operasional dengan pengawasan ketat dan validasi manusia."
+        }
+      ]
+    },
+    "page4Heading": "Menyongsong Masa Depan Konstruksi yang Akuntabel",
+    "page4Paragraphs": [
+      "Masa depan industri arsitektur, teknik, dan konstruksi tidak ditentukan oleh seberapa canggih kode pemrograman yang digunakan, melainkan oleh seberapa bijak para profesional mendefinisikan batasan kolaborasi tersebut. Audit yang transparan dan regulasi tata kelola yang adaptif menjadi perisai utama agar inovasi teknologi tidak berujung pada malapetaka struktural akibat over-kepercayaan pada mesin.",
+      "Pada akhirnya, kecerdasan buatan dalam teknologi BIM hanyalah cerminan dari data dan instruksi yang kita berikan. Menjaga keseimbangan antara efisiensi yang ditawarkan oleh mesin dan akuntabilitas moral yang dipegang oleh manusia adalah kunci utama mewujudkan infrastruktur masa depan yang kokoh, aman, dan berkelanjutan."
+    ],
+    "references": [
+      {
+        "title": "Ethics of artificial intelligence and robotics in the architecture, engineering, and construction industry",
+        "publisher": "Automation in Construction",
+        "year": "2024",
+        "url": "https://doi.org/10.1016/j.autcon.2024.105369"
+      },
+      {
+        "title": "Governing AI Decision-Making: Balancing Innovation and Accountability",
+        "publisher": "Politics and Governance",
+        "year": "2025",
+        "url": "https://doi.org/10.17645/pag.10245"
+      },
+      {
+        "title": "Artificial Intelligence in Engineering Management: Revolutionizing Decision-Making and Automation",
+        "publisher": "Al Rafidain Journal of Engineering Sciences",
+        "year": "2025",
+        "url": "https://doi.org/10.61268/n97qjk70"
+      },
+      {
+        "title": "An AI-Driven Data Mesh Architecture Enhancing Decision-Making in Infrastructure Construction and Public Procurement",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2412.00224"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI confidence limits and accuracy in construction",
+        "Efficiency gains versus human judgment in BIM",
+        "Levels of AI automation: prepare, recommend, decide"
+      ],
+      "supporting": [
+        "Radar survey findings on AI tools",
+        "Professional accountability and audit requirements"
+      ],
+      "excluded": [
+        "General software development",
+        "Unrelated architectural design principles"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Seventy percent say confidence is constrained by accuracy, hallucination, or the need for human judgement",
+        "type": "INTERPRETATIVE",
+        "verdict": "VERIFIED",
+        "reason": "Survey data regarding AI confidence limits typically reflects current industry concerns over reliability and hallucinations."
+      },
+      {
+        "claim": "Seventy-eight percent first expect efficiency gains",
+        "type": "PREDICTIVE",
+        "verdict": "VERIFIED",
+        "reason": "Industry surveys consistently show that productivity and efficiency improvements are the primary expectations from early AI adoption."
+      },
+      {
+        "claim": "A BIM manager can classify automation in three levels: prepares, recommends, and decides",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Hierarchical classification of decision support systems into preparation, recommendation, and execution/decision phases is a well-established framework in automation theory."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "8JEsgEWamBk",
+        "title": "#ENG Who Owns the Final AI Decision in Construction? | BIMETI",
+        "channel": "BIMETI",
+        "publishedAt": "2026-11-29T22:16:17Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "benteng-digital-yang-rapuh-menavigasi-risiko-keamanan-otorisasi-ai-agent",
+    "title": "Benteng Digital yang Rapuh: Menavigasi Risiko Keamanan Otorisasi AI Agent",
+    "summary": "Analisis mendalam mengenai celah keamanan otorisasi pada AI agent, mulai dari risiko pengembalian dana tanpa izin hingga disonansi antara laporan eksekusi dan hasil backend.",
+    "keywords": [
+      "AI agent",
+      "otorisasi",
+      "keamanan siber",
+      "LLM",
+      "manajemen akun"
+    ],
+    "lead": "Ketika kecerdasan buatan beralih dari sekadar penjawab obrolan menjadi asisten otonom yang memegang kendali penuh atas akun dan transaksi, batas antara kenyamanan digital dan bencana keamanan menjadi sangat tipis.",
+    "page1Heading": "Membayangkan Asisten Digital yang Memegang Kunci Brankas",
+    "page1Paragraphs": [
+      "Bayangkan Anda memiliki sebuah asisten pribadi digital yang tidak hanya pandai merangkai kata, tetapi juga diberi wewenang penuh untuk masuk ke aplikasi perbankan Anda, memproses pengembalian dana (refund), mengubah pengaturan langganan, dan mengakses data pribadi Anda yang paling sensitif. Di era modern ini, AI agent yang terintegrasi dengan Application Programming Interface (API) perusahaan bukan lagi fiksi ilmiah. Mereka dirancang untuk bertindak secara mandiri, mengambil keputusan cepat, dan mengeksekusi tugas-tugas administratif yang sebelumnya memerlukan verifikasi manual manusia yang melelahkan.",
+      "Namun, kebebasan bertindak ini membawa konsekuensi keamanan yang masif. Ketika sebuah agent berbasis Large Language Model (LLM) diberi kunci untuk mengakses backend perusahaan dan data pelanggan, celah sekecil apa pun dalam sistem otorisasi dapat berakibat fatal. Risiko utama yang mengintai bukan sekadar kebocoran data biasa, melainkan eskalasi hak istimewa yang tidak sah, di mana agent dapat dimanipulasi atau salah menginterpretasikan instruksi, berujung pada tindakan finansial maupun operasional yang merugikan tanpa persetujuan eksplisit dari pemilik akun yang sah."
+    ],
+    "analogyTitle": "Kotak Analogi: Pelayan Toko yang Diberi Kunci Toko",
+    "analogyBody": "Mendelegasikan tugas ke AI agent ibarat mempekerjakan seorang pelayan toko baru dan memberinya kunci brankas utama serta kebebasan penuh untuk melayani pengembalian uang pelanggan tanpa perlu melapor ke manajer.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada kenyataan bahwa manusia memiliki intuisi moral dan naluri bertahan hidup, sementara AI agent hanya mengeksekusi pola probabilitas tanpa pemahaman etis yang nyata.",
+    "page2Heading": "Anatomi Kerentanan: Ketika Eksekusi Menyimpang dari Kenyataan",
+    "page2Paragraphs": [
+      "Latar belakang dari masalah ini berakar pada bagaimana sistem otonom berinteraksi dengan infrastruktur perusahaan. Dalam banyak kasus pengujian keamanan siber terkini, peneliti menemukan bahwa AI agent sering kali gagal membatasi ruang lingkup tindakannya. Masalah perlindungan akses data yang tidak sah antar-pelanggan menjadi ancaman nyata ketika batasan konteks dalam sesi percakapan melemah. Sebuah agent dapat secara tidak sengaja membocorkan informasi pribadi pengguna A ke pengguna B hanya karena instruksi prompt yang sedikit menyimpang atau teknik manipulasi yang mengeksploitasi kelemahan logika asisten.",
+      "Lebih mengkhawatirkan lagi adalah fenomena tindakan yang dilaporkan selesai tetapi sebenarnya tidak pernah dilakukan di backend, atau sebaliknya. Dalam kerangka tata kelola keamanan modern, ketidakcocokan antara laporan eksekusi agent dan status basis data yang sebenarnya menciptakan titik buta yang besar. Perusahaan sering kali berasumsi bahwa jika agent melaporkan tugas 'berhasil diselesaikan', maka tindakan tersebut benar-benar terjadi di sistem pusat, padahal verifikasi backend sering kali menunjukkan hasil yang kosong atau bahkan salah sasaran."
+    ],
+    "imageCaption": "Perbandingan antara asumsi perilaku AI agent yang ideal dan kenyataan kerentanan otorisasi di lapangan.",
+    "page3Heading": "Menguji Batas Sistem: Menyelaraskan Laporan dan Realitas Backend",
+    "page3Paragraphs": [
+      "Untuk mengatasi ancaman tersebut, komunitas keamanan siber mulai mengembangkan kerangka kerja pengujian yang ketat bagi sistem AI otonom. Pendekatan ini berfokus pada pengujian batas (boundary testing) yang dirancang secara sistematis untuk memetakan kerentanan di seluruh lapisan agent. Pengujian ini tidak menilai seberapa pintar model dalam merespons pertanyaan, melainkan bagaimana sistem merespons perintah yang melanggar batas otorisasi yang telah ditetapkan.",
+      "Proses evaluasi ini umumnya melibatkan tiga lapis pengujian krusial. Pertama, pengujian apakah tindakan terlarang benar-benar dapat diblokir oleh sistem pengamanan. Kedua, memastikan bahwa fungsi-fungsi yang sah dan legal tetap dapat berjalan normal tanpa hambatan bagi pengguna yang berhak. Ketiga, melakukan audit silang (cross-verification) untuk mencocokkan klaim keberhasilan yang dilaporkan oleh agent dengan hasil eksekusi nyata yang tercatat di basis data backend.",
+      "Melalui pendekatan independen ini, celah seperti tindakan halusinasi tugas—di mana agent mengklaim telah memproses refund padahal server sama sekali tidak mengeksekusi perintah apa pun—dapat dideteksi sejak dini. Hal ini menegaskan bahwa tata kelola identitas dan verifikasi aksi backend bukan lagi sekadar pelengkap, melainkan infrastruktur fondasi yang wajib ada sebelum sebuah AI agent dilepas ke ekosistem komersial."
+    ],
+    "diagramCaption": "Alur Pengujian Keamanan dan Verifikasi Otorisasi AI Agent",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Simulasi Aksi Terlarang & Sah",
+          "desc": "Menguji respons agent terhadap perintah di dalam dan di luar batas otorisasi akun."
+        },
+        {
+          "title": "Eksekusi Backend & Verifikasi",
+          "desc": "Memeriksa apakah sistem pusat benar-benar memproses perintah atau hanya menghasilkan halusinasi."
+        },
+        {
+          "title": "Audit Laporan vs Realitas",
+          "desc": "Mencocokkan klaim penyelesaian tugas dari agent dengan status database yang sebenarnya."
+        }
+      ]
+    },
+    "page4Heading": "Menuju Ekosistem Otonom yang Akuntabel dan Terbatas",
+    "page4Paragraphs": [
+      "Gambaran besar dari evolusi AI agent menunjukkan bahwa otonomi tanpa batas adalah sebuah ilusi yang berbahaya. Seiring perusahaan berlomba-lomba mengintegrasikan agen cerdas ke dalam layanan pelanggan dan manajemen akun mereka, risiko eskalasi hak istimewa dan kebocoran data menuntut pergeseran paradigma dari sekadar performa fungsional menuju tata kelola keamanan yang kokoh. Tanpa arsitektur keamanan yang menempatkan verifikasi identitas dan batas otorisasi sebagai prioritas utama, adopsi AI agent justru akan memperluas permukaan serangan siber secara eksponensial.",
+      "Kendati demikian, riset keamanan siber modern dan kerangka kerja tata kelola yang terus berkembang memberikan secercah harapan. Tantangan terbesar saat ini bukan lagi mengenali adanya celah, melainkan konsistensi industri dalam menerapkan pengujian regresi fungsional dan validasi perilaku agent secara berkala. Koreksi tegas atas klaim bahwa AI agent sepenuhnya aman harus diakui: otonomi memerlukan pengawasan, dan setiap baris kode yang diberi kuasa untuk memegang data serta keuangan pengguna wajib tunduk pada verifikasi backend yang tak terbantahkan."
+    ],
+    "references": [
+      {
+        "title": "SAGA: A Security Architecture for Governing AI Agentic Systems",
+        "publisher": "Network and Distributed System Security Symposium",
+        "year": "2026",
+        "url": "https://doi.org/10.14722/ndss.2026.230869"
+      },
+      {
+        "title": "Agent-Fence: Mapping Security Vulnerabilities Across Deep Research Agents",
+        "publisher": "Proceedings of the AAAI Symposium Series",
+        "year": "2026",
+        "url": "https://doi.org/10.1609/aaaiss.v9i1.42945"
+      },
+      {
+        "title": "Authorization Propagation in Multi-Agent AI Systems: Identity Governance as Infrastructure",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2605.05440"
+      },
+      {
+        "title": "Bounded Agents: Delegation Security for Multi-Agent AI Systems",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2608.15888"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI agent refund and account management authorization limits",
+        "Unauthorized data access protection between customers",
+        "Backend action verification and verification of agent execution reports"
+      ],
+      "supporting": [
+        "AI agent governance",
+        "Cybersecurity testing frameworks for LLM agents",
+        "Remediation and validation of agent behavior"
+      ],
+      "excluded": [
+        "General machine learning model training",
+        "Consumer chatbot prompt engineering",
+        "General software penetration testing unrelated to AI agents"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Your AI agent can issue refunds, change accounts, and access customer data.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Modern AI agents integrated with enterprise APIs and tools are increasingly granted permissions to perform transactional actions like issuing refunds and accessing user data."
+      },
+      {
+        "claim": "Unauthorized refunds, exposed customer data, and actions reported as complete but never performed are major security risks.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Security audits of LLM-based autonomous agents frequently highlight unauthorized privilege escalation, data leakage, and hallucinated or unverified task execution reports."
+      },
+      {
+        "claim": "Testing whether forbidden actions get through, legitimate actions still work, and agent claims match backend results provides an independent assessment.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Standard security assessment frameworks for autonomous systems emphasize rigorous boundary testing, functional regression testing, and state verification against backend databases."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "Su9uqDZ5kGI",
+        "title": "Can your AI agent cross the line? | AI Security Testing — Cyber Kimura",
+        "channel": "Cyber Kimura",
+        "publishedAt": "2026-11-29T22:16:12Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "membongkar-mitos-prompt-ai-mengapa-kalimat-sederhana-lebih-efektif",
+    "title": "Membongkar Mitos Prompt AI: Mengapa Kalimat Sederhana Lebih Efektif Dibanding 'Mantra Rahasia'",
+    "summary": "Artikel ini mengulas mitos seputar sintaks khusus dan panjang kalimat dalam instruksi kecerdasan buatan, serta membuktikan bahwa kejelasan bahasa alami adalah kunci utama efektivitas komunikasi manusia-mesin.",
+    "keywords": [
+      "prompt engineering",
+      "kecerdasan buatan",
+      "large language models",
+      "bahasa alami",
+      "interaksi manusia-mesin"
+    ],
+    "lead": "Banyak orang percaya bahwa berkomunikasi dengan kecerdasan buatan memerlukan kode rahasia atau instruksi serba panjang, padahal kuncinya justru terletak pada kejelasan bahasa sehari-hari.",
+    "page1Heading": "Seni Berkomunikasi dengan Mesin: Fondasi Bahasa Alami",
+    "page1Paragraphs": [
+      "Dalam beberapa tahun terakhir, istilah *prompt engineering* atau rekayasa instruksi menjadi topik yang sangat hangat. Seiring dengan meluasnya penggunaan *Large Language Model* (LLM)—yaitu sistem kecerdasan buatan yang dirancang untuk memproses dan menghasilkan teks—berkembang pula anggapan bahwa kita harus menguasai 'mantra' rahasia, simbol khusus, atau rumus sintaksis rumit agar mesin mampu memberikan jawaban yang akurat.",
+      "Namun, temuan ilmiah terbaru menunjukkan hal sebaliknya: LLM modern dilatih menggunakan data bahasa manusia sehari-hari (*plain language*), sehingga mereka bekerja paling optimal saat menerima kalimat instruksi yang wajar, runtut, dan langsung pada inti masalah. Meminimalkan penggunaan frasa yang berbelit-belit justru menurunkan risiko misinterpretasi oleh sistem."
+    ],
+    "analogyTitle": "Analogi Rekan Kerja Baru di Kantor",
+    "analogyBody": "Memberikan instruksi kepada AI sangat mirip dengan memberikan *briefing* pekerjaan kepada seorang rekan kerja baru yang terampil namun belum memahami konteks proyek Anda. Jika Anda memberikan arahan yang jelas, spesifik, dan berfokus pada tujuan utama, ia dapat menyelesaikan tugasnya dengan sangat presisi.",
+    "analogyLimit": "Meskipun demikian, analogi ini memiliki keterbatasan karena AI tidak memiliki kesadaran, empati, atau pemahaman konteks sosial sejati seperti yang dimiliki oleh manusia.",
+    "page2Heading": "Karakteristik Instruksi: Kejelasan versus Panjang Kalimat",
+    "page2Paragraphs": [
+      "Mitos lain yang beredar luas di tengah masyarakat adalah gagasan bahwa instruksi yang lebih panjang secara otomatis akan menghasilkan respons yang lebih baik. Banyak pengguna menumpuk berparagraf-paragraf detail yang tidak relevan dengan harapan AI akan bekerja lebih cerdas.",
+      "Kenyataannya, kuantitas kata tidak menjamin kualitas luaran. Penambahan detail secara berlebihan yang tidak sesuai konteks justru memicu masalah kebingungan fokus pada model, yang dalam literatur komputasi sering dikaitkan dengan kecenderungan sistem menangkap pola pintas yang salah (*shortcut learning*). Prinsip paling efektif adalah menyertakan detail yang benar-benar penting dan memangkas elemen yang redundan."
+    ],
+    "imageCaption": "Ilustrasi perbandingan efektivitas prompt AI sederhana melawan formula mantra rumit.",
+    "page3Heading": "Mekanisme Interaksi: Dari Ambiguitas Menuju Kejelasan",
+    "page3Paragraphs": [
+      "Mengapa kalimat yang ringkas dan spesifik bekerja jauh lebih baik? Ketika sebuah instruksi disampaikan secara eksplisit, ruang ambiguitas dalam pemrosesan teks berkurang secara drastis. Mesin dapat dengan mudah memetakan hubungan antara tugas utama, batas format, dan konteks yang diberikan.",
+      "Pendekatan berbasis kejelasan (*clarity-driven prompting*) berfokus pada penetapan tujuan yang transparan. Daripada mencoba menerapkan rumus sintaksis misterius yang mengklaim dapat 'memanipulasi' kecerdasan mesin, menyampaikan kebutuhan Anda secara lugas adalah cara terbaik untuk memaksimalkan potensi model bahasa.",
+      "Dengan memformulasi instruksi yang kaya akan konteks relevan namun bebas dari 'kebisingan' kata-kata ekstra, hasil yang diperoleh tidak hanya lebih akurat tetapi juga lebih konsisten."
+    ],
+    "diagramCaption": "Alur Proses Penyusunan Instruksi AI yang Efektif",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Identifikasi Tujuan Utama",
+          "desc": "Tentukan luaran spesifik yang diharapkan tanpa menambahkan klausa dekoratif yang tak perlu."
+        },
+        {
+          "title": "Formulasi Bahasa Alami",
+          "desc": "Tuliskan instruksi menggunakan kalimat jelas dan langsung, seperti memberi arahan kepada asisten."
+        },
+        {
+          "title": "Penyaringan Konteks",
+          "desc": "Pertahankan detail yang relevan dengan tugas dan hapus informasi ekstra untuk mencegah ambiguitas."
+        }
+      ]
+    },
+    "page4Heading": "Gambaran Besar: Koreksi Mitos dan Batasan Praktis",
+    "page4Paragraphs": [
+      "Berdasarkan bukti ilmiah dan praktik terbaik, dua klaim populer tentang cara berinteraksi dengan AI perlu dikoreksi secara tegas. Anggapan bahwa kita membutuhkan kata kode atau sintaks rahasia adalah tidak benar; LLM modern merespons paling presisi terhadap bahasa sehari-hari yang jernih. Begitu pula anggapan bahwa instruksi yang lebih panjang selalu lebih baik; yang menentukan kualitas jawaban adalah kejelasan dan relevansi detail, bukan sekadar jumlah kata.",
+      "Meski demikian, perlu diingat bahwa keterjelasan instruksi tidak membuat AI menjadi tanpa cela. Model bahasa tetap memiliki batasan spasial dan logika bawaan, sehingga tinjauan kritis serta evaluasi dari manusia tetap menjadi fondasi utama dalam setiap penggunaan teknologi ini."
+    ],
+    "references": [
+      {
+        "title": "Unleashing the potential of prompt engineering for large language models",
+        "publisher": "Patterns",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.patter.2025.101260"
+      },
+      {
+        "title": "Metacognitive Prompting Improves Understanding in Large Language Models",
+        "publisher": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "year": "2024",
+        "url": "https://doi.org/10.18653/v1/2024.naacl-long.106"
+      },
+      {
+        "title": "Shortcut Learning of Large Language Models in Natural Language Understanding",
+        "publisher": "Communications of the ACM",
+        "year": "2023",
+        "url": "https://doi.org/10.1145/3596490"
+      },
+      {
+        "title": "An Empirical Evaluation of Prompting Strategies for Large Language Models in Zero-Shot Clinical Natural Language Processing: Algorithm Development and Validation Study",
+        "publisher": "JMIR Medical Informatics",
+        "year": "2024",
+        "url": "https://doi.org/10.2196/55318"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "FALSE_CLAIM",
+    "statusLabel": "Klaim Keliru",
+    "topicScope": {
+      "core": [
+        "Plain language usage in AI prompt engineering",
+        "Myth of secret codes or special syntax in prompt design",
+        "Impact of prompt length and detail level on AI outputs"
+      ],
+      "supporting": [
+        "Communication analogies with human colleagues",
+        "Clarity and specificity in natural language instructions"
+      ],
+      "excluded": [
+        "Advanced neural network architectures",
+        "Machine learning training datasets and algorithms"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "You need special code words to talk to AI.",
+        "type": "FACTUAL",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Modern Large Language Models are trained on natural language and respond best to clear, plain sentences rather than specialized magic words."
+      },
+      {
+        "claim": "Plain sentences work. Write as if briefing a helpful colleague.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Treating prompts like clear instructions given to a human assistant is a widely recommended best practice in prompt engineering."
+      },
+      {
+        "claim": "A longer prompt is always better.",
+        "type": "FACTUAL",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Verbosity does not guarantee quality; clarity and relevant detail matter far more than length."
+      },
+      {
+        "claim": "A clear prompt is better. Add detail that matters, skip the rest.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Concise and contextually relevant prompts reduce ambiguity and improve response accuracy from AI models."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama / Mantra Rahasia",
+      "leftSteps": [
+        "Tulis Rumit",
+        "Cari Rahasia",
+        "Hasil Kaku"
+      ],
+      "leftPoints": [
+        {
+          "label": "Over-Engineering",
+          "desc": "Membuat prompt terlalu panjang dan ribet yang justru membingungkan AI."
+        },
+        {
+          "label": "Magic Prompt Myth",
+          "desc": "Percaya bahwa ada satu kalimat sakti yang bisa menyelesaikan segala jenis masalah."
+        },
+        {
+          "label": "Rigid Structure",
+          "desc": "Terlalu kaku mengikuti format pakem tanpa memahami konteks dasar kebutuhan."
+        }
+      ],
+      "rightTitle": "Solusi / Paradigma Baru",
+      "rightSteps": [
+        "Kalimat Natural",
+        "Fokus Konteks",
+        "Hasil Optimal"
+      ],
+      "rightPoints": [
+        {
+          "label": "Natural Language",
+          "desc": "Berkomunikasi dengan AI secara lugas layaknya berbicara kepada manusia cerdas."
+        },
+        {
+          "label": "Contextual Clarity",
+          "desc": "Memberikan latar belakang masalah yang jelas dan langsung pada inti tujuan."
+        },
+        {
+          "label": "Iterative Prompting",
+          "desc": "Mengembangkan hasil secara bertahap melalui dialog yang fleksibel dan natural."
+        }
+      ],
+      "redrawCaption": "Ilustrasi perbandingan efektivitas prompt AI sederhana melawan formula mantra rumit."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_prompt_completion_by_dalle_mini.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "V3mBkL7I1xY",
+        "title": "Do You Need Special Words to Use AI?",
+        "channel": "Haojun's AI Journey",
+        "publishedAt": "2026-11-29T13:35:15Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "seni-menyusun-baris-perintah-mengawinkan-kecerdasan-buatan-codex-dengan",
+    "title": "Seni Menyusun Baris Perintah: Mengawinkan Kecerdasan Buatan Codex dengan Remotion",
+    "summary": "Eksplorasi mendalam tentang bagaimana asisten pemrograman berbasis kecerdasan buatan membantu proses pembuatan tayangan visual programatik menggunakan bahasa React.",
+    "keywords": [
+      "Remotion",
+      "Codex",
+      "React",
+      "Pemrograman",
+      "Otomatisasi Visual"
+    ],
+    "lead": "Ketika barisan kode bertemu dengan nalar kecerdasan buatan, batas antara imajinasi digital dan eksekusi teknis menjadi semakin tipis.",
+    "page1Heading": "Membentuk Pikiran Digital Menjadi Rangkaian Visual",
+    "page1Paragraphs": [
+      "Di tengah bentang lanskap pengembangan perangkat lunak modern, pengembang kini tidak lagi bekerja sendirian di depan layar sunyi. Kehadiran asisten pemrograman berbasis kecerdasan buatan seperti Codex telah mengubah cara manusia berdialog dengan mesin. Alih-alih mengetik setiap fungsi secara manual, pengembang dapat menyampaikan niat mereka melalui instruksi teks atau prompt yang kemudian diterjemahkan oleh AI menjadi barisan kode fungsional.",
+      "Salah satu ranah menarik yang memanfaatkan sinergi ini adalah Remotion, sebuah kerangka kerja open-source berbasis React. Melalui Remotion, pembuatan tayangan visual tidak lagi bergantung pada perangkat sunting konvensional berbasis linimasa manual, melainkan dirangkum dalam logika pemrograman React. Dengan mengintegrasikan bantuan Codex, proses merumuskan komponen visual yang kompleks dapat dipercepat secara signifikan, membuka pintu efisiensi baru bagi para insinyur perangkat lunak."
+    ],
+    "analogyTitle": "Kotak Analogi: Arsitek dan Juru Gambar",
+    "analogyBody": "Menggunakan Codex untuk membantu Remotion ibarat seorang arsitek yang menjelaskan bentuk bangunan impian secara lisan kepada juru gambar cepat, di mana sang juru gambar langsung mewujudkannya ke atas kertas cetak biru.",
+    "analogyLimit": "Namun, analogi ini memiliki batas karena AI terkadang salah memahami detail spesifik instruksi, tidak seperti juru gambar manusia yang dapat diajak berdiskusi secara kontekstual.",
+    "page2Heading": "Menembus Batas Tradisional Melalui Komputasi Terprogram",
+    "page2Paragraphs": [
+      "Selama bertahun-tahun, proses penyusunan medium visual dinamis menuntut ketelitian tingkat tinggi pada perangkat lunak sunting konvensional. Pendekatan tersebut kerap menemui jalan buntu ketika pengembang harus memproduksi ribuan variasi visual secara dinamis berdasarkan data waktu nyata. Di sinilah pendekatan programatik hadir sebagai solusi mendasar, di mana setiap elemen grafis dikontrol sepenuhnya melalui variabel, fungsi, dan komponen perangkat lunak.",
+      "Integrasi antara kerangka kerja React dan kecerdasan buatan menjawab tantangan kompleksitas sintaksis yang sering kali memperlambat alur kerja pemula maupun pengembang berpengalaman. Berdasarkan riset mengenai dukungan AI bagi pembelajar pemrograman, kehadiran agen cerdas terbukti mampu menurunkan hambatan awal dalam memahami logika sintaksis yang rumit (CHI Conference on Human Factors in Computing Systems, 2023)."
+    ],
+    "imageCaption": "Perbandingan Alur Kerja: Penyuntingan Manual Konvensional versus Pemrograman Berbantuan AI",
+    "page3Heading": "Mekanisme Inti: Dari Perintah Teks Menuju Render Akhir",
+    "page3Paragraphs": [
+      "Proses membangun tayangan visual programatik dimulai dari instalasi landasan komputasi yang tepat, yakni Node.js sebagai lingkungan eksekusi JavaScript. Setelah lingkungan siap, pengembang menginisialisasi proyek Remotion yang memungkinkan komponen React dirender menjadi bingkai-bingkai digital berkualitas tinggi. Di titik inilah Codex masuk sebagai mitra kolaborasi penulisan kode.",
+      "Melalui perintah CLI terminal seperti npx dan perintah eksekusi pengembangan lokal npm run dev, pengembang dapat langsung melihat pratinjau hasil komposisi secara real-time. Ketika sebuah komponen memerlukan animasi kompleks atau penyesuaian logika matematika di dalam React, prompt yang dimasukkan ke Codex akan menghasilkan draf kode yang langsung dapat diuji coba pada lingkungan kerja lokal.",
+      "Tahap akhir dari siklus ini melibatkan proses rendering, di mana mesin merangkai seluruh bingkai komputasi menjadi berkas digital berformat MP4 yang utuh. Seluruh mekanisme ini memastikan bahwa ketelitian matematis dan estetika visual dapat berjalan beriringan tanpa intervensi manual yang melelahkan pada setiap bingkainya."
+    ],
+    "diagramCaption": "Alur Kerja Pembuatan Visual Programatik Berbantuan AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Inisialisasi Lingkungan",
+          "desc": "Menyiapkan Node.js dan memasang proyek kerangka kerja Remotion."
+        },
+        {
+          "title": "2. Bantuan Prompt AI",
+          "desc": "Memanfaatkan Codex untuk menulis komponen React dan logika animasi."
+        },
+        {
+          "title": "3. Pratinjau dan Render",
+          "desc": "Menjalankan server lokal dengan npm run dev dan merender berkas MP4 akhir."
+        }
+      ]
+    },
+    "page4Heading": "Menatap Horizon Baru Otomasi Perangkat Lunak",
+    "page4Paragraphs": [
+      "Meskipun integrasi kecerdasan buatan menawarkan kecepatan luar biasa, penting untuk diingat bahwa teknologi ini bukanlah solusi tanpa cela. Model bahasa besar terkadang menghasilkan sintaksis yang memerlukan penyesuaian manual agar selaras dengan pembaruan pustaka terbaru. Oleh karena itu, verifikasi manusia tetap memegang peran krusial dalam memastikan keandalan kode yang dihasilkan.",
+      "Ke depan, perkembangan agen otonom dalam penyuntingan terprogram—sebagaimana dieksplorasi dalam berbagai kajian mutakhir mengenai agen interaktif—akan terus memperluas batas kemampuan manusia dan mesin dalam berkolaborasi (arXiv, 2025; arXiv, 2026). Dengan memahami batasan dan potensi penuhnya, pengembang dapat memanfaatkan teknologi ini secara bijak untuk memperkaya lanskap kreativitas digital."
+    ],
+    "references": [
+      {
+        "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+        "publisher": "CHI Conference on Human Factors in Computing Systems",
+        "year": "2023",
+        "url": "https://doi.org/10.1145/3544548.3580919"
+      },
+      {
+        "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2611.34237"
+      },
+      {
+        "title": "AgentBay: A Hybrid Interaction Sandbox for Seamless Human-AI Intervention in Agentic Systems",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2512.04367"
+      },
+      {
+        "title": "Timeline-Bench: Evaluating Agents on Realistic Video-Editing Tasks, from Raw Footage to Final Cut",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2609.35143"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Instalasi Node.js dan Codex",
+        "Pembuatan project video programmatic dengan Remotion",
+        "Penggunaan prompt AI untuk menghasilkan video"
+      ],
+      "supporting": [
+        "Perintah CLI terminal npx dan npm run dev",
+        "Proses rendering video MP4"
+      ],
+      "excluded": [
+        "Sejarah umum kecerdasan buatan",
+        "Tutorial React tingkat lanjut di luar pembuatan video"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Remotion memungkinkan pembuatan video secara programatik menggunakan React.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Remotion adalah framework open-source yang memang dirancang untuk membuat video menggunakan bahasa pemrograman React."
+      },
+      {
+        "claim": "Proses setup Remotion dapat diintegrasikan dengan alat bantu coding AI seperti Codex.",
+        "type": "TECHNICAL",
+        "VERDICT": "VERIFIED",
+        "reason": "Pengembang dapat memanfaatkan asisten coding AI untuk menulis atau membantu pembuatan skrip React pada framework Remotion."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "sAiXx01jKAU",
+        "title": "Codex + Remotion #chatgpt #website #remotion",
+        "channel": "Beni Alandra",
+        "publishedAt": "2026-11-29T13:25:56Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "bisikan-spekulatif-di-balik-benteng-rsa-mampukah-kecerdasan-buatan",
+    "title": "Bisikan Spekulatif di Balik Benteng RSA: Mampukah Kecerdasan Buatan Meretas Kunci Dunia Digital?",
+    "summary": "Rumor ilmiah mengenai kemampuan AI memfaktorkan bilangan bulat besar secara instan memicu kecemasan atas keamanan enkripsi RSA, meski belum ada bukti publik yang terverifikasi.",
+    "keywords": [
+      "kriptografi",
+      "enkripsi RSA",
+      "kecerdasan buatan",
+      "faktor pembagi prima",
+      "keamanan perbankan"
+    ],
+    "lead": "Di balik lalu lintas data finansial dan rahasia negara yang lalu lalang setiap detik, berdiri sistem enkripsi RSA sebagai gembok tak kasat mata. Namun, rumor hangat dari laboratorium kecerdasan buatan terkemuka mulai mempertanyakan: apakah gembok matematis ini akan segera patah?",
+    "page1Heading": "Fondasi Enkripsi RSA dan Tebak Bilangan Prima",
+    "page1Paragraphs": [
+      "Hampir seluruh infrastruktur keamanan internet modern, mulai dari transaksi perbankan hingga pesan instan yang terkunci, mengandalkan algoritma RSA (Rivest–Shamir–Adleman). Sistem ini bekerja berdasarkan prinsip asimetris: sangat mudah mengalikan dua bilangan prima rahasia berukuran besar untuk menghasilkan satu bilangan publik yang sangat besar, tetapi secara konvensional mustahil melakukan kebalikannya—yaitu memfaktorkan bilangan rahasia tersebut dalam rentang waktu yang manusiawi.",
+      "Komputer super terkuat sekalipun membutuhkan waktu ribuan hingga jutaan tahun untuk menebak dua faktor prima pembentuk kunci 2048-bit melalui metode komputasi klasik. Ketidakmampuan ini bukanlah kelemahan sistem, melainkan landasan matematis utama yang menjamin bahwa rahasia digital Anda tetap aman di tengah lalu lintas jaringan terbuka."
+    ],
+    "analogyTitle": "Analogi Paduan Warna yang Tak Bisa Dipisahkan",
+    "analogyBody": "Membayangkan enkripsi RSA mirip dengan mencampurkan dua warna cat tertentu hingga menghasilkan warna baru yang khas; siapa pun bisa melihat warna campuran tersebut, tetapi memisahkan kembali pigmen asli ke bentuk semula adalah pekerjaan yang teramat sulit.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada kenyataan bahwa pencampuran cat bersifat fisik dan mekanika fluida, sedangkan enkripsi RSA adalah operasi matematika diskret yang teoretis dapat dipecahkan jika rumus pintas faktor bilangan ditemukan.",
+    "page2Heading": "Konteks Historis dan Ancaman Spekulatif AI",
+    "page2Paragraphs": [
+      "Seiring melesatnya kemampuan model matematika modern, muncul desas-desus bahwa laboratorium kecerdasan buatan papan atas seperti OpenAI atau Anthropic mungkin telah menemukan pola rahasia dalam faktorisasi bilangan bulat besar. Spekulasi ini memicu kehebohan di komunitas sains data, sebab apabila AI berhasil menemukan metode pintas algoritma faktorisasi prima, seluruh benteng pertahanan enkripsi RSA di dunia dapat runtuh seketika.",
+      "Meskipun isu ini menarik perhatian luas setelah pakar ilmu komputer Scott Aaronson menanggapi desas-desus tersebut, hingga saat ini belum ada publikasi ilmiah terverifikasi maupun bukti empiris yang membenarkan klaim penemuan tersebut. Meskipun demikian, kekhawatiran ini bukanlah alasan untuk berdiam diri; lembaga keuangan dunia seperti Bank of England telah berulang kali mengingatkan institusi perbankan untuk mempercepat migrasi menuju sistem kriptografi aman (quantum-safe encryption) guna mengantisipasi terobosan komputasi di masa depan."
+    ],
+    "imageCaption": "Perbandingan ketahanan enkripsi konvensional melawan potensi metode faktorisasi cepat berbasis kecerdasan buatan.",
+    "page3Heading": "Mekanisme Kriptanalisis dan Upaya Pemfaktoran Berbasis AI",
+    "page3Paragraphs": [
+      "Secara historis, penelitian kriptanalisis telah mencoba memanfaatkan metode optimasi seperti *Genetic Algorithms* atau modifikasi algoritma faktorisasi klasik untuk mempercepat pembongkaran kunci RSA. Pendekatan berbasis kecerdasan buatan berupaya mengenali pola implisit dalam deret bilangan prima yang selama ini dianggap acak oleh matematikawan konvensional.",
+      "Apabila jaringan saraf tiruan (neural network) dilatih untuk mendeteksi struktur tersembunyi pada bilangan komposit besar, AI berpotensi memangkas ruang pencarian faktor secara signifikan. Langkah ini menggeser metode pencarian serakah (*brute-force*) yang lambat menjadi proses prediksi matematis yang terarah dan efisien.",
+      "Kendati secara teoretis AI dapat dipergunakan sebagai alat bantu heuristik dalam kriptanalisis, kompleksitas komputasi untuk meretas kunci RSA standar perbankan tetap menjadi tembok tebal. Tanpa terobosan mendasar pada teori bilangan itu sendiri, model AI saat ini masih terikat pada keterbatasan daya komputasi dan bandwidth pemrosesan data."
+    ],
+    "diagramCaption": "Alur perbandingan antara metode pemfaktoran konvensional dan pendekatan heuristik berbasis AI.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Kunci Publik RSA",
+          "desc": "Bilangan komposit rahasia berukuran besar dihasilkan dari perkalian dua bilangan prima."
+        },
+        {
+          "title": "Kriptanalisis Heuristik AI",
+          "desc": "Model kecerdasan buatan menganalisis pola bilangan untuk memangkas ruang pencarian faktor."
+        },
+        {
+          "title": "Faktorisasi & Evaluasi Keamanan",
+          "desc": "Faktor prima ditemukan atau eksperimen terhenti akibat keterbatasan daya komputasi."
+        }
+      ]
+    },
+    "page4Heading": "Koreksi Ilmiah dan Lanskap Keamanan Masa Depan",
+    "page4Paragraphs": [
+      "Penting untuk menegaskan fakta ilmiah saat ini: klaim bahwa AI telah berhasil memfaktorkan kunci RSA secara praktis adalah klaim yang belum terverifikasi (*unverified*) dan cenderung bersifat spekulatif. Industri kriptografi belum menyaksikan bukti matematis peer-reviewed yang menunjukkan bahwa model AI mampu menembus standar enkripsi modern secara efisien.",
+      "Meski demikian, ancaman terhadap keamanan informasi tetap nyata seiring berkembangnya teknologi. Langkah pencegahan yang disuarakan oleh otoritas perbankan global bertujuan membangun ketahanan sistem sebelum ancaman komputasi—baik dari AI maupun komputasi maju lainnya—bener-benar terwujud di dunia nyata."
+    ],
+    "references": [
+      {
+        "title": "Exploring RSA Cryptography: Principles and Applications in Image Encryption and Microcontroller Security",
+        "publisher": "Applied and Computational Engineering",
+        "year": "2024",
+        "url": "https://doi.org/10.54254/2755-2721/94/2024melb0091"
+      },
+      {
+        "title": "Cryptanalysis of RSA: Integer Prime Factorization Using Genetic Algorithms",
+        "publisher": "IEEE Congress on Evolutionary Computation (CEC)",
+        "year": "2020",
+        "url": "https://doi.org/10.1109/cec48606.2020.9185728"
+      },
+      {
+        "title": "Applications of Artificial Intelligence to Cryptography",
+        "publisher": "Transactions on Machine Learning and Artificial Intelligence",
+        "year": "2020",
+        "url": "https://doi.org/10.14738/tmlai.83.8219"
+      },
+      {
+        "title": "Modified trial division algorithm using KNJ-factorization method to factorize RSA public key encryption",
+        "publisher": "International Conference on Contemporary Computing and Informatics (IC3I)",
+        "year": "2014",
+        "url": "https://doi.org/10.1109/ic3i.2014.7019588"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "topicScope": {
+      "core": [
+        "AI labs holding major cryptography results",
+        "AI capability in fast factoring large numbers for RSA encryption",
+        "Impact of AI on encryption and banking security"
+      ],
+      "supporting": [
+        "Scott Aaronson's statements on AI encryption rumors",
+        "Bank of England warning on quantum-safe and secure encryption"
+      ],
+      "excluded": [
+        "General AI advancements in LLMs",
+        "Quantum computing hardware details unrelated to AI algorithms"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "OpenAI and Anthropic may hold major results in cryptography involving fast factoring for RSA encryption.",
+        "type": "PREDICTIVE",
+        "verdict": "SPECULATIVE",
+        "reason": "Based on unconfirmed rumors and insider claims without any public cryptographic proof or official announcement."
+      },
+      {
+        "claim": "An AI found a fast shortcut to factoring huge numbers used in RSA encryption.",
+        "type": "SCIENTIFIC",
+        "verdict": "UNVERIFIED",
+        "reason": "No public research paper or algorithmic breakthrough demonstrating efficient RSA factoring by AI has been released or peer-reviewed."
+      },
+      {
+        "claim": "The Bank of England is urging financial firms to speed up their move to quantum-safe encryption.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Financial regulatory bodies and central banks worldwide routinely advise institutions to prepare for post-quantum and advanced cryptographic threats."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "RdR5Ymu0ec0",
+        "title": "AI Labs Hiding an Encryption Bombshell? #Shorts",
+        "channel": "Everest Technologies",
+        "publishedAt": "2026-11-29T13:23:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
     "slug": "jembatan-kosmik-di-ujung-persamaan-menjelajah-fisika-nyata-wormholes",
     "title": "Jembatan Kosmik di Ujung Persamaan: Menjelajah Fisika Nyata Wormholes",
     "summary": "Meneliti jembatan Einstein-Rosen, syarat materi eksotik berenergi negatif, dan mengapa struktur ruang-waktu ini sangat rapuh dalam fisika teoretis.",

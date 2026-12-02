@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsitektur Di Balik Pikiran Buatan: Bagaimana Nvidia dan CUDA Menguasai Era Kecerdasan Buatan — Selisik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; padding:10px 16px; background:rgba(255,255,255,.92); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge, .mini-badge { display:inline-flex; align-items:center; gap:6px; font-weight:600; border-radius:999px; }
+  .badge { font-size:12px; padding:4px 11px; }
+  .badge::before { content:""; width:7px; height:7px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .mini-badge { font-size:10.5px; padding:2px 8px; flex-shrink:0; margin-top:2px; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-mix { background:#EFF6FF; color:#1E40AF; } .badge-mix::before { background:#3B82F6; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .badge-mute { background:#F3F4F6; color:#374151; } .badge-mute::before { background:#6B7280; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:6px 12px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding:0 5px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1320px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4vw,44px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:none; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(22px,2.8vw,36px); }
+  .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
+  .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(23px,3vw,32px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; line-height:1.25; }
+  p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:260px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
+  .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
+  .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+  .src-vid-wrap { margin-top:16px; padding-top:10px; border-top:1px dashed var(--hair); font-size:9.5pt; color:var(--mute); }
+  .src-vid-card { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:6px 10px; margin-top:6px; }
+  .src-vid-thumb { width:68px; height:38px; object-fit:cover; border-radius:4px; flex-shrink:0; }
+  .src-vid-info { font-size:9.5pt; line-height:1.3; }
+  .src-vid-info strong { color:var(--accent); display:block; }
+  .src-vid-info span { color:var(--mute); font-size:8.5pt; }
+
+  /* Panel Hasil Pemeriksaan Klaim */
+  .audit-panel { margin:14px 0 16px; background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:12px 14px; }
+  .audit-head { font-family:'Space Grotesk',sans-serif; font-size:13.5px; font-weight:700; color:var(--ink); margin-bottom:10px; }
+  .audit-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .audit-list li { display:flex; align-items:flex-start; gap:10px; font-size:9.8pt; line-height:1.4; }
+  .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
+  .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
+
+  /* 3 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.35; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .ref-meta { color:var(--mute); font-size:11.5px; }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12.5px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-10deg) translateX(14px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(10deg) translateX(-14px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .audit-list li{flex-direction:column; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Sebelumnya</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 4</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Berikutnya &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01 / 04</span></div>
+        <h1>Arsitektur Di Balik Pikiran Buatan: Bagaimana Nvidia dan CUDA Menguasai Era Kecerdasan Buatan</h1>
+        <p class="lead">Di balik gelombang kecerdasan buatan yang merajai dunia modern, tersimpan sebuah fondasi teknik tersembunyi yang digerakkan oleh jutaan inti pemrosesan paralel kecil.</p>
+        <h2>Fondasi Paralel: Ketika Jutaan Inti Bekerja Serentak</h2>
+        <p>Dunia kecerdasan buatan, khususnya jaringan saraf tiruan (neural networks), menuntut kemampuan matematika yang luar biasa masif. Setiap detik, model-model ini harus melakukan perkalian matriks dalam jumlah yang sulit dibayangkan oleh akal sehat manusia. Di sinilah peran Graphics Processing Unit atau GPU menjadi sangat krusial. Berbeda dengan Central Processing Unit (CPU) konvensional yang dirancang untuk menangani tugas-tugas rumit secara berurutan dengan sedikit inti berkecepatan tinggi, GPU justru membawa pendekatan sebaliknya.</p>
+<p>Sebuah GPU modern dilengkapi dengan ribuan inti mungil yang dirancang untuk bekerja secara serentak. Jika CPU diibaratkan sebagai seorang profesor matematika brilian yang mampu menyelesaikan satu persoalan sangat rumit dalam waktu singkat, maka GPU adalah sebuah stadion penuh anak-anak yang secara bersamaan menyelesaikan jutaan soal penjumlahan sederhana dalam sekejap mata. Karakteristik pemrosesan paralel inilah yang membuat arsitektur GPU sangat cocok dengan kebutuhan komputasi kecerdasan buatan.</p>
+<p>Meskipun demikian, dominasi ini tidak lahir dalam semalam. Di balik perangkat keras yang bertenaga, terdapat sebuah terobosan perangkat lunak krusial yang mengubah cara para ilmuwan komputer memanfaatkan potensi penuh dari kartu grafis tersebut.</p>
+        <div class="analogy-box">
+        <strong>Kotak Analogi: Profesor Matematika vs Stadion Penuh Anak</strong>
+        <p>Bayangkan CPU sebagai seorang profesor jenius yang menyelesaikan satu kalkulasi rumit sendirian, sementara GPU adalah sebuah stadion yang diisi ribuan orang mengerjakan soal perkalian sederhana secara serentak.</p>
+        <p class="analogy-limit"><em>Batasan analogi:</em> Namun, analogi ini memiliki keterbatasan karena inti GPU tidak sesederhana itu dan tetap memerlukan koordinasi yang sangat rumit untuk menghindari kemacetan data.</p>
+      </div>
+        <div class="src-vid-wrap"><strong>Sumber dari Playlist Anda:</strong><br>
+      <a href="https://www.youtube.com/watch?v=-b5PC2P_3OU&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/-b5PC2P_3OU/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>Why Does AI Run on Nvidia? The Secret Is CUDA #shorts</strong>
+          <span>LearnDoze &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Latar Belakang &amp; Ilustrasi</span><span>02 / 04</span></div>
+        <h2>Titik Balik 2006: Lahirnya CUDA dan Visi Perangkat Lunak</h2>
+        <p>Pada masa-masa awal perkembangannya, kartu grafis murni digunakan untuk merender piksel dan poligon dalam permainan komputer. Para peneliti di luar bidang grafis kesulitan memanfaatkan tenaga besar tersebut untuk keperluan komputasi umum karena tidak adanya antarmuka pemrograman yang ramah. Sadar akan potensi besar di luar dunia gim, Nvidia mengambil langkah berani pada tahun 2006 dengan meluncurkan CUDA (Compute Unified Device Architecture).</p>
+<p>CUDA adalah sebuah platform komputasi paralel dan model pemrograman yang memungkinkan para pengembang menggunakan inti GPU untuk melakukan pemrosesan umum di luar ranah grafik komputer. Langkah ini diambil bertahun-tahun sebelum ledakan kecerdasan buatan dimulai. Dengan menyediakan perangkat lunak yang memudahkan pemrograman paralel, Nvidia membangun sebuah ekosistem tertutup yang sangat kokoh dan menjadi standar industri.</p>
+<p>Kombinasi antara perangkat keras yang dirancang khusus untuk kalkulasi masif dan perangkat lunak yang mudah diakses ini membuat sebagian besar infrastruktur kecerdasan buatan dunia saat ini bertumpu pada cip buatan Nvidia.</p>
+        
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="3">
+        <div class="page-header"><span>Bagian 3 — Pembahasan Utuh &amp; Mekanisme</span><span>03 / 04</span></div>
+        <h2>Mekanisme Di Balik Layar: Mengapa Ekosistem Begitu Menentukan</h2>
+        <p>Keunggulan Nvidia di pasar pusat data saat ini tidak semata-mata terletak pada kecepatan cip semikonduktor fisiknya saja, melainkan pada kekuatan ekosistem CUDA yang telah mengakar selama hampir dua dekade. Ketika para insinyur melatih model bahasa besar atau jaringan saraf tiruan yang kompleks, seluruh kode program ditulis, dioptimalkan, dan disesuaikan langsung dengan pustaka perangkat lunak CUDA.</p>
+<p>Hal ini menciptakan efek penguncian ekosistem yang kuat. Mengalihkan tumpukan perangkat lunak berskala besar ke arsitektur perangkat keras lain bukanlah perkara mudah, karena sebagian besar kerangka kerja pembelajaran mendalam (deep learning frameworks) dibangun di atas fondasi CUDA. Akibatnya, efisiensi dan kecepatan eksekusi yang ditawarkan oleh kombinasi perangkat keras dan perangkat lunak ini sulit ditandingi oleh kompetitor di pasar.</p>
+<p>Melalui berbagai iterasi arsitektur mutakhir seperti Hopper, Nvidia terus mendorong batas efisiensi komputasi, memungkinkan pemrosesan data presisi setengah-banyak (half-precision arithmetic) yang mempercepat pelatihan model AI secara drastis tanpa mengorbankan akurasi hasil akhir.</p>
+        <figure class="diagram-box"><div class="diagram-title">Alur Evolusi Komputasi AI Menuju Dominasi Ekosistem</div><div class="vis-flow">
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">01</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Arsitektur Paralel</div>
+            <p class="vis-flow-desc">Ribuan inti GPU memproses jutaan operasi matematika matriks secara bersamaan.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">02</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Peluncuran CUDA</div>
+            <p class="vis-flow-desc">Nvidia merilis CUDA pada 2006, membuka akses pemrograman umum pada GPU.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">03</span>
+            
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Dominasi AI Modern</div>
+            <p class="vis-flow-desc">Ekosistem yang mapan menjadikan platform ini standar utama infrastruktur kecerdasan buatan global.</p>
+          </div>
+        </div></div></figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="4">
+        <div class="page-header"><span>Bagian 4 — Pemeriksaan Fakta &amp; Referensi</span><span>04 / 04</span></div>
+        <h2>Gambaran Besar dan Tantangan Masa Depan</h2>
+        <p>Dominasi Nvidia atas sebagian besar pangsa pasar cip pusat data untuk kecerdasan buatan membawa pengaruh mendalam bagi lanskap teknologi global. Hampir seluruh terobosan besar dalam pemrosesan bahasa alami, visi komputer, hingga penemuan obat berbasis kecerdasan buatan bersandar pada infrastruktur komputasi ini. Kendati demikian, ketergantungan industri pada satu ekosistem tunggal memicu kekhawatiran terkait rantai pasok, biaya tinggi, dan monopoli teknologi.</p>
+<p>Di masa depan, tantangan terbesar tidak hanya terletak pada peningkatan daya komputasi semata, tetapi juga pada efisiensi energi dan pengembangan alternatif perangkat lunak terbuka. Walaupun dunia riset terus berupaya merintis kerangka kerja tandingan yang tidak bergantung secara eksklusif pada CUDA, warisan inovasi perangkat lunak dan keras yang dibangun Nvidia sejak dua dekade lalu memastikan bahwa pengaruh mereka dalam arsitektur kecerdasan buatan akan tetap bertahan dalam jangka panjang.</p>
+        <div class="audit-panel">
+        <div class="audit-head">Hasil Pemeriksaan Klaim Utama</div>
+        <ul class="audit-list">
+          <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Almost all of the world's AI runs on Nvidia chips.</strong><p>Nvidia commands an estimated 80-90% market share in data center GPUs used for training and running large AI models.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>A GPU has thousands of tiny cores doing simple sums at the same time, which fits AI's need for massive matrix multiplication.</strong><p>GPUs feature parallel processing architectures with thousands of cores optimized for simultaneous floating-point operations required in neural networks.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>In 2006, Nvidia launched CUDA (Compute Unified Device Architecture), letting programmers use GPU cores for general-purpose computing years before AI took off.</strong><p>CUDA was officially released by Nvidia in February 2007 (with initial announcements and betas in 2006), establishing a foundational parallel computing platform.</p></div></li>
+        </ul>
+      </div>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.1109/hpec.2017.8091072" target="_blank" rel="noopener noreferrer">Exploiting half precision arithmetic in Nvidia GPUs</a> <span class="ref-meta">(IEEE High Performance Extreme Computing Conference, 2017)</span></li>
+<li><a href="https://doi.org/10.1109/ipdps57955.2024.00064" target="_blank" rel="noopener noreferrer">Benchmarking and Dissecting the Nvidia Hopper GPU Architecture</a> <span class="ref-meta">(IEEE International Parallel and Distributed Processing Symposium (IPDPS), 2024)</span></li>
+<li><a href="https://doi.org/10.1109/icmcsi67283.2026.11412792" target="_blank" rel="noopener noreferrer">Harnessing Computing Power for Machine Learning and Deep Learning: An In-Depth Review of Hardware, CUDA Core Architectures and their Impact on Performance</a> <span class="ref-meta">(International Conference on Mobile Computing and Sustainable Informatics (ICMCSI), 2026)</span></li>
+<li><a href="https://doi.org/10.1038/s42256-022-00463-x" target="_blank" rel="noopener noreferrer">The transformational role of GPU computing and deep learning in drug discovery</a> <span class="ref-meta">(Nature Machine Intelligence, 2022)</span></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
+      </section></div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){
+      book.setAttribute('data-mode','spread');
+      stage.classList.add('spread-mode');
+      spreadToggle.classList.add('active');
+      spreadToggle.textContent='Mode Flip 1 Halaman';
+      const left=current%2===1?current:current-1;
+      const right=Math.min(pages.length,left+1);
+      pages.forEach(p=>{
+        const n=Number(p.dataset.page);
+        p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+        if(n===left||n===right){p.classList.add('is-spread-visible');if(n===left)p.classList.add('is-spread-left');}
+      });
+      prevBtn.disabled=left<=1;
+      nextBtn.disabled=right>=pages.length;
+      indicator.textContent='Halaman '+left+(right>left?'–'+right:'')+' / '+pages.length;
+      return;
+    }
+    book.setAttribute('data-mode','flip');
+    stage.classList.remove('spread-mode');
+    spreadToggle.classList.remove('active');
+    spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{
+      const n=Number(p.dataset.page);
+      p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+      if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');
+    });
+    prevBtn.disabled=current<=1;
+    nextBtn.disabled=current>=pages.length;
+    indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){
+    const step=mode==='spread'?2:1;
+    const clamped=Math.max(1,Math.min(pages.length,t));
+    if(clamped===current)return;
+    const d=clamped<current?'back':'forward';
+    current=mode==='spread'?(clamped%2===1?clamped:clamped-1):clamped;
+    render(d);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prevBtn.addEventListener('click',()=>go(current-(mode==='spread'?2:1)));
+  nextBtn.addEventListener('click',()=>go(current+(mode==='spread'?2:1)));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';if(mode==='spread'&&current%2===0)current--;render('forward');});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+(mode==='spread'?2:1));if(e.key==='ArrowLeft')go(current-(mode==='spread'?2:1));});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+(mode==='spread'?2:1));if(dx>50)go(current-(mode==='spread'?2:1));},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

@@ -11,7 +11,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Katalog Pengetahuan YouTube</title>
+<title>DeepShort Article — Katalog Artikel Dari Short Video Youtube</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -116,8 +116,8 @@ const html = `<!DOCTYPE html>
 </head>
 <body>
   <header>
-    <h1>Penjelasan Video Pendek Youtube</h1>
-    <p class="sub">Membahas lebih lanjut topik-topik yang berasal dari short video di Youtube
+    <h1>DeepShort Article — Katalog Artikel Dari Short Video Youtube</h1>
+    <p class="sub">Membahas lebih lanjut topik-topik yang berasal dari video pendek di Youtube
     <br>Topik yang diangkat berkaitan dengan teknologi, sains (eksakta/non-eksakta) dan juga... 
     
     </p>

@@ -594,7 +594,7 @@ ATURAN AUDIT:
    - "FALSE_CLAIM": Bertentangan dengan bukti kuat, anakronistis, atau keliru.
    - "UNVERIFIED": Bukti memadai belum tersedia untuk memastikan kebenarannya.
    - "SPECULATIVE": Prediksi atau dugaan masa depan tanpa bukti empiris cukup.
-4. Pilih kategori dari 6 prioritas ("Teknologi", "Sejarah", "Arkeologi", "Filsafat", "Paleontologi", "Misteri"); jika topiknya benar-benar di luar 6 bidang itu, buat 1 label kategori Bahasa Indonesia baru yang singkat dan akurat.
+4. Pilih 1 kategori Bahasa Indonesia yang PALING TEPAT dengan disiplin ilmunya (contoh: "Teknologi", "Fisika", "Astronomi", "Biologi", "Kimia", "Sejarah", "Arkeologi", "Sejarah", "Filsafat", "Paleontologi", "Psikologi", "Misteri", atau buat label baru 1 kata jika di luar daftar tersebut). JANGAN memasukkan topik sains alam (seperti lubang hitam, ruang angkasa, fisika kuantum, atau evolusi) ke dalam "Teknologi"—khususkan "Teknologi" hanya untuk komputer, AI, semikonduktor, rekayasa, dan alat terapan.
 5. Berikan 1 kata kunci bahasa Inggris spesifik ("academicQuery") untuk mencari jurnal di OpenAlex dan 1 kata kunci ("imageSearchQuery") untuk gambar referensi di Wikimedia Commons.
 
 Balas HANYA JSON valid:

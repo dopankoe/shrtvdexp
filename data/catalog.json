@@ -1,5 +1,453 @@
 [
   {
+    "slug": "cermin-retak-bernama-algoritma-menguak-peran-krusial-data-pelabelan-dan",
+    "title": "Cermin Retak Bernama Algoritma: Menguak Peran Krusial Data, Pelabelan, dan Bias dalam Pembelajaran Mesin",
+    "summary": "Meneliti bagaimana kualitas data dan proses pelabelan membentuk kecerdasan buatan, serta mengapa kuantitas besar tidak pernah cukup untuk menjamin keadilan sistem.",
+    "keywords": [
+      "pembelajaran mesin",
+      "data pelatihan",
+      "supervised learning",
+      "bias algoritmik",
+      "pelabelan data"
+    ],
+    "lead": "Di balik kilau kecerdasan buatan yang tampak begitu sempurna di atas panggung demo, bersembunyi sebuah kenyataan sederhana: komputer hanya sepintar cermin yang kita sodorkan di hadapannya.",
+    "page1Heading": "Fondasi Konseptual: Saat Komputer Belajar dari Contoh",
+    "page1Paragraphs": [
+      "Dalam dunia kecerdasan buatan, khususnya pada metode yang dikenal sebagai supervised learning (pembelajaran terarah), model tidak datang dengan pengetahuan bawaan. Mereka memerlukan data sebagai bahan bakar utama untuk memahami dunia. Data ini berfungsi sebagai contoh konkret yang diamati oleh sistem, sementara label bertindak sebagai 'kunci jawaban' yang melekat pada setiap contoh tersebut.",
+      "Melalui proses matematika yang berulang-ulang, algoritma mencari pola dari ribuan hingga jutaan pasangan contoh dan label ini. Ketika data tersebut mencerminkan realitas yang utuh, model dapat mengenali pola dengan sangat baik dan menerapkannya pada situasi baru di luar ruang pelatihan."
+    ],
+    "analogyTitle": "Analogi Sehari-hari: Murid Belajar dari Buku Latihan",
+    "analogyBody": "Bayangkan seorang anak kecil yang belajar mengenali hewan menggunakan buku latihan bergambar. Setiap gambar kucing diberi label 'kucing' dan setiap gambar anjing diberi label 'anjing' oleh gurunya.",
+    "analogyLimit": "Namun, analogi ini memiliki batas karena manusia memiliki akal budi untuk memahami konteks abstrak, sementara model komputer hanya mencocokkan kemiripan statistik tanpa benar-benar memahami makna hewan tersebut.",
+    "page2Heading": "Akar Masalah: Ketika Cermin Menjadi Distorsi",
+    "page2Paragraphs": [
+      "Masalah besar muncul ketika bahan bakar utama tersebut—yaitu data—mengalami cacat sejak awal. Jika data pelatihan kurang mencakup situasi penting di dunia nyata, atau jika proses pelabelannya dilakukan secara sembarangan, model akan menyerap distorsi tersebut sebagai kebenaran mutlak. Inilah yang melahirkan bias sistematis dalam sistem digital.",
+      "Selama bertahun-tahun, muncul sebuah mitos di kalangan pengembang bahwa kuantitas data yang masif dengan sendirinya mampu menyelesaikan segala masalah keadilan dan akurasi. Padahal, asumsi ini keliru; menumpuk data dalam jumlah jutaan tidak akan memperbaiki kualitas jika seluruh data itu bersumber dari distribusi yang timpang atau merepresentasikan satu sudut pandang saja."
+    ],
+    "imageCaption": "Perbandingan antara performa model dalam kondisi uji coba laboratorium yang terkontrol versus kompleksitas lingkungan dunia nyata.",
+    "page3Heading": "Mekanisme dan Variasi: Menembus Batas Demo Laboratorium",
+    "page3Paragraphs": [
+      "Kesenjangan terbesar dalam teknologi pembelajaran mesin sering kali terletak pada perbedaan performa antara lingkungan demo yang steril dan dunia nyata yang kacau. Di atas panggung presentasi, model sering kali menunjukkan akurasi yang luar biasa karena diuji dengan data yang mirip dengan data pelatihannya.",
+      "Namun, ketika dihadapkan pada kondisi ekstrem atau variasi situasi yang belum pernah terlihat sebelumnya, sistem mulai goyah. Di sinilah pentingnya variasi contoh dan pengujian kondisi ekstrem menjadi penentu utama ketahanan sebuah model.",
+      "Tanpa cakupan kondisi yang memadai, sistem otomatis ini rentan gagal ketika menemui skenario di luar kebiasaan pelatihan. Keterbatasan kuantitas data yang tidak diimbangi oleh keragaman variasi hanya akan menghasilkan sistem yang rapuh, betapapun megah arsitektur pemrogramannya."
+    ],
+    "diagramCaption": "Alur pembentukan bias sistematis dalam proses pelatihan model.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pengumpulan Data",
+          "desc": "Data mentah dihimpun dari sumber yang mungkin sudah mengandung ketimpangan sosial atau historis."
+        },
+        {
+          "title": "Pelabelan & Pemrosesan",
+          "desc": "Manusia atau sistem otomatis memberikan label yang rentan terhadap subjektivitas atau kesalahan (mislabeling)."
+        },
+        {
+          "title": "Pelatihan & Dampak",
+          "desc": "Model mempelajari pola bias tersebut dan mereproduksinya secara konsisten dalam keputusan di dunia nyata."
+        }
+      ]
+    },
+    "page4Heading": "Gambaran Besar dan Koreksi Ilmiah",
+    "page4Paragraphs": [
+      "Menyadari bahwa data bukanlah entitas netral mengubah cara pandang kita terhadap kecerdasan buatan. Model pembelajaran mesin tidak memiliki kompas moral; ia adalah produk dari sejarah data yang kitaumpankan kepadanya. Oleh karena itu, evaluasi terhadap bias pelabelan dan representasi data harus menjadi bagian integral dari siklus pengembangan teknologi.",
+      "Masa depan teknologi ini tidak bergantung pada seberapa banyak data yang berhasil dikumpulkan, melainkan pada seberapa jujur kita mengenali lubang hitam dalam informasi tersebut. Dengan memperluas keragaman skenario dan memperbaiki validitas label, kita dapat meredam risiko sistemik yang merugikan masyarakat luas."
+    ],
+    "references": [
+      {
+        "title": "Algorithmic Factors Influencing Bias in Machine Learning",
+        "publisher": "Communications in computer and information science",
+        "year": "2021",
+        "url": "https://doi.org/10.1007/978-3-030-93736-2_41"
+      },
+      {
+        "title": "Machine learning: supervised methods",
+        "publisher": "Nature Methods",
+        "year": "2018",
+        "url": "https://doi.org/10.1038/nmeth.4551"
+      },
+      {
+        "title": "Types of Machine Learning Algorithms",
+        "publisher": "InTech eBooks",
+        "year": "2010",
+        "url": "https://doi.org/10.5772/9385"
+      },
+      {
+        "title": "A Survey on the Explainability of Supervised Machine Learning",
+        "publisher": "Journal of Artificial Intelligence Research",
+        "year": "2021",
+        "url": "https://doi.org/10.1613/jair.1.12228"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Definisi data dan label dalam supervised learning",
+        "Penyebab bias sistematis akibat data pelatihan yang tidak representatif",
+        "Perbedaan performa model AI antara demo dan kondisi dunia nyata"
+      ],
+      "supporting": [
+        "Pentingnya variasi contoh dan pengujian kondisi ekstrem",
+        "Keterbatasan kuantitas data tanpa cakupan kondisi yang memadai"
+      ],
+      "excluded": [
+        "Arsitektur deep learning yang kompleks",
+        "Etika umum kecerdasan buatan di luar masalah data pelatihan"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Data adalah contoh yang digunakan model untuk belajar, dan label adalah jawaban yang melekat pada contoh tersebut dalam supervised learning.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Definisi ini akurat dan mencerminkan prinsip dasar supervised learning dalam machine learning."
+      },
+      {
+        "claim": "Jika data pelatihan kurang mencakup situasi penting atau labelnya salah, model dapat mempelajari pola yang tidak akurat dan menghasilkan bias sistematis.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Fenomena ini dikenal sebagai data bias dan mislabeling yang secara teoretis dan empiris terbukti menurunkan performa model di dunia nyata."
+      },
+      {
+        "claim": "Jumlah data yang besar saja sudah cukup untuk menjamin keakuratan dan keadilan hasil kerja AI.",
+        "type": "SCIENTIFIC",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Kuantitas data yang besar tidak menjamin kualitas jika distribusinya timpang atau bias, sehingga cakupan dan variasi kondisi jauh lebih penting."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "GTz63IQUP2U",
+        "title": "Data, labels and bias | AI Basics 05",
+        "channel": "AILearnX",
+        "publishedAt": "2026-12-01T13:13:38Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "mengukur-ketidakpastian-seni-mengevaluasi-kinerja-agen-kecerdasan-buatan",
+    "title": "Mengukur Ketidakpastian: Seni Mengevaluasi Kinerja Agen Kecerdasan Buatan",
+    "summary": "Menelusuri bagaimana para insinyur menguji keandalan agen AI menggunakan golden set, grader otomatis, dan pengujian regresi untuk mengatasi perilaku model bahasa yang tidak deterministik.",
+    "keywords": [
+      "Agent Evals",
+      "Golden Set",
+      "LLM",
+      "Prompt Tuning",
+      "Pengujian Regresi"
+    ],
+    "lead": "Saat sistem kecerdasan buatan mulai bertindak mandiri sebagai agen otonom, tantangan terbesarnya bukan lagi sekadar membuat mereka berbicara, melainkan memastikan mereka tidak salah mengambil keputusan krusial.",
+    "page1Heading": "Fondasi Evaluasi: Ketika Perangkat Lunak Berubah Menjadi Dinamis",
+    "page1Paragraphs": [
+      "Dalam dunia pengembangan perangkat lunak tradisional, pengujian kode bersifat deterministik: sebuah fungsi matematika atau logika yang diberi masukan sama akan selalu menghasilkan keluaran yang identik. Namun, pendekatan ini patah ketika berhadapan dengan Large Language Models (LLM) atau model bahasa besar yang menjadi otak dari agen AI modern. Agen LLM bersifat tidak deterministik, artinya pertanyaan yang sama dengan run atau eksekusi berbeda dapat menghasilkan jawaban yang berbeda karena penggunaan sampling probabilistik di balik layar.",
+      "Kondisi ini menuntut paradigma baru yang dikenal sebagai Agent Evals atau evaluasi kinerja agen. Evaluasi agen AI memerlukan golden set (kumpulan data uji tetap), grader untuk menilai keluaran, dan sistem run-and-compare yang memantau konsistensi perilaku agen. Tanpa kerangka kerja pengujian yang terstruktur, perubahan sekecil apapun pada cara sistem berinteraksi dapat menimbulkan efek domino yang tidak terduga pada akurasi operasional."
+    ],
+    "analogyTitle": "Analogi Sederhana: Koki Restoran Bintang Lima",
+    "analogyBody": "Mengevaluasi agen AI mirip seperti menguji koki magang berpengalaman yang meracik hidangan berdasarkan intuisi rasa, di mana kita memerlukan tim penguji profesional (grader) untuk mencicipi hidangan berulang kali demi memastikan rasanya tetap konsisten setiap hari.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada fakta bahwa koki manusia memiliki kesadaran subjektif, sementara agen AI murni digerakkan oleh probabilitas matematis tanpa pemahaman nyata.",
+    "page2Heading": "Menjinakkan Kompleksitas: Mengapa Pengujian Agen Begitu Menantang",
+    "page2Paragraphs": [
+      "Seiring meluasnya adopsi agen AI untuk menyelesaikan tugas-tugas rumit seperti perencanaan perjalanan otomatis atau rekayasa perangkat lunak mandiri, risiko kesalahan fungsional meningkat tajam. Tantangan utama dalam rekayasa sistem ini adalah bagaimana mengukur kualitas keluaran yang bersifat cair dan bahasa alami. Peneliti dan pengembang harus berjuang menghadapi variabilitas tinggi yang melekat pada arsitektur berbasis transformer.",
+      "Selain itu, pengembang sering kali dihadapkan pada dilema optimasi yang pelik. Mengubah prompt demi membuat respons lebih ramah pelanggan justru dapat menyebabkan penurunan akurasi pada tugas spesifik yang membutuhkan aturan ketat, seperti pemrosesan kebijakan pengembalian barang. Fenomena ini membuktikan bahwa penyesuaian gaya bahasa memiliki trade-off langsung terhadap kepatuhan logika prosedural."
+    ],
+    "imageCaption": "Perbandingan Pendekatan Pengujian Perangkat Lunak Tradisional versus Evaluasi Agen AI Otonom.",
+    "page3Heading": "Mekanisme di Balik Layar: Golden Set dan Sistem Grader",
+    "page3Paragraphs": [
+      "Untuk menjamin keandalan sistem sebelum diterapkan ke dunia nyata, para insinyur mengandalkan serangkaian protokol pengujian yang sistematis. Langkah awal dimulai dengan menyusun golden set, yaitu kumpulan tugas referensi yang berisi berbagai skenario kasus uji dari yang paling sederhana hingga kompleks.",
+      "Setelah golden set siap, agen AI akan menjalankan tugas tersebut berulang kali untuk mencatat variasi keluarannya. Di sinilah komponen grader dan rule checks bekerja secara otomatis untuk memvalidasi apakah jawaban agen sesuai dengan standar yang diharapkan atau melenceng dari batas toleransi.",
+      "Sebelum melakukan pembaruan prompt atau penyesuaian sistem, tim pengembang wajib menjalankan pengujian regresi. Pengujian ini berfungsi sebagai jaring pengaman agar perbaikan yang dimaksudkan untuk satu aspek tidak merusak kemampuan agen pada aspek fungsional lainnya."
+    ],
+    "diagramCaption": "Alur Kerja Evaluasi Kinerja Agen AI (Agent Evals)",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penyusunan Golden Set",
+          "desc": "Menyiapkan kumpulan data dan skenario uji referensi yang tetap dan terstandarisasi."
+        },
+        {
+          "title": "Eksekusi & Grader Otomatis",
+          "desc": "Menjalankan agen secara berulang dan menilai keluaran menggunakan sistem penilai berbasis aturan."
+        },
+        {
+          "title": "Pengujian Regresi",
+          "desc": "Membandingkan hasil sebelum dan sesudah perubahan prompt untuk mendeteksi penurunan akurasi."
+        }
+      ]
+    },
+    "page4Heading": "Menyongsong Masa Depan Sistem AI yang Terukur dan Tangguh",
+    "page4Paragraphs": [
+      "Evaluasi kinerja agen AI bukan lagi sekadar pelengkap pilihan, melainkan fondasi krusial dalam rekayasa kecerdasan buatan modern. Seiring meningkatnya kompleksitas tugas yang dipercayakan kepada agen otonom, metodologi pengujian yang transparan dan berbasis data menjadi kunci utama untuk membangun kepercayaan publik serta mencegah kegagalan sistem yang merugikan.",
+      "Meskipun ketidakdeterministikan model bahasa besar tetap menjadi tantangan inheren yang sulit dihilangkan sepenuhnya, kemajuan dalam kerangka kerja benchmarking dan otomatisasi grader membuktikan bahwa perilaku agen dapat diarahkan dan diuji secara ketat. Dengan disiplin evaluasi yang tepat, potensi penuh agen AI dapat dieksploitasi secara aman dan berkelanjutan."
+    ],
+    "references": [
+      {
+        "title": "Examining the robustness of LLM evaluation to the distributional assumptions of benchmarks",
+        "publisher": "Proceedings of the conference - Association for Computational Linguistics",
+        "year": "2024",
+        "url": "https://doi.org/10.18653/v1/2024.acl-long.560"
+      },
+      {
+        "title": "Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2507.23370"
+      },
+      {
+        "title": "Agent-ValueBench: A Comprehensive Benchmark for Evaluating Agent Values",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2605.10365"
+      },
+      {
+        "title": "TravelEval: A Comprehensive Benchmarking Framework for Evaluating LLM-Powered Travel Planning Agents",
+        "publisher": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3770855.3817533"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Konsep evals untuk agen AI",
+        "Penyusunan golden set (kumpulan tugas referensi)",
+        "Penggunaan grader dan rule checks",
+        "Pengujian regresi sebelum perubahan prompt"
+      ],
+      "supporting": [
+        "Ketidakdeterministikan model bahasa besar (LLM)",
+        "Pengujian sistem perangkat lunak tradisional vs agen AI",
+        "Prompt tuning dan dampaknya terhadap akurasi"
+      ],
+      "excluded": [
+        "Arsitektur deep learning secara umum",
+        "Sejarah perkembangan Large Language Models",
+        "Pemerograman umum Python"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Agen LLM bersifat tidak deterministik, artinya pertanyaan yang sama dengan run berbeda dapat menghasilkan jawaban yang berbeda.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Model bahasa berbasis transformer menggunakan sampling probabilistik sehingga keluaran dapat bervariasi pada setiap eksekusi."
+      },
+      {
+        "claim": "Evaluasi agen AI (evals) memerlukan golden set (kumpulan data uji tetap), grader untuk menilai keluaran, dan sistem run-and-compare.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Praktik terbaik dalam rekayasa LLM saat ini memang mengandalkan golden dataset dan pengujian otomatis untuk memantau regresi."
+      },
+      {
+        "claim": "Mengubah prompt demi membuat respons lebih ramah dapat menyebabkan penurunan akurasi pada tugas spesifik seperti pemrosesan kebijakan pengembalian.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Fenomena ini dikenal sebagai trade-off instruksi dalam prompt engineering, di mana penambahan gaya bahasa tertentu bisa menurunkan kepatuhan terhadap aturan kaku."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "gU9HxcKfk9g",
+        "title": "Agent Evals — How to Test an AI Agent",
+        "channel": "LogiSynapse",
+        "publishedAt": "2026-12-01T13:13:34Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "slug": "arsitektur-otomatis-di-balik-layar-saat-sistem-riset-ai-merancang-model",
+    "title": "Arsitektur Otomatis di Balik Layar: Saat Sistem Riset AI Merancang Model Bahasa Pemrograman Flint",
+    "summary": "Menelusuri bagaimana sistem riset AI eksperimental membantu startup Recursive membangun arsitektur model pemrograman Flint secara otomatis melalui siklus coba-ralat.",
+    "keywords": [
+      "AI Research System",
+      "Recursive",
+      "Eureka Machine",
+      "Flint",
+      "Automated Machine Learning"
+    ],
+    "lead": "Bagaimana jadinya jika sebuah kecerdasan buatan tidak hanya menulis kode, tetapi juga merancang cetak biru arsitekturnya sendiri dari nol?",
+    "page1Heading": "Fondasi Eksperimen Otomatis dalam Dunia Pemrograman",
+    "page1Paragraphs": [
+      "Dunia pengembangan perangkat lunak dan kecerdasan buatan (AI) belakangan ini dihebohkan oleh pendekatan baru yang mengubah cara model bahasa besar diciptakan. Alih-alih merancang setiap lapisan arsitektur secara manual melalui kerja melelahkan para insinyur manusia, sebuah startup bernama Recursive dikabarkan memanfaatkan sistem AI riset mandiri yang dinamai Eureka Machine. Sistem ini dirancang untuk mengambil alih tugas-tugas repetitif dalam eksperimen arsitektural.",
+      "Proses kerja sistem ini menyerupai siklus ilmiah yang ketat: ia mengusulkan ide desain, menulis kode implementasinya, menguji performa model yang dihasilkan, lalu menggunakan metrik dari hasil uji tersebut untuk menentukan eksperimen berikutnya. Pendekatan semacam ini berakar dari konsep Automated Machine Learning (AutoML) yang telah lama dikembangkan dalam komunitas riset komputasi global, di mana algoritma mencari kombinasi parameter terbaik tanpa intervensi konstan manusia."
+    ],
+    "analogyTitle": "Analogi Sederhana: Koki Otodidak di Dapur Eksperimental",
+    "analogyBody": "Bayangkan seorang koki robot yang diberi tugas menciptakan resep sup baru. Robot itu mencampur berbagai bahan dalam takaran acak, mencicipi hasilnya, mencatat rasa apa yang kurang, lalu mengubah takaran pada percobaan berikutnya hingga menemukan kombinasi rasa yang paling lezat.",
+    "analogyLimit": "Namun, koki robot di dunia nyata tidak memiliki intuisi budaya atau preferensi emosional manusia dalam menilai cita rasa makanan yang subjektif.",
+    "page2Heading": "Menjawab Kebutuhan Efisiensi Lewat Arsitektur Model Spesifik",
+    "page2Paragraphs": [
+      "Latar belakang pengembangan model seperti Flint didorong oleh kebutuhan mendesak akan efisiensi operasional. Model bahasa pemrograman modern seringkali menuntut sumber daya komputasi yang masif, membuat penggunaannya mahal dan lambat ketika dijalankan di perangkat lokal. Melalui pendekatan riset berbasis AI, para pengembang berupaya memangkas waktu eksperimen yang biasanya memakan waktu bertahun-tahun menjadi jauh lebih singkat, sambil tetap mencari struktur parameter yang optimal.",
+      "Dalam laporan yang menyertai proyek ini, muncul klaim bahwa arsitektur Flint dirancang dengan total 40 miliar parameter, namun hanya mengaktifkan sekitar 2,5 miliar parameter untuk setiap token yang diproses. Jika terbukti benar, pendekatan ini memungkinkan efisiensi daya yang luar biasa tinggi, mirip dengan bagaimana otak manusia hanya mengaktifkan sebagian sel saraf tertentu untuk tugas yang spesifik."
+    ],
+    "imageCaption": "Perbandingan transisi dari perancangan arsitektur manual menuju sistem riset AI otomatis pada model Flint.",
+    "page3Heading": "Mekanisme Kerja dan Optimalisasi Perangkat Keras",
+    "page3Paragraphs": [
+      "Mekanisme di balik sistem riset AI seperti Eureka Machine berpusat pada pencarian otomatis di ruang parameter yang sangat luas. Menggunakan prinsip serupa dengan pencarian universal dalam AutoML, sistem mengeksplorasi ribuan kemungkinan konfigurasi arsitektur jaringan saraf tiruan secara paralel.",
+      "Selain merancang struktur dasar parameter, tim pengembang juga dilaporkan berfokus pada tahap hilir berupa kompresi output layer ke tingkat 4-bit. Kuantisasi semacam ini bertujuan untuk mengurangi jejak memori model secara drastis tanpa mengorbankan kemampuan penalaran kodenya.",
+      "Tidak berhenti di situ, optimalisasi kode juga disesuaikan secara spesifik agar dapat berjalan mulus di atas perangkat keras populer seperti chip buatan Apple dan NVIDIA. Hal ini menunjukkan tren pergeseran industri di mana perangkat lunak dan perangkat keras dirancang secara simultan demi mencapai performa komputasi tertinggi."
+    ],
+    "diagramCaption": "Alur Kerja Sistem Riset AI dalam Perancangan Model Flint",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Pengusulan Ide",
+          "desc": "Sistem AI menghasilkan hipotesis arsitektur dan potongan kode baru."
+        },
+        {
+          "title": "2. Pengujian Otomatis",
+          "desc": "Model yang dihasilkan diuji kinerjanya menggunakan metrik standar."
+        },
+        {
+          "title": "3. Evaluasi & Iterasi",
+          "desc": "Hasil evaluasi digunakan sebagai acuan untuk eksperimen siklus berikutnya."
+        }
+      ]
+    },
+    "page4Heading": "Gambaran Besar dan Perlunya Validasi Ilmiah Independen",
+    "page4Paragraphs": [
+      "Meskipun narasi mengenai otomatisasi riset AI menjanjikan masa depan di mana perangkat lunak dapat merancang dirinya sendiri dengan cepat, komunitas ilmiah tetap memegang prinsip kehati-hatian. Sebagian besar klaim spesifik—seperti durasi pengembangan yang diklaim sangat singkat, efisiensi kuantisasi 4-bit, hingga pembagian parameter aktif pada model Flint—masih bersumber dari siaran pers dan publikasi internal perusahaan. Hingga saat ini, spesifikasi tersebut belum sepenuhnya melalui tinjauan sejawat (peer-review) atau pengujian independen yang ekstensif.",
+      "Oleh karena itu, perkembangan ini harus dilihat sebagai langkah awal yang menarik dalam evolusi Automated Machine Learning, alih-alih sebuah kepastian mutlak. Validasi dari pihak ketiga yang independen akan menjadi penentu utama apakah pendekatan berbasis sistem AI riset ini benar-benar mampu merevolusi industri pengembangan model bahasa secara permanen."
+    ],
+    "references": [
+      {
+        "title": "Large Language Models as a Universal Searcher for Open-World Automated Machine Learning",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2611.12791"
+      },
+      {
+        "title": "Large Language Models Synergize with Automated Machine Learning",
+        "publisher": "Transactions on Machine Learning Research",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2405.03727"
+      },
+      {
+        "title": "Automated Machine Learning: From Principles to Practices",
+        "publisher": "arXiv",
+        "year": "2018",
+        "url": "https://doi.org/10.48550/arxiv.1810.13306"
+      },
+      {
+        "title": "Automated Machine Learning: Methods, Systems, Challenges",
+        "publisher": "The Springer series on challenges in machine learning",
+        "year": "2019",
+        "url": "https://doi.org/10.1007/978-3-030-05318-5"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Penggunaan sistem AI Eureka Machine oleh startup Recursive untuk merancang model Flint",
+        "Pencarian bentuk model arsitektur 40 miliar parameter dengan 2.5 miliar parameter aktif",
+        "Kompresi output layer 4-bit dan pengoptimalan kode untuk chip Apple dan NVIDIA"
+      ],
+      "supporting": [
+        "Metodologi AI-assisted research dalam pengembangan perangkat lunak",
+        "Perbandingan teknik kuantisasi dan efisiensi model bahasa besar (LLM)"
+      ],
+      "excluded": [
+        "Model self-improvement AI tanpa pengawasan manusia",
+        "Perbandingan detail seluruh arsitektur LLM open-source lainnya"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sebuah startup bernama Recursive menggunakan sistem AI riset bernama Eureka Machine untuk membangun hampir seluruh bagian dari model coding baru mereka bernama Flint.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Laporan dari publikasi teknologi seperti TechCrunch mendokumentasikan klaim Recursive terkait penggunaan sistem otomatis untuk eksperimen arsitektur model Flint."
+      },
+      {
+        "claim": "Sistem Eureka Machine bekerja dengan mengusulkan ide, menulis kode, menguji, dan menggunakan hasilnya untuk menentukan eksperimen berikutnya.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Pendekatan otomatisasi berbasis trial-and-error ini konsisten dengan metode Automated Machine Learning (AutoML) dan arsitektur pencarian otomatis modern."
+      },
+      {
+        "claim": "Model Flint memiliki 40 miliar parameter total dengan 2,5 miliar parameter aktif per token.",
+        "type": "SCIENTIFIC",
+        "verdict": "UNVERIFIED",
+        "reason": "Spesifikasi arsitektur spesifik ini bersumber dari klaim perusahaan dan belum sepenuhnya diverifikasi secara independen melalui makalah peer-review eksternal yang mendalam."
+      },
+      {
+        "claim": "Tim pengembang berhasil mengompres output layer ke 4-bit dan menulis kode khusus untuk chip Apple serta NVIDIA dalam waktu di bawah empat bulan.",
+        "type": "FACTUAL",
+        "verdict": "UNVERIFIED",
+        "reason": "Klaim kecepatan pengembangan dan efisiensi kuantisasi ini didasarkan pada siaran pers dan publikasi startup yang memerlukan pengujian benchmark pihak ketiga yang independen."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama / Masalah Dasar",
+      "leftSteps": [
+        "Desain Manual Arsitektur",
+        "Trial and Error Berulang",
+        "Bottleneck Kinerja Model"
+      ],
+      "leftPoints": [
+        {
+          "label": "Manual Architecture Design",
+          "desc": "Para insinyur merancang lapisan neural network satu per satu secara manual yang memakan waktu lama."
+        },
+        {
+          "label": "High Trial-and-Error Cost",
+          "desc": "Proses uji coba konfigurasi memerlukan biaya komputasi besar dan tenaga manusia yang intensif."
+        },
+        {
+          "label": "Sub-optimal Performance",
+          "desc": "Batasan kognitif manusia sering kali membuat arsitektur akhir tidak mencapai efisiensi maksimal."
+        }
+      ],
+      "rightTitle": "Solusi / Paradigma Baru",
+      "rightSteps": [
+        "Automated Research System",
+        "Self-Designing Flint Model",
+        "Optimized AI Intelligence"
+      ],
+      "rightPoints": [
+        {
+          "label": "Automated Research System",
+          "desc": "Sistem riset AI mengambil alih eksplorasi arsitektur jaringan secara mandiri dan cepat."
+        },
+        {
+          "label": "Flint Model Generation",
+          "desc": "Sistem merancang bahasa pemrograman Flint melalui orkestrasi otomatis di balik layar."
+        },
+        {
+          "label": "Maximum Efficiency",
+          "desc": "Menghasilkan performa model cerdas yang jauh lebih optimal dan adaptif terhadap data modern."
+        }
+      ],
+      "redrawCaption": "Perbandingan transisi dari perancangan arsitektur manual menuju sistem riset AI otomatis pada model Flint."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "29yYpwDu-rk",
+        "title": "Flint: A Coding Model Built With an AI Research System's Help #Shorts",
+        "channel": "AI Operator Lab",
+        "publishedAt": "2026-12-01T13:13:26Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-02",
+    "updatedAt": "2026-12-02"
+  },
+  {
     "slug": "pertarungan-logika-memilih-antara-ketepatan-mutlak-evaluasi-terstruktur",
     "title": "Pertarungan Logika: Memilih Antara Ketepatan Mutlak Evaluasi Terstruktur dan Fleksibilitas Penalaran LLM",
     "summary": "Analisis mendalam mengenai perbandingan fungsional antara arsitektur evaluasi terstruktur (JEV) dan Large Language Models dalam pengambilan keputusan agen AI, menimbang aspek latensi, biaya, dan determinisme.",
@@ -2539,7 +2987,8 @@
       "Proses kerja RAG terdiri dari tahapan yang terstruktur rapi namun berlangsung dalam hitungan milidetik. Ketika seorang pengguna memasukkan sebuah kueri atau pertanyaan ke dalam sistem, algoritma pencarian akan bergerak cepat memindai basis data dokumen eksternal untuk menemukan halaman atau paragraf yang paling relevan dengan konteks pertanyaan tersebut.",
       "Setelah dokumen atau potongan teks yang cocok ditemukan, sistem tidak langsung menampilkan dokumen itu mentah-mentah kepada pengguna. Sebaliknya, potongan teks tersebut digabungkan secara otomatis ke dalam prompt awal sebagai konteks tambahan yang menyertai instruksi bagi model bahasa.",
       "Terakhir, model bahasa besar membaca instruksi yang sudah diperkaya dengan konteks eksternal tadi. Berbekal informasi segar dan akurat yang baru saja disematkan, model kemudian menghasilkan jawaban akhir yang utuh, kontekstual, serta dapat dipertanggungjawabkan kebenarannya berdasarkan dokumen sumber.",
-      "Secara operasional, alur kerja RAG dibagi menjadi beberapa tahap sistematis yang berjalan mulus dalam hitungan milidetik. Ketika seorang pengguna mengajukan pertanyaan kepada asisten berbasis AI, pertanyaan tersebut tidak langsung dijawab oleh model bahasa."
+      "Secara operasional, alur kerja RAG dibagi menjadi beberapa tahap sistematis yang berjalan mulus dalam hitungan milidetik. Ketika seorang pengguna mengajukan pertanyaan kepada asisten berbasis AI, pertanyaan tersebut tidak langsung dijawab oleh model bahasa.",
+      "Mekanisme Retrieval-Augmented Generation bekerja secara dinamis pada saat inferensi (inference-time retrieval), tanpa perlu mengubah bobot model (model weights) yang sudah ada. Ketika pengguna mengajukan sebuah pertanyaan, sistem pertama-tama memicu modul pencari untuk memindai basis data eksternal, dokumen perusahaan, atau literatur ilmiah yang relevan."
     ],
     "diagramCaption": "Alur Tiga Tahap Utama dalam Arsitektur Retrieval-Augmented Generation",
     "diagram": {
@@ -2606,6 +3055,30 @@
         "publisher": "arXiv",
         "year": "2025",
         "url": "https://doi.org/10.48550/arxiv.2504.08748"
+      },
+      {
+        "title": "SurgeryLLM: a retrieval-augmented generation large language model framework for surgical decision support and workflow enhancement",
+        "publisher": "npj Digital Medicine",
+        "year": "2024",
+        "url": "https://doi.org/10.1038/s41746-024-01391-3"
+      },
+      {
+        "title": "The Development and Evaluation of a Retrieval-Augmented Generation Large Language Model Virtual Assistant for Postoperative Instructions",
+        "publisher": "Bioengineering",
+        "year": "2025",
+        "url": "https://doi.org/10.3390/bioengineering12111219"
+      },
+      {
+        "title": "Application of retrieval-augmented generation Large Language Models in Stomatology,a scoping review",
+        "publisher": "Open Science Framework",
+        "year": "2026",
+        "url": "https://doi.org/10.17605/osf.io/6e5u4"
+      },
+      {
+        "title": "A Scoping Review of Retrieval-Augmented Generation Large Language Models in the Field of Stomatology",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2026",
+        "url": "https://doi.org/10.17605/osf.io/hmv7c"
       }
     ],
     "category": "Teknologi",
@@ -2653,6 +3126,13 @@
         "title": "What Is RAG? How AI Uses Your Own Data 📚 #Shorts",
         "channel": "Overall General",
         "publishedAt": "2026-12-01T13:12:02Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "HrSjgbd9OE0",
+        "title": "What Is RAG? Answers with sources",
+        "channel": "AILearnX",
+        "publishedAt": "2026-12-01T13:13:20Z",
         "source": "playlist"
       }
     ],
@@ -4363,7 +4843,8 @@
       "Jantung dari lompatan kapabilitas Claude AI terletak pada Model Context Protocol (MCP), sebuah standar terbuka yang diperkenalkan oleh Anthropic untuk menyeragamkan interaksi antara LLM dan sumber daya komputasi lokal maupun awan. Alih-alih pengembang harus menulis integrasi khusus (ad-hoc API wrapper) yang rumit untuk setiap perkakas, MCP menyediakan bahasa seragam yang memungkinkan Claude mengenali fungsi mana yang tersedia, membaca skema masukannya, dan mengirimkan panggilan fungsi (function calling) yang terstruktur.",
       "Saat pengguna meminta pembuatan berkas presentasi, Claude bertindak sebagai perencana (planner). Model menguraikan permintaan menjadi serangkaian langkah logis: memetakan struktur slide, merancang tata letak visual, lalu memanggil pelayan MCP lokal yang mengeksekusi kompilasi kode biner perkantoran. Seluruh proses berlangsung di latar belakang tanpa pengguna perlu menyentuh terminal perintah sama sekali.",
       "Pendekatan modular ini memisahkan secara tegas antara 'otak penalaran' dan 'eksekutor sistem'. LLM bertanggung jawab atas sintesis logika dan formulasi parameter, sementara lingkungan eksekusi terlindung (sandbox) menangani pemrosesan data sensitif, memastikan kinerja yang efisien sekaligus meminimalkan kesalahan rendering dokumen.",
-      "Secara arsitektural, MCP mengadopsi struktur komunikasi client-server yang sederhana namun berdaya guna tinggi. Aplikasi tempat pengguna berinteraksi bertindak sebagai MCP Client yang menginisiasi koneksi, sedangkan penyedia data atau alat eksternal beroperasi sebagai MCP Server. Hubungan ini menjaga agar pertukaran data tetap terisolasi dan aman."
+      "Secara arsitektural, MCP mengadopsi struktur komunikasi client-server yang sederhana namun berdaya guna tinggi. Aplikasi tempat pengguna berinteraksi bertindak sebagai MCP Client yang menginisiasi koneksi, sedangkan penyedia data atau alat eksternal beroperasi sebagai MCP Server. Hubungan ini menjaga agar pertukaran data tetap terisolasi dan aman.",
+      "Secara teknis, Model Context Protocol dibangun atas fondasi arsitektur klien-server yang bersih dan terstruktur. Dalam ekosistem ini, komponen server bertindak sebagai penyedia eksposur—mereka mengekspos sumber daya (resources), alat (tools), dan instruksi yang dapat diakses dari sistem lokal maupun layanan awan. Server ini merangkum logika fungsional dari suatu perangkat lunak tertentu, misalnya cara membaca file teks atau cara mengeksekusi kueri database secara aman."
     ],
     "diagramCaption": "Alur Kerja Pemanggilan Keterampilan Agenik melalui Model Context Protocol (MCP)",
     "diagram": {
@@ -4430,6 +4911,24 @@
         "publisher": "Proceedings of the Design Society",
         "year": "2026",
         "url": "https://doi.org/10.1017/pds.2026.10630"
+      },
+      {
+        "title": "A Survey of the Model Context Protocol (MCP): Standardizing Context to Enhance Large Language Models (LLMs)",
+        "publisher": "Preprints.org",
+        "year": "2025",
+        "url": "https://doi.org/10.20944/preprints202504.0245.v1"
+      },
+      {
+        "title": "Enterprise-Grade Security for the Model Context Protocol (MCP): Frameworks and Mitigation Strategies",
+        "publisher": "IEEE International Conference on AI in Cybersecurity (ICAIC)",
+        "year": "2026",
+        "url": "https://doi.org/10.1109/icaic67076.2026.11395723"
+      },
+      {
+        "title": "he model context protocol: a standardization analysis for application integration",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2025",
+        "url": "https://doi.org/10.30546/uneccsdt.2025.01.050"
       }
     ],
     "category": "Teknologi",
@@ -4528,6 +5027,13 @@
         "title": "What Is MCP? The USB-C of AI Tools 🔌 #Shorts",
         "channel": "Overall General",
         "publishedAt": "2026-12-01T13:11:52Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "eI2G6Gz0aBM",
+        "title": "What is MCP? Model Context Protocol Explained Simply",
+        "channel": "Mila_Teach_AI",
+        "publishedAt": "2026-12-01T13:13:06Z",
         "source": "playlist"
       }
     ],

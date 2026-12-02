@@ -2,7 +2,7 @@ name: Analisa Video YouTube Otomatis
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       max_videos:
@@ -32,8 +32,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_PLAYLIST_ID: ${{ secrets.YOUTUBE_PLAYLIST_ID }}
-          GEMINI_MODEL_ANALYSIS: 'gemini-3.8-flash'
-          GEMINI_MODEL_FALLBACK: 'gemini-3.6-flash'
+          GEMINI_MODEL_ANALYSIS: 'gemini-3.6-flash'
+          GEMINI_MODEL_FALLBACK: 'gemini-3.5-flash-lite'
           GEMINI_MODEL_LITE: 'gemini-3.5-flash-lite'
           MAX_VIDEOS_PER_RUN: ${{ github.event.inputs.max_videos || '5' }}
         run: node scripts/pipeline.mjs

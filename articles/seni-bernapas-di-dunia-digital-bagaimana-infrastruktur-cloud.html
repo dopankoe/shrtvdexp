@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seni Bernapas di Dunia Digital: Bagaimana Infrastruktur Cloud Menyesuaikan Diri dengan Lonjakan Beban Kerja — Selisik</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; padding:10px 16px; background:rgba(255,255,255,.92); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge, .mini-badge { display:inline-flex; align-items:center; gap:6px; font-weight:600; border-radius:999px; }
+  .badge { font-size:12px; padding:4px 11px; }
+  .badge::before { content:""; width:7px; height:7px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .mini-badge { font-size:10.5px; padding:2px 8px; flex-shrink:0; margin-top:2px; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-mix { background:#EFF6FF; color:#1E40AF; } .badge-mix::before { background:#3B82F6; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .badge-mute { background:#F3F4F6; color:#374151; } .badge-mute::before { background:#6B7280; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:6px 12px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding:0 5px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1320px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4vw,44px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:none; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(22px,2.8vw,36px); }
+  .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
+  .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(23px,3vw,32px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; line-height:1.25; }
+  p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:260px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
+  .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
+  .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+  .src-vid-wrap { margin-top:16px; padding-top:10px; border-top:1px dashed var(--hair); font-size:9.5pt; color:var(--mute); }
+  .src-vid-card { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:6px 10px; margin-top:6px; }
+  .src-vid-thumb { width:68px; height:38px; object-fit:cover; border-radius:4px; flex-shrink:0; }
+  .src-vid-info { font-size:9.5pt; line-height:1.3; }
+  .src-vid-info strong { color:var(--accent); display:block; }
+  .src-vid-info span { color:var(--mute); font-size:8.5pt; }
+
+  /* Panel Hasil Pemeriksaan Klaim */
+  .audit-panel { margin:14px 0 16px; background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:12px 14px; }
+  .audit-head { font-family:'Space Grotesk',sans-serif; font-size:13.5px; font-weight:700; color:var(--ink); margin-bottom:10px; }
+  .audit-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .audit-list li { display:flex; align-items:flex-start; gap:10px; font-size:9.8pt; line-height:1.4; }
+  .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
+  .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
+
+  /* 3 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.35; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .ref-meta { color:var(--mute); font-size:11.5px; }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12.5px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-10deg) translateX(14px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(10deg) translateX(-14px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .audit-list li{flex-direction:column; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Sebelumnya</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 4</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Berikutnya &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01 / 04</span></div>
+        <h1>Seni Bernapas di Dunia Digital: Bagaimana Infrastruktur Cloud Menyesuaikan Diri dengan Lonjakan Beban Kerja</h1>
+        <p class="lead">Di balik layar setiap aplikasi web yang responsif terdapat sistem cerdas yang mampu memperbesar atau memperkecil kapasitas server secara otomatis sesuai kebutuhan pengguna.</p>
+        <h2>Fondasi Elastisitas: Ketika Server Belajar Beradaptasi</h2>
+        <p>Dunia digital modern menuntut ketersediaan layanan yang instan dan tanpa jeda. Dahulu, pengelola situs web harus menebak jumlah kapasitas server yang diperlukan untuk mengantisipasi kunjungan harian. Jika tebakan meleset, server bisa lumpuh akibat kelebihan beban; jika terlalu berlebihan, biaya operasional membengkak percuma untuk kapasitas yang menganggur. Di sinilah konsep autoscaling atau penskalaan otomatis hadir sebagai pilar fundamental dalam arsitektur cloud computing (komputasi awan).</p>
+<p>Secara mendasar, autoscaling bekerja dengan cara memantau metrik beban kerja secara real-time. Ketika jumlah permintaan data atau lalu lintas melonjak tajam, sistem akan otomatis menambahkan unit server baru untuk membagi beban. Sebaliknya, saat situasi kembali tenang dan lengang, sumber daya ekstra tersebut akan dilepaskan kembali. Pendekatan ini memastikan bahwa performa aplikasi tetap terjaga stabil tanpa harus menguras anggaran secara sia-sia.</p>
+        <div class="analogy-box">
+        <strong>Analogi Sederhana: Restoran Populer</strong>
+        <p>Autoscaling mirip seperti sebuah restoran yang bisa secara ajaib melipatgandakan jumlah meja dan pelayannya dalam hitungan detik saat jam makan siang mendadak dipadati pelanggan, lalu merampingkan jumlah stafnya kembali begitu sore menjelang agar pemilik tidak rugi membayar gaji buta.</p>
+        <p class="analogy-limit"><em>Batasan analogi:</em> Keterbatasan analogi ini: restoran fisik memerlukan waktu perekrutan manusia yang lama, sementara infrastruktur cloud melakukan penambahan server secara digital dalam hitungan detik.</p>
+      </div>
+        <div class="src-vid-wrap"><strong>Sumber dari Playlist Anda:</strong><br>
+      <a href="https://www.youtube.com/watch?v=WaMoE81SBE0&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/WaMoE81SBE0/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>What is autoscaling? Extra checkout counters for your app</strong>
+          <span>The Daily Why &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Bagian 2 — Latar Belakang &amp; Ilustrasi</span><span>02 / 04</span></div>
+        <h2>Menaklukkan Ketidakpastian Lalu Lintas Digital</h2>
+        <p>Tantangan terbesar dalam mengelola layanan digital adalah sifat lalu lintas pengguna yang sangat fluktuatif dan sering kali tidak terduga. Tanpa adanya sistem manajemen sumber daya yang dinamis, pengembang terjebak antara dua pilihan pelik: mengalami down-time akibat server kewalahan atau membayar biaya infrastruktur tetap yang sangat mahal setiap bulannya. Praktik provisioning (penyediaan) manual terbukti sudah tidak relevan lagi untuk memenuhi standar kenyamanan pengguna saat ini.</p>
+<p>Dalam lanskap arsitektur modern, sistem penyeimbang beban atau load balancing bekerja berdampingan dengan kebijakan batas kapasitas minimum dan maksimum. Konfigurasi batas ini sangat krusial untuk mencegah infrastruktur menyusut terlalu drastis hingga mengorbankan ketersediaan layanan, atau membengkak tanpa kendali yang justru memicu lonjakan biaya tagihan cloud. Fleksibilitas ini mengubah cara industri memandang efisiensi operasional berbasis penggunaan nyata.</p>
+        <figure class="hero-figure">
+        <div class="vis-comp">
+      <div class="vis-col vis-col-left">
+        <div class="vis-col-head vis-head-left">Infrastruktur Tradisional &amp; Silo Log</div>
+        <div class="vis-steps"><span class="vis-chip vis-chip-slow">Penumpukan Log Lokal di Setiap Perangkat</span><span class="vis-arrow vis-arrow-slow" aria-hidden="true"></span><span class="vis-chip vis-chip-slow">Pemrosesan Terpisah &amp; Analisis Manual</span><span class="vis-arrow vis-arrow-slow" aria-hidden="true"></span><span class="vis-chip vis-chip-slow">System Crash Saat Lonjakan Beban</span></div>
+        <ul class="vis-pts"><li><strong class="vis-lbl-warn">Fixed Capacity:</strong> Kapasitas penyimpanan dan pemrosesan bersifat statis sehingga rentan kewalahan saat terjadi lonjakan beban kerja mendadak.</li><li><strong class="vis-lbl-warn">Siloed Log Files:</strong> Berkas log terfragmentasi di berbagai perangkat terpisah seperti server, jaringan, dan mainframe tanpa sentralisasi.</li><li><strong class="vis-lbl-warn">Manual Bottleneck:</strong> Proses pemantauan dan pembuatan laporan audit audit log memerlukan analisis manual yang lambat dan rentan kesalahan manusia.</li></ul>
+      </div>
+      <div class="vis-col vis-col-right">
+        <div class="vis-col-head vis-head-right">Infrastruktur Cloud &amp; Arsitektur LaaS</div>
+        <div class="vis-steps"><span class="vis-chip vis-chip-fast">Agregasi Terpusat via Log Retention Appliance</span><span class="vis-arrow vis-arrow-fast" aria-hidden="true"></span><span class="vis-chip vis-chip-fast">Distribusi Aliran Data Log (Log Feeds)</span><span class="vis-arrow vis-arrow-fast" aria-hidden="true"></span><span class="vis-chip vis-chip-fast">Skala Otomatis &amp; Analisis Real-Time</span></div>
+        <ul class="vis-pts"><li><strong class="vis-lbl-accent">Elastic Auto-Scaling:</strong> Infrastruktur cloud secara dinamis menyerap dan menyesuaikan kapasitas beban kerja seiring meningkatnya alur data log.</li><li><strong class="vis-lbl-accent">Logging as a Service (LaaS):</strong> Mengonsolidasikan log dari seluruh lapisan sistem ke dalam Log Retention Appliance untuk penyimpanan dan pengelolaan terpusat.</li><li><strong class="vis-lbl-accent">Automated Analytics &amp; Security:</strong> Integrasi otomatis ke SOC/MSSP, SEM, dan Log Analytics Application untuk analisis kepatuhan dan peringatan dini secara instan.</li></ul>
+      </div>
+    </div>
+        <figcaption>Perbandingan antara arsitektur tradisional yang kaku dengan arsitektur Cloud dan Logging as a Service (LaaS) yang elastis dalam menangani lonjakan beban kerja digital. Diadaptasi dari <a href="https://commons.wikimedia.org/wiki/File:Logging_as_a_Service_Architectural_Model.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</figcaption>
+      </figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="3">
+        <div class="page-header"><span>Bagian 3 — Pembahasan Utuh &amp; Mekanisme</span><span>03 / 04</span></div>
+        <h2>Mekanisme di Balik Layar: Orkestrasi dan Alokasi Dinamis</h2>
+        <p>Mekanisme teknis autoscaling melibatkan pemantauan metrik kinerja yang ketat, seperti penggunaan CPU, memori, atau jumlah permintaan HTTP per detik. Ketika parameter ini melampaui ambang batas yang telah ditentukan, pengendali otomatis memicu proses provisioning untuk menyiapkan instansi server atau kontainer baru.</p>
+<p>Dalam lingkungan penampungan kontainer modern seperti Kubernetes, proses ini dikenal sebagai Horizontal Pod Autoscaling, di mana unit aplikasi diperbanyak atau dikurangi secara mulus untuk merespons dinamika beban kerja mikroservis. Koordinasi yang presisi ini memastikan bahwa setiap lonjakan trafik ditangani secara merata tanpa menimbulkan hambatan pada inti sistem.</p>
+<p>Selain penambahan kapasitas, proses de-provisioning sama pentingnya dalam siklus hidup infrastruktur. Dengan menghapus sumber daya yang tidak lagi aktif, sistem memastikan pengguna hanya membayar apa yang benar-benar mereka konsumsi, menciptakan efisiensi ekonomi yang berkelanjutan bagi bisnis dari berbagai skala.</p>
+        <figure class="diagram-box"><div class="diagram-title">Alur Kerja Sistem Penyediaan Sumber Daya Otomatis</div><div class="vis-flow">
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">01</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Pemantauan Metrik</div>
+            <p class="vis-flow-desc">Sistem memantau beban CPU dan lalu lintas jaringan secara terus-menerus.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">02</span>
+            <span class="vis-flow-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Evaluasi Ambang Batas</div>
+            <p class="vis-flow-desc">Algoritma memeriksa apakah beban melampaui atau berada di bawah batas konfigurasi.</p>
+          </div>
+        </div>
+        <div class="vis-flow-item">
+          <div class="vis-flow-rail">
+            <span class="vis-flow-num">03</span>
+            
+          </div>
+          <div class="vis-flow-body">
+            <div class="vis-flow-title">Aksi Skala Otomatis</div>
+            <p class="vis-flow-desc">Sistem menambah server saat lonjakan terjadi atau melepasnya saat sepi.</p>
+          </div>
+        </div></div></figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="4">
+        <div class="page-header"><span>Bagian 4 — Pemeriksaan Fakta &amp; Referensi</span><span>04 / 04</span></div>
+        <h2>Perspektif Masa Depan dan Batasan Efisiensi Cloud</h2>
+        <p>Penerapan autoscaling telah mentransformasi lanskap teknologi informasi dengan menghilangkan kebutuhan investasi perangkat keras fisik yang kaku. Perusahaan kini dapat fokus pada inovasi produk perangkat lunak mereka, sementara infrastruktur dasar menyesuaikan diri secara mulus di latar belakang. Model bayar sesuai penggunaan (pay-as-you-go) memberikan demokratisasi akses komputasi bagi perusahaan rintisan hingga korporasi besar.</p>
+<p>Namun demikian, sistem otomatis ini tetap memiliki batasan operasional. Konfigurasi aturan skala yang salah atau tidak akurat dapat menyebabkan fenomena 'flapping'—kondisi di mana server terus-menerus ditambah dan dihapus dalam waktu singkat yang justru mengganggu stabilitas sistem. Oleh karena itu, pemahaman mendalam mengenai pola beban kerja dan penetapan batas kapasitas yang matang tetap menjadi kunci utama keberhasilan pemanfaatan teknologi awan.</p>
+        <div class="audit-panel">
+        <div class="audit-head">Hasil Pemeriksaan Klaim Utama</div>
+        <ul class="audit-list">
+          <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Autoscaling automatically adds more servers when traffic increases and removes them when traffic decreases.</strong><p>Elastic computing and autoscaling mechanisms in cloud architecture are standard industry practices designed to dynamically adjust compute resources based on real-time load metrics.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Autoscaling helps users avoid paying for unused servers by removing them when the traffic rush ends.</strong><p>Cloud service providers operate on a pay-as-you-go model where de-provisioning idle resources directly reduces operational expenditure.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Users can set minimum and maximum limits so that infrastructure never shrinks too far or grows without limit.</strong><p>Configuring minimum and maximum instance boundaries is a standard safety and cost-control configuration in cloud autoscaling policies.</p></div></li>
+        </ul>
+      </div>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.3390/s20164621" target="_blank" rel="noopener noreferrer">Horizontal Pod Autoscaling in Kubernetes for Elastic Container Orchestration</a> <span class="ref-meta">(Sensors, 2020)</span></li>
+<li><a href="https://doi.org/10.1109/ic2e.2014.25" target="_blank" rel="noopener noreferrer">Autoscaling Web Applications in Heterogeneous Cloud Infrastructures</a> <span class="ref-meta">(IEEE International Conference on Cloud Engineering, 2014)</span></li>
+<li><a href="https://doi.org/10.1016/j.neucom.2020.08.076" target="_blank" rel="noopener noreferrer">A proactive autoscaling and energy-efficient VM allocation framework using online multi-resource neural network for cloud data center</a> <span class="ref-meta">(Neurocomputing, 2020)</span></li>
+<li><a href="https://doi.org/10.26686/mjsq-d15x" target="_blank" rel="noopener noreferrer">Resource Allocation for Microservice Applications in Container-based Clouds</a> <span class="ref-meta">(Open Access Victoria University of Wellington | Te Herenga Waka (Figshare), 2026)</span></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
+      </section></div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){
+      book.setAttribute('data-mode','spread');
+      stage.classList.add('spread-mode');
+      spreadToggle.classList.add('active');
+      spreadToggle.textContent='Mode Flip 1 Halaman';
+      const left=current%2===1?current:current-1;
+      const right=Math.min(pages.length,left+1);
+      pages.forEach(p=>{
+        const n=Number(p.dataset.page);
+        p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+        if(n===left||n===right){p.classList.add('is-spread-visible');if(n===left)p.classList.add('is-spread-left');}
+      });
+      prevBtn.disabled=left<=1;
+      nextBtn.disabled=right>=pages.length;
+      indicator.textContent='Halaman '+left+(right>left?'–'+right:'')+' / '+pages.length;
+      return;
+    }
+    book.setAttribute('data-mode','flip');
+    stage.classList.remove('spread-mode');
+    spreadToggle.classList.remove('active');
+    spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{
+      const n=Number(p.dataset.page);
+      p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+      if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');
+    });
+    prevBtn.disabled=current<=1;
+    nextBtn.disabled=current>=pages.length;
+    indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){
+    const step=mode==='spread'?2:1;
+    const clamped=Math.max(1,Math.min(pages.length,t));
+    if(clamped===current)return;
+    const d=clamped<current?'back':'forward';
+    current=mode==='spread'?(clamped%2===1?clamped:clamped-1):clamped;
+    render(d);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prevBtn.addEventListener('click',()=>go(current-(mode==='spread'?2:1)));
+  nextBtn.addEventListener('click',()=>go(current+(mode==='spread'?2:1)));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';if(mode==='spread'&&current%2===0)current--;render('forward');});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+(mode==='spread'?2:1));if(e.key==='ArrowLeft')go(current-(mode==='spread'?2:1));});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+(mode==='spread'?2:1));if(dx>50)go(current-(mode==='spread'?2:1));},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

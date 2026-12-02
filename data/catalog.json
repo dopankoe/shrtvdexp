@@ -1,5 +1,324 @@
 [
   {
+    "slug": "seni-menghubungkan-kata-bagaimana-arsitektur-transformer-mengubah",
+    "title": "Seni Menghubungkan Kata: Bagaimana Arsitektur Transformer Mengubah Kecerdasan Buatan",
+    "summary": "Artikel ini mengupas tuntas cara kerja arsitektur Transformer dan mekanisme perhatian (attention mechanism) yang memungkinkan kecerdasan buatan memahami konteks bahasa manusia secara mendalam.",
+    "keywords": [
+      "Transformer",
+      "Attention Mechanism",
+      "Large Language Model",
+      "Tokenisasi",
+      "Autoregressive"
+    ],
+    "lead": "Saat Anda mengetik pesan di ponsel dan sistem memberi saran kata berikutnya, Anda sedang menyaksikan bentuk paling sederhana dari pemrosesan bahasa alami. Namun, di balik lompatan kecerdasan AI modern, terdapat arsitektur revolusioner bernama Transformer yang mampu memahami makna tersembunyi di balik untaian kalimat.",
+    "page1Heading": "Mengubah Kata Menjadi Angka dan Makna",
+    "page1Paragraphs": [
+      "Sebelum model bahasa besar modern hadir, komputer memproses teks secara kaku. Kata-kata diubah menjadi angka unik melalui proses tokenisasi, di mana setiap potongan kata dipetakan ke dalam vektor embedding—sebuah deretan angka yang mewakili posisi kata dalam ruang matematis multi-dimensi.",
+      "Namun, tantangan terbesar bukanlah sekadar mengubah kata menjadi angka, melainkan memahami konteks. Kata yang sama dapat memiliki arti yang sepenuhnya berbeda tergantung kalimatnya. Di sinilah arsitektur Transformer masuk, memproses seluruh kalimat secara simultan dan menghubungkan tiap kata dengan kata lainnya."
+    ],
+    "analogyTitle": "Sorot Lampu Panggung Utama",
+    "analogyBody": "Bayangkan sebuah pertunjukan teater di mana puluhan aktor berdiri di atas panggung gelap. Saat seorang aktor mengucapkan kata 'bank', lampu sorot tidak hanya menerangi aktor tersebut, tetapi juga memancarkan sinar redup ke aktor lain di sekitarnya yang memegang benda seperti 'dayung' atau 'sungai', sehingga penonton seketika tahu bahwa 'bank' yang dimaksud adalah tepi sungai, bukan lembaga keuangan.",
+    "analogyLimit": "Keterbatasan analogi ini terletak pada kenyataan bahwa tidak seperti lampu sorot fisik yang menyinari objek nyata, mekanisme perhatian AI bekerja melalui perhitungan perkalian matriks matematika abstrak dalam puluhan dimensi secara bersamaan.",
+    "page2Heading": "Revolusi 2017: Meninggalkan Keterbatasan Masa Lalu",
+    "page2Paragraphs": [
+      "Sebelum tahun 2017, pemrosesan bahasa alami didominasi oleh arsitektur berulang (Recurrent Neural Networks atau RNN). RNN membaca kalimat secara berurutan kata demi kata, layaknya manusia membaca buku dari kiri ke kanan. Pendekatan ini memiliki kelemahan fatal: model mudah 'lupa' konteks kata di awal kalimat jika struktur kalimatnya terlalu panjang.",
+      "Titik balik terjadi ketika tim peneliti Google meluncurkan makalah ilmiah monumental berjudul 'Attention Is All You Need' pada tahun 2017 di konferensi NeurIPS. Mereka memperkenalkan arsitektur Transformer yang membuang pemrosesan lambat berurutan tersebut dan menggantikannya secara penuh dengan mekanisme perhatian mandiri (self-attention)."
+    ],
+    "imageCaption": "Perbandingan alur pemrosesan data antara arsitektur lama berurutan (RNN) dan arsitektur Transformer yang memproses seluruh token secara bersamaan.",
+    "page3Heading": "Anatomi Blok Transformer dan Prediksi Autoregresif",
+    "page3Paragraphs": [
+      "Setiap lapisan dalam tumpukan arsitektur Transformer standar terdiri dari dua komponen utama yang bekerja secara harmonis: sub-lapisan perhatian multi-kepala (multi-head attention) dan jaringan umpan maju berurutan posisi (position-wise feed-forward network). Sub-lapisan perhatian bertugas mengekstrak relasi antarkata, sedangkan jaringan umpan maju memproses dan memperkaya representasi informasi tersebut.",
+      "Mekanisme self-attention menghitung bobot keterkaitan antar-token di dalam deret kalimat. Ketika menjumpai kata ambigu seperti 'bank', sistem akan memberikan bobot perhatian tinggi pada kata 'sungai' atau 'aliran' di dekatnya, sehingga representasi vektor kata 'bank' diperbarui untuk memuat makna konteks geografis.",
+      "Setelah melalui seluruh tumpukan lapisan, Transformer menghasilkan prediksi token berikutnya satu per satu secara berurutan (autoregressive generation). Model bahasa AI tidak mencari jawaban langsung dari basis data yang sudah jadi, melainkan menghitung distribusi probabilitas matematika dari seluruh kemungkinan token berikutnya berdasarkan konteks yang telah diproses."
+    ],
+    "diagramCaption": "Alur pemrosesan token dalam arsitektur Transformer dari input awal hingga prediksi token berikutnya.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Tokenisasi & Embedding",
+          "desc": "Teks diubah menjadi token dan dipetakan ke dalam vektor angka multi-dimensi."
+        },
+        {
+          "title": "Mekanisme Self-Attention",
+          "desc": "Menghitung bobot hubungan antar-token untuk menyerap konteks kalimat secara keseluruhan."
+        },
+        {
+          "title": "Feed-Forward Network",
+          "desc": "Memproses dan mentransformasi representasi vektor pada setiap posisi secara independen."
+        },
+        {
+          "title": "Prediksi Autoregresif",
+          "desc": "Menghitung distribusi probabilitas untuk menentukan satu token berikutnya secara berurutan."
+        }
+      ]
+    },
+    "page4Heading": "Lompatan Teknologi dan Batasan Ilmiah",
+    "page4Paragraphs": [
+      "Arsitektur Transformer telah membuktikan dirinya sebagai fondasi paling tangguh dalam sejarah pemrosesan bahasa alami modern. Kehebatannya dalam menangkap konteks jarak jauh memungkinkan model bahasa menyusun teks yang koheren, merangkum dokumen kompleks, hingga menerjemahkan bahasa dengan keluwesan yang belum pernah tercapai sebelumnya.",
+      "Meskipun demikian, penting untuk dipahami secara ilmiah bahwa model bahasa ini tidak memiliki kesadaran atau pemahaman sejati atas dunia nyata. Model Transformer bekerja murni atas dasar perhitungan statistik probabilitas pola kata, sehingga ketepatan prediksinya sangat bergantung pada pola matematis yang dipelajari selama proses pelatihan data."
+    ],
+    "references": [
+      {
+        "title": "Self-Attention and Transformers: Driving the Evolution of Large Language Models",
+        "publisher": "IEEE International Conference on Electronic Information and Communication Technology (ICEICT)",
+        "year": "2023",
+        "url": "https://doi.org/10.1109/iceict57916.2023.10245906"
+      },
+      {
+        "title": "From Self-Attention to Markov Models: Unveiling the Dynamics of Generative Transformers",
+        "publisher": "International Conference on Machine Learning",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2402.13512"
+      },
+      {
+        "title": "Temporal Attention for Language Models",
+        "publisher": "Findings of the Association for Computational Linguistics: NAACL",
+        "year": "2022",
+        "url": "https://doi.org/10.18653/v1/2022.findings-naacl.112"
+      },
+      {
+        "title": "Synthesizer: Rethinking Self-Attention in Transformer Models",
+        "publisher": "arXiv",
+        "year": "2020",
+        "url": "https://doi.org/10.48550/arxiv.2005.00743"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Arsitektur Transformer dan tumpukan lapisannya",
+        "Mekanisme perhatian (attention mechanism) untuk penentuan konteks kata",
+        "Proses prediksi token berikutnya secara berurutan (autoregressive generation)"
+      ],
+      "supporting": [
+        "Tokenisasi dan konversi kata menjadi representasi angka (vektor embedding)",
+        "Lapisan feed-forward network dalam blok Transformer",
+        "Publikasi ilmiah Google 'Attention Is All You Need' (2017)"
+      ],
+      "excluded": [
+        "Model AI pembangkit gambar (seperti Diffusion Models)",
+        "Isu etika, hak cipta, dan regulasi kecerdasan buatan",
+        "Infrastruktur perangkat keras server dan konsumsi energi pusat data"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Makalah ilmiah 'Attention Is All You Need' diterbitkan oleh tim Google pada tahun 2017 dan memperkenalkan arsitektur Transformer yang menjadi dasar chatbot AI modern.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Makalah penting oleh Ashish Vaswani dan rekan-rekan peneliti Google Brain/Google Research diterbitkan di NeurIPS pada Desember 2017 dan merevolusi bidang NLP."
+      },
+      {
+        "claim": "Model bahasa AI tidak mencari jawaban langsung dari basis data yang sudah jadi, melainkan memprediksi potongan kata/token berikutnya satu per satu.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Large Language Model autoregresif dilatih untuk memprediksi distribusi probabilitas dari token berikutnya berdasarkan riwayat konteks token sebelumnya."
+      },
+      {
+        "claim": "Setiap lapisan dalam arsitektur Transformer standar terdiri dari dua komponen utama: blok perhatian (attention) dan jaringan umpan maju (feed-forward network).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Desain standar Transformer terdiri dari sub-lapisan multi-head attention dan jaringan feed-forward posisi-bijaksana (position-wise feed-forward network)."
+      },
+      {
+        "claim": "Mekanisme attention menghubungkan kata yang ambigu (misalnya 'bank') dengan kata-kata terkait di dalam konteks (seperti 'river') untuk menentukan maknanya.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Mekanisme self-attention menghitung bobot keterkaitan antar-token di dalam deret kalimat sehingga representasi kata memperhitungkan konteks semantik sekitarnya."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "5L7D23ADpYE",
+        "title": "What Really Happens When You Talk to AI?",
+        "channel": "NSPRS",
+        "publishedAt": "2026-11-29T08:00:35Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "melampaui-batas-obrolan-bagaimana-ekstensi-dan-protokol-konteks",
+    "title": "Melampaui Batas Obrolan: Bagaimana Ekstensi dan Protokol Konteks Mengubah Claude AI Menjadi Pekerja Lapangan",
+    "summary": "Evolusi model bahasa besar kini bergeser dari sekadar mesin penjawab teks menjadi agen komputasi mandiri berkat integrasi Model Context Protocol (MCP) dan modul keterampilan eksternal.",
+    "keywords": [
+      "Claude AI",
+      "Model Context Protocol",
+      "Agentic Skills",
+      "Function Calling",
+      "Efisiensi Token"
+    ],
+    "lead": "Selama bertahun-tahun, kita memandang model bahasa besar seperti jenius yang terkurung dalam botol kaca—cerdas merangkai kata, namun tak berdaya menyentuh berkas di komputer Anda. Kini, tabir pemisah itu mulai runtuh berkat revolusi protokol ekstensi.",
+    "page1Heading": "Mendobrak Kotak Kaca: Dari Prediksi Kata ke Tindakan Nyata",
+    "page1Paragraphs": [
+      "Kecerdasan buatan berbasis model bahasa besar (Large Language Models atau LLM) pada dasarnya adalah mesin peramal statistik. Mereka memprediksi kata berikutnya dengan keakuratan luar biasa, tetapi sistem bawaannya terisolasi dari lingkungan komputasi luar. Ketika Claude AI diminta menyusun laporan keuangan lengkap dengan grafik spreadsheet atau presentasi slide, model konvensional hanya bisa memberikan teks mentah berupa kode atau tabel tiruan yang harus disalin manual oleh pengguna.",
+      "Paradigma ini berubah drastis seiring hadirnya arsitektur keterampilan agen (agentic skills). Dengan menghubungkan Claude ke perkakas eksternal—baik melalui pustaka pembuat dokumen seperti python-docx dan python-pptx maupun protokol sistem terbuka—model kecerdasan buatan ini kini dapat langsung mengeksekusi instruksi pembentukan berkas biner asli, seperti Word (.docx), Excel (.xlsx), hingga PowerPoint (.pptx). AI tidak lagi sekadar mendeskripsikan solusi, melainkan langsung membangun artefak kerja yang siap pakai."
+    ],
+    "analogyTitle": "Koki Cerdas dan Dapur Otomatis",
+    "analogyBody": "Bayangkan Claude sebagai seorang chef bintang lima yang hafal jutaan resep di kepalanya namun tangannya terikat. Jika sebelumnya ia hanya bisa mendiktekan langkah memasak kepada Anda, modul keterampilan (skills) bertindak sebagai lengan robotik di dapur yang langsung memotong sayuran, menyalakan oven, dan menyajikan hidangan lengkap di atas meja makan Anda.",
+    "analogyLimit": "Keterbatasan analogi ini adalah bahwa lengan robot koki bekerja di dunia fisik dengan bahan nyata, sedangkan keterampilan LLM beroperasi murni dalam manipulasi kode, protokol antarmuka data (API), dan manipulasi berkas digital.",
+    "page2Heading": "Akar Masalah: Batasan Jendela Konteks dan Biaya Token yang Menguras Daya",
+    "page2Paragraphs": [
+      "Mengapa kita membutuhkan arsitektur ekstensi khusus alih-alih memasukkan seluruh data langsung ke dalam ruang percakapan? Hambatan utamanya terletak pada keterbatasan jendela konteks (context window) dan ekonomi token. Setiap kata yang diproses dan dihasilkan oleh LLM dihitung sebagai unit token; semakin panjang respon dan riwayat dialog, semakin mahal biaya komputasi, semakin lambat waktu inferensi, dan semakin tinggi risiko halusinasi akibat beban perhatian (attention load) yang berlebihan.",
+      "Di sinilah rekayasa kontekstual memainkan peran vital. Pendekatan perampingan bahasa, seperti instruksi modul 'Caveman' yang memaksa respon sangat padat dan lugas, secara efektif memangkas pembengkakan token luaran tanpa kehilangan substansi teknis. Di sisi lain, masalah amnesia percakapan antar-sesi diatasi oleh modul seperti 'Claude-Mem' yang memanfaatkan basis data eksternal (vektor atau grafik) untuk menyimpan memori jangka panjang, membebaskan memori kerja Claude dari beban riwayat obrolan masa lalu yang menumpuk."
+    ],
+    "imageCaption": "Infografis perbandingan evolusi Claude AI dari sekadar chatbot interaktif menjadi pekerja lapangan yang terintegrasi langsung dengan sistem kerja melalui MCP.",
+    "page3Heading": "Anatomi Model Context Protocol: Jembatan Standar Eksekusi Tindakan",
+    "page3Paragraphs": [
+      "Jantung dari lompatan kapabilitas Claude AI terletak pada Model Context Protocol (MCP), sebuah standar terbuka yang diperkenalkan oleh Anthropic untuk menyeragamkan interaksi antara LLM dan sumber daya komputasi lokal maupun awan. Alih-alih pengembang harus menulis integrasi khusus (ad-hoc API wrapper) yang rumit untuk setiap perkakas, MCP menyediakan bahasa seragam yang memungkinkan Claude mengenali fungsi mana yang tersedia, membaca skema masukannya, dan mengirimkan panggilan fungsi (function calling) yang terstruktur.",
+      "Saat pengguna meminta pembuatan berkas presentasi, Claude bertindak sebagai perencana (planner). Model menguraikan permintaan menjadi serangkaian langkah logis: memetakan struktur slide, merancang tata letak visual, lalu memanggil pelayan MCP lokal yang mengeksekusi kompilasi kode biner perkantoran. Seluruh proses berlangsung di latar belakang tanpa pengguna perlu menyentuh terminal perintah sama sekali.",
+      "Pendekatan modular ini memisahkan secara tegas antara 'otak penalaran' dan 'eksekutor sistem'. LLM bertanggung jawab atas sintesis logika dan formulasi parameter, sementara lingkungan eksekusi terlindung (sandbox) menangani pemrosesan data sensitif, memastikan kinerja yang efisien sekaligus meminimalkan kesalahan rendering dokumen."
+    ],
+    "diagramCaption": "Alur Kerja Pemanggilan Keterampilan Agenik melalui Model Context Protocol (MCP)",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Analisis Perintah & Skema",
+          "desc": "Claude mengevaluasi kebutuhan pengguna dan mencocokkannya dengan daftar perkakas MCP yang aktif."
+        },
+        {
+          "title": "Eksekusi Panggilan Fungsi",
+          "desc": "Model menyusun muatan data (payload) terstruktur untuk mengeksekusi pustaka dokumen atau pengambilan memori."
+        },
+        {
+          "title": "Kompilasi Artefak Akhir",
+          "desc": "Sistem lokal memproses kode biner dan menghasilkan berkas jadi (Word, Excel, PPT) langsung ke pengguna."
+        }
+      ]
+    },
+    "page4Heading": "Tantangan Keamanan dan Masa Depan Otomasi Agen Cerdas",
+    "page4Paragraphs": [
+      "Meskipun integrasi perkakas eksternal membuka cakrawala produktivitas baru, arsitektur ini memicu tantangan keamanan siber yang belum pernah dihadapi model percakapan tertutup. Ketika AI memiliki izin untuk membaca direktori lokal, mengeksekusi skrip dokumen, dan mengelola memori persisten, risiko kerentanan seperti injeksi prompt tidak langsung (indirect prompt injection) dan peracunan perkakas (tool poisoning) menjadi ancaman nyata. Serangan siber dapat memanipulasi parameter pemanggilan fungsi untuk mengakses data rahasia di luar izin pengguna.",
+      "Oleh karena itu, batasan izin yang ketat (sandboxing), verifikasi aksi manusia-dalam-lingkaran (human-in-the-loop), dan audit kode berkala menjadi syarat mutlak dalam implementasi MCP di lingkungan industri. Masa depan kecerdasan buatan bukan lagi sekadar seberapa fasih ia membalas percakapan, melainkan seberapa aman dan andal ia bertindak sebagai rekan komputasi yang mampu mengelola ekosistem digital kita secara bertanggung jawab."
+    ],
+    "references": [
+      {
+        "title": "SoK: Agentic Skills -- Beyond Tool Use in LLM Agents",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2602.20867"
+      },
+      {
+        "title": "Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2604.08224"
+      },
+      {
+        "title": "Model Context Protocol Threat Modeling and Analysis of Vulnerabilities to Prompt Injection with Tool Poisoning",
+        "publisher": "Journal of Cybersecurity and Privacy",
+        "year": "2026",
+        "url": "https://doi.org/10.3390/jcp6030084"
+      },
+      {
+        "title": "Human–AI Teaming in Structural Analysis: A Model Context Protocol Approach for Explainable and Accurate Generative AI",
+        "publisher": "Buildings",
+        "year": "2025",
+        "url": "https://doi.org/10.3390/buildings15173190"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Fungsi dan alur kerja keterampilan eksternal (skills/MCP) pada Claude AI",
+        "Otomasi pembuatan dokumen, analisis kode, dan penghematan token menggunakan ekstensi AI"
+      ],
+      "supporting": [
+        "Arsitektur Model Context Protocol (MCP) oleh Anthropic",
+        "Manajemen konteks dan pemanggilan fungsi (function calling) pada LLM"
+      ],
+      "excluded": [
+        "Aspek hukum atau legalitas aktual (istilah 'illegal' hanya majas hiperbola pemasaran)",
+        "Pengembangan model LLM dari awal tanpa kaitan dengan perkakas pemanggil fungsi"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Claude AI dapat membuat file Word, Excel, dan PowerPoint asli secara otomatis menggunakan integrasi perkakas/skills.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Melalui Model Context Protocol (MCP) atau eksekusi kode terintegrasi (seperti pustaka python-docx atau python-pptx), Claude dapat menghasilkan dokumen perkantoran secara langsung."
+      },
+      {
+        "claim": "Penggunaan instruksi atau modul 'Caveman' mempersingkat respon AI untuk menghemat penggunaan token.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Prompting dengan pembatasan gaya bahasa ringkas membatasi jumlah token output yang dihasilkan oleh model bahasa besar, sehingga mengurangi biaya API dan konsumsi batas konteks."
+      },
+      {
+        "claim": "Modul seperti 'Claude-Mem' memungkinkan Claude mengingat riwayat percakapan dari sesi-sesi sebelumnya.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Integrasi memori persisten berbasis basis data grafik atau pencarian vektor memungkinkan LLM mengambil konteks percakapan lampau yang tidak muat dalam jendela konteks standar."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama: AI Terisolasi dalam Antarmuka Obrolan",
+      "leftSteps": [
+        "Pengguna menyalin data atau dokumen secara manual ke dalam kotak obrolan.",
+        "Model AI memproses teks pasif hanya berdasarkan potongan informasi yang diberikan.",
+        "Pengguna menyalin balik hasil tanggapan AI dan menerapkannya secara manual ke sistem tujuan."
+      ],
+      "leftPoints": [
+        {
+          "label": "Siloed Context",
+          "desc": "AI tidak memiliki akses langsung ke database atau aplikasi eksternal tempat data Anda berada."
+        },
+        {
+          "label": "Manual Copy-Paste",
+          "desc": "Proses transfer informasi sepenuhnya bergantung pada intervensi manusia yang lambat dan rentan kesalahan."
+        },
+        {
+          "label": "Passive Text Generator",
+          "desc": "AI hanya bertindak sebagai penjawab pertanyaan teks tanpa kemampuan mengeksekusi tindakan nyata."
+        }
+      ],
+      "rightTitle": "Solusi Baru: Ekstensi & Model Context Protocol (MCP)",
+      "rightSteps": [
+        "Claude AI terhubung langsung ke database dan API alat kerja melalui standar terbuka MCP.",
+        "AI menganalisis konteks penuh secara otomatis dan menarik data terkini sesuai kebutuhan.",
+        "AI mengeksekusi instruksi langsung pada sistem tujuan tanpa perlu input manual berulang."
+      ],
+      "rightPoints": [
+        {
+          "label": "Model Context Protocol (MCP)",
+          "desc": "Standar integrasi terbuka yang memungkinkan komunikasi dua arah antara AI dan berbagai sumber data."
+        },
+        {
+          "label": "Real-time System Access",
+          "desc": "Kemampuan membaca dan memperbarui data langsung di lingkungan kerja nyata secara terkendali."
+        },
+        {
+          "label": "Active Field Worker",
+          "desc": "AI bertransformasi dari sekadar teman ngobrol menjadi agen aktif yang mampu menyelesaikan alur kerja."
+        }
+      ],
+      "redrawCaption": "Infografis perbandingan evolusi Claude AI dari sekadar chatbot interaktif menjadi pekerja lapangan yang terintegrasi langsung dengan sistem kerja melalui MCP."
+    },
+    "illustrationSourceUrl": "https://www.flickr.com/photos/47078752@N02/37226096601",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "CObL52IX4GA",
+        "title": "15 Claude Skills That Feel Illegal 🤯 #shorts",
+        "channel": "Syed Faseeh Ul Hassan",
+        "publishedAt": "2026-11-28T02:58:11Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-01"
+  },
+  {
     "slug": "navigasi-pikiran-di-era-sintesis-apakah-ai-mempercepat-pembelajaran",
     "title": "Navigasi Pikiran di Era Sintesis: Apakah AI Mempercepat Pembelajaran atau Memanjakan Kognisi Kita?",
     "summary": "Eksplorasi mendalam mengenai dampak penggunaan AI generatif terhadap kapasitas berpikir manusia, menyeimbangkan fenomena cognitive offloading dengan tantangan retensi pengetahuan jangka panjang.",

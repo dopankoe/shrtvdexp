@@ -3,5 +3,10 @@
     "attempts": 3,
     "lastError": "SKIP: Materi merupakan konten hiburan/humor berupa lelucon (pun) tentang AI dan gradient descent tanpa substansi materi pengetahuan ilmiah yang dapat diaudit.",
     "lastAt": "2026-12-04T13:45:25.970Z"
+  },
+  "biHECM836ls": {
+    "attempts": 1,
+    "lastError": "Gemini API (gemini-3.6-flash) error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "lastAt": "2026-12-04T22:06:20.337Z"
   }
 }

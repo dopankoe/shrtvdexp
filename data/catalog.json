@@ -1,5 +1,720 @@
 [
   {
+    "slug": "jejak-langkah-kosmik-dari-konstanta-misterius-einstein-hingga-semesta",
+    "title": "Jejak Langkah Kosmik: Dari Konstanta Misterius Einstein hingga Semesta yang Mengembang",
+    "summary": "Menelusuri perjalanan Albert Einstein dan Edwin Hubble dalam memahami struktur alam semesta, dari asumsi model statis hingga kebangkitan konstanta kosmologis sebagai energi gelap.",
+    "keywords": [
+      "Konstanta Kosmologis",
+      "Albert Einstein",
+      "Edwin Hubble",
+      "Alam Semesta Mengembang",
+      "Energi Gelap"
+    ],
+    "lead": "Bagaimana sebuah koreksi matematis yang sempat dianggap sebagai kekeliruan terbesar justru menjadi kunci untuk memahami misteri terbesar kosmos hari ini?",
+    "page1Heading": "Fondasi Ruang dan Waktu: Ketika Semesta Dianggap Diam",
+    "page1Paragraphs": [
+      "Ketika Albert Einstein merumuskan persamaan medan dalam teori relativitas umum pada tahun 1915, ia dihadapkan pada satu masalah filosofis dan fisik yang besar. Berdasarkan persamaannya, alam semesta seharusnya berada dalam kondisi dinamis—bisa mengembang atau mengerut karena tarikan gravitasi. Namun, pandangan ilmiah pada masa itu meyakini bahwa alam semesta bersifat statis dan abadi.",
+      "Untuk mempertahankan keyakinan bahwa alam semesta tidak berubah, Einstein memperkenalkan sebuah suku tambahan dalam persamaannya pada tahun 1917, yang dikenal sebagai konstanta kosmologis (cosmological constant). Suku ini bertindak sebagai gaya tolak antigravitasi yang menyeimbangkan tarikan materi, menjaga agar galaksi-galaksi tetap berada di tempatnya tanpa saling mendekat atau menjauh."
+    ],
+    "analogyTitle": "Kotak Analogi: Balon Tiup dan Titik-Titik Cat",
+    "analogyBody": "Bayangkan alam semesta seperti permukaan balon karet yang belum ditiup, di mana kita menggambar titik-titik cat untuk merepresentasikan galaksi. Ketika balon ditiup, titik-titik tersebut saling menjauh bukan karena mereka bergerak sendiri, melainkan karena ruang di antara mereka meregang.",
+    "analogyLimit": "Keterbatasan analogi ini adalah permukaan balon memiliki pusat dan batas luar, sementara alam semesta yang nyata dipahami tidak memiliki pusat maupun tepi yang terbatas.",
+    "page2Heading": "Guncangan Empiris: Penemuan Edwin Hubble",
+    "page2Paragraphs": [
+      "Asumsi tentang alam semesta yang statis tidak bertahan lama. Pada tahun 1929, astronom Edwin Hubble menerbitkan hasil pengamatan revolusioner menggunakan teleskop raksasa di Observatorium Mount Wilson. Melalui pengukuran pergeseran merah (galactic redshifts) dari spektrum cahaya galaksi jauh, Hubble menemukan bahwa semakin jauh sebuah galaksi dari Bumi, semakin cepat pula ia bergerak menjauh.",
+      "Temuan empiris ini memberikan bukti definitif bahwa alam semesta tidak diam, melainkan sedang mengembang. Konsekuensi dari penemuan ini sangat telak bagi model teoretis Einstein, yang kemudian meninggalkan konstanta kosmologisnya karena menganggap asumsi statis tersebut tidak lagi diperlukan seiring terbuktinya ekspansi kosmik."
+    ],
+    "imageCaption": "Diagram fase kosmologi yang memetakan nasib dan usia alam semesta berdasarkan kerapatan materi dan energi gelap.",
+    "page3Heading": "Kebangkitan Sang Konstanta sebagai Energi Gelap Modern",
+    "page3Paragraphs": [
+      "Meskipun Einstein sempat membuang konstanta kosmologisnya, roda sejarah sains berputar kembali menjelang akhir abad ke-20. Pada tahun 1998, pengamatan terhadap supernova tipe Ia yang sangat jauh menunjukkan fakta yang jauh lebih mengejutkan: alam semesta tidak hanya mengembang, tetapi laju ekspansi tersebut justru semakin cepat dari waktu ke waktu (accelerated expansion).",
+      "Untuk menjelaskan percepatan misterius ini, para fisikawan dan astronom modern menghidupkan kembali konstanta kosmologis. Dalam model standar kosmologi modern yang disebut Lambda-CDM, konstanta ini merepresentasikan energi gelap (dark energy)—sebuah bentuk energi misterius yang mengisi ruang hampa dan mendominasi isi total alam semesta dengan tekanan negatif yang mendorong ruang untuk mengembang.",
+      "Kisah ini juga melahirkan perdebatan sejarah yang menarik. Meskipun fisikawan George Gamow kemudian mempopulerkan narasi bahwa Einstein menyebut konstanta kosmologis sebagai 'kebodohan terbesar' (biggest blunder)-nya, para sejarawan sains mencatat bahwa ada sedikit sekali bukti tertulis langsung yang menunjukkan Einstein menggunakan frasa persis tersebut."
+    ],
+    "diagramCaption": "Alur Evolusi Pemahaman Konstanta Kosmologis",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1917: Model Statis",
+          "desc": "Einstein memasukkan konstanta kosmologis agar persamaan relativitas umumnya menghasilkan alam semesta yang tidak berubah."
+        },
+        {
+          "title": "1929: Ekspansi Kosmik",
+          "desc": "Edwin Hubble menemukan galaksi-galaksi menjauh, membuktikan bahwa alam semesta mengembang dan membuat konstanta ditinggalkan."
+        },
+        {
+          "title": "1998 & Era Modern",
+          "desc": "Pengamatan percepatan ekspansi semesta membangkitkan kembali konstanta tersebut sebagai energi gelap dalam model Lambda-CDM."
+        }
+      ]
+    },
+    "page4Heading": "Perspektif Luas: Batasan, Misteri, dan Warisan Intelektual",
+    "page4Paragraphs": [
+      "Perjalanan panjang konstanta kosmologis mengajarkan kita bagaimana sains bekerja secara iteratif—sebuah tarian konstan antara koreksi teoretis dan observasi empiris. Apa yang dahulu dianggap sebagai penambal persamaan yang keliru, kini berdiri tegak sebagai salah satu pilar utama dalam fisika modern untuk mendeskripsikan 70 persen komponen penyusun seluruh kosmos.",
+      "Kendati demikian, konstanta kosmologis dan energi gelap tetap menyimpan teka-teki terbesar dalam fisika teoretis. Nilai teoretis yang diprediksi oleh mekanika kuantum berbeda secara ekstrem dengan apa yang diamati di alam semesta nyata. Pertanyaan mendasar mengenai apa sebenarnya substansi energi gelap ini memastikan bahwa perdebatan dan penelitian seputar warisan pemikiran Einstein ini masih akan berlangsung untuk waktu yang sangat panjang."
+    ],
+    "references": [
+      {
+        "title": "The cosmological constant and dark energy",
+        "publisher": "Reviews of Modern Physics",
+        "year": "2003",
+        "url": "https://doi.org/10.1103/revmodphys.75.559"
+      },
+      {
+        "title": "The cosmological constant and dark energy in braneworlds",
+        "publisher": "General Relativity and Gravitation",
+        "year": "2007",
+        "url": "https://doi.org/10.1007/s10714-007-0552-x"
+      },
+      {
+        "title": "How to Solve Dark Energy, the Cosmological Constant Problems and Unify General Relativity With Quantum Field Theory in 7 Steps",
+        "publisher": "viXra",
+        "year": "2013",
+        "url": "https://vixra.org/pdf/1307.0037v1.pdf"
+      },
+      {
+        "title": "Constraints on a new post-general relativity cosmological parameter",
+        "publisher": "Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields",
+        "year": "2007",
+        "url": "https://doi.org/10.1103/physrevd.76.023507"
+      }
+    ],
+    "category": "Astronomi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Einstein's introduction of the cosmological constant",
+        "Edwin Hubble's discovery of the expanding universe",
+        "Revival of the cosmological constant in modern cosmology as dark energy"
+      ],
+      "supporting": [
+        "General theory of relativity field equations",
+        "Static universe assumption vs expanding universe"
+      ],
+      "excluded": [
+        "Special relativity",
+        "Quantum mechanics foundations",
+        "Biographical details of Einstein's personal life"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Albert Einstein developed equations of general relativity that predicted an expanding universe, which he initially modified with a cosmological constant to keep the universe static.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Historical records show Einstein introduced the cosmological constant in 1917 to maintain a static universe model before Hubble's observations."
+      },
+      {
+        "claim": "In 1929, Edwin Hubble discovered that the universe is expanding.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Hubble's 1929 empirical observations of galactic redshifts provided the first definitive evidence of cosmic expansion."
+      },
+      {
+        "claim": "Einstein referred to the cosmological constant as his 'biggest blunder'.",
+        "type": "HISTORICAL",
+        "verdict": "DEBATED",
+        "reason": "While widely attributed by physicists like George Gamow, historians note there is limited written evidence that Einstein used those exact words."
+      },
+      {
+        "claim": "Scientists have revived the cosmological constant to explain dark energy and the accelerated expansion of the universe.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Modern Lambda-CDM cosmological models successfully use the cosmological constant to account for observed accelerated cosmic expansion driven by dark energy."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama & Masalah Dasar",
+      "leftSteps": [
+        "Menolak Ekspansi Kosmik",
+        "Mengabaikan Energi Gelap",
+        "Menerapkan Model Statis"
+      ],
+      "leftPoints": [
+        {
+          "label": "Cosmological Constant (CC)",
+          "desc": "Konstanta misterius Einstein yang awalnya diciptakan untuk membuat semesta diam statis tanpa memuai."
+        },
+        {
+          "label": "No CC Universe",
+          "desc": "Kondisi tanpa CC ($\\Omega_\\Lambda = 0$) yang menghasilkan usia semesta terlalu muda dan bermasalah."
+        },
+        {
+          "label": "Open / Closed Geometry",
+          "desc": "Pencarian kelengkungan semesta tanpa memperhitungkan percepatan ekspansi oleh energi vakum."
+        }
+      ],
+      "rightTitle": "Solusi & Paradigma Baru",
+      "rightSteps": [
+        "Menerima Akselerasi",
+        "Mengukur Parameter Kerapatan",
+        "Menyempurnakan Usia Semesta"
+      ],
+      "rightPoints": [
+        {
+          "label": "Flat Universe",
+          "desc": "Paradigma modern yang menunjukkan geometri semesta kita datar dengan total kerapatan kritis bernilai satu."
+        },
+        {
+          "label": "Dark Energy ($\\Omega_\\Lambda > 0$)",
+          "desc": "Komponen dominan baru yang menjelaskan mengapa ekspansi alam semesta justru semakin dipercepat."
+        },
+        {
+          "label": "Age times Hubble Parameter",
+          "desc": "Metode grafik relasi $\\Omega_m$ dan $\\Omega_\\Lambda$ untuk menghitung usia mutlak semesta secara presisi."
+        }
+      ],
+      "redrawCaption": "Diagram fase kosmologi yang memetakan nasib dan usia alam semesta berdasarkan kerapatan materi dan energi gelap."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Age.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "XYy1CvTWvcY",
+        "title": "Einstein’s Biggest Mistake | COSMOS in a minute #37",
+        "channel": "The Secrets of the Universe",
+        "publishedAt": "2026-12-02T04:39:00Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "simfoni-baru-di-balik-kotak-kotak-angka-bagaimana-model-bahasa-besar",
+    "title": "Simfoni Baru di Balik Kotak-Kotak Angka: Bagaimana Model Bahasa Besar Mentransformasi Analisis Data Spreadsheet",
+    "summary": "Meneliti bagaimana integrasi Large Language Models (LLM) mengubah cara kita berinteraksi dengan data tabular, dari otomatisasi formula hingga batasan komputasi numeriknya.",
+    "keywords": [
+      "SpreadsheetLLM",
+      "Formula Bot",
+      "Analisis Data Tabular",
+      "Large Language Models",
+      "Text-to-SQL"
+    ],
+    "lead": "Dunia pengolahan angka yang kaku perlahan mencair seiring hadirnya antarmuka bahasa alami yang memungkinkan manusia berbicara langsung kepada baris dan kolom data.",
+    "page1Heading": "Menerjemahkan Bahasa Manusia Menjadi Baris dan Kolom",
+    "page1Paragraphs": [
+      "Selama beberapa dekade, spreadsheet telah menjadi tulang punggung komersial global. Namun, memanfaatkan potensinya selalu menuntut penguasaan formula yang rumit dan fungsi matematika tingkat lanjut. Kini, lanskap tersebut bergeser drastis dengan hadirnya Large Language Models (LLM) yang bertindak sebagai jembatan kognitif antara pertanyaan sehari-hari dan struktur data yang kompleks.",
+      "Layanan seperti Formula Bot menunjukkan bagaimana kecerdasan buatan dapat langsung membaca struktur tabel dan menerjemahkan perintah teks bebas menjadi kueri SQL, formula rumit, atau visualisasi grafik yang siap saji. Dengan model bisnis freemium yang menawarkan akses dasar secara cuma-cuma, teknologi ini membuka pintu bagi siapa saja untuk menganalisis data tanpa harus menjadi seorang ahli rumus."
+    ],
+    "analogyTitle": "Analogi: Penterjemah Bahasa Asing di Ruang Rapat Global",
+    "analogyBody": "Bayangkan LLM seperti seorang juru bahasa andal yang mendampingi Anda di ruang rapat internasional, di mana ia secara instan menerjemahkan niat bisnis Anda ke dalam instruksi teknis yang dimengerti oleh sistem basis data di balik layar.",
+    "analogyLimit": "Namun, juru bahasa ini kadang kala bisa salah menangkap nuansa angka mutlak atau salah menghitung nilai desimal yang membutuhkan presisi matematika ketat.",
+    "page2Heading": "Menepis Hiperbola: Antara Kolaborasi dan Penggantian Mutlak",
+    "page2Paragraphs": [
+      "Di tengah antusiasme publik, muncul narasi berlebihan yang menyatakan bahwa AI telah sepenuhnya menggantikan perangkat lunak spreadsheet konvensional. Klaim semacam ini tentu keliru secara mendasar; AI tidak memusnahkan infrastruktur tabel, melainkan menyatu di dalamnya—seperti yang terlihat pada integrasi Microsoft 365 Copilot di dalam ekosistem Excel. Angka, grid, dan sel tetap menjadi fondasi utamanya.",
+      "Permasalahan utama yang ingin dipecahkan oleh para peneliti bukanlah menghapus format spreadsheet, melainkan mengatasi hambatan kognitif pengguna awam dalam mengekstrak wawasan dari tumpukan data tabular yang besar. Melalui pendekatan Natural Language Interfaces to Databases (NLIDB), sistem komputasi kini dirancang agar lebih inklusif, meruntuhkan batasan teknis yang sebelumnya hanya bisa dikuasai oleh analis data profesional."
+    ],
+    "imageCaption": "Transformasi analisis data spreadsheet dari tampilan DOS klasik manual menuju otomatisasi berbasis kecerdasan buatan LLM.",
+    "page3Heading": "Mekanisme Di Balik Layar: Dari Teks Bebas Menuju Wawasan Visual",
+    "page3Paragraphs": [
+      "Untuk memahami cara kerja teknologi ini, kita perlu melihat bagaimana arsitektur modern mengenkode tabel besar ke dalam token yang dipahami oleh model bahasa. Penelitian seperti yang dipublikasikan dalam kerangka SpreadsheetLLM menunjukkan pentingnya kompresi struktural agar model dapat memproses ribuan sel tanpa kehilangan konteks baris dan kolom.",
+      "Ketika pengguna mengajukan pertanyaan menggunakan bahasa sehari-hari, sistem menggunakan teknik text-to-SQL untuk memetakan maksud pengguna ke dalam operasi basis data yang relevan. Proses ini melibatkan pembersihan data, pengelompokan otomatis, hingga penerjemahan hasil akhir menjadi grafik visual yang mudah dicerna oleh pengambil keputusan.",
+      "Kendati demikian, penting untuk diingat bahwa model bahasa besar pada dasarnya bekerja berdasarkan probabilitas linguistik, bukan prosesor aritmatika murni. Oleh karena itu, verifikasi manusia tetap menjadi komponen vital guna memastikan keakuratan komputasi numerik yang dihasilkan oleh kecerdasan buatan."
+    ],
+    "diagramCaption": "Alur Kerja Transformasi Permintaan Bahasa Alami Menjadi Visualisasi Data",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Masukan Teks",
+          "desc": "Pengguna mengetik pertanyaan atau perintah analisis dalam bahasa sehari-hari."
+        },
+        {
+          "title": "Pemrosesan LLM",
+          "desc": "Model mengenkode struktur tabel dan menerjemahkan niat menjadi kueri terstruktur."
+        },
+        {
+          "title": "Keluaran Visual",
+          "desc": "Sistem menyajikan jawaban berupa tabel baru atau grafik visual secara instan."
+        }
+      ]
+    },
+    "page4Heading": "Menyongsong Masa Depan Analisis Data yang Lebih Terbuka",
+    "page4Paragraphs": [
+      "Dampak nyata dari integrasi kecerdasan buatan ini adalah demokratisasi data yang semakin luas. Pekerja dari berbagai latar belakang kini dapat melakukan analisis mendalam tanpa harus tenggelam dalam rumus logika yang rumit. Kolaborasi antara ketepatan struktur grid tradisional dan fleksibilitas bahasa alami membuka era baru efisiensi produktivitas perkantoran.",
+      "Meski demikian, tantangan terkait akurasi komputasi numerik dan manajemen halusinasi model masih memerlukan riset lanjutan yang berkelanjutan. Dengan memahami batasan serta keunggulan teknologi ini secara proporsional, kita dapat memanfaatkannya sebagai mitra kerja yang cerdas alih-alih memperlakukannya sebagai solusi magis yang sempurna tanpa cela."
+    ],
+    "references": [
+      {
+        "title": "SpreadsheetLLM: Encoding Spreadsheets for Large Language Models",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2407.09025"
+      },
+      {
+        "title": "Encoding Spreadsheets for Large Language Models",
+        "publisher": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "year": "2024",
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1154"
+      },
+      {
+        "title": "Large language model for table processing: a survey",
+        "publisher": "Frontiers of Computer Science",
+        "year": "2025",
+        "url": "https://doi.org/10.1007/s11704-024-40763-6"
+      },
+      {
+        "title": "A Compact Formula-Aware Spreadsheet Abstraction for Large Language Models",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2611.03705"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Penggunaan model bahasa besar (LLM) untuk analisis data tabular",
+        "Otomatisasi formula, kueri SQL, dan visualisasi data melalui Formula Bot",
+        "Evaluasi klaim penggantian software spreadsheet konvensional oleh AI"
+      ],
+      "supporting": [
+        "Antarmuka bahasa alami untuk basis data (Natural Language Interfaces to Databases)",
+        "Integrasi AI pada perangkat lunak produktivitas (seperti Microsoft 365 Copilot)",
+        "Keterbatasan dan akurasi komputasi numerik oleh LLM"
+      ],
+      "excluded": [
+        "Tutorial formula Excel tingkat lanjut secara manual",
+        "Model AI generatif untuk gambar atau video"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "AI baru saja menggantikan Excel selamanya (AI just replaced Excel forever).",
+        "type": "PREDICTIVE",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Klaim ini merupakan hiperbola pemasaran; AI dan LLM justru diintegrasikan ke dalam ekosistem spreadsheet (seperti Microsoft Copilot di Excel) sebagai alat bantu analisis, bukan menggantikan infrastruktur tabel dan komputasi dasar spreadsheet."
+      },
+      {
+        "claim": "Formula Bot dapat menganalisis data tabular dan menghasilkan jawaban berupa tabel atau visualisasi grafik dari pertanyaan bahasa alami.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Formula Bot memanfaatkan arsitektur LLM dan text-to-SQL untuk memetakan kueri bahasa alami menjadi manipulasi data terstruktur dan visualisasi grafik secara otomatis."
+      },
+      {
+        "claim": "Layanan Formula Bot menyediakan paket pendaftaran dasar secara gratis.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Formula Bot menerapkan model bisnis freemium yang memberikan kuota terbatas secara cuma-cuma untuk pembuatan formula dan kueri data dasar setiap bulannya."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama: Analisis Manual",
+      "leftSteps": [
+        "Input Data",
+        "Formula Rumit",
+        "Visualisasi Terbatas"
+      ],
+      "leftPoints": [
+        {
+          "label": "Spreadsheet Klasik",
+          "desc": "Pengguna harus mengetik data satu per satu ke dalam sel matriks baris dan kolom."
+        },
+        {
+          "label": "Formula Kompleks",
+          "desc": "Analisis data sangat bergantung pada rumus matematika kaku dan fungsi VLOOKUP yang rentan error."
+        },
+        {
+          "label": "Kurva Belajar Tinggi",
+          "desc": "Membutuhkan keahlian teknis mendalam untuk mengolah data mentah menjadi laporan yang bermakna."
+        }
+      ],
+      "rightTitle": "Paradigma Baru: LLM Transformasi",
+      "rightSteps": [
+        "Prompt Alami",
+        "Analisis Pintar",
+        "Wawasan Otomatis"
+      ],
+      "rightPoints": [
+        {
+          "label": "Natural Language Query",
+          "desc": "Pengguna cukup mengetik instruksi bahasa sehari-hari untuk memproses isi spreadsheet."
+        },
+        {
+          "label": "AI Automation",
+          "desc": "Large Language Model secara otomatis merangkum, membersihkan, dan memodelkan data numerik."
+        },
+        {
+          "label": "Demokratisasi Data",
+          "desc": "Siapa pun kini dapat melakukan analisis data tingkat lanjut tanpa harus menghafal rumus rumit."
+        }
+      ],
+      "redrawCaption": "Transformasi analisis data spreadsheet dari tampilan DOS klasik manual menuju otomatisasi berbasis kecerdasan buatan LLM."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Spreadsheet_Dos_Navigator.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "u-o5Hn5Utx8",
+        "title": "AI for data analytics",
+        "channel": "Adam.Digital",
+        "publishedAt": "2026-12-02T04:38:16Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "sihir-instruksi-teks-ketika-ai-generatif-merancang-dunia-permainan",
+    "title": "Sihir Instruksi Teks: Ketika AI Generatif Merancang Dunia Permainan Seketika",
+    "summary": "Eksplorasi mendalam bagaimana model bahasa besar dan kecerdasan buatan generatif mengubah baris teks sederhana menjadi kode permainan yang dapat langsung dieksekusi secara nyata.",
+    "keywords": [
+      "AI Generatif",
+      "Pengembangan Game",
+      "Large Language Model",
+      "Phaser.js",
+      "Sintesis Kode"
+    ],
+    "lead": "Bayangkan sebuah dunia di mana batas antara imajinasi manusia dan eksekusi pemrograman runtuh hanya melalui ketikan papan tik.",
+    "page1Heading": "Fondasi Bahasa Menjadi Kode",
+    "page1Paragraphs": [
+      "Dulu, membangun sebuah permainan digital membutuhkan ribuan jam kerja pengkodean yang melelahkan, mulai dari merancang mekanika dasar hingga memastikan logika pemrograman berjalan tanpa cela. Kini, lanskap tersebut bergeser drastis berkat kehadiran model bahasa besar atau *Large Language Model* (LLM) bersama teknologi kecerdasan buatan generatif. Sistem ini tidak lagi sekadar membantu memberikan saran teks, melainkan mampu menerjemahkan instruksi bahasa alami manusia langsung menjadi sintesis kode game yang dapat dieksekusi secara otomatis.",
+      "Proses ini bekerja dengan memetakan tata bahasa dan semantik dari instruksi teks menjadi struktur logika pemrograman yang sah. Ketika seseorang mengetikkan perintah untuk menciptakan sebuah karakter yang dapat melompati rintangan, kecerdasan buatan menerjemahkan niat tersebut ke dalam bahasa pemrograman seperti JavaScript, sering kali memanfaatkan framework pengembang game web ringan seperti Phaser.js. Hasilnya adalah sebuah purwarupa fungsional yang lahir seketika tanpa perlu menulis baris demi baris kode secara manual."
+    ],
+    "analogyTitle": "Analogi: Koki Kepala dan Juru Masak Instan",
+    "analogyBody": "Bayangkan Anda memesan hidangan rumit di restoran mewah hanya dengan menyebutkan bahan dan rasanya, lalu sang koki langsung menyajikannya di atas meja dalam hitungan detik.",
+    "analogyLimit": "Namun, analogi ini memiliki batas karena koki manusia memiliki intuisi rasa yang mendalam, sementara AI bekerja berdasarkan probabilitas statistik dari pola data pelatihan sebelumnya.",
+    "page2Heading": "Menjawab Tantangan Kompleksitas Pemrograman",
+    "page2Paragraphs": [
+      "Selama bertahun-tahun, dinding pemisah terbesar antara ide kreatif dan realisasi digital adalah hambatan teknis pengkodean. Banyak pemikir kreatif memiliki visi mekanika permainan yang luar biasa namun terbentur oleh rumitnya sintaksis pemrograman tingkat rendah. Di sinilah AI generatif masuk sebagai jembatan yang mereduksi friksi tersebut. Dengan memahami pola arsitektur perangkat lunak modern, sistem kecerdasan buatan dapat meminimalkan waktu pengembangan dari berbulan-bulan menjadi hanya beberapa menit.",
+      "Selain itu, ekosistem pengembangan modern kini menuntut fleksibilitas tinggi. Kebutuhan untuk memasukkan aset gambar 2D secara dinamis serta melakukan modifikasi logika game secara real-time melalui prompt teks menjadi fondasi baru dalam industri ini. Pengembang tidak lagi terpaku pada siklus kompilasi yang kaku, melainkan dapat berinteraksi secara langsung dengan struktur kode yang hidup dan terus berkembang seiring dengan arahan yang diberikan."
+    ],
+    "imageCaption": "Perbandingan proses pembuatan peta game manual tradisional melawan kecepatan revolusioner AI generatif berbasis teks.",
+    "page3Heading": "Mekanisme Interaksi Percakapan dan Eksekusi Dinamis",
+    "page3Paragraphs": [
+      "Keajaiban di balik layar dari pengembangan game berbasis AI generatif terletak pada kemampuan sistem untuk melakukan interaksi percakapan iteratif. Ketika pengembang ingin mengubah fungsi mekanis permainan—seperti memperbarui logika kondisi kalah (*game over*), mengatur ulang kecepatan animasi kamera, atau mengganti sprite karakter secara langsung—mereka cukup menuliskan perubahannya dalam bentuk percakapan biasa.",
+      "Sistem alur kerja AI yang terintegrasi kemudian akan memperbarui *Abstract Syntax Tree* (AST) atau struktur kode sumber game secara dinamis. Melalui teknik yang dikenal sebagai *hot-reloading*, lingkungan eksekusi permainan langsung memperbarui perilakunya tanpa perlu memulai ulang aplikasi dari awal. Hal ini menciptakan lingkaran umpan balik yang sangat cepat antara pembuat dan produk digital yang sedang dibangun.",
+      "Bukti empiris dari berbagai penelitian mutakhir menunjukkan bahwa LLM terbukti andal dalam memproduksi kode yang tidak hanya sintaksisnya benar, tetapi juga kontekstual terhadap kerangka kerja yang digunakan. Meskipun demikian, pengawasan manusia tetap diperlukan untuk memastikan bahwa kode yang dihasilkan bebas dari celah keamanan tersembunyi atau inefisiensi performa pada tingkat memori."
+    ],
+    "diagramCaption": "Alur transformasi instruksi teks menjadi eksekusi game secara real-time.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Input Prompt",
+          "desc": "Pengguna memberikan instruksi berbasis bahasa alami mengenai fitur atau mekanika game."
+        },
+        {
+          "title": "2. Sintesis LLM",
+          "desc": "Model bahasa besar menerjemahkan instruksi menjadi kode JavaScript atau kerangka kerja web."
+        },
+        {
+          "title": "3. Hot-Reloading",
+          "desc": "Kode dan aset diperbarui secara dinamis pada lingkungan eksekusi tanpa memuat ulang aplikasi."
+        }
+      ]
+    },
+    "page4Heading": "Menyongsong Masa Depan Kreativitas Komputasional",
+    "page4Paragraphs": [
+      "Transformasi dalam pembuatan game ini menandai babak baru di mana teknologi memperluas batas-batas ekspresi digital manusia. Dengan memindahkan beban penulisan sintaksis kepada mesin, fokus kreator dapat sepenuhnya dicurahkan pada aspek naratif, estetika, dan inovasi pengalaman bermain. Meskipun teknologi ini menawarkan efisiensi yang belum pernah ada sebelumnya, penting untuk diingat bahwa AI bertindak sebagai kolaborator cerdas, bukan pengganti visi artistik manusia yang mendalam.",
+      "Ke depan, tantangan terbesar terletak pada bagaimana menjaga kestabilan kode skala besar dan keamanan sistem dari manipulasi prompt yang tidak diinginkan. Dengan riset yang terus berlanjut di bidang rekayasa perangkat lunak otonom, batas antara fiksi ilmiah dan kenyataan dalam dunia rekayasa digital semakin tipis, membuka jalan bagi era baru penciptaan interaktif yang demokratis."
+    ],
+    "references": [
+      {
+        "title": "A Survey on Generative AI and LLM for Video Generation, Understanding, and Streaming",
+        "publisher": "TechRxiv",
+        "year": "2024",
+        "url": "https://doi.org/10.36227/techrxiv.171172801.19993069/v1"
+      },
+      {
+        "title": "Future of software development with generative AI",
+        "publisher": "Automated Software Engineering",
+        "year": "2024",
+        "url": "https://doi.org/10.1007/s10515-024-00426-z"
+      },
+      {
+        "title": "Advancing Requirements Engineering Through Generative AI: Assessing the Role of LLMs",
+        "publisher": "Springer eBooks",
+        "year": "2024",
+        "url": "https://doi.org/10.1007/978-3-031-55642-5_6"
+      },
+      {
+        "title": "Generative AI in cybersecurity: A comprehensive review of LLM applications and vulnerabilities",
+        "publisher": "Internet of Things and Cyber-Physical Systems",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.iotcps.2025.01.001"
+      }
+    ],
+    "category": "Teknologi",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penggunaan LLM dan AI generatif untuk sintesis kode game berbasis instruksi teks",
+        "Pemasukan aset dan modifikasi logika game secara real-time melalui prompt"
+      ],
+      "supporting": [
+        "Framework pengembang game web seperti Phaser.js",
+        "Model generatif untuk pembuatan aset gambar 2D"
+      ],
+      "excluded": [
+        "Strategi atau trik bermain game Flappy Bird",
+        "Informasi harga atau ketentuan komersial spesifik platform Rosebud AI"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Model bahasa besar (LLM) dan AI generatif dapat menghasilkan kode game yang dapat dieksekusi secara otomatis dari instruksi teks sederhana.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Penelitian dan implementasi saat ini menunjukkan bahwa LLM terbukti mampu melakukan sintesis kode JavaScript/Phaser.js yang berfungsi penuh berdasarkan petunjuk bahasa alami."
+      },
+      {
+        "claim": "Interaksi percakapan berbasis AI dapat mengubah fungsi mekanis game (seperti logika game over, animasi kamera, dan pergantian sprite) secara iteratif.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Sistem alur kerja AI terintegrasi dapat memperbarui AST (Abstract Syntax Tree) atau kode sumber game secara dinamis dan melakukan *hot-reloading* pada lingkungan eksekusi."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Pola Lama / Masalah Dasar",
+      "leftSteps": [
+        "Membuka editor map manual",
+        "Melukis tekstur dan tinggi satu per satu",
+        "Membutuhkan waktu berhari-hari untuk detail"
+      ],
+      "leftPoints": [
+        {
+          "label": "Manual Editor Tools",
+          "desc": "Pengembang game harus memakai kuas digital dan tombol menu secara konvensional untuk membuat lanskap."
+        },
+        {
+          "label": "Brush Mode & Texture",
+          "desc": "Pengaturan height, texture, dan brush size dilakukan secara manual yang sangat memakan waktu."
+        },
+        {
+          "label": "High Development Cost",
+          "desc": "Proses pembuatan dunia game menjadi lambat dan membutuhkan tenaga kerja yang besar."
+        }
+      ],
+      "rightTitle": "Solusi / Paradigma Baru",
+      "rightSteps": [
+        "Menuliskan instruksi teks (prompt)",
+        "AI menghasilkan dunia permainan seketika",
+        "Dunia game siap dimainkan dalam hitungan detik"
+      ],
+      "rightPoints": [
+        {
+          "label": "Text-to-World AI",
+          "desc": "Cukup menuliskan deskripsi teks untuk merancang medan permainan secara instan dan otomatis."
+        },
+        {
+          "label": "Generative Design",
+          "desc": "Kecerdasan buatan langsung menterjemahkan instruksi menjadi elemen visual 3D yang kompleks."
+        },
+        {
+          "label": "Instant Rapid Prototyping",
+          "desc": "Mempercepat proses pembuatan game secara dramatis dan membuka kreativitas tanpa batas."
+        }
+      ],
+      "redrawCaption": "Perbandingan proses pembuatan peta game manual tradisional melawan kecepatan revolusioner AI generatif berbasis teks."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_Map_Editor_1.40.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "co9sZws2QeQ",
+        "title": "First look at Rosebud AI Gamemaker: Type, Create, Play 🎮",
+        "channel": "Rosebud AI",
+        "publishedAt": "2026-12-02T05:06:23Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "mahakarya-tanpa-sambungan-menelusuri-keajaiban-arsitektur-monolitik",
+    "title": "Mahakarya Tanpa Sambungan: Menelusuri Keajaiban Arsitektur Monolitik Candi Kailasa di Ellora",
+    "summary": "Sebuah penjelajahan mendalam tentang teknik pahat vertikal dari atas ke bawah pada Candi Kailasa di kompleks Gua Ellora, membongkar bagaimana peradaban kuno menciptakan keajaiban arsitektur tanpa sambungan batu.",
+    "keywords": [
+      "Candi Kailasa",
+      "Gua Ellora",
+      "Arsitektur Monolitik",
+      "Dinasti Rashtrakuta",
+      "Deccan Traps"
+    ],
+    "lead": "Di jantung tanah Deccan, India, berdiri sebuah struktur kolosal yang menantang akal sehat: sebuah candi utuh yang tidak dibangun dari tumpukan batu, melainkan dipahat langsung dari satu tebing batu padat.",
+    "page1Heading": "Mahakarya yang Lahir dari Tebing Basalt",
+    "page1Paragraphs": [
+      "Ketika kita membayangkan sebuah bangunan kuno yang megah, bayangan yang lazim muncul adalah para pekerja yang menyusun blok-blok batu satu persatu, merekatkannya dengan mortar, dan mendirikannya dari bawah ke atas. Namun, di Gua Ellora—tepatnya di Gua 16 yang dikenal sebagai Candi Kailasa—aturan konvensional tersebut sama sekali dijungkirbalikkan. Terletak di distrik Aurangabad, Maharashtra, India, kompleks ini merupakan salah satu dari 34 kuil gua utama yang diukir dari formasi batuan basalt Deccan Traps.",
+      "Alih-alih merakit, para pemahat kuno melakukan proses sebaliknya: mereka mengikis, memotong, dan memahat gunung batu dari atas ke bawah (top-down excavation). Ratusan ribu ton batu basalt dikeruk dengan presisi luar biasa untuk membebaskan struktur candi dari tebing induknya. Hasilnya adalah sebuah kompleks candi megah berskala masif yang berdiri sendiri tanpa ada satu pun batu sambungan, menunjukkan tingkat penguasaan tata ruang dan geometri yang melampaui zamannya."
+    ],
+    "analogyTitle": "Kotak Analogi: Memahat Patung Es Raksasa",
+    "analogyBody": "Bayangkan Anda sedang membuat patung es yang sangat detail; Anda tidak menempelkan hidung atau tangan es ke badan patung, melainkan membuang bagian es di sekelilingnya hingga bentuk yang Anda inginkan tersisa dari balok es tunggal.",
+    "analogyLimit": "Kendati membantu menggambarkan teknik pengurangan massa, analogi balok es ini gagal mencerminkan skala kolosal serta tingkat risiko struktural ekstrem yang dihadapi para arsitek saat memahat gunung batu sungguhan.",
+    "page2Heading": "Konteks Historis dan Visi Dinasti Rashtrakuta",
+    "page2Paragraphs": [
+      "Candi Kailasa bukanlah karya kebetulan, melainkan manifestasi agung dari ambisi politik, religius, dan artistik di bawah naungan Dinasti Rashtrakuta. Pembangunan candi ini merefleksikan puncak perkembangan seni arsitektur rock-cut di India kuno, di mana agama Hindu dan Buddha hidup berdampingan di kawasan gua Ellora. Para penguasa Rashtrakuta tidak hanya mendanai proyek besar ini, tetapi juga mengarahkan para perajin untuk menciptakan replika simbolis Gunung Kailasa—tempat tinggal Dewa Siwa—di bumi.",
+      "Secara historis, proyek raksasa ini membuktikan sistem organisasi tenaga kerja dan manajemen logistik yang sangat matang di masa lalu. Mengingat kedalaman pahatan mencapai lebih dari 100 kaki dengan ratusan ribu ton batuan yang harus dikeluarkan dari parit galian, para arsitek kuno harus memperhitungkan titik berat bangunan, kestabilan struktur, serta sistem drainase alami agar candi tidak runtuh atau terendam air hujan selama musim monsun."
+    ],
+    "imageCaption": "Infografis perbandingan metode pembangunan konvensional tumpuk-batu (additive) dengan teknik pahat monolitik dari atas ke bawah (subtractive top-down) Candi Kailasa di Ellora.",
+    "page3Heading": "Mekanisme Pemahatan Vertikal dan Bukti Arkeologis",
+    "page3Paragraphs": [
+      "Bagaimana sebuah peradaban masa lalu mampu mengeksekusi proyek sebesar ini tanpa teknologi modern? Jawabannya terletak pada teknik penggalian parit vertikal (trenching). Para arsitek memulai pekerjaan dari bagian paling atas tebing, membuat tiga celah besar ke dalam bukit basalt untuk memisahkan massa candi masa depan dari batu induk di sekitarnya. Dari atap candi inilah mereka mulai bekerja turun ke lantai dasar secara bertahap.",
+      "Alat yang digunakan bukanlah teknologi canggih yang sering dihubung-hubungkan dengan hipotesis asing, melainkan alat-alat tangan tradisional yang teruji oleh waktu. Pahat besi, palu berat, dan baji kayu (yang dibasahi agar mengembang dan membelah batu secara terkontrol) dikerahkan oleh generasi demi generasi pemahat terampil. Setiap detail relief, pilar, dan arca dikerjakan langsung di tempatnya tanpa ruang untuk kesalahan, karena batu yang telah dipahat tidak dapat dikembalikan lagi.",
+      "Pendekatan ini menuntut koordinasi visual yang luar biasa tinggi. Para perajin harus mampu membaca struktur urat batu basalt, menghindari retakan alami yang dapat melemahkan fondasi, dan memastikan bahwa setiap ruangan interior terhubung dengan pencahayaan alami yang memadai dari halaman terbuka di sekeliling candi."
+    ],
+    "diagramCaption": "Alur Kerja Arsitektur Monolitik Top-Down Candi Kailasa",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Pembuatan Celah Vertikal",
+          "desc": "Arsitek membuat parit dari puncak tebing untuk memisahkan blok batu candi dari bukit induk."
+        },
+        {
+          "title": "2. Pemahatan Atap ke Bawah",
+          "desc": "Pekerjaan ukir dimulai dari lantai atap candi lalu merambah perlahan ke bagian dinding tengah."
+        },
+        {
+          "title": "3. Penyelesaian Interior & Relief",
+          "desc": "Pematangan ruang dalam, pilar, dan detail arca diselesaikan hingga lantai dasar tercapai."
+        }
+      ]
+    },
+    "page4Heading": "Melampaui Spekulasi: Menghargai Kecerdasan Manusia Kuno",
+    "page4Paragraphs": [
+      "Narasi populer sering kali terjebak dalam spekulasi fantastis mengenai asal-usul Candi Kailasa, seolah-olah kemegahannya hanya bisa dicapai dengan bantuan mesin canggih atau campur tangan entitas luar biasa. Padahal, arkeologi eksperimental dan catatan sejarah telah membuktikan bahwa ketekunan, pengetahuan mendalam tentang material lokal, serta akumulasi keterampilan lintas generasi adalah kunci utama di balik mahakarya ini. Mengaitkan situs ini dengan teknologi modern justru merendahkan kapasitas intelektual dan ketrampilan fisik para leluhur manusia.",
+      "Pada akhirnya, Candi Kailasa di Gua Ellora berdiri sebagai monumen kejeniusan manusia yang abadi. Ia mengajarkan kita bahwa batuan keras di alam bukanlah hambatan mutlak, melainkan kanvas kosong bagi visi spiritual dan estetika yang tak terbatas. Menjaga dan memahami situs ini melalui lensa sains yang objektif adalah cara terbaik untuk menghormati warisan peradaban masa lalu yang luar biasa."
+    ],
+    "references": [
+      {
+        "title": "Rock-Cut Temples of India: Architectural Masterpieces from the Deccan and Beyond",
+        "publisher": "JOURNAL OF ASIATIC SOCIETY FOR SOCIAL SCIENCE RESEARCH",
+        "year": "2025",
+        "url": "https://doi.org/10.46700/asssr/2025/v7/i2/166"
+      },
+      {
+        "title": "Carved in Cosmos: Cosmological Design and Archaeoastronomical Perspectives on the Kailasa Temple, Ellora",
+        "publisher": "International Journal of Research and Innovation in Social Science",
+        "year": "2026",
+        "url": "https://doi.org/10.47772/ijriss.2026.100701198"
+      },
+      {
+        "title": "Art and Architecture of the Rashtrakutas with Special Reference to the Kailasa Temple",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24273023"
+      },
+      {
+        "title": "AJANTA AND ELLORA CAVES: A COMPARATIVE GEOGRAPHICAL, HISTORICAL, AND CULTURAL PERSPECTIVE",
+        "publisher": "IIP : International Multidisciplinary Research Journal",
+        "year": "2025",
+        "url": "https://iipublications.com/iipimrj/article/view/108"
+      }
+    ],
+    "category": "Arkeologi",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Kailasa Temple (Cave 16) at Ellora Caves",
+        "Monolithic rock-cut excavation technique from top to bottom",
+        "Rashtrakuta dynasty architecture"
+      ],
+      "supporting": [
+        "Basalt rock formation of the Deccan Traps",
+        "Ancient Indian masonry and quarrying techniques"
+      ],
+      "excluded": [
+        "Ancient alien hypothesis",
+        "Advanced modern machinery comparisons"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "The Kailasa temple is located in India near Mumbai and is one of the 34 Ellora cave temples.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "The Ellora Caves, including Cave 16 (Kailasa Temple), are located in Aurangabad district (Chhatrapati Sambhaji Nagar), Maharashtra, India, and consist of 34 major caves."
+      },
+      {
+        "claim": "The temple is carved out of a pure basalt mountain face as one massive monolithic structure from a single piece of solid rock.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Kailasa Temple is world-renowned as a monolithic rock-cut structure carved entirely from a single basalt cliffside."
+      },
+      {
+        "claim": "Over 400,000 tons of rock were removed, carved top-down over 100 feet deep.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Archaeological estimates indicate hundreds of thousands of tons of basalt rock were excavated using top-down trenching methods."
+      },
+      {
+        "claim": "It is simply impossible that the builders of this temple did not have access to advanced machinery.",
+        "type": "SPECULATIVE",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Experimental archaeology and historical evidence demonstrate that ancient builders achieved such monolithic excavation using traditional hand tools like chisels, hammers, and wedges over generations."
+      }
+    ],
+    "illustrationDiagram": {
+      "type": "comparison",
+      "leftTitle": "Konstruksi Konvensional (Additive)",
+      "leftSteps": [
+        "Pengambilan & Pengangkutan Potongan Batu",
+        "Pemasangan Fondasi dari Bawah (Bottom-Up)",
+        "Penyambungan Batu dengan Perekat/Mortar"
+      ],
+      "leftPoints": [
+        {
+          "label": "Additive Construction",
+          "desc": "Metode pembangunan dengan cara menumpuk dan merangkai blok-blok batu terpisah satu per satu."
+        },
+        {
+          "label": "Bottom-Up Assembly",
+          "desc": "Proses pengerjaan bangunan yang dimulai dari dasar fondasi hingga berakhir di bagian atap."
+        },
+        {
+          "label": "Structural Joint Risk",
+          "desc": "Kerentanan struktur pada celah sambungan semen atau mortar yang rawan retak dan aus seiring waktu."
+        }
+      ],
+      "rightTitle": "Arsitektur Monolitik Kailasa (Subtractive)",
+      "rightSteps": [
+        "Pemetaan & Perencanaan Puncak Tebing Batu",
+        "Pemahatan Terbalik dari Atas ke Bawah (Top-Down)",
+        "Pengukiran Detail Pilar & Patung pada Batuan Induk"
+      ],
+      "rightPoints": [
+        {
+          "label": "Subtractive Monolithic",
+          "desc": "Teknik memotong dan membuang ratusan ribu ton batuan dari satu tebing utuh tanpa sambungan semen."
+        },
+        {
+          "label": "Top-Down Excavation",
+          "desc": "Metode penggalian ekstrem yang dimulai dari puncak gunung batu meluncur turun membentuk dasar candi."
+        },
+        {
+          "label": "Zero-Joint Integrity",
+          "desc": "Kekuatan struktur yang amat kokoh karena seluruh elemen pilar dan ukiran menyatu secara alami."
+        }
+      ],
+      "redrawCaption": "Infografis perbandingan metode pembangunan konvensional tumpuk-batu (additive) dengan teknik pahat monolitik dari atas ke bawah (subtractive top-down) Candi Kailasa di Ellora."
+    },
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Ellora_Caves,_India,_Pillars_at_Kailasa_Temple.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "FQNcOTiy8n8",
+        "title": "LOST Advanced Technology Was Used To Create The Kailasa Temple! #shorts",
+        "channel": "Infinite History",
+        "publishedAt": "2026-12-02T04:36:43Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
     "slug": "arsitek-tanpa-baris-perintah-ketika-ide-menjelma-menjadi-aplikasi-ai",
     "title": "Arsitek Tanpa Baris Perintah: Ketika Ide Menjelma Menjadi Aplikasi AI",
     "summary": "Eksplorasi mendalam bagaimana model bahasa besar memungkinkan siapa saja merancang dan membangun aplikasi kecerdasan buatan fungsional hanya dengan instruksi teks bahasa alami tanpa penulisan kode manual.",
@@ -1345,7 +2060,8 @@
     "page3Paragraphs": [
       "Saat JWST mulai beroperasi secara penuh, teleskop ini menangkap sinyal dari kandidat galaksi yang terbentuk hanya beberapa ratus juta tahun setelah Big Bang. Instrumen canggih seperti NIRCam (Near-Infrared Camera) mendeteksi galaksi-galaksi yang tampak sangat cerah dan padat pada nilai pergeseran merah tinggi.",
       "Proses pembentukan galaksi dalam model kosmologi standar memprediksi bahwa galaksi awal tumbuh secara bertahap melalui akumulasi materi gelap dan penggabungan galaksi-galaksi kerdil. Oleh karena itu, penemuan galaksi dengan pancaran sinar inframerah yang melimpah di alam semesta muda memicu pengkajian ulang yang mendalam terhadap laju pembentukan bintang di era fajar kosmik.",
-      "Pengamatan terbaru menunjukkan adanya dinamika kompleks: selain pembentukan bintang yang sangat efisien, beberapa galaksi purba ini memiliki sifat fisis yang tak terduga, seperti spektrum warna yang sangat biru akibat dominasi bintang berbobot besar serta minimnya debu kosmik peredam cahaya."
+      "Pengamatan terbaru menunjukkan adanya dinamika kompleks: selain pembentukan bintang yang sangat efisien, beberapa galaksi purba ini memiliki sifat fisis yang tak terduga, seperti spektrum warna yang sangat biru akibat dominasi bintang berbobot besar serta minimnya debu kosmik peredam cahaya.",
+      "Keajaiban tahun pertama pengamatan Webb tidak hanya berhenti pada angka-angka statistik, melainkan terwujud dalam visual menakjubkan yang mendefinisikan ulang estetika sains populer. Salah satu contoh paling ikonik adalah pemotretan Cosmic Cliffs di Carina Nebula, di mana struktur gas dan debu raksasa yang tampak tenang dalam cahaya optik kini memperlihatkan ratusan bintang muda yang baru lahir dan sebelumnya tidak pernah terlihat."
     ],
     "diagramCaption": "Tahapan Evolusi Pengamatan Galaksi dari Era Klasik hingga Teleskop Inframerah Modern",
     "diagram": {
@@ -1394,6 +2110,30 @@
         "publisher": "Monthly Notices of the Royal Astronomical Society",
         "year": "2023",
         "url": "https://doi.org/10.1093/mnras/stad125"
+      },
+      {
+        "title": "The James Webb Space Telescope",
+        "publisher": "Space Science Reviews",
+        "year": "2006",
+        "url": "https://doi.org/10.1007/s11214-006-8315-7"
+      },
+      {
+        "title": "Scientific discovery with the James Webb Space Telescope",
+        "publisher": "Contemporary Physics",
+        "year": "2018",
+        "url": "https://doi.org/10.1080/00107514.2018.1467648"
+      },
+      {
+        "title": "The James Webb Space Telescope Mission",
+        "publisher": "Publications of the Astronomical Society of the Pacific",
+        "year": "2023",
+        "url": "https://doi.org/10.1088/1538-3873/acd1b5"
+      },
+      {
+        "title": "Observations of Transiting Exoplanets with the James Webb Space Telescope (JWST)",
+        "publisher": "Publications of the Astronomical Society of the Pacific",
+        "year": "2014",
+        "url": "https://doi.org/10.1086/679566"
       }
     ],
     "category": "Astronomi",
@@ -1487,10 +2227,17 @@
         "channel": "Seekers of the Cosmos",
         "publishedAt": "2026-12-02T04:31:09Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "tcXbBEZMGww",
+        "title": "What Webb Saw in Year 1",
+        "channel": "The Secrets of the Universe",
+        "publishedAt": "2026-12-02T04:38:54Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-04",
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   },
   {
     "slug": "mahakarya-yang-tertidur-di-aswan-membongkar-mitos-dan-realitas-batu",

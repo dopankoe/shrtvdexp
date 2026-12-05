@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Seni Menimbang Kata: Cara Efisien Komputer Memeriksa Anagram dalam Kecepatan Kilat — Selisik</title>
+<title>Seni Menimbang Kata: Cara Efisien Komputer Memeriksa Anagram dalam Kecepatan Kilat — DeepShort</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -40,15 +40,15 @@
   .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
   .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
   .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
-  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(23px,3vw,32px); line-height:1.18; letter-spacing:-.02em; margin:0 0 12px; }
-  .lead { font-size:15.5px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
-  h2 { font-family:'Space Grotesk',sans-serif; font-size:18px; margin:18px 0 8px; line-height:1.25; }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(22px,2.8vw,30px); line-height:1.2; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:17.5px; margin:18px 0 8px; line-height:1.25; }
   p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
   .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
-  .hero-figure img { display:block; width:100%; height:auto; max-height:260px; object-fit:cover; }
-  .hero-figure figcaption { font-size:12.5px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:300px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
   .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
-  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14.5px; margin-bottom:4px; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14px; margin-bottom:4px; }
   .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
   .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
   .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
@@ -68,14 +68,16 @@
   .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
   .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
 
-  /* 3 Template Visual HTML+CSS Terstruktur */
-  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; }
+  /* 6 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; border-radius:8px; }
   .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
   .vis-col-left { border:1px solid #E5E7EB; }
   .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-ok { border:1px solid #A7F3D0; }
   .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
   .vis-head-left { background:#FEF3C7; color:#92400E; }
   .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-head-ok { background:#ECFDF5; color:#065F46; }
   .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
   .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
   .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
@@ -91,20 +93,30 @@
   .vis-lbl-warn { color:#B45309; }
   .vis-lbl-accent { color:#1D4ED8; }
 
-  .vis-flow { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow, .vis-timeline { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
   .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
-  .vis-flow-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-rail, .vis-tl-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
   .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
-  .vis-flow-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
-  .vis-flow-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
-  .vis-flow-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
-  .vis-flow-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+  .vis-flow-line, .vis-tl-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body, .vis-tl-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title, .vis-tl-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc, .vis-tl-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-tl-item { display:grid; grid-template-columns:minmax(78px,110px) 18px 1fr; gap:10px; align-items:stretch; }
+  .vis-tl-era { font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; color:var(--accent-2); text-align:right; padding-top:10px; }
+  .vis-tl-dot { width:10px; height:10px; border-radius:50%; background:var(--accent-2); margin-top:13px; flex-shrink:0; }
 
   .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
   .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
   .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
   .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
   .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-fact-card { background:#FFF; border:1px solid var(--hair); border-top:3px solid var(--accent-2); border-radius:8px; padding:11px 12px; }
+  .vis-fact-val { font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700; color:var(--accent); line-height:1.2; margin-bottom:4px; }
+  .vis-fact-lbl { font-weight:600; font-size:10pt; color:var(--ink); margin-bottom:3px; }
+  .vis-fact-note { margin:0; font-size:9.3pt; line-height:1.35; color:var(--mute); }
 
   .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
   .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
@@ -121,7 +133,7 @@
   @keyframes slideBg { to{background-position:18px 0;} }
   @keyframes slideBgV { to{background-position:0 16px;} }
   @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
-  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .audit-list li{flex-direction:column; gap:4px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .vis-tl-item{grid-template-columns:1fr; gap:4px;} .vis-tl-era{text-align:left; padding-top:0;} .vis-tl-rail{display:none;} .audit-list li{flex-direction:column; gap:4px;} }
 </style>
 </head>
 <body>
@@ -141,7 +153,7 @@
   <main id="stage" class="stage">
     <div id="book" class="book" data-mode="flip">
       <section class="page is-active" data-page="1">
-        <div class="page-header"><span>Bagian 1 — Fondasi Konsep Dasar</span><span>01 / 04</span></div>
+        <div class="page-header"><span>Pengantar &amp; Konsep Dasar</span><span>01 / 04</span></div>
         <h1>Seni Menimbang Kata: Cara Efisien Komputer Memeriksa Anagram dalam Kecepatan Kilat</h1>
         <p class="lead">Pernahkah Anda bertanya-tanya bagaimana komputer dapat memastikan dua teks panjang terdiri dari huruf-huruf yang persis sama hanya dalam hitungan fraksi milidetik?</p>
         <h2>Mengenal Anagram dan Tangan Dingin Algoritma Pemrograman</h2>
@@ -152,7 +164,7 @@
         <p>Bayangkan Anda memiliki rak dengan 26 kotak kecil yang mewakili huruf A sampai Z. Saat membaca kata pertama, Anda memasukkan kelereng ke kotak yang sesuai untuk setiap huruf. Saat membaca kata kedua, Anda mengambil kembali kelereng dari kotak yang sesuai. Jika pada akhirnya seluruh 26 kotak kosong tanpa tersisa kelereng satu pun, kedua kata tersebut dipastikan adalah anagram sempurna.</p>
         <p class="analogy-limit"><em>Batasan analogi:</em> Namun, analogi rak 26 kotak ini hanya berlaku jika alfabet terbatas pada huruf Latin kecil dan tidak memperhitungkan karakter simbol atau Unicode yang jumlahnya mencapai ribuan.</p>
       </div>
-        <div class="src-vid-wrap"><strong>Sumber dari Playlist Anda:</strong><br>
+        <div class="src-vid-wrap"><strong>Video Sumber:</strong><br>
       <a href="https://www.youtube.com/watch?v=1U5hKIeJrCc&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
         <img src="https://i.ytimg.com/vi/1U5hKIeJrCc/mqdefault.jpg" alt="" class="src-vid-thumb">
         <span class="src-vid-info">
@@ -163,7 +175,7 @@
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
       <section class="page" data-page="2">
-        <div class="page-header"><span>Bagian 2 — Latar Belakang &amp; Ilustrasi</span><span>02 / 04</span></div>
+        <div class="page-header"><span>Konteks &amp; Latar Belakang</span><span>02 / 04</span></div>
         <h2>Akar Masalah: Dari Jebakan Brute Force hingga Kebutuhan Efisiensi</h2>
         <p>Pendekatan paling awal untuk mengecek anagram secara naif disebut brute force (pencarian langsung tanpa optimasi). Dalam metode ini, komputer mengambil setiap karakter dari kata pertama dan mencarinya satu per satu di dalam kata kedua, lalu mencoret huruf yang cocok agar tidak terhitung ganda. Jika string memiliki panjang n sebanyak 50.000 karakter, pencarian linier berulang ini memerlukan perbandingan berantai yang sangat masif.</p>
 <p>Secara matematis, pendekatan pencarian brute force ini membutuhkan perbandingan kuadratik O(n²), yang setara dengan 2,5 miliar perbandingan untuk 50.000 huruf (hasil dari 50.000 × 50.000). Beban komputasi yang begitu besar akan membuat sistem mengalami perlambatan signifikan. Oleh karena itu, kita membutuhkan pendekatan baru: alih-alih mencocokkan setiap huruf secara berulang, komputer cukup menghitung frekuensi kemunculan setiap huruf.</p>
@@ -171,7 +183,7 @@
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
       </section>
       <section class="page" data-page="3">
-        <div class="page-header"><span>Bagian 3 — Pembahasan Utuh &amp; Mekanisme</span><span>03 / 04</span></div>
+        <div class="page-header"><span>Pembahasan Utama</span><span>03 / 04</span></div>
         <h2>Mekanisme Utama: Teknik Pencacahan Frekuensi Berwaktu Linier</h2>
         <p>Solusi optimal untuk LeetCode 242 berakar pada gagasan bahwa urutan posisi huruf tidak penting; yang terpenting adalah kuantitas persis dari setiap karakter. Dengan memanfaatkan array (struktur data berupa deretan variabel terurut) berukuran tetap 26 elemen untuk alfabet Inggris, kita dapat melintasi kedua string dalam waktu linier O(n).</p>
 <p>Mekanismenya bekerja secara terstruktur dalam satu iterasi: untuk setiap indeks pada kata pertama, kita menambah nilai counter (penchitung) huruf tersebut sebesar +1, dan pada saat bersamaan untuk kata kedua, kita mengurangi nilai counter huruf bersangkutan sebesar -1. Jika kedua kata memiliki panjang yang sama dan merupakan anagram, seluruh nilai dalam array 26 counter tersebut akan kembali menjadi nol tepat setelah proses iterasi selesai.</p>
@@ -220,7 +232,7 @@
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
       </section>
       <section class="page" data-page="4">
-        <div class="page-header"><span>Bagian 4 — Pemeriksaan Fakta &amp; Referensi</span><span>04 / 04</span></div>
+        <div class="page-header"><span>Verifikasi &amp; Referensi</span><span>04 / 04</span></div>
         <h2>Gambaran Besar dan Batasan Algoritma</h2>
         <p>Penerapan algoritma pencacahan frekuensi karakter untuk validasi anagram memperlihatkan betapa pentingnya pemilihan struktur data yang tepat dalam rekayasa perangkat lunak. Pemahaman atas pergeseran dari kompleksitas O(n²) ke O(n) tidak hanya berlaku pada soal LeetCode, tetapi juga menjadi dasar bagi optimalisasi pemrosesan teks dan pemindaian pola dalam skala industri.</p>
 <p>Kendati demikian, batasan utama dari penggunaan array 26 counter ini terletak pada cakupan karakter yang diproses. Penggunaan ruang O(1) dengan array 26 elemen mengasumsikan bahwa karakter terbatas pada alfabet Latin kecil (a–z). Jika masukan mencakup karakter Unicode berukuran luas (seperti huruf beraksara non-Latin atau simbol khusus), alokasi fixed-array harus disesuaikan atau diganti dengan hash table dinamis.</p>
@@ -273,7 +285,6 @@
     indicator.textContent='Halaman '+current+' / '+pages.length;
   }
   function go(t){
-    const step=mode==='spread'?2:1;
     const clamped=Math.max(1,Math.min(pages.length,t));
     if(clamped===current)return;
     const d=clamped<current?'back':'forward';

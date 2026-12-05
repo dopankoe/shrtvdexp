@@ -2,11 +2,16 @@ name: Analisa Video YouTube Otomatis
 
 on:
   schedule:
+    # Menit ganjil (menit ke-23 tiap jam) agar terhindar dari antrean puncak menit :00
     - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
+      video_url:
+        description: 'URL YouTube tunggal (opsional — jika diisi, langsung analisa video ini saja)'
+        required: false
+        default: ''
       max_videos:
-        description: 'Maksimal video baru/backlog yang diproses sekali jalan'
+        description: 'Maksimal video baru/backlog yang diproses sekali jalan (isi 0 untuk render ulang HTML saja)'
         required: false
         default: '5'
 
@@ -32,6 +37,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_PLAYLIST_ID: ${{ secrets.YOUTUBE_PLAYLIST_ID }}
+          SINGLE_VIDEO_URL: ${{ github.event.inputs.video_url || '' }}
           GEMINI_MODEL_ANALYSIS: 'gemini-3.6-flash'
           GEMINI_MODEL_FALLBACK: 'gemini-3.5-flash-lite'
           GEMINI_MODEL_LITE: 'gemini-3.5-flash-lite'

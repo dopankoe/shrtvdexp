@@ -23,7 +23,7 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DeepShort — Kajian Utuh dari Video Singkat</title>
+<title>DeepShort Explainer — Membahas Topik yang Diangkat di Video Youtube</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -230,8 +230,8 @@ const html = `<!DOCTYPE html>
 <body>
   <header class="top-header">
     <div class="brand">
-      <h1>DeepShort</h1>
-      <p class="sub">Kajian ringkas terverifikasi tentang sains, teknologi, sejarah, dan gagasan—disusun utuh dalam format flipbook.</p>
+      <h1>DeepShort Explainer</h1>
+      <p class="sub">Menyediakan Pembahasan Lanjutan Atas Topik Yang Diangkat Di Video Youtube (Reg/Short)</p>
     </div>
     <button id="toggleSubmit" class="add-btn" type="button">+ Analisa URL</button>
   </header>

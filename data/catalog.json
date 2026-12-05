@@ -1,1 +1,668 @@
-[]
+[
+  {
+    "slug": "bagaimana-layar-oled-dan-lcd-memancarkan-cahaya-dan-membentuk-warna",
+    "title": "Bagaimana Layar OLED dan LCD Memancarkan Cahaya dan Membentuk Warna",
+    "summary": "Perbedaan mendasar antara teknologi layar OLED dan LCD terletak pada mekanisme pencahayaan, di mana OLED memancarkan cahaya secara mandiri sedangkan LCD mengandalkan lampu latar eksternal.",
+    "keywords": [
+      "OLED",
+      "LCD",
+      "kristal cair",
+      "semikonduktor organik",
+      "HOMO LUMO"
+    ],
+    "lead": "Saat menatap layar ponsel pintar atau televisi, kita sebenarnya melihat hasil manipulasi cahaya pada tingkatan mikroskopis yang memanfaatkan hukum optik dan fisika semikonduktor.",
+    "page1Label": "Arsitektur Dasar Panel",
+    "page1Heading": "Dua Pendekatan Berbeda dalam Menghasilkan Gambar",
+    "page1Paragraphs": [
+      "Secara kasat mata, tampilan visual pada panel layar tampak serupa. Namun, di balik permukaan kaca lunak ponsel atau panel tebal televisi, terdapat perbedaan arsitektural yang fundamental antara teknologi Liquid Crystal Display (LCD) dan Organic Light-Emitting Diodes (OLED). Perbedaan ini berpusat pada satu pertanyaan utama: dari mana cahaya tersebut berasal?",
+      "Layar LCD tergolong sebagai teknologi transmisi, yang membutuhkan sumber cahaya latar (backlight) terpisah untuk menerangi seluruh area panel. Sebaliknya, OLED merupakan teknologi emisi mandiri (self-emissive), di mana setiap piksel individu bertindak sebagai sumber cahayanya sendiri. Perbedaan prinsip kerja ini memengaruhi cara kedua jenis layar mengolah warna hitam, konsumsi energi, serta ketebalan fisik perangkat."
+    ],
+    "callout": {
+      "title": "Analogi Kaca Patri vs Jutaan Kunang-Kunang",
+      "body": "Prinsip LCD mirip jendela kaca patri yang disinari sorot lampu besar dari belakang; warna muncul saat cahaya menembus kaca. Sementara itu, OLED mirip ribuan kunang-kunang mikroskopis dalam kisi rapi yang masing-masing bisa menyala atau mati sendiri.",
+      "limit": "Kunang-kunang mengandalkan reaksi biologis alami, sedangkan piksel OLED mengandalkan rekombinasi muatan listrik dalam semikonduktor organik berbasis molekul sintetik."
+    },
+    "page2Label": "Struktur dan Polarisasi LCD",
+    "page2Heading": "Filter Kristal Cair dan Peran Lampu Latar",
+    "page2Paragraphs": [
+      "Panel LCD bekerja melalui susunan berlapis yang kompleks. Cahaya putih yang dipancarkan oleh lampu latar—biasanya susunan dioda pemancar cahaya anorganik (LED)—harus melewati filter polarisasi pertama. Cahaya berpolarisasi ini kemudian memasuki lapisan kristal cair. Kristal cair tidak memancarkan cahaya sendiri, melainkan bertindak sebagai katup optik yang memutar orientasi polarisasi cahaya sesuai dengan tegangan listrik yang diberikan.",
+      "Setelah melewati lapisan kristal cair, cahaya menerobos filter polarisasi kedua dan filter warna merah, hijau, serta biru (RGB) untuk menghasilkan warna akhir per sub-piksel. Pada televisi berkresolusi 4K dengan rentang dimensi standar, satu unit piksel gabungan umumnya memiliki ukuran fisik sekitar 0,1 milimeter hingga 0,3 milimeter. Ukuran mikroskopis ini memastikan mata manusia memperlihatkan gambar yang menyatu utuh.",
+      "Kelemahan utama arsitektur LCD terletak pada kegagalannya memblokir cahaya latar secara mutlak. Meskipun kristal cair diputar maksimum untuk menutup jalur cahaya pada warna hitam, sebagian foton tetap lolos. Akibatnya, warna hitam pada layar LCD cenderung tampak abu-abu gelap atau mengalami kebocoran cahaya (backlight bleed)."
+    ],
+    "imageCaption": "Ilustrasi penampang mikro yang memperlihatkan perbedaan antara kisi modulasi kristal cair LCD dan dioda semikonduktor emisi mandiri OLED.",
+    "page3Label": "Fisika Emisi Mandiri OLED",
+    "page3Heading": "Rekombinasi Elektron-Lubang pada Semikonduktor Organik",
+    "page3Paragraphs": [
+      "Teknologi OLED meninggalkan kebutuhan akan lampu latar terpisah dan lapisan kristal cair. Setiap sub-piksel pada panel OLED dibentuk oleh lapisan tipis bahan semikonduktor organik yang dijepit di antara dua elektroda: anoda transparan dan katoda logam.",
+      "Ketika tegangan listrik dialirkan, anoda menyuntikkan muatan positif (lubang atau hole) sedangkan katoda menyuntikkan elektron ke dalam lapisan organik. Pembawa muatan ini bergerak melintasi lapisan transpor hingga bertemu di lapisan emisi. Di lapisan emisi inilah terjadi proses fisika inti: rekombinasi elektron-lubang (electron-hole recombination).",
+      "Secara khusus, elektron berpindah dari pita energi LUMO (Lowest Unoccupied Molecular Orbital) menuju level energi HOMO (Highest Occupied Molecular Orbital) yang dihuni oleh lubang. Eksitasi energi dari relaksasi keadaan ini dilepaskan sebagai foton cahaya mutlak. Warna cahaya yang dipancarkan bergantung pada selisih jarak energi (bandgap) molekul organik yang digunakan.",
+      "Karena setiap piksel dikendalikan secara independen, warna hitam sempurna (true black) dicapai hanya dengan mematikan aliran listrik ke piksel tersebut secara total. Ketika piksel mati, tidak ada cahaya yang dipancarkan sama sekali, menghasilkan rasio kontras tak terhingga yang tidak mungkin dicapai oleh panel LCD konvensional."
+    ],
+    "diagramCaption": "Perbandingan Struktur Fisik dan Jalur Pembentukan Cahaya pada Panel LCD dan OLED",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Panel LCD (Transmisi)",
+      "leftSteps": [
+        "Lampu Latar LED (Backlight Konstan)",
+        "Filter Polarisator Input",
+        "Modulasi Kristal Cair (Pengatur Tegangan)",
+        "Filter Warna RGB",
+        "Emisi Cahaya Sub-piksel Terfilter"
+      ],
+      "leftPoints": [
+        {
+          "label": "Sumber Cahaya",
+          "desc": "Mengandalkan modulasi lampu latar eksternal"
+        },
+        {
+          "label": "Kontras Hitam",
+          "desc": "Terbatas karena adanya kebocoran cahaya mikro"
+        }
+      ],
+      "rightTitle": "Panel OLED (Emisi Mandiri)",
+      "rightSteps": [
+        "Injeksi Muatan dari Anoda & Katoda",
+        "Lapisan Transpor Elektron & Lubang",
+        "Rekombinasi pada Lapisan Emisi",
+        "Pelepasan Foton via HOMO/LUMO",
+        "Emisi Cahaya Langsung per Sub-piksel"
+      ],
+      "rightPoints": [
+        {
+          "label": "Sumber Cahaya",
+          "desc": "Setiap piksel memancarkan cahayanya sendiri"
+        },
+        {
+          "label": "Kontras Hitam",
+          "desc": "Sempurna (rasio tak terhingga) saat piksel padam total"
+        }
+      ]
+    },
+    "page4Label": "Efisiensi dan Masa Depan",
+    "page4Heading": "Konsumsi Daya, Risiko Burn-in, dan Arah Pengembangan OLED RGB",
+    "page4Paragraphs": [
+      "Prinsip emisi mandiri OLED berdampak langsung pada konsumsi daya efisien ketika menampilkan gambar dominan gelap. Pada latar belakang hitam, daya yang dikonsumsi piksel OLED bernilai mendekati nol. Namun, saat menampilkan gambar putih penuh, OLED dapat mengonsumsi daya lebih besar dibanding LCD karena seluruh piksel harus beroperasi pada intensitas tinggi secara bersamaan.",
+      "Tantangan terbesar material organik pada OLED adalah degradasi eksponensial seiring waktu penggunaan, terutama pada emitter warna biru yang memiliki tingkat energi lebih tinggi. Penurunan performa sub-piksel secara tidak merata ini memicu fenomena bekas bayangan permanen pada layar, yang dikenal sebagai burn-in.",
+      "Riset layar terkini berfokus pada pengembangan OLED RGB cetak (solution-processed OLED) serta arsitektur mikro tanpa filter warna tambahan untuk meningkatkan efisiensi luminesensi. Inovasi material ini bertujuan memperpanjang usia pakai panel sekaligus menekan biaya produksi agar teknologi emisi mandiri semakin terjangkau secara luas."
+    ],
+    "references": [
+      {
+        "title": "Solution-processed OLEDs for printing displays",
+        "publisher": "Materials Chemistry Frontiers",
+        "year": "2023",
+        "url": "https://doi.org/10.1039/d2qm01241c"
+      },
+      {
+        "title": "Chameleon: A Color-Adaptive Web Browser for Mobile OLED Displays",
+        "publisher": "IEEE Transactions on Mobile Computing",
+        "year": "2012",
+        "url": "https://doi.org/10.1109/tmc.2012.40"
+      },
+      {
+        "title": "Advanced Display Technologies in Smartphones: OLED and Beyond",
+        "publisher": "Zenodo (CERN)",
+        "year": "2019",
+        "url": "https://doi.org/10.5281/zenodo.21562744"
+      },
+      {
+        "title": "OLED : Evaluation and clarification of the new Organic Light Emitting Display technology",
+        "publisher": "DiVA (Linkoping University)",
+        "year": "2002",
+        "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-1180"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Perbedaan mendasar struktur panel OLED dan LCD",
+        "Mekanisme piksel dan filter warna pada layar LCD",
+        "Prinsip kerja semikonduktor organik dan anorganik pada dioda emisi cahaya"
+      ],
+      "supporting": [
+        "Ukuran piksel standar televisi 4K",
+        "Kelebihan dan kekurangan konsumsi daya serta reproduksi warna hitam",
+        "Pengembangan teknologi OLED RGB mandiri tanpa filter warna"
+      ],
+      "excluded": [
+        "Sejarah korporasi LG Electronics secara mendetail",
+        "Proses manufaktur komersial pabrik otomotif dalam simulasi video"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Piksel televisi 4K umumnya memiliki ukuran sekitar 0.3mm x 0.3mm",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Perhitungan matematis dimensi piksel pada ukuran layar standar 4K (~3840x2160 piksel) menghasilkan ordo ukuran sekitar 0.1 hingga 0.3 milimeter."
+      },
+      {
+        "claim": "Teknologi LCD menggunakan lampu latar (backlight) konstan dan kristal cair untuk mempolarisasi serta mengatur intensitas cahaya per sub-piksel",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Prinsip dasar LCD memang bergantung pada sumber cahaya eksternal (backlight) dan lapisan kristal cair yang mengubah polarisasi cahaya sesuai tegangan listrik yang diberikan."
+      },
+      {
+        "claim": "Layar OLED mampu menghasilkan warna hitam sempurna karena piksel individunya dapat dimatikan sepenuhnya tanpa memerlukan lampu latar eksternal",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Setiap piksel pada panel OLED memancarkan cahayanya sendiri secara mandiri (emisi sendiri), sehingga piksel dapat dimatikan total untuk menampilkan warna hitam sejati."
+      },
+      {
+        "claim": "Semikonduktor organik dalam OLED bekerja berdasarkan rekombinasi pasangan elektron-lubang (electron-hole recombination) yang melewati level energi HOMO dan LUMO",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Fisika perangkat OLED didasarkan pada injeksi pembawa muatan dari anoda dan katoda ke lapisan emisi organik, di mana eksitasi dan rekombinasi elektron-lubang menghasilkan foton cahaya."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "KV2J2AvOfAM",
+        "title": "Layar OLED, Bagaimana cara kerjanya?",
+        "channel": "JAES Company Indonesian",
+        "publishedAt": "2026-12-02T04:23:41Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "dari-pasir-silika-hingga-chip-komputer-tahapan-memproduksi",
+    "title": "Dari Pasir Silika hingga Chip Komputer: Tahapan Memproduksi Mikroprosesor Modern",
+    "summary": "Ulasan komprehensif mengenai alur fabrikasi mikroprosesor semikonduktor, mulai dari pemurnian pasir kuarsa hingga fotolitografi dan pengujian chip.",
+    "keywords": [
+      "semikonduktor",
+      "wafer silikon",
+      "fotolitografi",
+      "doping ion",
+      "mikroprosesor"
+    ],
+    "lead": "Setiap perangkat elektronik modern yang kita gunakan mengandalkan sirkuit terpadu berbasis silikon yang diproduksi melalui rangkaian proses fisika dan kimia paling presisi di dunia.",
+    "page1Label": "Bahan Baku Silikon",
+    "page1Heading": "Mengapa Pasir Kuarsa Menjadi Fondasi Dunia Digital",
+    "page1Paragraphs": [
+      "Bahan dasar utama dalam pembuatan komponen mikroprosesor adalah silikon, elemen paling melimpah kedua di kerak bumi yang banyak ditemukan pada pasir kuarsa dalam bentuk silikon dioksida (SiO2). Pasir mentah ini tidak bisa langsung digunakan untuk membuat sirkuit elektronik. Langkah awal manufaktur dimulai dengan mereduksi kuarsa menggunakan karbon di dalam tanur busur listrik berintegrasi tinggi untuk memisahkan molekul oksigen dari silikon.",
+      "Silikon hasil reduksi awal ini masih memiliki ketidakmurnian yang terlalu tinggi untuk sirkuit terpadu. Olah sebab itu, material tersebut menjalani pemurnian kimia lanjutan hingga mencapai taraf *electronic-grade silicon* (EGS). Pada tingkat ini, kemurnian silikon mencapai 99,9999999% atau yang dikenal di industri sebagai standar *nine nines*, di mana hanya diizinkan ada satu atom asing untuk setiap satu miliar atom silikon murni."
+    ],
+    "callout": {
+      "title": "Analogi Fotolitografi dan Cetak Sablon Presisi",
+      "body": "Proses fotolitografi pada wafer silikon mirip seperti teknik cetak sablon presisi tinggi menggunakan lapisan peka cahaya yang dipapar sinar ultraviolet untuk membentuk pola rancangan sirkuit.",
+      "limit": "Perbedaannya, sablon menempelkan tinta di permukaan kain, sedangkan fotolitografi mengikis dan mengendapkan lapisan material dalam skala nanometer di ruang hampa udara."
+    },
+    "page2Label": "Persiapan Wafer",
+    "page2Heading": "Menumbuhkan Kristal Tunggal dan Irisan Wafer",
+    "page2Paragraphs": [
+      "Setelah mencapai kemurnian kelas elektronik, silikon dilebur kembali untuk ditumbuhkan menjadi batangan kristal tunggal berstruktur molekul seragam. Proses ini menggunakan metode Czochralski, di mana sebuah kristal benih dicelupkan ke dalam silikon cair dan diputar perlahan sambil diangkat ke atas, menghasilkan batangan silinder raksasa yang disebut *ingot* silikon monokristal.",
+      "Batangan *ingot* tersebut kemudian diiris menjadi lembaran tipis berbentuk bundar yang disebut *wafer* menggunakan gergaji kawat berpelapis berlian. Permukaan *wafer* silikon dipoles secara kimiawi dan mekanis hingga mencapai tingkat kelurusan cermin yang sangat mulus dalam taraf ketebalan atom, sebelum dipindahkan ke dalam fasilitas ruang bersih (*cleanroom*) berfilter udara ketat."
+    ],
+    "imageCaption": "Wafer silikon monokristal yang telah dipoles licin dan siap menjalani tahapan fotolitografi di dalam ruang bersih.",
+    "page3Label": "Mekanisme Fabrikasi",
+    "page3Heading": "Fotolitografi, Pengetsaan, dan Doping Ion",
+    "page3Paragraphs": [
+      "Proses pembentukan sirkuit mikroskopis dimulai dengan melapisi permukaan *wafer* menggunakan cairan kimia peka cahaya yang disebut *photoresist*. Sinar ultraviolet (UV) berpanjang gelombang pendek dipancarkan melalui masker khusus untuk memproyeksikan pola sirkuit logika ke atas permukaan *wafer*, merubah struktur kimia pada area *photoresist* yang terpapar sinar.",
+      "Setelah paparan cahaya selesai, area yang tidak terlindungi dikikis secara presisi menggunakan larutan kimia atau gas plasma dalam proses yang disebut pengetsaan (*etching*). Langkah ini menyisakan struktur jalur mikroskopis pada lapisan silikon yang sesuai dengan cetak biru arsitektur prosesor.",
+      "Untuk mengubah sifat kelistrikan silikon agar dapat bertindak sebagai sakelar elektronik (transistor), dilakukan proses *doping* ion. Area terbuka pada *wafer* dibombardir dengan partikel ion berkecepatan tinggi seperti boron atau fosfor. Pembombardiran ini membentuk wilayah semikonduktor tipe-p dan tipe-n yang menentukan bagaimana arus listrik mengalir.",
+      "Rangkaian proses pemaparan cahaya, pengetsaan, dan implantasi ion ini diulang hingga puluhan kali secara bertumpuk. Di bagian akhir, lapisan tembaga diendapkan melalui proses elektroplating untuk menghubungkan miliaran transistor mikroskopis tersebut menjadi satu kesatuan sirkuit yang utuh.",
+      "Mekanisme paling krusial dalam manufaktur mikroprosesor adalah fotolitografi. Pada tahap ini, sinar ultraviolet (UV) dipancarkan menembus penyaring pola (mask) untuk memproyeksikan skema sirkuit mikro ke atas wafer. Sinar UV tersebut reaksi kimianya akan mengeraskan area tertentu pada lapisan fotoresisten."
+    ],
+    "diagramCaption": "Alur Manufaktur Semikonduktor dari Silikon Mentah hingga Mikrosirkuit Lapisan Terintegrasi",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pemurnian & Ingot",
+          "desc": "Pasir kuarsa dilebur dan ditumbuhkan menjadi ingot silikon monokristal bermutu 99,9999999%."
+        },
+        {
+          "title": "Pemotongan Wafer",
+          "desc": "Ingot silikon diiris tipis menjadi wafer bundar dan dipoles hingga mulus sehalus cermin."
+        },
+        {
+          "title": "Fotolitografi & Etching",
+          "desc": "Lapisan photoresist dipapar sinar UV berpola lalu dikikis untuk membentuk cetakan sirkuit."
+        },
+        {
+          "title": "Doping Ion & Interkoneksi",
+          "desc": "Partikel ion ditembakkan untuk mengubah sifat listrik, diikuti pelapisan tembaga antar-transistor."
+        }
+      ]
+    },
+    "page4Label": "Pengujian dan Kemasan",
+    "page4Heading": "Pengujian Fungsi, Bining, dan Pengemasan Akhir",
+    "page4Paragraphs": [
+      "Setelah miliaran sirkuit transistor selesai dibentuk pada sebuah *wafer*, setiap chip menjalani pengujian fungsional otomatis menggunakan jarum probe mikroskopis. Chip yang terdeteksi cacat atau tidak memenuhi standar kinerja akan ditandai agar dieliminasi sebelum proses pemotongan *wafer* (*dicing*) menjadi potongan chip individual (*die*).",
+      "Chip yang lolos seleksi kemudian dikelompokkan berdasarkan batas frekuensi kerja dan efisiensi dayanya melalui proses yang dinamakan *binning*. Chip berkinerja paling tinggi dialokasikan untuk varian prosesor kelas atas, sedangkan sisa chip yang berfungsi normal dialokasikan untuk tingkat di bawahnya.",
+      "Tahap akhir dari pembuatan prosesor adalah pengemasan (*packaging*). Potongan *die* dipasang di atas substrat pelindung berkapasitas pelepasan panas tinggi dan dilengkapi dengan pin penyambung listrik, sehingga siap dipasangkan pada papan induk (*motherboard*) komputer."
+    ],
+    "references": [
+      {
+        "title": "Semiconductor manufacturing technology",
+        "publisher": "Prentice Hall eBooks",
+        "year": "2001",
+        "url": "https://ci.nii.ac.jp/ncid/BA70933064"
+      },
+      {
+        "title": "The Evolution of Silicon Wafer Cleaning Technology",
+        "publisher": "Journal of The Electrochemical Society",
+        "year": "1990",
+        "url": "https://doi.org/10.1149/1.2086825"
+      },
+      {
+        "title": "Intelligent simulation-based lot scheduling of photolithography toolsets in a wafer fabrication facility",
+        "publisher": "Arrow@dit (Dublin Institute of Technology)",
+        "year": "2004",
+        "url": "https://arrow.dit.ie/buschmarcon/77"
+      },
+      {
+        "title": "Periodic analysis of critical dimension measurements in the photolithography manufacturing process.",
+        "publisher": "uO Research (University of Ottawa)",
+        "year": "1999",
+        "url": "https://doi.org/10.20381/ruor-7328"
+      },
+      {
+        "title": "A simulation model to characterize the photolithography process of a semiconductor wafer fabrication",
+        "publisher": "Journal of Materials Processing Technology",
+        "year": "2004",
+        "url": "https://doi.org/10.1016/j.jmatprotec.2004.04.387"
+      },
+      {
+        "title": "AN ANALYSIS OF DISPATCHING RULES IN A SEMICONDUCTOR WAFER FABRICATION ENVIRONMENT",
+        "publisher": "Journal of Electronics Manufacturing",
+        "year": "1995",
+        "url": "https://doi.org/10.1142/s0960313195000190"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Ekstraksi dan pemurnian silikon kelas elektronik",
+        "Pertumbuhan kristal tunggal menjadi ingot",
+        "Pemotongan wafer silikon",
+        "Fotolitografi dan pengetsaan",
+        "Doping ion dan elektroplating tembaga",
+        "Pengujian fungsional dan bining chip"
+      ],
+      "supporting": [
+        "Sejarah penggunaan ukuran wafer oleh Intel",
+        "Peran lapisan tahan foto dan sinar UV",
+        "Manufaktur kelas ruang bersih (cleanroom)"
+      ],
+      "excluded": [
+        "Arsitektur logika spesifik CPU Core i7",
+        "Pemrograman perangkat lunak mikroprosesor",
+        "Perakitan motherboard komputer lengkap"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Bahan dasar pembuatan prosesor adalah silikon yang terkandung pada pasir (terutama kuarsa dalam bentuk silikon dioksida, SiO2).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Silikon kelas elektronik diproduksi secara komersial melalui reduksi kuarsa kemurnian tinggi menggunakan karbon dalam tanur busur listrik."
+      },
+      {
+        "claim": "Silikon kelas elektronik memiliki tingkat kemurnian sangat tinggi, yaitu hanya memiliki satu atom asing untuk setiap satu miliar atom silikon (kemurnian 99,9999999%).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Standar industri untuk silikon semikonduktor memang menuntut kemurnian hingga 'nine nines' (99,9999999%) atau lebih untuk mencegah cacat listrik."
+      },
+      {
+        "claim": "Ingot silikon monokristal dipotong tipis menggunakan cakram gergaji menjadi wafer bundar, yang kemudian dipoles hingga permukaannya sangat mulus.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Proses Czochralski digunakan untuk menumbuhkan ingot silikon monokristal, yang kemudian diiris menjadi wafer tipis dan dipoles secara presisi."
+      },
+      {
+        "claim": "Fotolitografi menggunakan lapisan tahan foto (photoresist), sinar ultraviolet (UV), dan masker untuk menciptakan pola sirkuit mikro pada permukaan wafer.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Fotolitografi adalah teknik standar industri semikonduktor untuk mentransfer pola desain sirkuit mikroskopis ke substrat silikon."
+      },
+      {
+        "claim": "Doping ion melibatkan pemboman area terbuka wafer silikon dengan partikel ion berkecepatan tinggi untuk mengubah sifat listrik silikon.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Implantasi ion adalah metode utama untuk memasukkan ketidakmurnian (seperti boron atau fosfor) guna mengubah konduktivitas semikonduktor tipe-p dan tipe-n."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Etchedwafer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "Wikimedia Commons",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Etchedwafer.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "MJThIo0jt-U",
+        "title": "Beginilah Proses Pembuatan Procesor Yang Rumit",
+        "channel": "FUN IT",
+        "publishedAt": "2026-12-02T04:23:35Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "g8Qav3vIv9s",
+        "title": "💻 How Are Microchips Made?",
+        "channel": "Interesting Engineering",
+        "publishedAt": "2026-12-02T04:32:32Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "bagaimana-enkripsi-kunci-publik-rsa-mengamankan-data-internet",
+    "title": "Bagaimana Enkripsi Kunci Publik RSA Mengamankan Data Internet",
+    "summary": "Artikel ini menjelaskan mekanisme enkripsi simetris dan asimetris, dasar matematika algoritma RSA berbasis faktorisasi prima, serta penerapannya bersama AES dalam menjaga keamanan transaksi digital.",
+    "keywords": [
+      "kriptografi",
+      "enkripsi RSA",
+      "kunci publik",
+      "faktorisasi prima",
+      "keamanan data"
+    ],
+    "lead": "Setiap kali Anda mengakses situs web berprotokol HTTPS atau mengirim pesan rahasia, data Anda dilindungi oleh perhitungan matematika kompleks yang mencegah pihak luar mengintip teks aslinya.",
+    "page1Label": "Dasar Keamanan Data",
+    "page1Heading": "Mengapa Pertukaran Informasi di Internet Membutuhkan Enkripsi",
+    "page1Paragraphs": [
+      "Di era digital saat ini, jutaan transaksi keuangan dan pertukaran data sensitif terjadi setiap detik melalui jaringan internet yang terbuka. Tanpa perlindungan khusus, data seperti kata sandi, nomor kartu kredit, dan dokumen pribadi dapat diintercept dan dibaca dengan mudah oleh pihak yang tidak berwenang di sepanjang jalur komunikasi.",
+      "Untuk mengatasi risiko tersebut, ilmu komputer mengandalkan enkripsi, yaitu proses mengubah teks biasa (plaintext) menjadi bentuk teracak yang tak terbaca (ciphertext). Data teracak ini hanya bisa dikembalikan ke bentuk semula melalui proses dekripsi oleh pihak yang berhak."
+    ],
+    "callout": {
+      "title": "Analogi Kotak Surat dan Gembok Terbuka",
+      "body": "Enkripsi kunci publik seperti menyebarkan gembok terbuka milik Anda ke publik. Siapa pun dapat memasukkan surat ke dalam kotak dan menguncinya dengan gembok tersebut, tetapi hanya Anda yang memegang kunci fisiknya untuk membuka kotak surat itu.",
+      "limit": "Analogi ini terbatas karena gembok fisik dapat dirusak secara paksa dengan alat pemotong, sedangkan keamanan enkripsi digital bergantung pada tingkat kesulitan matematika yang secara komputasi hampir mustahil dipecahkan."
+    },
+    "page2Label": "Evolusi Enkripsi",
+    "page2Heading": "Dilema Kunci Simetris dan Munculnya Sistem Kunci Publik",
+    "page2Paragraphs": [
+      "Pada awalnya, keamanan komunikasi digital bergantung pada enkripsi simetris. Dalam sistem simetris, pengirim dan penerima berbagi satu kunci rahasia yang sama untuk mengenkripsi sekaligus mendekripsi pesan. Meskipun sangat cepat dan efisien secara komputasi, sistem ini menghadapi kendala besar: bagaimana cara menyampaikan kunci rahasia tersebut kepada penerima secara aman di jaringan publik tanpa terhadang peretas?",
+      "Untuk mengatasi dilema distribusi kunci tersebut, para peneliti mengembangkan skema enkripsi asimetris. Berbeda dengan sistem simetris, enkripsi asimetris menggunakan sepasang kunci matematis yang berbeda: kunci publik (public key) yang dapat disebarkan secara bebas, dan kunci pribadi (private key) yang harus disimpan rapat oleh pemiliknya.",
+      "Dalam praktiknya, pengirim mengunci pesan menggunakan kunci publik milik penerima. Setelah terenkripsi, data tersebut tidak dapat didekripsi oleh siapa pun—bahkan oleh pengirimnya sendiri—kecuali oleh penerima yang memegang kunci pribadi yang pasangannya cocok."
+    ],
+    "imageCaption": "",
+    "page3Label": "Mekanisme Inti RSA",
+    "page3Heading": "Matematika di Balik Algoritma RSA dan Faktorisasi Prima",
+    "page3Paragraphs": [
+      "Salah satu implementasi enkripsi asimetris yang paling populer adalah algoritma RSA, yang dirancang oleh Ron Rivest, Adi Shamir, dan Leonard Adleman pada tahun 1977. Keamanan utama dari algoritma RSA didasarkan pada kesulitan matematis dalam memfaktorkan hasil kali dua bilangan prima yang sangat besar.",
+      "Mengalikan dua bilangan prima raksasa—yang masing-masing memiliki ratusan digit angka—merupakan kalkulasi yang sangat mudah dan cepat bagi komputer. Namun, proses sebaliknya, yaitu mengambil hasil perkalian komposit tersebut dan mencari kembali dua bilangan prima penyusunnya (faktorisasi prima), membutuhkan waktu komputasi ribuan tahun bagi superkomputer konvensional saat ini.",
+      "RSA memanfaatkan sifat matematika satu arah ini untuk membuat pasangan kunci. Kunci publik berisi angka komposit hasil perkalian tersebut, sedangkan kunci pribadi diturunkan dari rumus yang melibatkan faktor bilangan prima aslinya. Selama belum ada metode cepat untuk memfaktorkan angka raksasa tersebut, pesan yang dienkripsi dengan RSA tetap aman."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Antara Enkripsi Simetris dan Enkripsi Asimetris",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Enkripsi Simetris (cth. AES)",
+      "leftSteps": [
+        "1 Kunci Rahasia Sama"
+      ],
+      "leftPoints": [
+        {
+          "label": "Penggunaan Kunci",
+          "desc": "Pengirim dan penerima menggunakan kunci rahasia yang sama."
+        },
+        {
+          "label": "Kelebihan",
+          "desc": "Proses komputasi sangat cepat untuk volume data besar."
+        },
+        {
+          "label": "Kelemahan",
+          "desc": "Bermasalah dalam mendistribusikan kunci awal secara aman."
+        }
+      ],
+      "rightTitle": "Enkripsi Asimetris (cth. RSA)",
+      "rightSteps": [
+        "2 Kunci Berpasangan"
+      ],
+      "rightPoints": [
+        {
+          "label": "Penggunaan Kunci",
+          "desc": "Menggunakan Kunci Publik (enkripsi) dan Kunci Pribadi (dekripsi)."
+        },
+        {
+          "label": "Kelebihan",
+          "desc": "Aman untuk pertukaran kunci di jaringan publik terbuka."
+        },
+        {
+          "label": "Kelemahan",
+          "desc": "Proses kalkulasi matematika jauh lebih lambat."
+        }
+      ]
+    },
+    "page4Label": "Penerapan Praktis",
+    "page4Heading": "Penerapan Hibrida AES-RSA dan Tantangan Era Komputasi Kuantum",
+    "page4Paragraphs": [
+      "Dalam praktik keamanan internet modern seperti standar HTTPS dan SSL/TLS, algoritma RSA tidak digunakan untuk mengenkripsi keseluruhan isi lalu lintas data yang berukuran besar karena kalkulasinya terlalu lambat. Sebagai gantinya, sistem menerapkan pendekatan hibrida: RSA digunakan di awal untuk otentikasi identitas dan melakukan pertukaran kunci sesi secara aman.",
+      "Setelah pertukaran kunci sesi berhasil dilakukan melalui RSA, komunikasi selanjutnya untuk mentransfer data beralih menggunakan Advanced Encryption Standard (AES), yaitu standar enkripsi simetris yang efisien dan berkecepatan tinggi. Kombinasi ini memberikan keamanan terbaik dalam pertukaran kunci sekaligus kecepatan maksimal dalam pemrosesan data.",
+      "Meskipun sangat tangguh saat ini, keamanan enkripsi RSA menghadapi tantangan di masa depan dari perkembangan komputasi kuantum. Algoritma kuantum seperti Algoritma Shor secara teoritis mampu memfaktorkan bilangan prima raksasa dalam waktu singkat, yang mendorong para ilmuwan untuk mulai merancang standar kriptografi pasca-kuantum (post-quantum cryptography)."
+    ],
+    "references": [
+      {
+        "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+        "publisher": "Communications of the ACM",
+        "year": "1978",
+        "url": "https://doi.org/10.1145/359340.359342"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Enkripsi dan dekripsi",
+        "Enkripsi simetris dan asimetris",
+        "Algoritma RSA",
+        "Faktorisasi bilangan prima"
+      ],
+      "supporting": [
+        "HTTPS dan sertifikat keamanan",
+        "Kunci sesi",
+        "Otentikasi data",
+        "Standar enkripsi lanjutan (AES)"
+      ],
+      "excluded": [
+        "Sejarah mendalam kriptografi kuno",
+        "Implementasi pemrograman tingkat rendah"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Enkripsi simetris menggunakan kunci yang sama untuk mengenkripsi dan mendekripsi pesan.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Dalam kriptografi simetris, pengirim dan penerima berbagi kunci rahasia yang sama untuk proses enkripsi dan dekripsi."
+      },
+      {
+        "claim": "Enkripsi asimetris menggunakan pasangan kunci yang berbeda, yaitu kunci publik dan kunci pribadi.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sistem asimetris menggunakan kunci publik untuk mengenkripsi data dan kunci pribadi yang sesuai untuk mendekripsinya."
+      },
+      {
+        "claim": "Algoritma RSA mendasarkan keamanannya pada kesulitan mem faktorkan hasil kali dua bilangan prima yang sangat besar.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Masalah faktorisasi prima dari bilangan komposit yang besar adalah dasar dari keamanan algoritma RSA."
+      },
+      {
+        "claim": "AES adalah standar enkripsi simetris yang banyak digunakan untuk mengamankan data setelah pertukaran kunci awal.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Advanced Encryption Standard (AES) adalah algoritma kunci simetris yang diadopsi secara luas untuk efisiensi dan keamanan komputasi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "MD4Tj4bHjfs",
+        "title": "Memahami Enkripsi!",
+        "channel": "JAES Company Indonesian",
+        "publishedAt": "2026-12-02T04:23:27Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "slug": "bagaimana-papan-sirkuit-komputer-berkembang-dari-komponen-terpisah",
+    "title": "Bagaimana Papan Sirkuit Komputer Berkembang dari Komponen Terpisah Menjadi Motherboard Terintegrasi",
+    "summary": "Sejarah panjang evolusi motherboard komputer memperlihatkan peralihan dari sirkuit rakitan kabel mikro hingga menjadi papan sirkuit tunggal yang mengendalikan seluruh sistem periferal modern.",
+    "keywords": [
+      "motherboard",
+      "printed circuit board",
+      "sejarah komputer",
+      "chipset",
+      "arsitektur PC"
+    ],
+    "lead": "Sebelum komputer modern berbentuk tipis dan ringkas, setiap komponen elektronik harus dihubungkan secara manual dengan susunan kabel yang rumit. Perkembangan papan sirkuit cetak atau motherboard meretas jalan bagi lahirnya komputer personal yang kita kenal hari ini.",
+    "page1Label": "Fajar Sirkuit Cetak",
+    "page1Heading": "Dari Fondasi Radio hingga Paten Sirkuit Cetak Pertama",
+    "page1Paragraphs": [
+      "Pada dekade 1930-an, perangkat elektronik seperti radio masih mengandalkan titik sambungan kabel manual yang dipasang pada sasis logam. Pendekatan ini rentan terhadap kerusakan mekanis, memerlukan ruang yang besar, serta sangat menyulitkan perakitan massal. Kebutuhan akan sistem yang lebih ringkas mendorong para insinyur merancang metode penyambungan jejak konduktif di atas papan isolator.",
+      "Perkembangan teknologi pemrosesan sirkuit mengalami puncaknya ketika paten resmi untuk printed circuit board (PCB) dicatat pada 26 Juni 1956 dengan nomor paten AS 2,752,580. Inovasi ini memungkinkan jalur tembaga dicetak langsung pada papan substrat isolator, menggantikan kabel gantung dan memicu revolusi manufaktur barang elektronik secara global."
+    ],
+    "callout": {
+      "title": "Konteks Kunci: Apa Itu Backplane?",
+      "body": "Sebelum motherboard modern lahir, komputer menggunakan 'backplane', yaitu papan perantara yang hanya berisi jalur bus listrik tanpa pemrosesan pemrosesan inti. Kartu fungsi terpisah seperti CPU, memori, dan kontroler penyimpanan harus dicolokkan satu per satu ke papan ini.",
+      "limit": ""
+    },
+    "page2Label": "Era Komputer Modular",
+    "page2Heading": "Arsitektur Backplane dan Kelahiran Planar Board",
+    "page2Paragraphs": [
+      "Pada pertengahan tahun 1970-an, komputer perintis seperti Altair 8800b menggunakan sistem backplane yang dilengkapi dengan 18 slot untuk berbagai expansion board terpisah. Dalam arsitektur bus S-100 ini, tidak ada satu papan utama yang mendominasi; CPU, kontroler memori, hingga kontroler tampilan berada di kartu-kartu sirkuit yang terpisah. Meski fleksibel untuk diubah, konfigurasi ini membuat ukuran komputer membengkak dan konsumsi daya menjadi tidak efisien.",
+      "Langkah besar berikutnya terjadi pada tahun 1981 saat IBM merilis IBM PC (Model 5150). Komputer ini memperkenalkan papan sirkuit terpusat yang disebut 'planar board'. IBM PC pertama tahun 1981 menampilkan motherboard planar board dengan CPU Intel 8088, memori built-in, serta port I/O eksternal dalam satu papan utama. Pendekatan ini menjadi cetak biru bagi rancangan motherboard komputer modern.",
+      "Pengintegrasian komponen inti ke dalam satu sirkuit utama menurunkan biaya manufaktur secara drastis sekaligus meningkatkan keandalan transmisi sinyal antar komponen. Papan planar tersebut tidak lagi sekadar menjadi tempat mencolokkan kartu, melainkan pusat saraf pemrosesan data."
+    ],
+    "imageCaption": "Ilustrasi jalur sirkuit cetak (PCB) pada motherboard modern yang menghubungkan CPU, chipset, dan slot ekspansi.",
+    "page3Label": "Integrasi dan Kompaktifikasi",
+    "page3Heading": "Lahirnya Chipset dan Komponen Terintegrasi",
+    "page3Paragraphs": [
+      "Memasuki dekade 1990-an, produsen komputer mulai mengintegrasikan berbagai kontroler periferal yang sebelumnya membutuhkan kartu ekspansi tambahan. Pengenalan standar audio terintegrasi seperti AC'97 pada akhir 90-an memungkinan motherboard memproses suara berkualitas tinggi tanpa perlu kartu suara (sound card) terpisah.",
+      "Langkah integrasi terbesar terjadi saat Intel 810 chipset yang dirilis pada tahun 1999 menjadi chipset pertama Intel yang menyertakan grafis terintegrasi (integrated graphics). Kehadiran chipset ini menghilangkan kebutuhan kartu grafis diskrit untuk penggunaan komputer harian dan perkantoran, yang mempercepat adopsi komputer personal secara luas.",
+      "Selain grafis dan audio, kontroler jaringan Ethernet dan port USB juga mulai disatukan langsung ke dalam sirkuit motherboard. Evolusi ini mengubah papan sirkuit dari sekadar papan penghubung interkoneksi sederhana menjadi pusat kendali multifungsi yang highly integrated."
+    ],
+    "diagramCaption": "Kronologi Utama Evolusi Arsitektur Papan Sirkuit Komputer",
+    "diagram": {
+      "type": "timeline",
+      "events": [
+        {
+          "era": "1956",
+          "title": "Paten Sirkuit Cetak",
+          "desc": "Paten AS nomor 2,752,580 resmi dicatat pada 26 Juni 1956 untuk teknologi PCB."
+        },
+        {
+          "era": "1975",
+          "title": "Backplane Altair 8800b",
+          "desc": "Penggunaan sistem bus S-100 dengan 18 slot ekspansi terpisah pada komputer perintis."
+        },
+        {
+          "era": "1981",
+          "title": "Planar Board IBM PC",
+          "desc": "Peluncuran IBM PC 5150 yang mengintegrasikan CPU Intel 8088 dan memori dalam satu papan utama."
+        },
+        {
+          "era": "1999",
+          "title": "Chipset Intel 810",
+          "desc": "Peluncuran chipset pertama yang mengintegrasikan pengolahan grafis langsung ke dalam papan utama."
+        }
+      ]
+    },
+    "page4Label": "Standarisasi Modern",
+    "page4Heading": "Pelajaran dari Evolusi Arsitektur Papan Utama",
+    "page4Paragraphs": [
+      "Perjalanan evolusi motherboard memperlihatkan tren yang konsisten: konsolidasi fungsi dan efisiensi ruang. Komponen yang dahulu membutuhkan papan sirkuit sebesar lemari kini telah menyatu dalam lapisan PCB multi-layer berukuran beberapa sentimeter saja dengan bandwidth transfer data ribuan kali lebih cepat.",
+      "Dengan terus berkembangnya arsitektur System-on-Chip (SoC), batas antara motherboard dan prosesor semakin kabur. Namun, prinsip dasar interkoneksi yang dirintis sejak paten PCB tahun 1956 tetap menjadi fondasi utama industri elektronika modern modern hingga saat ini."
+    ],
+    "references": [
+      {
+        "title": "Computer Buses a Tutorial",
+        "publisher": "IEEE Micro",
+        "year": "1984",
+        "url": "https://doi.org/10.1109/mm.1984.291216"
+      },
+      {
+        "title": "Architectural Design Study for a 10Gb/s Ethernet Switch",
+        "publisher": "CERN Document Server",
+        "year": "2005",
+        "url": "http://cds.cern.ch/record/847211"
+      },
+      {
+        "title": "Novel Software Defined Radio Architecture with Graphics Processor Acceleration",
+        "publisher": "ScholarWorks - WMU (Western Michigan University)",
+        "year": "2015",
+        "url": "https://scholarworks.wmich.edu/dissertations/1193"
+      },
+      {
+        "title": "A Hybrid-parallel Architecture for Applications in Bioinformatics",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2017",
+        "url": "https://doi.org/10.21941/kcss/2017/04"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Sejarah awal printed circuit board (PCB)",
+        "Transisi dari backplane modular ke motherboard terintegrasi",
+        "Perkembangan soket CPU, slot ekspansi, dan chipset pendukung"
+      ],
+      "supporting": [
+        "Perangkat periferal awal seperti radio 1930-an",
+        "Standar AC'97 untuk audio terintegrasi",
+        "Adopsi grafis on-board dan integrasi jaringan"
+      ],
+      "excluded": [
+        "Tutorial perakitan PC modern secara mendalam",
+        "Ulasan mendalam tentang layanan VPN komersial"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Paten untuk printed circuit board (PCB) dicatat pada 26 Juni 1956.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Paten AS nomor 2,752,580 untuk printed circuit board memang dikeluarkan pada tanggal tersebut."
+      },
+      {
+        "claim": "Altair 8800b menggunakan sistem backplane dengan 18 slot untuk berbagai expansion board terpisah.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Arsitektur komputer awal seperti Altair menggunakan bus S-100 dan backplane modular untuk berbagai kartu fungsi."
+      },
+      {
+        "claim": "IBM PC pertama tahun 1981 menampilkan motherboard planar board dengan CPU Intel 8088, memori built-in, dan port I/O eksternal.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "IBM PC model 5150 mengintegrasikan CPU, RAM, dan kontroler dasar langsung pada satu papan utama."
+      },
+      {
+        "claim": "Intel 810 chipset yang dirilis pada tahun 1999 adalah chipset pertama Intel yang menyertakan grafis terintegrasi (integrated graphics).",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Chipset Intel i810 memang menandai era awal integrasi fungsi grafis ke dalam chipset motherboard utama."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Computer_motherboard_2.jpg/960px-Computer_motherboard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Kurt Kaiser",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_motherboard_2.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "Mw6ha5wxJUI",
+        "title": "History of the Motherboard",
+        "channel": "Techquickie",
+        "publishedAt": "2026-12-02T04:25:21Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  }
+]

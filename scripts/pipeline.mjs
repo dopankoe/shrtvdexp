@@ -5,9 +5,13 @@ const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY;
 const YOUTUBE_PLAYLIST_ID = process.env.YOUTUBE_PLAYLIST_ID;
 const SINGLE_VIDEO_URL = (process.env.SINGLE_VIDEO_URL || '').trim();
-const MODEL_ANALYSIS = process.env.GEMINI_MODEL_ANALYSIS || 'gemini-3.6-flash';
+const MODEL_ANALYSIS = process.env.GEMINI_MODEL_ANALYSIS || 'gemini-4-hydrogen';
 const MODEL_LITE = process.env.GEMINI_MODEL_LITE || 'gemini-3.5-flash-lite';
-const MODEL_FALLBACK = process.env.GEMINI_MODEL_FALLBACK || 'gemini-3.5-flash-lite';
+const MODEL_AUDIT = process.env.GEMINI_MODEL_AUDIT || MODEL_LITE;
+const MODEL_FALLBACK = process.env.GEMINI_MODEL_FALLBACK || 'gemini-3.8-flash';
+const WRITER_CHAIN = [...new Set([MODEL_ANALYSIS, MODEL_FALLBACK, 'gemini-3.8-flash', 'gemini-3.6-flash', MODEL_LITE].filter(Boolean))];
+const AUDIT_CHAIN = [...new Set([MODEL_AUDIT, 'gemini-3.6-flash', 'gemini-3.8-flash'].filter(Boolean))];
+const exhaustedDailyModels = new Set();
 const MAX_VIDEOS = Number(process.env.MAX_VIDEOS_PER_RUN ?? 5);
 const MAX_ATTEMPTS_PER_VIDEO = Number(process.env.MAX_ATTEMPTS_PER_VIDEO || 3);
 const MAX_PLAYLIST_PAGES = 20; // 20 halaman x 50 = 1000 video
@@ -517,8 +521,10 @@ function parseJsonLoose(rawText) {
   }
 }
 
-async function callGemini({ model, parts, expectJson = true, temperature = 0.25, mediaResolution = '' }) {
-  let currentModel = model;
+async function callGemini({ model, parts, expectJson = true, temperature = 0.25, mediaResolution = '', fallbackChain = WRITER_CHAIN }) {
+  const chain = [...new Set([model, ...(fallbackChain || [])].filter(Boolean))];
+  const available = chain.filter((m) => !exhaustedDailyModels.has(m));
+  let currentModel = available[0] || chain[0];
   let lastErr;
 
   for (let attempt = 1; attempt <= MAX_CALL_ATTEMPTS; attempt++) {
@@ -543,6 +549,7 @@ async function callGemini({ model, parts, expectJson = true, temperature = 0.25,
         const err = new Error(`Gemini API (${currentModel}) error ${res.status}: ${errText}`);
         err.status = res.status;
         err.retryable = RETRYABLE_STATUS.has(res.status);
+        err.isDailyQuota = res.status === 429 && /per day|daily|limit:\s*20/i.test(errText);
         throw err;
       }
 
@@ -552,6 +559,8 @@ async function callGemini({ model, parts, expectJson = true, temperature = 0.25,
       return { data: parseJsonLoose(rawText) };
     } catch (e) {
       lastErr = e;
+      if (e.isDailyQuota) exhaustedDailyModels.add(currentModel);
+
       const isNetwork =
         (e.name === 'TypeError' && /fetch failed/i.test(e.message)) ||
         e.name === 'TimeoutError' ||
@@ -561,14 +570,13 @@ async function callGemini({ model, parts, expectJson = true, temperature = 0.25,
       const retryable = e.retryable || e.isParseError || isNetwork;
       if (!retryable || attempt === MAX_CALL_ATTEMPTS) break;
 
-      const fallbackChain = [...new Set([MODEL_ANALYSIS, MODEL_FALLBACK, 'gemini-3.6-flash', MODEL_LITE].filter(Boolean))];
-      const nextIdx = fallbackChain.indexOf(currentModel) + 1;
-      if ((e.status === 429 || (e.status === 503 && attempt >= 2)) && nextIdx > 0 && nextIdx < fallbackChain.length) {
-        currentModel = fallbackChain[nextIdx];
-        console.warn(`Model sebelumnya kena ${e.status}, beralih ke ${currentModel}.`);
+      const nextModel = chain.slice(chain.indexOf(currentModel) + 1).find((m) => !exhaustedDailyModels.has(m));
+      if ((e.status === 429 || (e.status === 503 && attempt >= 2)) && nextModel) {
+        console.warn(`Model ${currentModel} kena ${e.status}, beralih ke ${nextModel}.`);
+        currentModel = nextModel;
       }
 
-      const waitMs = Math.min(attempt, 4) * RETRY_BASE_MS;
+      const waitMs = e.isDailyQuota && nextModel ? 2000 : Math.min(attempt, 4) * RETRY_BASE_MS;
       console.warn(
         `Panggilan Gemini gagal (${e.message.slice(0, 120)}), percobaan ${attempt}/${MAX_CALL_ATTEMPTS}; ulang dalam ${Math.round(waitMs / 1000)} dtk...`
       );
@@ -612,6 +620,7 @@ Balas HANYA JSON:
     parts: [{ text: prompt }],
     expectJson: true,
     temperature: 0.15,
+    fallbackChain: AUDIT_CHAIN,
   });
 
   if (data.similarityScore >= 80 && data.mergeTargetSlug) return data;
@@ -662,7 +671,7 @@ Balas HANYA JSON valid:
 }`;
 
   const { data } = await callGemini({
-    model: MODEL_ANALYSIS,
+    model: MODEL_AUDIT,
     parts: [
       { fileData: { fileUri: youtubeUrl, mimeType: 'video/mp4' } },
       { text: prompt },
@@ -670,6 +679,7 @@ Balas HANYA JSON valid:
     expectJson: true,
     temperature: 0.15,
     mediaResolution: 'MEDIA_RESOLUTION_LOW',
+    fallbackChain: AUDIT_CHAIN,
   });
   return data;
 }
@@ -749,10 +759,11 @@ Balas HANYA JSON valid dengan struktur kunci berikut (jumlah paragraf per halama
 }`;
 
   const { data } = await callGemini({
-    model: MODEL_ANALYSIS,
+    model: WRITER_CHAIN[0],
     parts: [{ text: prompt }],
     expectJson: true,
     temperature: 0.55,
+    fallbackChain: WRITER_CHAIN,
   });
   return data;
 }
@@ -1206,7 +1217,7 @@ async function main() {
     } else {
       const meta = await fetchSingleVideoMeta(vid);
       queue = [meta];
-      console.log(`Mode URL Langsung: memproses 1 video (${vid} — ${meta.title}). Model: ${MODEL_ANALYSIS}`);
+      console.log(`Mode URL Langsung: memproses 1 video (${vid} — ${meta.title}). Audit: ${MODEL_AUDIT} | Penulis: ${WRITER_CHAIN.join(' -> ')}`);
     }
   } else if (MAX_VIDEOS > 0) {
     // Mode 2: Antrean rutin dari Playlist + Backlog
@@ -1226,7 +1237,7 @@ async function main() {
     queue = [...fresh, ...retry].slice(0, MAX_VIDEOS);
 
     console.log(
-      `Antrean: ${queue.length} video (baru ${fresh.length}, ulang ${retry.length}); dilewati karena gagal permanen: ${blocked.length}. Model: ${MODEL_ANALYSIS}`
+      `Antrean: ${queue.length} video (baru ${fresh.length}, ulang ${retry.length}); dilewati karena gagal permanen: ${blocked.length}. Audit: ${MODEL_AUDIT} | Penulis: ${WRITER_CHAIN.join(' -> ')}`
     );
   } else {
     console.log('MAX_VIDEOS_PER_RUN = 0: hanya memperbarui tampilan HTML semua artikel dari catalog.json.');

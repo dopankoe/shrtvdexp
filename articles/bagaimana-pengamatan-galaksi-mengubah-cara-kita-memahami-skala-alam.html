@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bagaimana Pengamatan Galaksi Mengubah Cara Kita Memahami Skala Alam Semesta — DeepShort</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; padding:10px 16px; background:rgba(255,255,255,.92); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge, .mini-badge { display:inline-flex; align-items:center; gap:6px; font-weight:600; border-radius:999px; }
+  .badge { font-size:12px; padding:4px 11px; }
+  .badge::before { content:""; width:7px; height:7px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .mini-badge { font-size:10.5px; padding:2px 8px; flex-shrink:0; margin-top:2px; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-mix { background:#EFF6FF; color:#1E40AF; } .badge-mix::before { background:#3B82F6; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .badge-mute { background:#F3F4F6; color:#374151; } .badge-mute::before { background:#6B7280; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:6px 12px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding:0 5px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1320px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4vw,44px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:none; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(22px,2.8vw,36px); }
+  .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
+  .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(22px,2.8vw,30px); line-height:1.2; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:17.5px; margin:18px 0 8px; line-height:1.25; }
+  p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:300px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14px; margin-bottom:4px; }
+  .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
+  .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+  .src-vid-wrap { margin-top:16px; padding-top:10px; border-top:1px dashed var(--hair); font-size:9.5pt; color:var(--mute); }
+  .src-vid-card { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:6px 10px; margin-top:6px; }
+  .src-vid-thumb { width:68px; height:38px; object-fit:cover; border-radius:4px; flex-shrink:0; }
+  .src-vid-info { font-size:9.5pt; line-height:1.3; }
+  .src-vid-info strong { color:var(--accent); display:block; }
+  .src-vid-info span { color:var(--mute); font-size:8.5pt; }
+
+  /* Panel Hasil Pemeriksaan Klaim */
+  .audit-panel { margin:14px 0 16px; background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:12px 14px; }
+  .audit-head { font-family:'Space Grotesk',sans-serif; font-size:13.5px; font-weight:700; color:var(--ink); margin-bottom:10px; }
+  .audit-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .audit-list li { display:flex; align-items:flex-start; gap:10px; font-size:9.8pt; line-height:1.4; }
+  .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
+  .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
+
+  /* 6 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-ok { border:1px solid #A7F3D0; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-head-ok { background:#ECFDF5; color:#065F46; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.35; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow, .vis-timeline { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail, .vis-tl-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line, .vis-tl-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body, .vis-tl-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title, .vis-tl-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc, .vis-tl-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-tl-item { display:grid; grid-template-columns:minmax(78px,110px) 18px 1fr; gap:10px; align-items:stretch; }
+  .vis-tl-era { font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; color:var(--accent-2); text-align:right; padding-top:10px; }
+  .vis-tl-dot { width:10px; height:10px; border-radius:50%; background:var(--accent-2); margin-top:13px; flex-shrink:0; }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-fact-card { background:#FFF; border:1px solid var(--hair); border-top:3px solid var(--accent-2); border-radius:8px; padding:11px 12px; }
+  .vis-fact-val { font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700; color:var(--accent); line-height:1.2; margin-bottom:4px; }
+  .vis-fact-lbl { font-weight:600; font-size:10pt; color:var(--ink); margin-bottom:3px; }
+  .vis-fact-note { margin:0; font-size:9.3pt; line-height:1.35; color:var(--mute); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .ref-meta { color:var(--mute); font-size:11.5px; }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12.5px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-10deg) translateX(14px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(10deg) translateX(-14px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .vis-tl-item{grid-template-columns:1fr; gap:4px;} .vis-tl-era{text-align:left; padding-top:0;} .vis-tl-rail{display:none;} .audit-list li{flex-direction:column; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Astronomi</span>
+      <span class="badge badge-mix">Informasi Campuran</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Sebelumnya</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 4</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Berikutnya &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Konteks Sejarah</span><span>01 / 04</span></div>
+        <h1>Bagaimana Pengamatan Galaksi Mengubah Cara Kita Memahami Skala Alam Semesta</h1>
+        <p class="lead">Kurang dari satu abad lalu, ilmuwan memperkirakan seluruh alam semesta hanya terdiri dari satu galaksi tunggal: Bima Sakti.</p>
+        <h2>Bumi di Dalam Alam Semesta yang Sempit</h2>
+        <p>Sebelum dekade 1920-an, konsensus ilmiah yang dominan menyatakan bahwa galaksi Bima Sakti adalah keseluruhan dari alam semesta. Objek-objek kabut berpilin yang terlihat melalui teleskop zaman itu hanya dianggap sebagai 'nebula spiral'—gumpalan gas dan debu yang berada di dalam wilayah Bima Sakti.</p>
+<p>Batas alam semesta saat itu diyakini sangat terbatas. Pandangan ini mulai goyah ketika para astronom berdebat apakah objek-objek kabut tersebut merupakan bagian dari galaksi kita atau merupakan 'alam pulau' terpisah yang berdiri sendiri di kedalaman ruang hampa.</p>
+        <div class="analogy-box">
+        <strong>Bintang Cepheid sebagai 'Lilin Standar'</strong>
+        <p>Mengukur jarak objek angkasa mirip dengan memperkirakan jarak mobil di malam hari berdasarkan terang lampu depannya. Jika kita tahu daya murni lampu tersebut, kita bisa menghitung jaraknya dari seberapa redup cahayanya sampai di mata kita.</p>
+        <p class="analogy-limit"><em>Batasan analogi:</em> Analogi ini mengasumsikan tidak ada debu tebal di jalur cahaya yang dapat meredupkan paparan intensitas secara prematur.</p>
+      </div>
+        <div class="src-vid-wrap"><strong>Video Sumber:</strong><br>
+      <a href="https://www.youtube.com/watch?v=Og0EOaz7z3Q&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/Og0EOaz7z3Q/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>1920 Vs 2026: Size of the Observable Universe ☠️</strong>
+          <span>Seekers of the Cosmos &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Terobosan 1925</span><span>02 / 04</span></div>
+        <h2>Pembuktian Edwin Hubble dan Batas yang Runtuh</h2>
+        <p>Titik balik sejarah astronomi terjadi pada tahun 1925 ketika astronom Amerika Serikat, Edwin Hubble, mengumumkan hasil pengamatannya menggunakan Teleskop Hooker di Observatorium Mount Wilson. Hubble mengidentifikasi jenis bintang khusus yang dikenal sebagai variabel Cepheid di dalam nebula spiral Andromeda.</p>
+<p>Bintang variabel Cepheid memiliki intensitas cahaya yang berdenyut secara teratur, di mana periode denyutnya berbanding lurus dengan kecerahan mutlak bintang tersebut. Dengan mengukur periode denyutan ini, Hubble mampu menghitung jarak mutlak bintang Cepheid di Andromeda.</p>
+<p>Hasil kalkulasi Hubble mengejutkan dunia ilmiah: Andromeda berada pada jarak jutaan tahun cahaya, jauh di luar batas terluar Bima Sakti. Penemuan ini membuktikan secara definitif bahwa Andromeda adalah galaksi independen, sekaligus meruntuhkan pandangan lama bahwa Bima Sakti adalah satu-satunya galaksi di alam semesta.</p>
+<p>Lompatan konsep ini seketika memperluas skala ruang alam semesta secara dramatis dari ribuan tahun cahaya menjadi miliaran tahun cahaya, membuka era baru dalam ilmu kosmologi modern.</p>
+        <figure class="hero-figure">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg/960px-Starburst_in_NGC_4449_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ilustrasi penemuan galaksi luar yang mengubah gambaran alam semesta dari sistem tunggal menjadi struktur kosmologis berskala raksasa." loading="lazy">
+        <figcaption>Ilustrasi penemuan galaksi luar yang mengubah gambaran alam semesta dari sistem tunggal menjadi struktur kosmologis berskala raksasa. — Sumber: <a href="https://commons.wikimedia.org/wiki/File:Starburst_in_NGC_4449_(captured_by_the_Hubble_Space_Telescope).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> (NASA, ESA, A. Aloisi (STScI/ESA), and The Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration).</figcaption>
+      </figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="3">
+        <div class="page-header"><span>Era Teleskop Luar Angkasa</span><span>03 / 04</span></div>
+        <h2>Dari Teleskop Hubble ke Teleskop James Webb</h2>
+        <p>Perkembangan teknologi teleskop mencapai era emas baru ketika Teleskop Luar Angkasa Hubble diluncurkan pada tahun 1990. Berada di luar atmosfer Bumi yang sering membiaskan cahaya, Teleskop Hubble mampu mengambil citra bidang dalam (Deep Field) yang menampilkan ribuan galaksi purba di titik ruang hampa yang tampaknya kosong.</p>
+<p>Pada akhir 2021, era pengamatan memasuki babak baru dengan diluncurkannya Teleskop Luar Angkasa James Webb (JWST). Menggunakan cermin berlapis emas berukuran lebih besar dan instrumen pengamatan inframerah dekat serta menengah, JWST dirancang untuk mengintai lebih jauh ke masa lalu alam semesta.</p>
+<p>Pengamatan inframerah JWST memungkinkan astronom melintasi debu kosmik dan melihat cahaya dari galaksi-galaksi pertama yang terbentuk beberapa ratus juta tahun setelah Ledakan Besar (Big Bang).</p>
+        <figure class="diagram-box"><div class="diagram-title">Kronologi Perkembangan Utama Penemuan Galaksi dan Teknologi Pengamatan</div><div class="vis-timeline">
+        <div class="vis-tl-item">
+          <div class="vis-tl-era">Sebelum 1920-an</div>
+          <div class="vis-tl-rail">
+            <span class="vis-tl-dot"></span>
+            <span class="vis-tl-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-tl-body">
+            <div class="vis-tl-title">Bima Sakti Sebagai Tunggal</div>
+            <p class="vis-tl-desc">Para astronom menganggap objek spiral di langit malam hanyalah gumpalan gas di dalam Bima Sakti.</p>
+          </div>
+        </div>
+        <div class="vis-tl-item">
+          <div class="vis-tl-era">1925</div>
+          <div class="vis-tl-rail">
+            <span class="vis-tl-dot"></span>
+            <span class="vis-tl-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-tl-body">
+            <div class="vis-tl-title">Penemuan Galaksi Luar</div>
+            <p class="vis-tl-desc">Edwin Hubble mengukur bintang Cepheid di Andromeda dan membuktikan keberadaan galaksi di luar Bima Sakti.</p>
+          </div>
+        </div>
+        <div class="vis-tl-item">
+          <div class="vis-tl-era">1990</div>
+          <div class="vis-tl-rail">
+            <span class="vis-tl-dot"></span>
+            <span class="vis-tl-line" aria-hidden="true"></span>
+          </div>
+          <div class="vis-tl-body">
+            <div class="vis-tl-title">Peluncuran Teleskop Hubble</div>
+            <p class="vis-tl-desc">Pengamatan luar atmosfer menghasilkan citra Deep Field dan memetakan miliaran galaksi.</p>
+          </div>
+        </div>
+        <div class="vis-tl-item">
+          <div class="vis-tl-era">2021-Sekarang</div>
+          <div class="vis-tl-rail">
+            <span class="vis-tl-dot"></span>
+            
+          </div>
+          <div class="vis-tl-body">
+            <div class="vis-tl-title">Era Inframerah JWST</div>
+            <p class="vis-tl-desc">Teleskop James Webb mengamati galaksi-galaksi awal yang terbentuk di masa fajar alam semesta.</p>
+          </div>
+        </div></div></figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="4">
+        <div class="page-header"><span>Perdebatan Modern</span><span>04 / 04</span></div>
+        <h2>Tantangan Terhadap Model Kosmologi Standar</h2>
+        <p>Pengamatan awal yang dilakukan oleh Teleskop Luar Angkasa James Webb menemukan sejumlah galaksi yang terbilang sangat masif di alam semesta awal. Temuan ini memicu diskusi hangat di kalangan astrofisikawan karena keberadaan galaksi sebesar itu pada periode sangat awal tampaknya sulit dijelaskan oleh model kosmologi standar (Model Lambda-CDM).</p>
+<p>Meski demikian, klaim bahwa temuan JWST merombak penuh hukum fisik kosmologi masih menjadi subjek perdebatan ilmiah yang belum final. Sebagian fisikawan berpendapat bahwa galaksi-galaksi awal tersebut mungkin tidak semasif yang diperkirakan, melainkan mengalami proses pembentukan bintang yang jauh lebih efisien atau memiliki populasi bintang bermassa besar yang memancarkan cahaya lebih terang dari biasanya.</p>
+<p>Perdebatan yang sedang berlangsung ini menunjukkan bagaimana alat pengamatan baru tidak hanya memperjelas peta alam semesta, tetapi juga menguji batas-batas teori fisika yang kita pegang saat ini.</p>
+        <div class="audit-panel">
+        <div class="audit-head">Hasil Pemeriksaan Klaim Utama</div>
+        <ul class="audit-list">
+          <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Sebelum tahun 1920-an, umumnya diyakini bahwa tidak ada galaksi lain selain Bima Sakti.</strong><p>Sebelum bukti Edwin Hubble mengenai galaksi Andromeda (massa nebula spiral) pada 1920-an, sebagian besar astronom mengira Bima Sakti mencakup seluruh alam semesta.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Pada tahun 1925, astronom Edwin Hubble mengubah pemahaman tentang ukuran alam semesta dengan membuktikan adanya galaksi lain.</strong><p>Pengukuran jarak Cepheid variable oleh Edwin Hubble di galaksi Andromeda secara definitif membuktikan bahwa galaksi tersebut berada di luar Bima Sakti.</p></div></li><li><span class="mini-badge badge-warn">Masih Diperdebatkan</span><div><strong>Teleskop Luar Angkasa James Webb (JWST) menemukan galaksi masif awal yang menantang model kosmologi standar.</strong><p>Pengamatan awal JWST menemukan galaksi yang sangat masif di alam semesta awal; fisikawan masih meneliti apakah hal ini benar-benar merombak model kosmologi atau dapat dijelaskan dengan pembentukan bintang yang lebih efisien.</p></div></li>
+        </ul>
+      </div>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.3847/1538-4357/adce78" target="_blank" rel="noopener noreferrer">Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes</a> <span class="ref-meta">(The Astrophysical Journal, 2025)</span></li>
+<li><a href="https://doi.org/10.1088/1538-3873/acd1b5" target="_blank" rel="noopener noreferrer">The James Webb Space Telescope Mission</a> <span class="ref-meta">(Publications of the Astronomical Society of the Pacific, 2023)</span></li>
+<li><a href="https://doi.org/10.1080/00107514.2018.1467648" target="_blank" rel="noopener noreferrer">Scientific discovery with the James Webb Space Telescope</a> <span class="ref-meta">(Contemporary Physics, 2018)</span></li>
+<li><a href="https://doi.org/10.1063/1.3518853" target="_blank" rel="noopener noreferrer">The James Webb Space Telescope Mission</a> <span class="ref-meta">(AIP conference proceedings, 2010)</span></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
+      </section></div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){
+      book.setAttribute('data-mode','spread');
+      stage.classList.add('spread-mode');
+      spreadToggle.classList.add('active');
+      spreadToggle.textContent='Mode Flip 1 Halaman';
+      const left=current%2===1?current:current-1;
+      const right=Math.min(pages.length,left+1);
+      pages.forEach(p=>{
+        const n=Number(p.dataset.page);
+        p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+        if(n===left||n===right){p.classList.add('is-spread-visible');if(n===left)p.classList.add('is-spread-left');}
+      });
+      prevBtn.disabled=left<=1;
+      nextBtn.disabled=right>=pages.length;
+      indicator.textContent='Halaman '+left+(right>left?'–'+right:'')+' / '+pages.length;
+      return;
+    }
+    book.setAttribute('data-mode','flip');
+    stage.classList.remove('spread-mode');
+    spreadToggle.classList.remove('active');
+    spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{
+      const n=Number(p.dataset.page);
+      p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+      if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');
+    });
+    prevBtn.disabled=current<=1;
+    nextBtn.disabled=current>=pages.length;
+    indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){
+    const clamped=Math.max(1,Math.min(pages.length,t));
+    if(clamped===current)return;
+    const d=clamped<current?'back':'forward';
+    current=mode==='spread'?(clamped%2===1?clamped:clamped-1):clamped;
+    render(d);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prevBtn.addEventListener('click',()=>go(current-(mode==='spread'?2:1)));
+  nextBtn.addEventListener('click',()=>go(current+(mode==='spread'?2:1)));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';if(mode==='spread'&&current%2===0)current--;render('forward');});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+(mode==='spread'?2:1));if(e.key==='ArrowLeft')go(current-(mode==='spread'?2:1));});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+(mode==='spread'?2:1));if(dx>50)go(current-(mode==='spread'?2:1));},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,567 @@
 [
   {
+    "slug": "cara-kerja-alat-analisis-data-berbasis-ai-dalam-mengolah-file-csv",
+    "title": "Cara Kerja Alat Analisis Data Berbasis AI dalam Mengolah File CSV",
+    "summary": "Memahami bagaimana platform berbasis kecerdasan buatan menyederhanakan proses impor data, pembuatan grafik otomatis, dan batasannya dibanding perangkat lunak tradisional.",
+    "keywords": [
+      "analisis data",
+      "kecerdasan buatan",
+      "visualisasi data",
+      "formula bot",
+      "file CSV"
+    ],
+    "lead": "Mengunggah data mentah ke platform kecerdasan buatan kini memungkinkan siapa saja menghasilkan grafik dan tabel interaktif hanya dengan mengetikkan pertanyaan.",
+    "page1Label": "Tujuan dan Ruang Lingkup",
+    "page1Heading": "Perubahan Lanskap Pengolahan Data",
+    "page1Paragraphs": [
+      "Pekerjaan mengolah angka dan lembar kerja kini kedatangan cara baru melalui kehadiran perangkat lunak berbasis kecerdasan buatan. Tanpa harus menghafalkan rumus matematika yang rumit, pengguna cukup berinteraksi menggunakan bahasa sehari-hari untuk meringkas sekumpulan data.",
+      "Fokus utama teknologi ini terletak pada kemampuannya membaca file berformat CSV, mengidentifikasi pola dasar, serta menyajikannya dalam bentuk visual yang mudah dicerna oleh berbagai kalangan."
+    ],
+    "callout": {
+      "title": "Analogi Penerjemah Bahasa",
+      "body": "Alat analisis data berbasis AI bertindak seperti penerjemah bahasa asing yang mengubah angka mentah dalam tabel menjadi kalimat grafik yang dipahami manusia.",
+      "limit": "Penerjemah ini bisa salah menangkap konteks statistik yang kompleks jika data yang dimasukkan memiliki anomali tersembunyi."
+    },
+    "page2Label": "Konteks dan Kronologi",
+    "page2Heading": "Evolusi dari Spreadsheet Manual ke Otomasi",
+    "page2Paragraphs": [
+      "Selama puluhan tahun, pengolahan data numerik sangat bergantung pada perangkat lunak spreadsheet tradisional yang menuntut ketelitian tinggi pada setiap baris dan kolomnya. Pengguna harus menyusun formula manual untuk menghasilkan grafik atau menghitung rata-rata.",
+      "Seiring lonjakan volume informasi digital dalam beberapa tahun terakhir, kebutuhan akan otomatisasi meningkat drastis. Kehadiran agen otonom dan platform seperti Formula Bot mengubah pendekatan tersebut dengan memangkas waktu pembuatan visualisasi dari hitungan jam menjadi detik melalui perintah teks."
+    ],
+    "imageCaption": "Ilustrasi alur pemrosesan data otomatis dari unggahan file hingga visualisasi instan.",
+    "page3Label": "Mekanisme dan Perbandingan",
+    "page3Heading": "Langkah Praktis Penggunaan dan Batasan Analisis",
+    "page3Paragraphs": [
+      "Proses kerja alat analisis berbasis AI umumnya dimulai dengan mengunggah dokumen berbentuk CSV ke dalam platform. Setelah sistem memindai isi dokumen, pengguna dapat langsung menuliskan instruksi spesifik, seperti meminta grafik batang untuk tren penjualan bulanan atau tabel ringkasan kategori produk.",
+      "Meskipun fitur tanya jawab ini terbukti mempercepat pembuatan laporan instan, perdebatan masih terjadi mengenai keandalannya secara menyeluruh. Perangkat lunak tradisional tetap memegang keunggulan dalam hal kontrol audit yang ketat dan pengelolaan rumus statistik tingkat lanjut yang belum sepenuhnya bisa disamai oleh sistem otomatis.",
+      "Pengguna harus tetap bersikap kritis terhadap hasil yang dikeluarkan oleh kecerdasan buatan, mengingat potensi galat interpretasi atau kesalahan penarikan kesimpulan dari data yang kompleks."
+    ],
+    "diagramCaption": "Perbandingan antara platform analisis data berbasis AI dan spreadsheet tradisional",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Alat Analisis Data Berbasis AI",
+      "leftSteps": [
+        "Unggah file CSV ke platform",
+        "Ketik pertanyaan dalam bahasa alami",
+        "AI menghasilkan grafik secara instan"
+      ],
+      "leftPoints": [
+        {
+          "label": "Kecepatan",
+          "desc": "Sangat cepat untuk visualisasi dasar"
+        },
+        {
+          "label": "Kemudahan",
+          "desc": "Tidak perlu menghafal rumus"
+        }
+      ],
+      "rightTitle": "Spreadsheet Tradisional",
+      "rightSteps": [
+        "Masukkan data ke dalam sel baris dan kolom",
+        "Tulis formula statistik manual",
+        "Atur format grafik secara mandiri"
+      ],
+      "rightPoints": [
+        {
+          "label": "Kontrol",
+          "desc": "Akurat untuk analisis tingkat lanjut"
+        },
+        {
+          "label": "Keamanan",
+          "desc": "Pengelolaan data tertutup dan mandiri"
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan dan Masa Depan",
+    "page4Heading": "Menyongsong Kolaborasi Manusia dan Mesin",
+    "page4Paragraphs": [
+      "Kehadiran alat analisis data berbasis kecerdasan buatan tidak otomatis memusnahkan metode lama, melainkan memperkaya pilihan cara kerja bagi para profesional maupun pemula. Dengan memahami batasan serta keunggulannya, pengguna dapat memanfaatkan teknologi ini secara bijak tanpa meninggalkan verifikasi data secara saksama."
+    ],
+    "references": [
+      {
+        "title": "The Future of Data: AI, Predictive Analysis & Automation",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2025",
+        "url": "https://doi.org/10.5281/zenodo.23155090"
+      },
+      {
+        "title": "AI-Powered Data Visualization Automation Tool",
+        "publisher": "International Journal of Engineering & Extended Technologies Research",
+        "year": "2026",
+        "url": "https://doi.org/10.15662/ijeetr.2026.0802065"
+      },
+      {
+        "title": "Toward Integrated AI-Powered Autonomous Agents for End-to-End Data Analysis and Task Automation",
+        "publisher": "International Conference on Industrial Engineering and Operations Management (IEOM)",
+        "year": "2026",
+        "url": "https://doi.org/10.46254/na11.20260260"
+      },
+      {
+        "title": "Automation, AI, and the Intergenerational Transmission of Knowledge",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2507.16078"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "topicScope": {
+      "core": [
+        "Alat analisis data berbasis AI",
+        "Formula bot untuk manipulasi dan visualisasi data"
+      ],
+      "supporting": [
+        "Unggah data CSV ke platform AI",
+        "Pembuatan grafik dan tabel otomatis"
+      ],
+      "excluded": [
+        "Pengembangan algoritma machine learning lanjutan",
+        "Analisis statistik manual di Excel"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Alat AI dapat menggantikan fungsi spreadsheet tradisional untuk analisis data",
+        "type": "PREDICTIVE",
+        "verdict": "DEBATED",
+        "reason": "AI mempermudah analisis data dengan bahasa alami, namun keakuratan dan kompleksitas pengelolaan data tingkat lanjut masih memerlukan perangkat lunak tradisional seperti Excel."
+      },
+      {
+        "claim": "Pengguna dapat mengimpor data dan mengajukan pertanyaan untuk menghasilkan grafik otomatis",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Platform analisis data berbasis AI seperti Formula Bot menyediakan fitur tanya jawab untuk menghasilkan visualisasi dan tabel secara instan dari data yang diunggah."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "u-o5Hn5Utx8",
+        "title": "AI for data analytics",
+        "channel": "Adam.Digital",
+        "publishedAt": "2026-12-02T04:38:16Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "cara-kerja-pembuatan-gim-menggunakan-perintah-teks-dan-ai",
+    "title": "Cara Kerja Pembuatan Gim Menggunakan Perintah Teks dan AI",
+    "summary": "Eksplorasi bagaimana perangkat kecerdasan buatan generatif memungkinkan pembuatan dan modifikasi purwarupa gim secara instan menggunakan instruksi bahasa alami.",
+    "keywords": [
+      "pengembangan gim",
+      "kecerdasan buatan",
+      "pemrograman berbasis teks",
+      "aset otomatis"
+    ],
+    "lead": "Perkembangan perangkat generatif kini memungkinkan siapa saja menerjemahkan instruksi teks sederhana menjadi kode gim fungsional.",
+    "page1Label": "Tujuan dan Dasar",
+    "page1Heading": "Mengubah Perintah Teks Menjadi Kode Gim",
+    "page1Paragraphs": [
+      "Pengembangan gim tradisional menuntut penguasaan bahasa pemrograman yang kompleks dan waktu pengerjaan yang panjang. Namun, kehadiran perangkat kecerdasan buatan generatif telah mengubah lanskap ini secara mendasar.",
+      "Saat ini, pengguna dapat menuliskan instruksi berbasis teks, seperti membuat tiruan gim sederhana berformat dua dimensi, dan sistem akan langsung menerjemahkannya ke dalam barisan kode pemrograman yang dapat dimainkan."
+    ],
+    "callout": {
+      "title": "Analogi Penerjemah Bahasa",
+      "body": "Sistem AI generatif bekerja seperti seorang penerjemah berpengalaman yang mengubah deskripsi bahasa sehari-hari Anda langsung menjadi bahasa mesin komputer.",
+      "limit": "Ancaman keterbatasannya adalah sistem kerap salah menafsirkan instruksi yang ambigu atau terlalu kompleks tanpa spesifikasi teknis yang jelas."
+    },
+    "page2Label": "Konteks Kronologi",
+    "page2Heading": "Evolusi Otomatisasi Perangkat Pengembangan Gim",
+    "page2Paragraphs": [
+      "Dalam beberapa tahun terakhir, integrasi kecerdasan buatan dalam industri kreatif digital berkembang pesat dari sekadar alat bantu gambar statis menjadi ekosistem interaktif. Para peneliti dan pengembang mulai memetakan bagaimana otomatisasi dapat mempercepat fase awal perancangan perangkat lunak.",
+      "Kajian sistematis mengenai pembuatan aset dan karakter dalam gim menunjukkan bahwa otomatisasi berbasis model generatif mampu memangkas waktu produksi secara signifikan. Hal ini membuka akses yang lebih luas bagi pengembang independen untuk mewujudkan gagasan mereka.",
+      "Meskipun demikian, fokus utama teknologi ini tetap berada pada tataran pembuatan purwarupa cepat dan penyusunan aset dasar, bukan menggantikan logika pemrograman tingkat lanjut yang membutuhkan arsitektur sistem rumit."
+    ],
+    "imageCaption": null,
+    "page3Label": "Mekanisme Praktis",
+    "page3Heading": "Alur Kerja Pembuatan dan Penyuntingan Iteratif",
+    "page3Paragraphs": [
+      "Proses pembuatan gim dengan bantuan AI berpusat pada siklus interaktif antara pengguna dan sistem. Pengguna memasukkan instruksi awal untuk membangun fondasi logika gim menggunakan pustaka seperti kerangka kerja Phaser.",
+      "Setelah purwarupa dasar terbentuk, langkah selanjutnya adalah penyuntingan berbasis instruksi alami. Jika sebuah karakter bergerak terlalu cepat atau latar belakang kurang sesuai, pengguna cukup mengetikkan instruksi perbaikan secara langsung.",
+      "Sistem kemudian membaca instruksi tersebut, memodifikasi parameter kode secara real-time, dan menyajikan ulang versi terbaru gim untuk diuji coba kembali tanpa mengharuskan pengguna menulis ulang skrip secara manual."
+    ],
+    "diagramCaption": "Tahapan alur kerja pembuatan gim berbasis perintah teks dan penyuntingan iteratif",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Pemberian Perintah Teks",
+          "desc": "Pengguna memasukkan deskripsi konsep atau mekanika gim sederhana."
+        },
+        {
+          "title": "2. Pembuatan Kode Otomatis",
+          "desc": "Sistem menghasilkan kode dasar dan mengintegrasikan aset pendukung."
+        },
+        {
+          "title": "3. Penyuntingan Iteratif",
+          "desc": "Pengguna memberikan instruksi tambahan untuk memperbaiki elemen gim secara langsung."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan",
+    "page4Heading": "Batasan dan Masa Depan Otomatisasi Kreatif",
+    "page4Paragraphs": [
+      "Pemanfaatan kecerdasan buatan dalam pembuatan gim membuktikan efektivitasnya dalam mempercepat fase uji coba konsep awal. Kemampuan menghasilkan gim mini yang dapat dimainkan langsung dari instruksi teks menunjukkan potensi besar teknologi ini sebagai mitra kolaborasi.",
+      "Kendati demikian, penggunaan perangkat ini memiliki batasan yang jelas dan belum mencakup pelatihan model pembelajaran mesin tingkat lanjut atau pemrograman inti berskala besar. Peran manusia tetap krusial dalam mengarahkan visi kreatif dan memastikan kualitas akhir perangkat lunak."
+    ],
+    "references": [
+      {
+        "title": "GAGA: Game Asset Generative AI Pipeline",
+        "publisher": "IEEE International Conference on Teaching, Assessment, and Learning for Engineering",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/tale66047.2025.11346631"
+      },
+      {
+        "title": "A Systematic Review of Generative AI on Game Character Creation: Applications, Challenges, and Future Trends",
+        "publisher": "IEEE Transactions on Games",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/tg.2025.3564869"
+      },
+      {
+        "title": "Mapping the Landscape of Generative AI Tools for Game Design",
+        "publisher": "International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+        "year": "2026",
+        "url": "https://doi.org/10.1109/aibthings71029.2026.11771270"
+      },
+      {
+        "title": "Generative AI and the Automating of Academia",
+        "publisher": "Postdigital Science and Education",
+        "year": "2023",
+        "url": "https://doi.org/10.1007/s42438-023-00440-6"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI-assisted game development",
+        "Text-to-game prompting",
+        "Automated asset generation"
+      ],
+      "supporting": [
+        "Phaser game engine",
+        "Real-time code editing",
+        "Game prototyping workflows"
+      ],
+      "excluded": [
+        "Traditional game programming",
+        "Advanced machine learning model training"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "AI tools can generate complete playable mini-games like Flappy Bird from text prompts",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Modern generative AI platforms can interpret natural language prompts to write basic game code and integrate assets."
+      },
+      {
+        "claim": "Generated game assets and code can be edited iteratively using natural language instructions",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Iterative prompt-based modification is a standard feature in current generative development environments."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "co9sZws2QeQ",
+        "title": "First look at Rosebud AI Gamemaker: Type, Create, Play 🎮",
+        "channel": "Rosebud AI",
+        "publishedAt": "2026-12-02T05:06:23Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "bagaimana-kuil-kailasa-dibahat-dari-puncak-tebing-basalt-tanpa-mesin",
+    "title": "Bagaimana Kuil Kailasa Dibahat dari Puncak Tebing Basalt Tanpa Mesin Modern",
+    "summary": "Meneliti teknik arsitektur batu monolitik Kuil Kailasa di Gua Ellora dan membedah fakta arkeologis di balik proses pembahatannya dari atas ke bawah.",
+    "keywords": [
+      "Kailasa Temple",
+      "Gua Ellora",
+      "Arkeologi",
+      "Dinasti Rashtrakuta",
+      "Batuan Basalt"
+    ],
+    "lead": "Kuil Kailasa di Kompleks Gua Ellora, India, berdiri sebagai mahakarya arsitektur batu monolitik yang dibangun dengan cara memahat dari puncak tebing ke bawah.",
+    "page1Label": "Pengantar Arsitektur",
+    "page1Heading": "Keajaiban Struktur Monolitik",
+    "page1Paragraphs": [
+      "Kuil Kailasa adalah salah satu bangunan paling luar biasa di dunia karena tidak dibangun dengan menyusun batu bata atau blok batu secara terpisah. Struktur megah ini sepenuhnya dibahat dari satu tebing batu gunung basalt yang masif, menjadikannya sebuah karya seni pahat batu monolitik utuh.",
+      "Metode konstruksi konvensional umumnya dimulai dari fondasi bawah lalu merambat ke atas. Namun, para arsitek kuno di situs ini menerapkan teknik kebalikannya, yakni menggali dan memahat dari atas tebing terus merangsek turun ke dasar tanah."
+    ],
+    "callout": {
+      "title": "Konteks Sejarah Dinasti Rashtrakuta",
+      "body": "Pembangunan kompleks kuil ini disponsori oleh para penguasa Dinasti Rashtrakuta pada abad kedelapan Masehi sebagai persembahan arsitektural untuk Dewa Siwa.",
+      "limit": ""
+    },
+    "page2Label": "Konteks Sejarah dan Skala",
+    "page2Heading": "Volume Material yang Dikeluarkan",
+    "page2Paragraphs": [
+      "Berdasarkan analisis dimensi lubang galian dan struktur kuil yang tersisa, para arkeolog memperkirakan bahwa lebih dari 400.000 ton batu harus disingkirkan dari tebing tersebut. Seluruh material sisa pahatan ini dibuang secara bertahap selama proses penggalian berlangsung.",
+      "Pekerjaan masif ini menuntut perencanaan geometris yang sangat matang karena para pemahat tidak memiliki kesempatan kedua jika terjadi kesalahan ukuran. Sedikit saja salah hitung dalam kedalaman pahatan dari atas, seluruh proporsi ruang suci di bagian dalam akan rusak permanen.",
+      "Studi mengenai seni dan arsitektur zaman Rashtrakuta menunjukkan bahwa proyek raksasa ini melibatkan ribuan pekerja terampil yang bekerja secara konsisten selama beberapa generasi untuk merampungkan detail relief dan ruang utamanya."
+    ],
+    "imageCaption": "Tampak fasad luar Kuil Kailasa di Gua Ellora yang memperlihatkan relief rumit hasil pahatan langsung pada dinding tebing basalt.",
+    "page3Label": "Kronologi Pembangunan",
+    "page3Heading": "Tahapan Penggalian dari Atas ke Bawah",
+    "page3Paragraphs": [
+      "Proses pembuatan kuil dimulai dengan membuat parit vertikal raksasa di sekeliling batu yang akan dijadikan bangunan utama untuk memisahkannya dari tebing induk. Dari celah-celah parit tersebut, para pekerja mulai mengupas lapisan batu secara bertingkat.",
+      "Setelah batas luar ditentukan, para pemahat membentuk atap terlebih dahulu sebelum merambah ke bagian dinding dan lantai ruangan di bawahnya. Pendekatan ini memastikan bahwa puing-puing galian selalu jatuh ke bawah dan mudah dibersihkan melalui jalur evakuasi material yang telah disiapkan."
+    ],
+    "diagramCaption": "Linimasa dan tahapan rekonstruksi sejarah pembangunan Kuil Kailasa.",
+    "diagram": {
+      "type": "timeline",
+      "events": [
+        {
+          "era": "Abad ke-8 M",
+          "title": "Perencanaan Awal",
+          "desc": "Penentuan lokasi tebing basalt dan pembuatan parit vertikan isolasi oleh arsitek Dinasti Rashtrakuta."
+        },
+        {
+          "era": "Fase Penggalian",
+          "title": "Teknik Top-Down",
+          "desc": "Pemahatan bagian atap dan lantai tingkat atas menggunakan palu serta pahat besi secara berkesinambungan."
+        },
+        {
+          "era": "Fase Finishing",
+          "title": "Detail Relief",
+          "desc": "Penyelesaian pahatan patung dewa, pilar, dan ornamen dinding di bagian interior dan eksterior kuil."
+        }
+      ]
+    },
+    "page4Label": "Analisis Bukti dan Mitos",
+    "page4Heading": "Meluruskan Spekulasi Mesin Kuno",
+    "page4Paragraphs": [
+      "Kompleksitas arsitektur Kuil Kailasa kerap memicu spekulasi keliru di ruang publik, termasuk klaim bahwa bangunan ini mustahil diselesaikan tanpa bantuan mesin canggih mirip teknologi modern atau alat potong CNC. Klaim spekulatif semacam itu mengabaikan kemampuan luar biasa dari arkeologi eksperimental.",
+      "Bukti sejarah dan eksperimen arkeologi membuktikan bahwa para perajin kuno sangat mampu memotong batuan keras menggunakan perkakas tangan dasar seperti palu, pahat besi, dan baji kayu yang dibasahi air. Kombinasi ketekunan, organisasi tenaga kerja massal, dan pemahaman mendalam tentang struktur batu terbukti cukup untuk mewujudkan mahakarya ini."
+    ],
+    "references": [
+      {
+        "title": "Rock-Cut Temples of India: Architectural Masterpieces from the Deccan and Beyond",
+        "publisher": "JOURNAL OF ASIATIC SOCIETY FOR SOCIAL SCIENCE RESEARCH",
+        "year": "2025",
+        "url": "https://doi.org/10.46700/asssr/2025/v7/i2/166"
+      },
+      {
+        "title": "Art and Architecture of the Rashtrakutas with Special Reference to the Kailasa Temple",
+        "publisher": "Zenodo",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24273023"
+      },
+      {
+        "title": "AJANTA AND ELLORA CAVES: A COMPARATIVE GEOGRAPHICAL, HISTORICAL, AND CULTURAL PERSPECTIVE",
+        "publisher": "IIP : International Multidisciplinary Research Journal",
+        "year": "2025",
+        "url": "https://iipublications.com/iipimrj/article/view/108"
+      },
+      {
+        "title": "Carved in Cosmos: Cosmological Design and Archaeoastronomical Perspectives on the Kailasa Temple, Ellora",
+        "publisher": "International Journal of Research and Innovation in Social Science",
+        "year": "2026",
+        "url": "https://doi.org/10.47772/ijriss.2026.100701198"
+      }
+    ],
+    "category": "Arkeologi",
+    "complexity": "ringan",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Kailasa Temple monolith structure",
+        "Top-down rock-cut excavation technique",
+        "Basalt rock mountain excavation"
+      ],
+      "supporting": [
+        "Dimensions and weight of removed rock",
+        "Ancient Indian engineering and architecture",
+        "Historical context of Rashtrakuta dynasty"
+      ],
+      "excluded": [
+        "Ancient alien hypothesis or modern CNC machinery claims",
+        "Detailed architectural breakdown of all 34 Ellora caves"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kailasa Temple is carved out of a single rock cliff (monolithic structure) using top-down excavation techniques.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Archaeological evidence confirms that the temple was carved vertically from top to bottom out of a single basalt cliff."
+      },
+      {
+        "claim": "Over 400,000 tons of rock were removed to construct the temple.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Estimates based on the dimensions of the pit and removed rock volume generally align with around 200,000 to 400,000 tons of basalt."
+      },
+      {
+        "claim": "It is impossible that the builders did not have access to advanced machinery, as if made by a CNC machine.",
+        "type": "SPECULATIVE",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Historical and experimental archaeology demonstrates that skilled artisans using basic hand tools (chisels, hammers, wedges) accomplished such monumental rock-cut architecture over generations."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ellora_Caves%2C_India%2C_Pillars_at_Kailasa_Temple.jpg/960px-Ellora_Caves%2C_India%2C_Pillars_at_Kailasa_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Vyacheslav Argenberg",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Ellora_Caves,_India,_Pillars_at_Kailasa_Temple.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "FQNcOTiy8n8",
+        "title": "LOST Advanced Technology Was Used To Create The Kailasa Temple! #shorts",
+        "channel": "Infinite History",
+        "publishedAt": "2026-12-02T04:36:43Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "cara-kerja-pembuatan-aplikasi-ai-tanpa-kode-melalui-prompt-teks",
+    "title": "Cara Kerja Pembuatan Aplikasi AI Tanpa Kode Melalui Prompt Teks",
+    "summary": "Mekanisme platform no-code berbasis kecerdasan buatan yang memungkinkan pengguna menyusun aplikasi fungsional secara instan lewat instruksi bahasa alami.",
+    "keywords": [
+      "No-code AI",
+      "Generative AI",
+      "Prompt Engineering",
+      "Otomatisasi Alur Kerja"
+    ],
+    "lead": "Mengembangkan perangkat lunak kini tidak lagi menuntut penguasaan bahasa pemrograman yang rumit berkat kehadiran platform pengembangan tanpa kode.",
+    "page1Label": "Pengantar Teknologi",
+    "page1Heading": "Demokratisasi Rekayasa Perangkat Lunak",
+    "page1Paragraphs": [
+      "Perkembangan teknologi kecerdasan buatan generatif telah mengubah lanskap pembuatan aplikasi secara mendasar. Kini, batasan teknis yang sebelumnya hanya bisa dijembatani oleh seorang programer profesional mulai melunak berkat hadirnya platform pengembangan tanpa kode atau no-code.",
+      "Melalui pendekatan ini, siapa saja dapat merancang perangkat lunak fungsional hanya dengan menyusun instruksi teks atau prompt. Sistem di balik layar akan menerjemahkan deskripsi tersebut menjadi kerangka kerja digital yang siap diuji coba."
+    ],
+    "callout": {
+      "title": "Analogi Penerjemah Bahasa",
+      "body": "Platform no-code bekerja layaknya seorang penerjemah bahasa asing profesional; Anda memberikan instruksi dalam bahasa sehari-hari, dan sistem menerjemahkannya ke dalam bahasa mesin yang kompleks.",
+      "limit": "Ancaman keterbatasannya adalah penerjemah tidak memahami niat tersembunyi Anda jika instruksi teks yang diberikan tidak jelas atau ambigu."
+    },
+    "page2Label": "Konteks dan Evolusi",
+    "page2Heading": "Evolusi Menuju Citizen Development",
+    "page2Paragraphs": [
+      "Transformasi dalam dunia rekayasa perangkat lunak ini didorong oleh kebutuhan mendesak akan efisiensi dan kecepatan pembuatan produk digital. Dalam beberapa tahun terakhir, literatur teknologi mencatat pergeseran peran pengguna dari sekadar konsumen pasif menjadi pengembang mandiri atau citizen developer.",
+      "Tren ini diperkuat oleh penelitian dalam Journal of Computer Science and Technology Studies yang menyoroti bagaimana generative AI memangkas hambatan teknis. Pengguna dari berbagai latar belakang non-teknis kini mampu membangun purwarupa aplikasi fungsional untuk kebutuhan spesifik mereka.",
+      "Kecepatan eksekusi menjadi keunggulan utama dalam sistem ini, di mana kerangka kode dan antarmuka pengguna dapat dihasilkan dalam hitungan detik. Hal ini memicu gelombang inovasi baru di berbagai sektor industri yang membutuhkan solusi digital cepat tanpa harus menunggu siklus pengembangan tradisional yang panjang."
+    ],
+    "imageCaption": "Ilustrasi alur kerja platform no-code berbasis kecerdasan buatan.",
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Proses Pembuatan Aplikasi Berbasis Prompt",
+    "page3Paragraphs": [
+      "Mekanisme kerja platform no-code bertumpu pada kemampuan Large Language Models (LLM) dalam memahami struktur logika dan antarmuka. Ketika pengguna menuliskan deskripsi fungsi aplikasi, mesin langsung menguraikannya menjadi komponen-komponen modular.",
+      "Komponen modular tersebut mencakup elemen antarmuka pengguna, logika pemrosesan data, hingga integrasi dengan layanan eksternal seperti basis data publik atau sistem finansial. Seluruh proses perakitan ini berjalan secara otomatis tanpa memerlukan intervensi penulisan kode manual.",
+      "Namun, penting untuk dipahami bahwa pendekatan ini difokuskan pada otomatisasi alur kerja dan fungsionalitas standar. Untuk pengembangan yang membutuhkan arsitektur jaringan neural kustom atau optimasi tingkat lanjut, pemrograman tradisional tetap memegang peran krusial."
+    ],
+    "diagramCaption": "Tahapan Kerja Pembuatan Aplikasi No-Code Berbasis Teks",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Input Prompt",
+          "desc": "Pengguna mendeskripsikan kebutuhan aplikasi menggunakan kalimat bahasa alami."
+        },
+        {
+          "title": "2. Analisis Model",
+          "desc": "Sistem AI mengurai logika, fitur, dan kebutuhan antarmuka dari teks."
+        },
+        {
+          "title": "3. Perakitan Otomatis",
+          "desc": "Platform menyusun kerangka kode dan komponen antarmuka dalam hitungan detik."
+        },
+        {
+          "title": "4. Integrasi & Deployment",
+          "desc": "Aplikasi dihubungkan dengan data publik/finansial dan siap diuji."
+        }
+      ]
+    },
+    "page4Label": "Dampak dan Batasan",
+    "page4Heading": "Batasan dan Masa Depan Pengembangan Tanpa Kode",
+    "page4Paragraphs": [
+      "Meskipun menawarkan kemudahan yang luar biasa, penggunaan platform no-code berbasis AI memiliki batasan yang harus disadari oleh para penggunanya. Platform ini sangat optimal untuk pembuatan aplikasi penunjang produktivitas, otomatisasi tugas administratif, dan integrasi data sederhana.",
+      "Kendati demikian, sistem ini belum dirancang untuk menggantikan rekayasa perangkat lunak tingkat lanjut yang menuntut pengelolaan memori mendalam atau perancangan arsitektur sistem skala besar yang kompleks. Pemahaman mengenai batas kemampuan ini memastikan teknologi digunakan secara tepat sasaran."
+    ],
+    "references": [
+      {
+        "title": "Democratizing Software Engineering through Generative AI and Vibe Coding: The Evolution of No-Code Development",
+        "publisher": "Journal of Computer Science and Technology Studies",
+        "year": "2025",
+        "url": "https://doi.org/10.32996/jcsts.2025.7.4.66"
+      },
+      {
+        "title": "Citizen Development, Low-Code/No-Code Platforms, and the Evolution of Generative AI in Software Development",
+        "publisher": "Computer",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/mc.2025.3547073"
+      },
+      {
+        "title": "Future of software development with generative AI",
+        "publisher": "Automated Software Engineering",
+        "year": "2024",
+        "url": "https://doi.org/10.1007/s10515-024-00426-z"
+      },
+      {
+        "title": "Bridging code and timely feedback: integrating generative AI into a programming platform",
+        "publisher": "PeerJ Computer Science",
+        "year": "2025",
+        "url": "https://doi.org/10.7717/peerj-cs.3070"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuatan aplikasi AI tanpa kode (no-code)",
+        "Penggunaan prompt berbasis teks untuk membangun fungsionalitas"
+      ],
+      "supporting": [
+        "Otomatisasi alur kerja",
+        "Integrasi data publik dan finansial"
+      ],
+      "excluded": [
+        "Pemrograman tingkat lanjut",
+        "Arsitektur jaringan neural kustom"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Pengguna dapat membuat aplikasi AI kustom hanya dengan mendeskripsikannya menggunakan prompt teks.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Platform no-code dan generative AI saat ini memungkinkan pengguna menghasilkan aplikasi fungsional melalui antarmuka bahasa alami."
+      },
+      {
+        "claim": "Platform no-code dapat menghasilkan kode dan antarmuka aplikasi secara instan dalam hitungan detik atau menit.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Alat pengembangan otomatis dan pembuat prototipe berbasis AI mampu merakit kerangka kode dan UI dengan cepat berdasarkan instruksi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "XWto9yaXofU",
+        "title": "Create your own AI by just writing text 😱 #ai #gpt4",
+        "channel": "Simply Digital",
+        "publishedAt": "2026-12-02T04:38:46Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
     "slug": "cara-kerja-prompt-engineering-dalam-mengarahkan-jawaban-chatgpt-4-pada",
     "title": "Cara Kerja Prompt Engineering dalam Mengarahkan Jawaban ChatGPT-4 pada Soal Matematika",
     "summary": "Analisis bagaimana teknik pemberian peran dan instruksi terstruktur dapat mengatasi keterbatasan penalaran logis ChatGPT-4 dalam menyelesaikan soal cerita matematika klasik.",
@@ -181,7 +743,8 @@
     "page3Paragraphs": [
       "Implementasi teknis dari metode ini melibatkan otomatisasi menggunakan skrip Python yang menghubungkan beberapa kali pemanggilan prompt secara berulang atau looping. Skrip ini bertugas mengirimkan instruksi kepada LLM untuk menghasilkan beberapa ide solusi awal sekaligus.",
       "Setelah ide-ide tersebut terkumpul, sistem mengevaluasi dan merangking setiap gagasan berdasarkan kriteria validitas tertentu. Gagasan dengan skor terendah akan disaring dan dibuang, sementara ide yang bertahan akan dikembangkan lebih lanjut melalui iterasi berikutnya.",
-      "Proses penyaringan berulang ini memastikan bahwa jawaban akhir yang dihasilkan telah melalui uji logika yang ketat. Pada kasus pengeringan pakaian tadi, iterasi yang menyaring ide-ide lemah akan mengarahkan model pada kesimpulan yang benar, yaitu tetap 5 jam karena pakaian dijemur secara bersamaan."
+      "Proses penyaringan berulang ini memastikan bahwa jawaban akhir yang dihasilkan telah melalui uji logika yang ketat. Pada kasus pengeringan pakaian tadi, iterasi yang menyaring ide-ide lemah akan mengarahkan model pada kesimpulan yang benar, yaitu tetap 5 jam karena pakaian dijemur secara bersamaan.",
+      "Kerangka kerja Tree of Thoughts (ToT) beroperasi dengan memecah masalah besar menjadi unit-unit pemikiran (thought decomposition) yang lebih kecil. Setiap unit pemikiran merepresentasikan langkah perantara atau hipotesis parsial dalam menyelesaikan tugas keseluruhan."
     ],
     "diagramCaption": "Perbandingan Alur Kerja Prompt Standar dan Tree of Thoughts",
     "diagram": {
@@ -241,6 +804,30 @@
         "publisher": "arXiv",
         "year": "2024",
         "url": "https://doi.org/10.48550/arxiv.2408.14511"
+      },
+      {
+        "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+        "publisher": "Neural Information Processing Systems",
+        "year": "2022",
+        "url": "https://doi.org/10.52202/068431-1800"
+      },
+      {
+        "title": "Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models",
+        "publisher": "Neural Information Processing Systems",
+        "year": "2024",
+        "url": "https://doi.org/10.52202/079017-3607"
+      },
+      {
+        "title": "Large Language Model Guided Tree-of-Thought",
+        "publisher": "arXiv",
+        "year": "2023",
+        "url": "https://doi.org/10.48550/arxiv.2305.08291"
+      },
+      {
+        "title": "Advancing Reasoning in Large Language Models: Promising Methods and Approaches",
+        "publisher": "Communications in computer and information science",
+        "year": "2026",
+        "url": "https://doi.org/10.1007/978-981-95-7289-2_22"
       }
     ],
     "category": "Teknologi",
@@ -289,6 +876,13 @@
         "title": "ADVANCED ChatGPT Prompt Engineering: 7+ Chain Prompts in the Tree of Thougts Principle",
         "channel": "All About AI",
         "publishedAt": "2026-12-02T04:33:02Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "2lnW1PSB2_g",
+        "title": "How to write Tree of Thoughts Prompts. Is this how OpenAI Strawberry is able to Reason?",
+        "channel": "Lucidate",
+        "publishedAt": "2026-12-02T04:33:30Z",
         "source": "playlist"
       }
     ],

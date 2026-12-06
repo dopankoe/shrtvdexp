@@ -1,5 +1,715 @@
 [
   {
+    "slug": "cara-kerja-prompt-engineering-dalam-mengarahkan-jawaban-chatgpt-4-pada",
+    "title": "Cara Kerja Prompt Engineering dalam Mengarahkan Jawaban ChatGPT-4 pada Soal Matematika",
+    "summary": "Analisis bagaimana teknik pemberian peran dan instruksi terstruktur dapat mengatasi keterbatasan penalaran logis ChatGPT-4 dalam menyelesaikan soal cerita matematika klasik.",
+    "keywords": [
+      "prompt engineering",
+      "ChatGPT-4",
+      "soal cerita matematika",
+      "Large Language Models"
+    ],
+    "lead": "Kecerdasan buatan sering kali gagal pada soal logika sederhana karena respons awalnya terlampau rumit, namun hal ini dapat diatasi melalui teknik penyusunan instruksi yang tepat.",
+    "page1Label": "Tantangan Logika",
+    "page1Heading": "Keterbatasan Penalaran Model Bahasa",
+    "page1Paragraphs": [
+      "Sistem kecerdasan buatan berbasis model bahasa besar seperti ChatGPT-4 menunjukkan kemampuan luar biasa dalam memproses bahasa alami, tetapi mereka tetap memiliki batasan dalam penalaran logis murni. Dalam berbagai uji coba penyelesaian soal cerita matematika klasik, model ini kerap terjebak dalam asumsi yang membuat prosedur jawaban menjadi sangat panjang dan rumit.",
+      "Sebagai contoh, ketika diberi teka-teki sederhana tentang pengukuran volume air menggunakan dua wadah berkapasitas tertentu, respons awal sistem sering kali menghasilkan prosedur multi-langkah yang berbelit-belit. Padahal, jawaban yang benar dapat dicapai melalui tindakan tunggal yang sangat mendasar."
+    ],
+    "callout": {
+      "title": "Analogi Jalur Navigasi GPS",
+      "body": "Prompt engineering bekerja seperti memasukkan instruksi rute spesifik pada aplikasi GPS agar tidak memilih jalan memutar yang rumit.",
+      "limit": "Berbeda dengan GPS, model bahasa tidak memiliki peta fisik absolut dan tetap mengandalkan probabilitas kata."
+    },
+    "page2Label": "Proses Evaluasi",
+    "page2Heading": "Kronologi Kompleksitas Respons Awal",
+    "page2Paragraphs": [
+      "Dalam studi literatur mengenai evaluasi model bahasa, fenomena kegagalan pada soal mudah ini sering dikaji untuk memahami batasan arsitektur transformer. Saat menerima soal pengukuran volume air menggunakan kendi berukuran 12 liter dan 6 liter untuk mendapatkan tepat 6 liter air, ChatGPT-4 secara default kerap menyusun prosedur lima langkah.",
+      "Prosedur rumit tersebut mengabaikan fakta paling mendasar dari perangkat yang tersedia. Karena target volume yang diinginkan persis sama dengan kapasitas kendi yang lebih kecil, tindakan paling logis dan efisien sebenarnya adalah mengisi kendi 6 liter tersebut secara langsung hanya dalam satu langkah.",
+      "Kesenjangan antara kapasitas penalaran bawaan dan solusi optimal inilah yang menuntut intervensi manusia melalui perbaikan instruksi atau prompt engineering agar model dapat berpikir lebih terarah."
+    ],
+    "imageCaption": "Ilustrasi perbandingan antara langkah rumit bawaan model dan solusi langsung yang efisien.",
+    "page3Label": "Mekanisme Perbaikan",
+    "page3Heading": "Strategi Perbaikan Instruksi dan Peran",
+    "page3Paragraphs": [
+      "Untuk mendapatkan hasil penalaran yang akurat, pengguna dapat menerapkan teknik penugasan peran atau system role prompting. Dengan mendefinisikan persona sistem sebagai seorang ahli logika atau matematikawan yang mengutamakan efisiensi, model diarahkan untuk menyaring asumsi yang tidak perlu.",
+      "Selain penetapan peran, penyusunan kriteria evaluasi langkah demi langkah atau chain-of-thought terbukti secara ilmiah mampu meningkatkan akurasi output. Sistem dipaksa memecah masalah secara berurutan dan menguji validitas setiap tindakan sebelum menyimpulkan jawaban akhir.",
+      "Pendekatan terstruktur ini mengurangi risiko halusinasi data dan mencegah model terjebak dalam pembuatan narasi prosedur yang terlalu kompleks untuk masalah yang sebenarnya sangat sederhana."
+    ],
+    "diagramCaption": "Perbandingan alur penyelesaian soal antara metode standar dan metode terstruktur",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Respons Standar (Tanpa Prompt Khusus)",
+      "leftSteps": [
+        "Menganalisis soal secara umum",
+        "Menghasilkan prosedur 5 langkah",
+        "Melibatkan pengisian wadah bolak-balik"
+      ],
+      "leftPoints": [
+        {
+          "label": "Efisiensi",
+          "desc": "Rendah, memuat langkah redundan."
+        }
+      ],
+      "rightTitle": "Respons Terstruktur (Dengan Prompt Engineering)",
+      "rightSteps": [
+        "Menetapkan system role ahli matematika",
+        "Menerapkan evaluasi berbasis logika langsung",
+        "Menyaring solusi paling sederhana"
+      ],
+      "rightPoints": [
+        {
+          "label": "Efisiensi",
+          "desc": "Tinggi, langsung pada sasaran satu langkah."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan Praktis",
+    "page4Heading": "Implikasi bagi Penggunaan AI di Masa Depan",
+    "page4Paragraphs": [
+      "Temuan dari berbagai studi akademik menegaskan bahwa efektivitas kecerdasan buatan sangat bergantung pada kualitas interaksi pengguna. Prompt engineering bukan sekadar trik pengetikan, melainkan metode sistematis untuk mengoptimalkan potensi penalaran model bahasa yang terbatas.",
+      "Dengan memahami cara merumuskan instruksi yang spesifik dan terstruktur, pengguna dapat meminimalkan kesalahan logika pada soal-soal analitis dan memastikan bahwa teknologi generatif berfungsi sebagai alat bantu yang benar-benar akurat serta andal."
+    ],
+    "references": [
+      {
+        "title": "Easy Problems that LLMs Get Wrong",
+        "publisher": "Lecture notes in networks and systems",
+        "year": "2025",
+        "url": "https://doi.org/10.1007/978-3-031-84457-7_19"
+      },
+      {
+        "title": "PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks",
+        "publisher": "International Conference on Learning Representations",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2411.00081"
+      },
+      {
+        "title": "Harnessing generative AI in chemical engineering education: Implementation and evaluation of the large language model ChatGPT v3.5",
+        "publisher": "Education for Chemical Engineers",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.ece.2025.01.002"
+      },
+      {
+        "title": "Generative AI in Engineering: Tool or Trouble?",
+        "publisher": "ASEE Southeast Section Conference",
+        "year": "2025",
+        "url": "https://doi.org/10.18260/1-2--54172"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "ChatGPT-4 logical reasoning limits on classic word problems",
+        "System role prompting and persona assignment",
+        "Iterative prompt refinement and evaluation strategies"
+      ],
+      "supporting": [
+        "Water jug riddle solutions",
+        "Structured output formatting for LLM evaluation"
+      ],
+      "excluded": [
+        "General history of artificial intelligence",
+        "Broad comparison between GPT-3.5 and other LLMs"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "ChatGPT-4 initially suggests an overly complex multi-step process to measure 6 liters using a 12-liter and 6-liter jug.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Demonstrated in the video recording of the prompt execution where GPT-4 outlines a 5-step procedure instead of simply filling the 6-liter jug."
+      },
+      {
+        "claim": "Assigning a specific system role and structured step-by-step evaluation criteria improves ChatGPT-4's accuracy and logical output.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Prompt engineering methods such as persona assignment and chain-of-thought evaluation are well-documented techniques that enhance LLM reasoning performance."
+      },
+      {
+        "claim": "The simplest solution to measure 6 liters using a 6-liter jug and a 12-liter jug is simply filling the 6-liter jug once.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "A direct application of the available tools requires only a single action since the target volume matches the capacity of the smaller jug."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "S4GfRQ9zIj4",
+        "title": "ChatGPT Prompt Engineering: The Human Reasoning Super Prompt",
+        "channel": "All About AI",
+        "publishedAt": "2026-12-02T04:33:36Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "cara-kerja-teknik-tree-of-thoughts-dan-looping-prompt-pada-large",
+    "title": "Cara Kerja Teknik Tree of Thoughts dan Looping Prompt pada Large Language Models",
+    "summary": "Mempelajari bagaimana teknik perulangan prompt dan struktur Tree of Thoughts mengatasi kegagalan logika dasar pada Large Language Models.",
+    "keywords": [
+      "Tree of Thoughts",
+      "Prompt Chaining",
+      "LLM Reasoning",
+      "Python Automation"
+    ],
+    "lead": "Large Language Models sering kali gagal menjawab teka-teki logika sederhana karena cara kerja sistem zero-shot yang instan dan linier.",
+    "page1Label": "Masalah Prompt Standar",
+    "page1Heading": "Keterbatasan Penalaran Linier pada Model Bahasa",
+    "page1Paragraphs": [
+      "Ketika dihadapkan pada pertanyaan rasio sederhana, model bahasa besar atau LLM kerap memberikan jawaban yang salah secara matematis dan logis. Sebagai contoh, jika diberi pertanyaan berapa lama waktu yang dibutuhkan untuk mengeringkan 30 pakaian apabila 5 pakaian membutuhkan waktu 5 jam, model standar sering kali menjawab secara keliru bahwa 30 pakaian membutuhkan 30 jam.",
+      "Kegagalan semacam ini menunjukkan bahwa model tidak benar-benar melakukan penalaran multi-langkah. Mereka cenderung menebak kata berikutnya berdasarkan pola statistik permukaan tanpa mengevaluasi ulang premis yang mendasarinya."
+    ],
+    "callout": {
+      "title": "Analogi Kotak: Jalur Pendakian Gunung",
+      "body": "Prompt standar seperti berjalan menutup mata langsung ke puncak, sementara Tree of Thoughts seperti mendaki sambil memeriksa berbagai jalur alternatif dan kembali ke titik aman jika menemui jalan buntu.",
+      "limit": "Analogi ini tidak menggambarkan kompleksitas komputasi matriks token secara akurat."
+    },
+    "page2Label": "Evolusi Teknik Prompt",
+    "page2Heading": "Dari Chain-of-Thought Menuju Struktur Pohon",
+    "page2Paragraphs": [
+      "Perkembangan rekayasa prompt melahirkan metode Chain-of-Thought yang meminta model menuliskan langkah-langkah berpikir secara berurutan. Meskipun metode ini membantu, model tetap rentan terjebak dalam jalur penalaran yang keliru sejak awal proses.",
+      "Untuk mengatasi hal tersebut, para peneliti mengembangkan kerangka kerja yang memungkinkan model untuk memecah masalah menjadi beberapa cabang pemikiran independen. Dengan mengeksplorasi berbagai hipotesis secara paralel, model dapat membandingkan opsi mana yang paling masuk akal sebelum menarik kesimpulan akhir."
+    ],
+    "imageCaption": "Ilustrasi alur kerja iteratif dalam memproses tugas logika yang kompleks.",
+    "page3Label": "Mekanisme Inti Loop",
+    "page3Heading": "Penerapan Python Script untuk Evaluasi Ide",
+    "page3Paragraphs": [
+      "Implementasi teknis dari metode ini melibatkan otomatisasi menggunakan skrip Python yang menghubungkan beberapa kali pemanggilan prompt secara berulang atau looping. Skrip ini bertugas mengirimkan instruksi kepada LLM untuk menghasilkan beberapa ide solusi awal sekaligus.",
+      "Setelah ide-ide tersebut terkumpul, sistem mengevaluasi dan merangking setiap gagasan berdasarkan kriteria validitas tertentu. Gagasan dengan skor terendah akan disaring dan dibuang, sementara ide yang bertahan akan dikembangkan lebih lanjut melalui iterasi berikutnya.",
+      "Proses penyaringan berulang ini memastikan bahwa jawaban akhir yang dihasilkan telah melalui uji logika yang ketat. Pada kasus pengeringan pakaian tadi, iterasi yang menyaring ide-ide lemah akan mengarahkan model pada kesimpulan yang benar, yaitu tetap 5 jam karena pakaian dijemur secara bersamaan."
+    ],
+    "diagramCaption": "Perbandingan Alur Kerja Prompt Standar dan Tree of Thoughts",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Prompt Standar (Zero-Shot)",
+      "leftSteps": [
+        "Menerima pertanyaan",
+        "Memproses secara linier",
+        "Langsung menghasilkan jawaban tunggal"
+      ],
+      "leftPoints": [
+        {
+          "label": "Risiko",
+          "desc": "Rentan terhadap kesalahan logika matematika sederhana."
+        }
+      ],
+      "rightTitle": "Tree of Thoughts & Looping",
+      "rightSteps": [
+        "Brainstorming beberapa cabang ide",
+        "Evaluasi dan perangkingan ide",
+        "Looping penyaringan hingga solusi optimal"
+      ],
+      "rightPoints": [
+        {
+          "label": "Keunggulan",
+          "desc": "Memungkinkan koreksi mandiri dan akurasi penalaran."
+        }
+      ]
+    },
+    "page4Label": "Implikasi dan Masa Depan",
+    "page4Heading": "Menghadapi Batas Konteks dan Efisiensi Komputasi",
+    "page4Paragraphs": [
+      "Meskipun teknik Tree of Thoughts dan looping sangat efektif meningkatkan kemampuan penalaran, pendekatan ini menuntut penggunaan token yang jauh lebih besar dan kapasitas jendela konteks yang memadai. Setiap iterasi penelusuran cabang membutuhkan daya komputasi tambahan.",
+      "Ke depan, otomatisasi berbasis skrip ini membuka jalan bagi agen otonom yang mampu menyelesaikan masalah rumit di bidang sains dan pemrograman tanpa intervensi manual yang konstan."
+    ],
+    "references": [
+      {
+        "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+        "publisher": "Neural Information Processing Systems",
+        "year": "2023",
+        "url": "https://doi.org/10.52202/075280-0517"
+      },
+      {
+        "title": "Chain of Preference Optimization: Improving Chain-of-Thought Reasoning in LLMs",
+        "publisher": "Neural Information Processing Systems",
+        "year": "2024",
+        "url": "https://doi.org/10.52202/079017-0011"
+      },
+      {
+        "title": "Demystifying Chains, Trees, and Graphs of Thoughts",
+        "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "year": "2025",
+        "url": "https://doi.org/10.1109/tpami.2025.3598182"
+      },
+      {
+        "title": "Unveiling the Statistical Foundations of Chain-of-Thought Prompting Methods",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2408.14511"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Tree of Thoughts framework",
+        "Prompt chaining and looping",
+        "Iterative AI solution refinement"
+      ],
+      "supporting": [
+        "Python automation script for LLM prompts",
+        "Evaluating and ranking ideas with LLMs",
+        "Handling GPT context windows"
+      ],
+      "excluded": [
+        "Basic chatbot prompt engineering",
+        "General AI history"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "The Tree of Thoughts principle involves chaining and looping multiple prompts to improve LLM problem-solving capabilities.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Tree of Thoughts and iterative multi-prompt structuring are documented methodologies that significantly enhance complex reasoning in large language models."
+      },
+      {
+        "claim": "GPT-4 answers that 30 clothes take 30 hours to dry when 5 clothes take 5 hours, demonstrating a common logical failure in standard prompting.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Standard LLM zero-shot prompts often fail arithmetic/common sense ratio problems like the laundry drying puzzle, which the video demonstrates."
+      },
+      {
+        "claim": "Using an iterative prompt loop that filters out lower-rated ideas and introduces new brainstormed options leads to a correct 5-hour drying time conclusion.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Structured search and evaluation loops enable LLMs to self-correct and arrive at optimal solutions for multi-step reasoning tasks."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "j320H2LFx-U",
+        "title": "ADVANCED ChatGPT Prompt Engineering: 7+ Chain Prompts in the Tree of Thougts Principle",
+        "channel": "All About AI",
+        "publishedAt": "2026-12-02T04:33:02Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "cara-menerjemahkan-bentuk-kata-menjadi-poligon-dan-graf-geometris",
+    "title": "Cara Menerjemahkan Bentuk Kata Menjadi Poligon dan Graf Geometris",
+    "summary": "Analisis matematis modern memungkinkan urutan huruf dalam sebuah kata dipetakan ke dalam bentuk poligon dan graf menggunakan koordinat sudut pada lingkaran.",
+    "keywords": [
+      "analisis bentuk kata",
+      "poligon",
+      "graf huruf",
+      "matematika leksikon"
+    ],
+    "lead": "Bahasa dan matematika ternyata dapat dipertemukan melalui pemetaan huruf-huruf alfabet ke dalam ruang koordinat geometri diskrit.",
+    "page1Label": "Pemetaan Geometri Huruf",
+    "page1Heading": "Mengubah Abjad Menjadi Titik Koordinat",
+    "page1Paragraphs": [
+      "Dalam pendekatan matematika diskrit, alfabet yang terdiri dari 26 huruf dapat disusun merata di atas sebuah lingkaran satuan menggunakan koordinat sudut. Setiap kata kemudian dibaca sebagai urutan titik yang terhubung oleh garis lurus, membentuk sebuah poligon atau jaringan graf tertentu.",
+      "Pendekatan ini bukan sekadar permainan visual, melainkan pemodelan formal yang mentransfer urutan karakter teks ke dalam parameter numerik seperti panjang perimeter dan luas area poligon. Melalui metode ini, struktur visual sebuah kata dapat diukur dan dibandingkan secara objektif."
+    ],
+    "callout": {
+      "title": "Analog Roda Huruf",
+      "body": "Bayangkan sebuah jarum jam yang melompati angka-angka pada lingkaran untuk membentuk pola jaring laba-laba. Setiap kata memiliki rute uniknya sendiri.",
+      "limit": "Analogi ini hanya menggambarkan alur fisik penarikan garis, sementara perhitungan matematis aslinya melibatkan matriks koordinat sudut yang kompleks."
+    },
+    "page2Label": "Konteks Leksikografi",
+    "page2Heading": "Menghitung Variasi Bentuk Kata",
+    "page2Paragraphs": [
+      "Studi mengenai struktur visual kata berkembang seiring kebutuhan pengindeksan data dan pengenalan pola leksikon dalam basis data komputer. Dengan memanfaatkan sistem manajemen basis data seperti SQLite, para peneliti dapat memproses ribuan kosakata bahasa Inggris untuk menguji seberapa sering bentuk geometris yang sama muncul secara kebetulan.",
+      "Hasil komputasi menunjukkan bahwa variasi susunan huruf yang kompleks menghasilkan tingkat keunikan bentuk yang sangat tinggi di antara kosakata yang ada. Hal ini membuka wawasan baru tentang bagaimana struktur bahasa alami memiliki keragaman matematis yang tersembunyi di balik tampilannya sehari-hari."
+    ],
+    "imageCaption": "Ilustrasi konseptual pemetaan urutan huruf pada roda koordinat sudut.",
+    "page3Label": "Analisis Data dan Graf",
+    "page3Heading": "Keunikan Graf dan Rumus Luas Poligon",
+    "page3Paragraphs": [
+      "Berdasarkan analisis komputasi pada dataset leksikon, sekitar 89,9 persen kata dalam bahasa Inggris memiliki bentuk graf yang unik berdasarkan definisi isomorfisme graf. Angka ini menegaskan bahwa sebagian besar kata menduduki ruang topologi graf yang berbeda satu sama lain tanpa saling tumpang tindih.",
+      "Selain itu, fenomena anagram—yaitu kata-kata yang tersusun dari huruf yang sama tetapi dengan urutan berbeda—memiliki karakteristik menarik pada poligon pembatasnya. Karena titik koordinat sudut yang digunakan tetap sama, anagram-anagram tersebut terbukti selalu menghasilkan luas poligon yang identik ketika dihitung menggunakan rumus sepatu tali (shoelace formula)."
+    ],
+    "diagramCaption": "Distribusi dan karakteristik matematis bentuk kata",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "89.9%",
+          "label": "Kata Unik Berdasarkan Graf",
+          "note": "Sebagian besar kata memiliki struktur graf yang tidak identik dengan kata lain."
+        },
+        {
+          "value": "26 Huruf",
+          "label": "Titik Lingkaran Satuan",
+          "note": "Dasar pemetaan sudut untuk membentuk poligon kata."
+        },
+        {
+          "value": "Identik",
+          "label": "Luas Poligon Anagram",
+          "note": "Kata dengan huruf sama selalu memiliki luas poligon bounding yang persis sama."
+        }
+      ]
+    },
+    "page4Label": "Implikasi Matematika Diskrit",
+    "page4Heading": "Menatap Bahasa Melalui Lensa Angka",
+    "page4Paragraphs": [
+      "Eksplorasi geometris terhadap kata menunjukkan bahwa batasan antara linguistik dan matematika tidak sekaku yang terlihat. Dengan merumuskan teks ke dalam koordinat, perimeter, dan area, kita mendapatkan cara pandang baru untuk mengukur keteraturan struktural di dalam bahasa manusia.",
+      "Meskipun aplikasi praktis dari pemetaan ini masih terbatas pada ranah visualisasi matematis dan eksplorasi data, metode ini membuktikan bahwa konsep teoretis seperti isomorfisme graf dan analisis bentuk statistik dapat diterapkan pada domain linguistik secara konsisten."
+    ],
+    "references": [
+      {
+        "title": "Statistical shape analysis in a Bayesian framework; The geometric classification of fluvial sand bodies",
+        "publisher": "Durham University",
+        "year": "2015",
+        "url": "http://etheses.dur.ac.uk/11368/"
+      },
+      {
+        "title": "Geometrical and Fashion, the Case of Iris van Herpen",
+        "publisher": "Lecture notes in networks and systems",
+        "year": "2021",
+        "url": "https://doi.org/10.1007/978-3-030-63702-6_14"
+      },
+      {
+        "title": "Structures of Periodical Knots and Links as Geometric Models of Complex Surfaces for Designing",
+        "publisher": "Nexus Network Journal",
+        "year": "2013",
+        "url": "https://doi.org/10.1007/s00004-013-0154-8"
+      }
+    ],
+    "category": "Matematika",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Representasi kata sebagai poligon dan graf pada roda huruf",
+        "Definisi matematis kesamaan bentuk kata (perimeter, luas poligon, isomorfisme graf)"
+      ],
+      "supporting": [
+        "Distribusi statistik bentuk unik kata dalam bahasa Inggris",
+        "Penggunaan database SQLite untuk pengindeksan bentuk kata"
+      ],
+      "excluded": [
+        "Aplikasi praktis di luar eksplorasi visual matematis"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kata pada lingkaran satuan dengan 26 huruf dapat dipetakan menjadi bentuk graf, perimeter, dan area poligon menggunakan koordinat sudut",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Pendekatan ini merupakan pemodelan matematis valid yang mentransfer urutan huruf ke ruang geometri diskrit."
+      },
+      {
+        "claim": "Sebagian besar kata dalam bahasa Inggris (sekitar 89.9%) memiliki bentuk graf yang unik berdasarkan definisi isomorfisme graf",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Berdasarkan hasil komputasi dari dataset leksikon yang diberikan, variasi permutasi graf yang kompleks menghasilkan proporsi unik yang tinggi."
+      },
+      {
+        "claim": "Anagram atau kata dengan susunan huruf berbeda yang berbagi poligon sudut yang sama selalu memiliki luas poligon yang identik",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Luas poligon bounding yang dihitung dengan rumus sepatu tali (shoelace formula) bergantung langsung pada koordinat titik unik yang sama pada roda huruf."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "4uFahk0cuZU",
+        "title": "Which words are shaped the same?",
+        "channel": "John Turner",
+        "publishedAt": "2026-12-02T04:33:45Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "kenaikan-dan-kejatuhan-kaisar-romawi-elagabalus-pada-usia-remaja",
+    "title": "Kenaikan dan Kejatuhan Kaisar Romawi Elagabalus pada Usia Remaja",
+    "summary": "Analisis sejarah mengenai pemerintahan Kaisar Romawi Elagabalus yang naik takhta pada usia muda, penuh kontroversi, dan berakhir dengan kudeta kekuasaan.",
+    "keywords": [
+      "Elagabalus",
+      "Kaisar Romawi",
+      "Sejarah Romawi",
+      "Julia Maesa"
+    ],
+    "lead": "Catatan sejarah Kekaisaran Romawi abad ke-3 M diwarnai oleh intrik politik keluarga dan sosok penguasa muda yang memicu perdebatan panjang di kalangan sejarawan.",
+    "page1Label": "Awal Kekuasaan",
+    "page1Heading": "Pengangkatan Kaisar Muda pada Abad Ketiga",
+    "page1Paragraphs": [
+      "Kondisi politik Kekaisaran Romawi pada abad ke-3 M sering kali berada dalam ketidakstabilan akibat perebutan kekuasaan militer dan intrik istana. Di tengah dinamika tersebut, keluarga kekaisaran memainkan peran yang sangat krusial dalam menentukan arah politik.",
+      "Salah satu peristiwa penting adalah kenaikan takhta Elagabalus menjadi Kaisar Romawi pada usia sekitar 14 tahun pada tahun 218 M. Pengangkatan ini tidak lepas dari peran strategis figur-figur kuat di dalam keluarga kekaisaran, terutama neneknya, Julia Maesa."
+    ],
+    "callout": {
+      "title": "Konteks Politik Dinasti Severan",
+      "body": "Kenaikan Elagabalus didukung oleh jaringan keluarga dan loyalis militer yang ingin mengembalikan legitimasi Dinasti Severan di tengah krisis kekaisaran.",
+      "limit": ""
+    },
+    "page2Label": "Kontroversi Istana",
+    "page2Heading": "Menyelami Catatan Eksentrik dan Narasi Kuno",
+    "page2Paragraphs": [
+      "Selama masa pemerintahannya, Elagabalus sering kali dikaitkan dengan berbagai kebijakan dan perilaku eksentrik yang tercatat dalam literatur sejarah kuno. Sejarawan seperti Cassius Dio dan Herodian menuliskan kisah-kisah yang mencolok mengenai sang kaisar muda.",
+      "Namun, klaim-klaim dramatis seperti penunjukan pejabat berdasarkan ukuran organ intim atau laporan bahwa ia berpakaian sebagai wanita dan melacurkan diri di kedai serta rumah bordil kini dipandang secara kritis. Para sejarawan modern mencatat bahwa banyak dari narasi tersebut dibumbui dengan sensasi dan propaganda politik anti-Elagabalus.",
+      "Reputasi yang sengaja didiskreditkan ini sering kali menjadi alat politik bagi musuh-musuh istana untuk melegitimasi penggulingan kekuasaannya. Oleh karena itu, membedakan antara fakta historis dan propaganda menjadi tantangan utama dalam studi tentang periode ini."
+    ],
+    "imageCaption": "Ilustrasi dan catatan sejarah kuno mengenai masa pemerintahan Elagabalus kerap memicu perdebatan di kalangan sejarawan modern.",
+    "page3Label": "Perdebatan Bukti",
+    "page3Heading": "Menimbang Fakta dan Narasi yang Diperdebatkan",
+    "page3Paragraphs": [
+      "Studi akademis modern mengenai Elagabalus menuntut kehati-hatian dalam menyaring sumber-sumber kuno yang sarat akan bias politik. Sejumlah catatan diterima sebagai fakta sejarah yang valid, sementara klaim perilaku personal masih menjadi subjek perdebatan yang intensif.",
+      "Pemeriksaan kritis terhadap literatur sejarah menunjukkan perlunya batasan yang jelas antara tindakan politik nyata dan kisah sensasional yang disebarkan oleh para lawan politiknya di masa lalu."
+    ],
+    "diagramCaption": "Klasifikasi bukti sejarah mengenai masa pemerintahan Elagabalus",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Terverifikasi",
+      "confirmed": [
+        "Elagabalus diangkat menjadi kaisar pada usia sekitar 14 tahun pada tahun 218 M.",
+        "Kematiannya terjadi dalam kudeta Pengawal Praetorian pada tahun 222 M."
+      ],
+      "debatedTitle": "Klaim yang Diperdebatkan",
+      "debated": [
+        "Penunjukan pejabat berdasarkan ukuran organ intim.",
+        "Perilaku gender non-konformis dan klaim melacurkan diri di ruang publik yang sarat propaganda."
+      ]
+    },
+    "page4Label": "Akhir Pemerintahan",
+    "page4Heading": "Kudeta dan Kejatuhan Sang Kaisar Remaja",
+    "page4Paragraphs": [
+      "Masa kekuasaan Elagabalus yang singkat harus berakhir secara tragis akibat eskalasi konflik politik di dalam istana Romawi. Ketidakpuasan para elite dan pasukan militer dimanfaatkan secara cermat oleh lingkaran terdekatnya sendiri.",
+      "Elagabalus akhirnya dibunuh pada usia 18 tahun dalam kudeta yang didalankan oleh neneknya, Julia Maesa, pada tahun 222 M. Julia Maesa kemudian menggantikannya dengan Severus Alexander, menandai babak baru dalam pergantian kekuasaan Romawi."
+    ],
+    "references": [
+      {
+        "title": "The crimes of Elagabalus: the life and legacy of Rome's decadent boy emperor",
+        "publisher": "Choice Reviews Online",
+        "year": "2012",
+        "url": "https://doi.org/10.5860/choice.49-7039"
+      },
+      {
+        "title": "The World of Elagabalus",
+        "publisher": "Scholar Works at UT Tyler",
+        "year": "2016",
+        "url": "https://scholarworks.uttyler.edu/history_grad/7"
+      },
+      {
+        "title": "Images of Elagabalus",
+        "publisher": "Radboud Repository",
+        "year": "2008",
+        "url": "http://hdl.handle.net/2066/68054"
+      },
+      {
+        "title": "'The pleasures and punishments of Roman error: Emperor Elagabalus at the court of early cinema'",
+        "publisher": "UCL Discovery (University College London)",
+        "year": "2017",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/1534518/"
+      }
+    ],
+    "category": "Sejarah",
+    "complexity": "ringan",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "topicScope": {
+      "core": [
+        "Kenaikan takhta Elagabalus pada usia muda",
+        "Kontroversi dan kebijakan eksentrik selama masa pemerintahan",
+        "Kematian dan penggulingan kekuasaan"
+      ],
+      "supporting": [
+        "Kondisi politik Kekaisaran Romawi abad ke-3 M",
+        "Peran keluarga kekaisaran seperti Julia Maesa"
+      ],
+      "excluded": [
+        "Biografi mendalam kaisar Romawi lainnya",
+        "Detail teknis militer Romawi"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Elagabalus menjadi Kaisar Romawi pada usia sekitar 14 tahun.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Catatan sejarah menunjukkan Elagabalus diangkat menjadi kaisar pada usia sekitar 14 tahun pada tahun 218 M."
+      },
+      {
+        "claim": "Elagabalus menunjuk pejabat berdasarkan ukuran organ intim mereka.",
+        "type": "HISTORICAL",
+        "verdict": "DEBATED",
+        "reason": "Klaim ini berasal dari sumber kuno seperti Historia Augusta, yang sering kali dibumbui dengan sensasi dan propaganda politik anti-Elagabalus."
+      },
+      {
+        "claim": "Elagabalus berpakaian seperti wanita dan melacurkan diri di kedai serta rumah bordil.",
+        "type": "HISTORICAL",
+        "verdict": "DEBATED",
+        "reason": "Kisah-kisah perilaku seksual dan gender non-konformis dicatat oleh sejarawan Romawi kuno, tetapi banyak yang dianggap dibesar-besarkan untuk mendiskreditkan reputasinya."
+      },
+      {
+        "claim": "Elagabalus dibunuh pada usia 18 tahun atas perintah neneknya, Julia Maesa.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Elagabalus dibunuh dalam kudeta Pengawal Praetorian pada tahun 222 M yang didalankan oleh neneknya sendiri, Julia Maesa, untuk menggantinya dengan Severus Alexander."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/960px-Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "José Luiz",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "tkYuK7s6sfY",
+        "title": "The Craziest Roman Emperor Ever",
+        "channel": "Farzan Films",
+        "publishedAt": "2026-12-02T04:36:08Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "slug": "cara-kerja-prompt-engineering-dalam-mengarahkan-jawaban-ai",
+    "title": "Cara Kerja Prompt Engineering dalam Mengarahkan Jawaban AI",
+    "summary": "Panduan praktis menyusun instruksi yang efektif untuk Large Language Models guna menghasilkan jawaban yang akurat, terstruktur, dan relevan.",
+    "keywords": [
+      "prompt engineering",
+      "large language models",
+      "kecerdasan buatan",
+      "panduan interaksi ai"
+    ],
+    "lead": "Berinteraksi dengan kecerdasan buatan sering kali terasa seperti berbicara dengan seseorang yang sangat tahu banyak hal, tetapi kerap salah menangkap maksud Anda jika instruksinya kurang presisi.",
+    "page1Label": "Tantangan Komunikasi",
+    "page1Heading": "Mengapa Instruksi yang Jelas Sangat Menentukan",
+    "page1Paragraphs": [
+      "Large Language Models (LLM) memproses jutaan pola bahasa untuk memprediksi kata berikutnya yang paling sesuai dengan teks masukan Anda. Ketika instruksi yang diberikan terlalu singkat atau ambigu, model harus menebak konteksnya, yang sering kali berujung pada jawaban umum atau tidak akurat.",
+      "Studi empiris dalam pemrosesan bahasa alami menunjukkan bahwa penggunaan kerangka instruksi yang terstruktur dapat mengurangi ambiguitas secara drastis. Dengan memberikan konteks yang spesifik, pengguna dapat mempersempit ruang pencarian model dan mendapatkan hasil yang jauh lebih relevan."
+    ],
+    "callout": {
+      "title": "Analogi Resep Masakan",
+      "body": "Prompt engineering mirip dengan memberikan resep kepada koki profesional: semakin detail takaran, bahan, dan teknik yang Anda tuliskan, semakin kecil peluang koki salah menyajikan hidangan.",
+      "limit": "Keterbatasannya adalah AI tidak memiliki intuisi manusia untuk memperbaiki resep yang salah secara mandiri."
+    },
+    "page2Label": "Anatomi Instruksi",
+    "page2Heading": "Empat Pilar Pembentuk Prompt yang Efektif",
+    "page2Paragraphs": [
+      "Menyusun instruksi yang andal memerlukan beberapa komponen kunci agar model memahami ekspektasi pengguna secara menyeluruh. Berdasarkan panduan praktisi kecerdasan buatan, formula dasar ini mencakup konteks masalah, informasi spesifik yang dibutuhkan, niat atau tujuan akhir, serta format respons yang diinginkan.",
+      "Sebagai contoh, alih-alih bertanya 'Bagaimana cara menangani error di Python?', pendekatan yang lebih terstruktur adalah meminta model bertindak sebagai programmer, memberikan potongan kode tertentu yang mengalami galat, lalu meminta penjelasan langkah per langkah dalam format poin-poin.",
+      "Selain struktur, tata bahasa dan ejaan yang benar memainkan peran krusial. Tokenizer dan model transformer bergantung pada pola sintaksis; ejaan yang buruk dapat memicu ambiguitas token di luar kosakata standar."
+    ],
+    "imageCaption": "Ilustrasi alur kerja komunikasi antara pengguna dan sistem pemrosesan bahasa alami.",
+    "page3Label": "Praktik Terbaik",
+    "page3Heading": "Tujuh Langkah Mengoptimalkan Interaksi dengan Model AI",
+    "page3Paragraphs": [
+      "Praktik terbaik dalam rekayasa prompt tidak berhenti pada satu kali kirim pesan. Proses iterasi atau penyempurnaan secara berkala sangat dianjurkan ketika jawaban awal belum sepenuhnya memenuhi standar kebutuhan Anda.",
+      "Teknik priming atau memberikan contoh awal di dalam prompt terbukti efektif membantu model memahami pola jawaban yang diharapkan. Selain itu, teknik pemeriksaan mandiri atau fact-checking prompts—di mana Anda meminta AI untuk memverifikasi pernyataannya sendiri—dapat menekan risiko halusinasi data."
+    ],
+    "diagramCaption": "Alur perbaikan interaksi menggunakan teknik penyempurnaan bertahap.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Definisikan Konteks",
+          "desc": "Jelaskan latar belakang masalah atau peran yang harus diambil AI."
+        },
+        {
+          "title": "2. Tulis Niat Spesifik",
+          "desc": "Sebutkan tujuan utama secara jelas tanpa kalimat berbunga-bunga."
+        },
+        {
+          "title": "3. Tentukan Format",
+          "desc": "Minta keluaran dalam bentuk tabel, poin, atau paragraf ringkas."
+        },
+        {
+          "title": "4. Validasi & Iterasi",
+          "desc": "Minta AI memeriksa ulang jawabannya atau perbaiki prompt jika kurang tepat."
+        }
+      ]
+    },
+    "page4Label": "Masa Depan Interaksi",
+    "page4Heading": "Menjaga Kualitas dan Keandalan Output",
+    "page4Paragraphs": [
+      "Seiring berkembangnya kemampuan model bahasa berskala besar, kebutuhan akan keterampilan komunikasi yang sistematis akan terus meningkat. Prompt engineering menjembatani batasan antara kemampuan komputasi mentah dan kebutuhan nyata pengguna di berbagai bidang.",
+      "Dengan memahami prinsip dasar penyusunan instruksi dan menerapkan praktik terbaik seperti verifikasi silang, pengguna dapat memaksimalkan potensi teknologi ini secara aman, efisien, dan tepat sasaran."
+    ],
+    "references": [
+      {
+        "title": "An Empirical Categorization of Prompting Techniques for Large Language Models: A Practitioner’s Guide",
+        "publisher": "Journal of Artificial Intelligence Machine Learning and Data Science",
+        "year": "2023",
+        "url": "https://doi.org/10.51219/jaimld/oluwole-fagbohun/15"
+      },
+      {
+        "title": "A Pattern Language for Knowledge Engineering with Large Language Models",
+        "publisher": "Conference on Pattern Languages of Programs",
+        "year": "2025",
+        "url": "https://doi.org/10.64346/plop2025p02"
+      },
+      {
+        "title": "AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining",
+        "publisher": "International Conference on Learning Representations",
+        "year": "2026",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f3820576130a8f796ddbf204c841487-Abstract-Conference.html"
+      },
+      {
+        "title": "A hybrid approach to formulaic alpha discovery with large language model assistance",
+        "publisher": "Frontiers of Computer Science",
+        "year": "2025",
+        "url": "https://doi.org/10.1007/s11704-025-41061-5"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Prompt engineering formula using context, specific information, intent, and response format",
+        "Seven best practices for interacting with generative AI models like ChatGPT and Bard"
+      ],
+      "supporting": [
+        "Examples of cooking recipes and Python exception handling prompts",
+        "Prompt priming and iterative refinement techniques"
+      ],
+      "excluded": [
+        "Detailed neural network architecture and transformer model training mechanics",
+        "General software development beyond prompt examples"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Providing specific context, clear intent, and a structured response format significantly improves AI model output accuracy and relevance.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Empirical studies in natural language processing confirm that structured prompt templates reduce ambiguity and generate more tailored outputs."
+      },
+      {
+        "claim": "Correct spelling and grammar in prompts help prevent large language models from misinterpreting the user's intent.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Tokenizers and transformer models rely heavily on syntactic patterns; proper spelling reduces out-of-vocabulary token ambiguity."
+      },
+      {
+        "claim": "Fact-checking prompts (asking the AI to verify its own generated statements) helps mitigate hallucinations in responses.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Multi-step prompting and self-consistency checks are well-documented techniques to improve the factual reliability of LLM outputs."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "pmzZF2EnKaA",
+        "title": "I Discovered The Perfect ChatGPT Prompt Formula",
+        "channel": "Skill Leap AI",
+        "publishedAt": "2026-12-02T04:33:51Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
     "slug": "cara-memahami-dimensi-empat-melalui-pola-geometri-titik-hingga",
     "title": "Cara Memahami Dimensi Empat Melalui Pola Geometri Titik Hingga Hiperkubus",
     "summary": "Artikel ini menjelaskan konsep dimensi spasial mulai dari titik nol dimensi hingga tesseract empat dimensi melalui pendekatan induksi geometris dan perhitungan elemen batas.",

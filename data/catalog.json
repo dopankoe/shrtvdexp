@@ -1,5 +1,143 @@
 [
   {
+    "slug": "cara-kerja-integrasi-ai-dalam-pembuatan-halaman-web-di-elementor",
+    "title": "Cara Kerja Integrasi AI dalam Pembuatan Halaman Web di Elementor",
+    "summary": "Panduan praktis mengenai pemanfaatan fitur kecerdasan buatan dalam platform pembuatan situs web Elementor untuk teks dan kode.",
+    "keywords": [
+      "Elementor AI",
+      "Custom CSS",
+      "Pembuatan Website",
+      "Text Generation"
+    ],
+    "lead": "Pemanfaatan kecerdasan buatan dalam platform desain web kini merambah ke pembuatan teks dan skrip kode secara otomatis.",
+    "page1Label": "Tujuan dan Ruang Lingkup",
+    "page1Heading": "Mengenal Batasan Fitur AI pada Elementor",
+    "page1Paragraphs": [
+      "Perkembangan teknologi web builder menghadirkan berbagai fitur otomatisasi untuk mempercepat proses pengembangan situs. Salah satu platform yang mengadopsi teknologi ini adalah Elementor, yang menyematkan fungsi kecerdasan buatan langsung di dalam antarmuka kerjanya.",
+      "Namun, penting bagi pengembang web untuk memahami batasan dari fitur-fitur tersebut. Integrasi saat ini berfokus pada pembuatan konten teks berbasis perintah dan penulisan skrip gaya tampilan, sementara fitur pemandangan visual masa depan masih bersifat spekulatif."
+    ],
+    "callout": {
+      "title": "Analogi Asisten Penulis",
+      "body": "Fitur AI dalam pembangun web bertindak seperti seorang asisten penulis dan juru program junior yang siap menerjemahkan instruksi bahasa sehari-hari menjadi elemen dasar.",
+      "limit": "Asisten ini tidak memahami keseluruhan strategi bisnis jangka panjang dan memerlukan pengawasan manusia untuk hasil akhir."
+    },
+    "page2Label": "Konteks dan Kronologi",
+    "page2Heading": "Evolusi Otomatisasi dalam Pengembangan Situs Web",
+    "page2Paragraphs": [
+      "Transformasi dari pembuatan situs web manual berbasis baris kode menuju sistem berbasis komponen visual telah berlangsung selama lebih dari satu dekade. Kehadiran pembangun halaman seperti Elementor memangkas waktu pengerjaan secara signifikan bagi jutaan pengembang di seluruh dunia.",
+      "Memasuki era otomatisasi tingkat lanjut, integrasi model bahasa besar dan generator kode menjadi langkah logis berikutnya. Riset terkini mengenai pembuatan situs web otomatis menunjukkan pergeseran dari sekadar templat statis menuju pembuatan kode dinamis berdasarkan deskripsi natural.",
+      "Meskipun demikian, adopsi teknologi ini harus diimbangi dengan proses audit yang ketat untuk memastikan fungsionalitas dan keamanan kode yang dihasilkan tidak merugikan performa situs web secara keseluruhan."
+    ],
+    "imageCaption": null,
+    "page3Label": "Mekanisme Teknis",
+    "page3Heading": "Penerapan Perintah Teks dan Pembuatan Kode CSS",
+    "page3Paragraphs": [
+      "Dalam praktiknya, Elementor AI menyediakan alat bantu penulisan teks langsung di dalam panel penyuntingan. Pengguna dapat memasukkan instruksi deskriptif untuk menghasilkan slogan, paragraf, atau terjemahan bahasa secara instan.",
+      "Selain teks, fitur ini juga memungkinkan pembuatan custom CSS code berdasarkan bahasa alami. Ketika pengguna mengetikkan deskripsi visual yang diinginkan, sistem menerjemahkannya menjadi baris kode gaya yang dapat langsung diterapkan pada elemen halaman.",
+      "Proses ini menghemat waktu pencarian referensi kode eksternal dan memungkinkan penyesuaian gaya visual yang spesifik tanpa harus menulis sintaks secara manual dari awal."
+    ],
+    "diagramCaption": "Alur Kerja Pembuatan Konten dan Kode Berbasis Perintah",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Masukkan Perintah",
+          "desc": "Pengguna mengetikkan deskripsi teks atau gaya visual yang diinginkan dalam bahasa sehari-hari."
+        },
+        {
+          "title": "Pemrosesan Sistem",
+          "desc": "Model kecerdasan buatan menganalisis instruksi dan menerjemahkannya ke dalam format teks atau kode CSS."
+        },
+        {
+          "title": "Penerapan Langsung",
+          "desc": "Hasil keluaran diaplikasikan pada elemen halaman web di dalam antarmuka penyuntingan."
+        }
+      ]
+    },
+    "page4Label": "Catatan dan Evaluasi",
+    "page4Heading": "Menyikapi Batasan dan Perkembangan Teknologi",
+    "page4Paragraphs": [
+      "Penggunaan fitur otomatisasi ini menawarkan efisiensi tinggi, terutama bagi pengembang yang ingin mempercepat pembuatan draf awal konten. Namun, verifikasi manual tetap menjadi kunci utama untuk menjaga kualitas.",
+      "Menjaga akurasi dan memeriksa ulang setiap hasil keluaran kode maupun teks akan menghindarkan situs dari kesalahan kecil yang dapat memengaruhi pengalaman pengguna."
+    ],
+    "references": [
+      {
+        "title": "CoderX: A Local-First, Open-Source AI-Powered Website Builder with Multi-Agent Code Generation",
+        "publisher": "International Journal for Research in Applied Science and Engineering Technology",
+        "year": "2026",
+        "url": "https://doi.org/10.22214/ijraset.2026.80852"
+      },
+      {
+        "title": "From Mock-ups to Code: A Conceptual Synthesis of AI-Driven Automatic Website Generation",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2025",
+        "url": "https://doi.org/10.38124/ijisrt/25nov339"
+      },
+      {
+        "title": "AI: Wealth Builder or Workforce Threat",
+        "publisher": "Регион и мир / Region and the World",
+        "year": "2026",
+        "url": "https://doi.org/10.58587/18292437-2026.1-230"
+      },
+      {
+        "title": "AI auditing: The Broken Bus on the Road to AI Accountability",
+        "publisher": "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+        "year": "2024",
+        "url": "https://doi.org/10.1109/satml59370.2024.00037"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Elementor AI text generation",
+        "Custom CSS code generation with AI",
+        "HTML code generation with AI"
+      ],
+      "supporting": [
+        "Tone adjustment and translation features",
+        "Elementor Pro features and upgrade options"
+      ],
+      "excluded": [
+        "General history of website builders",
+        "Advanced machine learning model training"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Elementor AI can generate text content such as slogans and descriptions based on user prompts.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Elementor AI provides built-in text generation tools within its page builder interface."
+      },
+      {
+        "claim": "Users can generate custom CSS code for website elements using natural language prompts in Elementor.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "The feature allows users to input descriptive prompts which are converted into CSS code by the tool."
+      },
+      {
+        "claim": "Elementor AI will support image generation features in future updates.",
+        "type": "PREDICTIVE",
+        "verdict": "SPECULATIVE",
+        "reason": "While showcased as coming soon in the video, product roadmaps are subject to change by developers."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "8549nfur-Zk",
+        "title": "Elementor AI | This Will Change Everything",
+        "channel": "Ferdy․com | Ferdy Korpershoek",
+        "publishedAt": "2026-12-02T04:30:47Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
     "slug": "cara-kerja-perangkat-keras-komputer-dari-cpu-hingga-ssd-3d-nand",
     "title": "Cara Kerja Perangkat Keras Komputer: Dari CPU hingga SSD 3D NAND",
     "summary": "Artikel ini mengulas arsitektur internal perangkat keras komputer modern, mulai dari pemrosesan sekuensial pada CPU, komputasi paralel masif GPU, hingga mekanisme penyimpanan data pada DRAM dan SSD 3D NAND.",
@@ -193,7 +331,8 @@
       "Mengingat risiko dari strategi dekripsi masa depan tersebut, komunitas keamanan komputer global berpacu dengan waktu untuk merancang Kriptografi Pasca-Kuantum (Post-Quantum Cryptography atau PQC). PQC merujuk pada algoritma kriptografi baru yang dirancang untuk dijalankan pada komputer klasik biasa, tetapi tidak dapat dipecahkan baik oleh komputer klasik maupun komputer kuantum.",
       "Lembaga Standar dan Teknologi Nasional AS (NIST) telah memelopori proses seleksi ketat secara global untuk menetapkan standar algoritma PQC. Pendekatan paling dominan yang terpilih dalam proses ini adalah kriptografi berbasis kisi (lattice-based cryptography).",
       "Kriptografi berbasis kisi menyembunyikan kunci rahasia di dalam struktur geometri titik ruang berdimensi tinggi yang sangat rumit. Memecahkan masalah kisi berarti mencari titik terdekat dalam ruang berdimensi ratusan yang acak—sebuah persoalan matematika yang sangat sulit hingga Algoritma Shor maupun algoritma kuantum lainnya tidak mampu menyelesaikannya secara efisien.",
-      "Proses penggantian fondasi enkripsi global ini merupakan tantangan teknologis raksasa. Setiap server web, aplikasi perbankan, peramban internet, dan infrastruktur kritis di seluruh dunia harus memperbarui protokol enkripsi mereka sebelum komputer kuantum yang praktis benar-benar terwujud."
+      "Proses penggantian fondasi enkripsi global ini merupakan tantangan teknologis raksasa. Setiap server web, aplikasi perbankan, peramban internet, dan infrastruktur kritis di seluruh dunia harus memperbarui protokol enkripsi mereka sebelum komputer kuantum yang praktis benar-benar terwujud.",
+      "Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik."
     ],
     "diagramCaption": "Perbandingan Karakteristik Utama Enkripsi Klasik RSA dan Kriptografi Pasca-Kuantum Berbasis Kisi",
     "diagram": {
@@ -255,6 +394,30 @@
         "publisher": "SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY",
         "year": "2026",
         "url": "https://doi.org/10.51453/3093-3706/2026/1479"
+      },
+      {
+        "title": "Performance Analysis of Post-Quantum Cryptography Algorithms for Digital Signature",
+        "publisher": "Applied Sciences",
+        "year": "2024",
+        "url": "https://doi.org/10.3390/app14124994"
+      },
+      {
+        "title": "A Survey of Cryptographic Algorithms in Cybersecurity: From Classical Methods to Quantum-Resistant Solutions",
+        "publisher": "Shifra",
+        "year": "2023",
+        "url": "https://doi.org/10.70470/shifra/2023/006"
+      },
+      {
+        "title": "Quantum Computing: Algorithms and Applications",
+        "publisher": "J-STAR: Journal of Social & Technological Advanced Research",
+        "year": "2025",
+        "url": "https://rjsaonline.org/index.php/J-STAR/article/view/90"
+      },
+      {
+        "title": "Unlocking the Potential of Quantum Computing: A Comprehensive Review",
+        "publisher": "International Journal For Multidisciplinary Research",
+        "year": "2023",
+        "url": "https://doi.org/10.36948/ijfmr.2023.v05i06.9440"
       }
     ],
     "category": "Keamanan Komputer",
@@ -308,6 +471,13 @@
         "title": "What makes quantum computers SO powerful?",
         "channel": "Veritasium",
         "publishedAt": "2026-12-02T04:30:02Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "e3fz3dqhN44",
+        "title": "Quantum Computers, explained with MKBHD",
+        "channel": "Cleo Abram",
+        "publishedAt": "2026-12-02T04:30:37Z",
         "source": "playlist"
       }
     ],

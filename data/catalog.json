@@ -1,5 +1,595 @@
 [
   {
+    "slug": "bagaimana-recaptcha-membedakan-manusia-dan-bot-hanya-dari-pergerakan",
+    "title": "Bagaimana reCAPTCHA Membedakan Manusia dan Bot Hanya dari Pergerakan Mouse",
+    "summary": "reCAPTCHA membedakan pengguna manusia dari skrip otomatis dengan memantau data telemetri interaksi, seperti pola pergerakan kursor mouse dan jeda waktu sebelum pengeklikan.",
+    "keywords": [
+      "reCAPTCHA",
+      "keamanan siber",
+      "telemetri kursor",
+      "deteksi bot",
+      "uji Turing"
+    ],
+    "lead": "Saat Anda mengklik kotak centang 'I'm not a robot', sebuah sistem keamanan canggih sedang memantau lintasan kursor Anda untuk memastikan bahwa Anda bukan program komputer.",
+    "page1Label": "Pengenalan reCAPTCHA",
+    "page1Heading": "Uji Turing Otomatis di Dunia Digital",
+    "page1Paragraphs": [
+      "reCAPTCHA adalah singkatan dari Completely Automated Public Turing test to tell Computers and Humans Apart. Sistem ini dirancang sebagai benteng pertahanan utama web untuk mencegah skrip otomatis atau bot menyalahgunakan formulir pendaftaran, memapar spam, dan meretas akses situs.",
+      "Meskipun pengguna hanya melihat satu interaksi sederhana berupa centang pada kotak 'I'm not a robot', proses verifikasi yang terjadi di latar belakang melibatkan analisis sistematis terhadap data interaksi fisik pengguna dengan antarmuka peramban."
+    ],
+    "callout": {
+      "title": "Analogi Penjaga Pintu dan Langkah Kaki",
+      "body": "Memverifikasi reCAPTCHA mirip dengan penjaga pintu yang mengenali tamu dari kejanggalan ritme atau keraguan langkah kakinya saat mendekati meja registrasi, bukan sekadar melihat kartu identitas yang ditunjukkan.",
+      "limit": "Analogi ini terbatas karena penjaga pintu fisik mengamati wujud tubuh secara langsung, sementara reCAPTCHA hanya memproses rentetan titik koordinat angka dan stempel waktu dari perangkat input."
+    },
+    "page2Label": "Evolusi Teknologi",
+    "page2Heading": "Dari Teks Terdistorsi ke Analisis Telemetri",
+    "page2Paragraphs": [
+      "Pada masa awal perkembangan internet, sistem tes CAPTCHA mengandalkan gambar kata-kata terdistorsi yang harus diketik ulang oleh pengguna. Metode ini efektif pada zamannya karena algoritma pengenalan karakter komputer belum sepintar penglihatan manusia.",
+      "Seiring meningkatnya kemampuan pembelajaran mesin dalam membaca teks terdistorsi, pengembang memperbarui metode keamanan ini menjadi reCAPTCHA. Pengujian menggeser fokus ke identifikasi objek gambar serta analisis perilaku pengguna yang lebih transparan.",
+      "Perubahan menuju reCAPTCHA versi modern mengeliminasi ketidaknyamanan pengguna dalam mengetik karakter rumit, menggantikannya dengan pengamatan pasif terhadap pola telemetri yang terjadi saat pengguna bernavigasi di halaman web."
+    ],
+    "imageCaption": "Konteks sejarah evolusi antarmuka verifikasi keamanan dari pengenalan teks terdistorsi hingga analisis perilaku pasif pada halaman web.",
+    "page3Label": "Mekanisme Pendeteksian",
+    "page3Heading": "Menganalisis Perilaku Kursor dan Perdebatan Pola Pergerakan",
+    "page3Paragraphs": [
+      "Saat pengguna bergerak mendekati tombol verifikasi, reCAPTCHA mencatat data telemetri interaksi secara instan. Sistem memantau posisi titik awal kursor, kehalusan garis lintasan koordinat, variasi kecepatan, hingga durasi jeda waktu mikro sebelum tombol diklik.",
+      "Tangan manusia yang mengendalikan mouse dipengaruhi oleh kondisi biologis dan saraf, sehingga menghasilkan lintasan kursor yang agak melengkung dengan ketidaksempurnaan berupa variasi kecepatan acak dan getaran mikro (jitter). Kejanggalan alami inilah yang menjadi penanda utama aktivitas organik.",
+      "Meskipun ada pandangan populer bahwa bot selalu menggerakkan kursor dalam garis lurus sempurna sementara manusia selalu bergerak melengkung, hal ini menjadi perdebatan di kalangan peneliti keamanan. Bot sederhana memang mengeksekusi gerakan linier atau terprogram, tetapi bot canggih masa kini sudah mampu mensimulasikan kurva dan getaran halus untuk menyerupai pergerakan manusia."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Pergerakan Kursor: Manusia vs Skrip Bot",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Interaksi Manusia",
+      "leftSteps": [
+        "Lintasan kursor cenderung melengkung alami",
+        "Kecepatan bergerak bervariasi dengan jeda mikro",
+        "Terdapat getaran mikro (jitter) akibat saraf tangan"
+      ],
+      "leftPoints": [
+        {
+          "label": "Lintasan",
+          "desc": "Non-linier akibat keterbatasan biomekanik"
+        },
+        {
+          "label": "Variabel Waktu",
+          "desc": "Jeda dan akselerasi tidak konsisten"
+        }
+      ],
+      "rightTitle": "Interaksi Skrip Bot",
+      "rightSteps": [
+        "Lintasan awal lurus linier (bot sederhana)",
+        "Simulasi kurva buatan (bot canggih)",
+        "Kecepatan perpindahan konstan dan sangat presisi"
+      ],
+      "rightPoints": [
+        {
+          "label": "Lintasan",
+          "desc": "Linier atau hasil perhitungan matematis kaku"
+        },
+        {
+          "label": "Variabel Waktu",
+          "desc": "Terstruktur ketat sesuai baris kode eksekusi"
+        }
+      ]
+    },
+    "page4Label": "Implikasi Masa Depan",
+    "page4Heading": "Esensi Kemanusiaan dan Keamanan Sistem Digital",
+    "page4Paragraphs": [
+      "Perkembangan reCAPTCHA memperlihatkan paradoks menarik dalam dunia komputer: ketidaksempurnaan dan ketidakpastian gerak manusia justru menjadi bukti paling valid atas identitas biologis kita di hadapan mesin.",
+      "Ke depan, perlombaan antara pengembang sistem keamanan dan pembuat bot terus berlanjut hingga ke perangkat seluler. Analisis keamanan kini memperluas jangkauan telemetrinya ke data sensor sentuh dan akselerometer untuk memastikan integritas ekosistem web tetap terjaga."
+    ],
+    "references": [
+      {
+        "title": "A Comparative Analysis of the Effectiveness of Recaptcha V3 against Recaptcha V2, Hidden Fields, and Other Anti-Spam Techniques",
+        "publisher": "International Journal of Information technology and Computer Engineering",
+        "year": "2024",
+        "url": "https://doi.org/10.55529/ijitc.51.1.14"
+      },
+      {
+        "title": "BeCAPTCHA: Behavioral bot detection using touchscreen and mobile sensors benchmarked on HuMIdb",
+        "publisher": "Engineering Applications of Artificial Intelligence",
+        "year": "2020",
+        "url": "https://doi.org/10.1016/j.engappai.2020.104058"
+      },
+      {
+        "title": "reCAPTCHA challenges and the production of the ideal web user",
+        "publisher": "Convergence The International Journal of Research into New Media Technologies",
+        "year": "2022",
+        "url": "https://doi.org/10.1177/13548565221145449"
+      },
+      {
+        "title": "An Object Detection based Solver for Google's Image reCAPTCHA v2",
+        "publisher": "arXiv",
+        "year": "2021",
+        "url": "https://doi.org/10.48550/arxiv.2104.03366"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "ringan",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Definisi dan kepanjangan reCAPTCHA",
+        "Analisis perilaku kursor mouse dalam deteksi bot",
+        "Perbedaan pola pergerakan manusia dan bot"
+      ],
+      "supporting": [
+        "Evolusi tes CAPTCHA dari teks terdistorsi ke kotak centang dan identifikasi gambar",
+        "Filsafat tentang esensi kemanusiaan di era teknologi"
+      ],
+      "excluded": [
+        "Sejarah umum kecerdasan buatan",
+        "Algoritma pembelajaran mesin ChatGPT"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "reCAPTCHA adalah singkatan dari Completely Automated Public Turing test to tell Computers and Humans Apart.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Definisi ini akurat dan sesuai dengan dokumentasi resmi pengembang teknologi tersebut."
+      },
+      {
+        "claim": "Tes kotak centang 'I'm not a robot' memantau perilaku kursor mouse seperti titik awal dan pola pergerakan sebelum tombol diklik.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sistem modern reCAPTCHA menganalisis data telemetri interaksi pengguna termasuk pergerakan kursor dan waktu jeda untuk membedakan bot dari manusia."
+      },
+      {
+        "claim": "Robot selalu menggerakkan kursor mouse dalam garis lurus sempurna sedangkan manusia bergerak melengkung.",
+        "type": "SCIENTIFIC",
+        "verdict": "DEBATED",
+        "reason": "Meskipun bot sederhana sering menunjukkan lintasan linier atau terprogram, bot canggih masa kini dapat mensimulasikan kurva dan jitter mirip manusia untuk mengelabui analisis perilaku."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "rme6PT7-CRI",
+        "title": "Why Can't Robots Check \"I'm Not A Robot\"?",
+        "channel": "Cleo Abram",
+        "publishedAt": "2026-12-02T04:44:59Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "mengapa-hilangnya-matahari-baru-dirasakan-bumi-setelah-8-menit",
+    "title": "Mengapa Hilangnya Matahari Baru Dirasakan Bumi Setelah 8 Menit",
+    "summary": "Penjelasan ilmiah mengapa gravitasi dan cahaya memiliki batas kecepatan yang sama di ruang angkasa, sehingga dampak perubahan posisi atau hilangnya Matahari tidak terjadi secara instan di Bumi.",
+    "keywords": [
+      "kecepatan gravitasi",
+      "kecepatan cahaya",
+      "Teori Relativitas Umum",
+      "orbit Bumi",
+      "gelombang gravitasi"
+    ],
+    "lead": "Banyak yang mengira gravitasi bekerja secara seketika melintasi ruang angkasa, padahal hukum fisika modern menunjukkan bahwa pengaruh gravitasi membutuhkan waktu tempuh tertentu.",
+    "page1Label": "Waktu Tempuh Cahaya",
+    "page1Heading": "Jarak Matahari dan Bumi dalam Skala Waktu",
+    "page1Paragraphs": [
+      "Matahari berada pada jarak rata-rata sekitar 150 juta kilometer dari Bumi. Jarak yang sangat jauh ini membuat cahaya tidak bisa langsung sampai ke mata kita begitu dipancarkan dari permukaannya.",
+      "Berdasarkan perhitungan kecepatan cahaya di ruang hampa yang mencapai sekitar 300.000 kilometer per detik, butuh waktu sekitar 8 menit 20 detik bagi cahaya Matahari untuk mencapai permukaan Bumi. Artinya, ketika kita melihat Matahari di langit siang, kita sebenarnya sedang melihat kondisi Matahari pada 8 menit yang lalu."
+    ],
+    "callout": {
+      "title": "Analogi Batas Kecepatan Kosmik",
+      "body": "Bayangkan Anda menyalakan lampu senter di lapangan gelap gulap; cahaya tidak langsung terlihat di ujung lapangan secara seketika, melainkan merambat memerlukan waktu.",
+      "limit": "Analogi ini kurang menggambarkan kelengkungan ruang-waktu yang menjadi dasar interaksi gravitasi dalam skala astronomi."
+    },
+    "page2Label": "Kecepatan Gravitasi",
+    "page2Heading": "Menyamakan Kecepatan Gravitasi dengan Cahaya",
+    "page2Paragraphs": [
+      "Dalam fisika klasik Newton, gravitasi dianggap bekerja secara instan tanpa batas waktu. Namun, pandangan ini runtuh setelah Albert Einstein merumuskan Teori Relativitas Khusus dan Umum, yang menetapkan bahwa tidak ada informasi atau gangguan fisik di alam semesta yang dapat merambat melebihi kecepatan cahaya.",
+      "Implikasi besar dari teori ini adalah bahwa gelombang gravitasi—riak dalam ruang-waktu yang disebabkan oleh benda bermassa besar yang bergerak—merambat pada kecepatan yang sama persis dengan kecepatan cahaya. Pengamatan modern terhadap penggabungan lubang hitam dan bintang neutron telah mengonfirmasi bahwa kecepatan gravitasi setara dengan kecepatan cahaya.",
+      "Karena prinsip perambatan ini, segala perubahan pada medan gravitasi sebuah benda langit tidak langsung dirasakan oleh objek lain di sekitarnya secara seketika."
+    ],
+    "imageCaption": "Ilustrasi perambatan gelombang gravitasi di ruang-waktu yang bergerak secepat kecepatan cahaya.",
+    "page3Label": "Dampak Jangka Pendek",
+    "page3Heading": "Skenario Hilangnya Matahari Secara Mendadak",
+    "page3Paragraphs": [
+      "Untuk memahami cara kerja batas kecepatan gravitasi ini, para fisikawan sering menggunakan eksperimen pikiran tentang apa yang terjadi jika Matahari tiba-tiba lenyap seketika dari tata surya.",
+      "Banyak orang keliru menduga bahwa Bumi akan langsung terlempar keluar angkasa pada detik yang sama ketika Matahari lenyap. Padahal, berdasarkan Teori Relativitas Umum, informasi bahwa Matahari sudah tidak ada harus merambat terlebih dahulu ke Bumi.",
+      "Karena jaraknya yang membutuhkan waktu tempuh sekitar 8 menit bagi cahaya dan gelombang gravitasi, Bumi akan tetap berada di orbitnya secara normal selama kurang lebih 8 menit setelah Matahari hilang. Baru setelah 8 menit berlalu, efek hilangnya tarikan gravitasi tersebut tiba di Bumi, dan planet kita akan mulai bergerak lurus meninggalkan jalur orbit lamanya.",
+      "Hal ini membuktikan bahwa gravitasi bukanlah gaya tarik gaib yang bekerja secara spontan tanpa batas, melainkan fenomena fisik yang terikat oleh batas kecepatan tertinggi di alam semesta."
+    ],
+    "diagramCaption": "Parameter kunci perambatan gravitasi dan waktu tempuh di tata surya",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "150 Juta km",
+          "label": "Jarak Rata-rata",
+          "note": "Jarak antara pusat Matahari dan Bumi."
+        },
+        {
+          "value": "~8 Menit 20 Detik",
+          "label": "Waktu Tempuh",
+          "note": "Waktu yang dibutuhkan cahaya dan gravitasi mencapai Bumi."
+        },
+        {
+          "value": "300.000 km/s",
+          "label": "Batas Kecepatan",
+          "note": "Kecepatan maksimum perambatan cahaya dan gelombang gravitasi di ruang hampa."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan Teoretis",
+    "page4Heading": "Relevansi Fisika Modern dan Penelitian Lanjutan",
+    "page4Paragraphs": [
+      "Pemahaman mengenai kecepatan perambatan gravitasi mengubah cara pandang manusia terhadap struktur kosmos. Alam semesta diatur oleh hukum-hukum ketat di mana interaksi antar-objek masif tidak pernah terjadi melampaui batas kecepatan cahaya.",
+      "Penelitian lanjutan dalam bidang gravitasi modifikasi dan fisika teoretis terus menguji konsistensi kecepatan gravitasi ini untuk memastikan apakah ada deviasi sekecil apa pun dalam skala galaksi. Hingga saat ini, relativitas umum Einstein tetap menjadi kerangka acuan paling akurat dalam menjelaskan dinamika ruang dan waktu."
+    ],
+    "references": [
+      {
+        "title": "Problems with propagation and time evolution in f(T) gravity",
+        "publisher": "Physical review. D. Particles, fields, gravitation, and cosmology",
+        "year": "2013",
+        "url": "https://doi.org/10.1103/physrevd.88.024019"
+      },
+      {
+        "title": "Beyond General Relativity: Critical Perspectives on Gravitation, Curvature, and Wave Propagation in Modern Physics",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2025",
+        "url": "https://doi.org/10.70593/978-93-49910-00-3"
+      },
+      {
+        "title": "Energy-Conserving Gravity Theory (a-ECG): General Relativity as an Approximation and the Gravity Theory Beyond — v2.1",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.19182205"
+      },
+      {
+        "title": "Loop Quantum Gravity",
+        "publisher": "The frontiers collection",
+        "year": "2006",
+        "url": "https://doi.org/10.1007/978-3-319-55420-4_10"
+      }
+    ],
+    "category": "Astronomi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Waktu tempuh cahaya dari Matahari ke Bumi",
+        "Kecepatan gravitasi sama dengan kecepatan cahaya",
+        "Dampak hilangnya Matahari secara mendadak terhadap orbit Bumi"
+      ],
+      "supporting": [
+        "Teori Relativitas Khusus dan Umum Einstein",
+        "Batas kecepatan maksimum di alam semesta"
+      ],
+      "excluded": [
+        "Mekanisme pembentukan Matahari",
+        "Dampak biologis hilangnya Matahari di Bumi"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Butuh waktu sekitar 8 menit bagi cahaya dari Matahari untuk mencapai Bumi.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Jarak rata-rata Bumi ke Matahari sekitar 150 juta km, dan dengan kecepatan cahaya (~300.000 km/s), waktu tempuhnya sekitar 8 menit 20 detik."
+      },
+      {
+        "claim": "Gravitasi merambat pada kecepatan yang sama dengan kecepatan cahaya di ruang hampa.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Berdasarkan Teori Relativitas Umum Einstein dan pengamatan gelombang gravitasi (seperti GW150914), gelombang gravitasi merambat pada kecepatan cahaya."
+      },
+      {
+        "claim": "Jika Matahari tiba-tiba lenyap, Bumi akan tetap berada di orbitnya selama sekitar 8 menit sebelum terbang ke luar angkasa.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Karena pengaruh gravitasi tidak bersifat instan melainkan merambat pada kecepatan cahaya, perubahan medan gravitasi Matahari baru akan dirasakan Bumi setelah ~8 menit."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ecliptic_with_earth_and_sun_animation.gif/960px-Ecliptic_with_earth_and_sun_animation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Tfr000 (talk) 16:54, 15 March 2012 (UTC)",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Ecliptic_with_earth_and_sun_animation.gif",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "mo4f9uW0HJc",
+        "title": "Gravity travels at the speed of light! 🌌💡 #science #astrophysics #space #astronomy",
+        "channel": "evanthorizon",
+        "publishedAt": "2026-12-02T04:40:52Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "bagaimana-william-herschel-menemukan-cahaya-inframerah-yang-tak-kasat",
+    "title": "Bagaimana William Herschel Menemukan Cahaya Inframerah yang Tak Kasat Mata",
+    "summary": "Pada tahun 1800, astronom William Herschel tidak sengaja menemukan radiasi inframerah saat mengukur suhu warna-warni spektrum matahari menggunakan prisma dan termometer.",
+    "keywords": [
+      "William Herschel",
+      "cahaya inframerah",
+      "spektrum matahari",
+      "radiasi elektromagnetik",
+      "sejarah astronomi"
+    ],
+    "lead": "Saat mencoba mengukur panas dari masing-masing warna spektrum matahari, William Herschel justru menemukan jenis cahaya baru yang tidak bisa dilihat oleh mata manusia.",
+    "page1Label": "Awal Penyelidikan",
+    "page1Heading": "Mencari Tahu Panas Warna Matahari",
+    "page1Paragraphs": [
+      "Pada awal abad ke-19, ilmuwan fisika telah mengetahui bahwa prisma kaca mampu membiaskan cahaya matahari menjadi spektrum warna-warni pelangi. Namun, belum ada eksperimen yang mengukur secara objektif seberapa besar energi panas yang dibawa oleh masing-masing warna tersebut.",
+      "Astronom Inggris kelahiran Jerman, Sir William Herschel, tertarik mempelajari hal tersebut untuk merancang filter pengamatan matahari yang aman bagi matanya. Ia lantas merancang eksperimen ilmiah sederhana namun intuitif menggunakan prisma kaca dan termometer air raksa."
+    ],
+    "callout": {
+      "title": "Konteks Eksperimen Prisma",
+      "body": "Herschel membiaskan sinar matahari di ruang gelap menggunakan prisma kaca, menciptakan pita warna dari ungu hingga merah di atas meja eksperimennya untuk diukur suhunya.",
+      "limit": ""
+    },
+    "page2Label": "Metode Eksperimen 1800",
+    "page2Heading": "Rancangan Termometer dan Kontrol Suhu",
+    "page2Paragraphs": [
+      "Herschel menempatkan termometer berujung sensitif pada tiap warna spektrum tampak—mulai dari ungu, biru, hijau, kuning, hingga merah—untuk mengukur kenaikan suhunya secara cermat.",
+      "Untuk memastikan hasil pengamatannya valid dan tidak dipengaruhi oleh fluktuasi udara luar, Herschel menerapkan metode ilmiah yang ketat. Ia menempatkan termometer kontrol di luar area spektrum warna sebagai pembanding untuk mengukur suhu lingkungan ruangan (ambient temperature).",
+      "Hasil pengamatannya menunjukkan kenaikan suhu secara bertahap dari ujung warna ungu menuju warna merah. Warna merah mencatat kenaikan suhu paling tinggi di antara seluruh warna yang dapat ditangkap mata.",
+      "Penasaran dengan tren kenaikan tersebut, Herschel meletakkan termometer di area yang tampak gelap, persis di luar ujung warna merah. Secara mengejutkan, termometer di luar spektrum tampak itu justru mencatat suhu yang lebih tinggi daripada area warna merah."
+    ],
+    "imageCaption": "Ilustrasi percobaan prisma William Herschel yang menunjukkan pengukuran suhu di luar wilayah spektrum merah tampak.",
+    "page3Label": "Temuan Tak Terduga",
+    "page3Heading": "Radiasi Panas di Luar Spektrum Tampak",
+    "page3Paragraphs": [
+      "Temuan ini membuktikan secara ilmiah keberadaan bentuk radiasi yang membawa energi panas tinggi tetapi sama sekali tidak dapat dilihat oleh mata manusia (unfit for vision).",
+      "Herschel awal mulanya menyebut fenomena ini sebagai 'calorific rays' atau sinar kalor. Ia menyimpulkan bahwa cahaya tampak dan panas radiasi pada dasarnya merupakan bagian dari fenomena sejenis yang saling terikat.",
+      "Eksperimen ini menjadi fondasi awal lahirnya astronomi inframerah dan memperluas pemahaman manusia mengenai spektrum gelombang elektromagnetik."
+    ],
+    "diagramCaption": "Kronologi Penemuan dan Perkembangan Pemahaman Cahaya Inframerah",
+    "diagram": {
+      "type": "timeline",
+      "events": [
+        {
+          "era": "1666",
+          "title": "Pembiasan Spektrum Newton",
+          "desc": "Isaac Newton membuktikan bahwa sinar putih matahari terdiri atas spektrum warna tampak menggunakan prisma kaca."
+        },
+        {
+          "era": "1800",
+          "title": "Eksperimen Suhu Herschel",
+          "desc": "William Herschel mengukur suhu spektrum warna dan mengidentifikasi titik terpanas berada di luar warna merah."
+        },
+        {
+          "era": "1800-an",
+          "title": "Istilah Sinar Kalor",
+          "desc": "Herschel menamai temuan ini sebagai calorific rays sebelum istilah radiasi inframerah diadopsi secara luas."
+        },
+        {
+          "era": "Abad ke-20",
+          "title": "Astronomi Inframerah Modern",
+          "desc": "Inframerah dikonfirmasi sebagai radiasi elektromagnetik dengan panjang gelombang lebih panjang dari cahaya tampak."
+        }
+      ]
+    },
+    "page4Label": "Dampak bagi Sains",
+    "page4Heading": "Membuka Jendela Baru Memahami Alam Semesta",
+    "page4Paragraphs": [
+      "Eksperimen Herschel membuktikan bahwa spektrum yang dapat ditangkap mata manusia hanyalah porsi kecil dari keseluruhan radiasi elektromagnetik di alam semesta. Wilayah inframerah mencakup panjang gelombang yang berada persis di atas spektrum warna merah.",
+      "Prinsip deteksi inframerah yang ditemukan Herschel kini dimanfaatkan dalam berbagai teknologi modern, mulai dari instrumen termometri radiasi presisi tinggi hingga teleskop antariksa canggih seperti James Webb yang mengamati galaksi purba melalui pancaran gelombang inframerah."
+    ],
+    "references": [
+      {
+        "title": "Design and Realisation of High Accuracy Emissivity Measurement Instruments for Radiation Thermometry",
+        "publisher": "White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",
+        "year": "2019",
+        "url": "https://etheses.whiterose.ac.uk/28197/1/Chengxi%20Zhu%20-%20Thesis.pdf"
+      },
+      {
+        "title": "The Use of Infrared Thermometry for Determining the Temperature of Cooked Chicken Products",
+        "publisher": "Digital Repository at the University of Maryland (University of Maryland College Park)",
+        "year": "2009",
+        "url": "https://doi.org/10.13016/m2omb4-u7gt"
+      },
+      {
+        "title": "SURGERY BY INFRARED VISION",
+        "publisher": "Revista de Engenharia Térmica",
+        "year": "2004",
+        "url": "https://doi.org/10.5380/reterm.v3i1.3480"
+      },
+      {
+        "title": "Dielectric Grating Integrated Hg1-xCdxTe (Mercury Cadmium Telluride) Infrared Photodetectors for High Operating Temperature",
+        "publisher": "VCU Scholars Compass (Virginia Commonwealth University)",
+        "year": "2026",
+        "url": "https://scholarscompass.vcu.edu/etd/8508"
+      }
+    ],
+    "category": "Astronomi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Eksperimen prisma William Herschel dengan spektrum matahari",
+        "Penggunaan termometer untuk mengukur suhu warna cahaya",
+        "Penemuan wilayah di luar spektrum merah yang memiliki suhu lebih tinggi (inframerah)"
+      ],
+      "supporting": [
+        "Sejarah perkembangan astronomi inframerah",
+        "Sifat radiasi elektromagnetik yang tak kasat mata"
+      ],
+      "excluded": [
+        "Aplikasi modern termografi inframerah secara mendalam",
+        "Kalkulasi mekanika kuantum foton inframerah"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "William Herschel menemukan cahaya inframerah dengan meletakkan termometer di luar warna merah pada spektrum cahaya matahari dari prisma.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pada tahun 1800, Herschel melakukan eksperimen menggunakan termometer dan prisma, menemukan bahwa suhu tertinggi berada di luar ujung warna merah spektrum cahaya tampak."
+      },
+      {
+        "claim": "Termometer kontrol yang diletakkan di luar area warna spektrum digunakan sebagai pembanding untuk mengukur suhu lingkungan (ambient temperature).",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Praktik ilmiah standar Herschel mencakup penggunaan termometer kontrol untuk memperhitungkan perubahan suhu ruangan selama percobaan."
+      },
+      {
+        "claim": "Inframerah digambarkan sebagai cahaya yang tidak dapat dilihat oleh mata manusia (unfit for vision).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Inframerah adalah radiasi elektromagnetik dengan panjang gelombang di luar batas spektrum tampak mata manusia."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/William_Herschel01.jpg/960px-William_Herschel01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Lemuel Francis Abbott",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:William_Herschel01.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "nlbdTe0cqS8",
+        "title": "How was the Light which we can't see Discovered? 🤯 w/ Neil deGrasse Tyson",
+        "channel": "Astrochat",
+        "publishedAt": "2026-12-02T04:41:30Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "jejak-dinasti-pallava-dan-bukti-ilmiah-di-balik-legenda-kuil-pantai",
+    "title": "Jejak Dinasti Pallava dan Bukti Ilmiah di Balik Legenda Kuil Pantai Mahabalipuram",
+    "summary": "Meneliti sejarah arsitektur batu monolitik Mahabalipuram serta fakta ilmiah di balik legenda kuil yang tenggelam di Teluk Bengal.",
+    "keywords": [
+      "Mahabalipuram",
+      "Dinasti Pallava",
+      "Kuil Pantai",
+      "Tsunami 2004",
+      "Arkeologi Bawah Air"
+    ],
+    "lead": "Terletak di pesisir Tamil Nadu, kompleks monumen kuno Mahabalipuram menyimpan warisan arsitektur batu luar biasa yang memicu perdebatan panjang antara sejarah nyata dan legenda bawah air.",
+    "page1Label": "Pengantar Situs Warisan Dunia",
+    "page1Heading": "Mahabalipuram dan Warisan Dinasti Pallava",
+    "page1Paragraphs": [
+      "Mahabalipuram terletak di pantai Coromandel di Teluk Bengal dan telah diakui sebagai Situs Warisan Dunia oleh UNESCO. Kawasan ini terkenal secara global karena kekayaan arsitektur kunonya yang merefleksikan keemasan masa lalu.",
+      "Situs ini dipenuhi dengan kuil potong batu dan struktur monolitik yang dibangun ribuan tahun lalu, tepatnya pada abad ke-7 hingga ke-8 Masehi. Pembangunan masif ini diprakarsai oleh para penguasa dari dinasti Pallava yang menguasai wilayah pesisir India selatan."
+    ],
+    "callout": {
+      "title": "Konteks Sejarah Utama",
+      "body": "Seluruh monumen dan relief di Mahabalipuram dipahat langsung dari batu granit utuh tanpa menggunakan struktur balok sambungan, menjadikannya pencapaian teknik sipil dan seni pahat yang luar biasa pada masanya.",
+      "limit": ""
+    },
+    "page2Label": "Konteks Zaman dan Tsunami",
+    "page2Heading": "Dampak Tsunami 2004 pada Arkeologi Bawah Air",
+    "page2Paragraphs": [
+      "Selain kemegahan arsitekturnya di daratan, kawasan ini menyimpan narasi turun-temurun yang dikenal sebagai legenda Tujuh Pagoda. Legenda tersebut menyatakan bahwa terdapat enam kuil lain yang berdiri megah di dekat pantai sebelum akhirnya tenggelam di telan ombak.",
+      "Peristiwa dramatis terjadi pada bulan Desember 2004 ketika tsunami besar melanda Samudra Hindia. Saat gelombang surut dengan cepat, kekuatan alam tersebut secara tidak sengaja menyingkap sisa-sisa struktur batu dan dinding kuno yang tersembunyi di dasar laut.",
+      "Penemuan pasca-tsunami ini memicu ketertarikan para arkeolog kelautan untuk melakukan investigasi lebih mendalam. Survei bawah air kemudian mengonfirmasi keberadaan fondasi batu, balok runtuh, dan dinding terendam di lepas pantai Mahabalipuram."
+    ],
+    "imageCaption": "Sisa-sisa struktur batu kuno di lepas pantai Mahabalipuram yang terungkap akibat surutnya air laut setelah tsunami 2004.",
+    "page3Label": "Adu Bukti dan Hipotesis",
+    "page3Heading": "Membedah Fakta Ilmiah dan Legenda Tujuh Pagoda",
+    "page3Paragraphs": [
+      "Meskipun catatan penjelajah Eropa dan cerita rakyat masa lalu sering menyebutkan keberadaan tujuh pagoda, para ilmuwan dan arkeolog bersikap hati-hati dalam menarik kesimpulan. Klaim bahwa ada enam kuil utuh yang tenggelam masih menjadi subjek perdebatan akademis.",
+      "Studi geologis dan arkeologis menunjukkan bahwa wilayah pesisir ini memang mengalami dinamika permukaan tanah dan kenaikan muka air laut sejak abad ke-8 Masehi. Fenomena pengangkatan dan penurunan daratan pesisir (coastal uplift and subsidence) berperan besar dalam mengubah bentang alam setempat.",
+      "Oleh karena itu, struktur bawah air yang ditemukan kemungkinan besar merupakan bagian dari pelabuhan kuno, kompleks gudang, atau struktur pelengkap, alih-alih sisa enam kuil utuh seperti yang digambarkan dalam kisah romantis legenda lokal."
+    ],
+    "diagramCaption": "Klasifikasi Bukti Arkeologis dan Status Klaim Legendaris",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Terverifikasi",
+      "confirmed": [
+        "Keberadaan Kuil Pantai dan monumen monolitik sebagai Situs Warisan Dunia UNESCO",
+        "Pembangunan situs oleh dinasti Pallava pada abad ke-7 dan ke-8 Masehi",
+        "Penemuan sisa struktur batu dan dinding di dasar laut pasca-tsunami 2004"
+      ],
+      "debatedTitle": "Klaim yang Diperdebatkan",
+      "debated": [
+        "Keberadaan enam kuil utuh tambahan yang tenggelam sesuai legenda Tujuh Pagoda",
+        "Luas sebenarnya dari kota pelabuhan kuno yang hilang di bawah ombak Teluk Bengal"
+      ]
+    },
+    "page4Label": "Kesimpulan dan Masa Depan",
+    "page4Heading": "Menjaga Warisan Pesisir dari Perubahan Lingkungan",
+    "page4Paragraphs": [
+      "Penelitian lanjutan di Mahabalipuram membuktikan bahwa arkeologi pesisir memerlukan pendekatan multidisiplin yang menggabungkan sejarah teks, geologi kuarter, dan penyelaman bawah air. Kombinasi metode ini membantu memisahkan antara mitos budaya dan realitas geologis masa lampau.",
+      "Upaya pelestarian situs ini kini tidak hanya berfokus pada monumen di daratan, tetapi juga perlindungan warisan budaya bawah air yang rentan terhadap abrasi dan perubahan iklim global. Dengan dokumentasi ilmiah yang akurat, Mahabalipuram tetap menjadi jendela penting untuk memahami peradaban maritim India kuno."
+    ],
+    "references": [
+      {
+        "title": "8th century coastal uplift in Peninsular India – The Shore Temple at Mahabalipuram, Tamil Nadu",
+        "publisher": "Quaternary International",
+        "year": "2022",
+        "url": "https://doi.org/10.1016/j.quaint.2022.02.014"
+      },
+      {
+        "title": "Archaeological Heritage of Tamil Nadu: Mahabalipuram",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.18185250"
+      }
+    ],
+    "category": "Arkeologi",
+    "complexity": "ringan",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Kuil Pantai Mahabalipuram",
+        "Arsitektur batu monolitik",
+        "Legenda Tujuh Pagoda"
+      ],
+      "supporting": [
+        "Dampak tsunami 2004 terhadap penemuan arkeologi bawah air",
+        "Dinasti Pallava"
+      ],
+      "excluded": [
+        "Sejarah mercusuar modern di dekatnya",
+        "Pariwisata umum India selatan"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Mahabalipuram terletak di pantai Coromandel di Teluk Bengal dan merupakan Situs Warisan Dunia UNESCO.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Situs kelompok monumen di Mahabalipuram memang diakui sebagai Situs Warisan Dunia UNESCO dan terletak di pesisir Tamil Nadu."
+      },
+      {
+        "claim": "Situs ini terkenal dengan kuil potong batu dan struktur monolitik yang berasal dari ribuan tahun lalu.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Monumen-monumen batu di Mahabalipuram dibangun oleh dinasti Pallava pada abad ke-7 dan ke-8 Masehi."
+      },
+      {
+        "claim": "Terdapat legenda Tujuh Pagoda, di mana enam kuil lainnya dikatakan tenggelam di bawah ombak.",
+        "type": "HISTORICAL",
+        "verdict": "DEBATED",
+        "reason": "Meskipun legenda lokal dan catatan penjelajah Eropa menyebutkan tujuh pagoda, bukti bawah air masih terbatas dan diperdebatkan apakah benar ada enam kuil utuh yang tenggelam."
+      },
+      {
+        "claim": "Setelah tsunami tahun 2004, gelombang yang surut mengungkap sisa-sisa struktur dan kuil batu di dasar laut.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Survei arkeologi bawah air pasca-tsunami 2004 di lepas pantai Mahabalipuram menemukan sisa-sisa struktur batu kuno dan dinding."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shore_Temple_01.jpg/960px-Shore_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Bernard Gagnon",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Shore_Temple_01.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "yMec8H2A4So",
+        "title": "The Secret Archaeologists dismissed as folklore",
+        "channel": "History Piece",
+        "publishedAt": "2026-12-02T04:40:16Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
     "slug": "memahami-perbedaan-kecepatan-suara-stasiun-luar-angkasa-dan-cahaya",
     "title": "Memahami Perbedaan Kecepatan Suara, Stasiun Luar Angkasa, dan Cahaya",
     "summary": "Eksplorasi perbandingan kecepatan dari Mach 1 hingga kecepatan cahaya, termasuk kecepatan orbit Stasiun Luar Angkasa Internasional (ISS).",

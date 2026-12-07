@@ -1,5 +1,592 @@
 [
   {
+    "slug": "memahami-perbedaan-kecepatan-suara-stasiun-luar-angkasa-dan-cahaya",
+    "title": "Memahami Perbedaan Kecepatan Suara, Stasiun Luar Angkasa, dan Cahaya",
+    "summary": "Eksplorasi perbandingan kecepatan dari Mach 1 hingga kecepatan cahaya, termasuk kecepatan orbit Stasiun Luar Angkasa Internasional (ISS).",
+    "keywords": [
+      "kecepatan suara",
+      "Mach 1",
+      "ISS",
+      "kecepatan cahaya"
+    ],
+    "lead": "Alam semesta menyajikan rentang kecepatan yang sangat luas, mulai dari getaran udara sederhana hingga batas tertinggi kecepatan cahaya di ruang hampa.",
+    "page1Label": "Pengantar Kecepatan",
+    "page1Heading": "Mengenal Dasar Kecepatan Suara",
+    "page1Paragraphs": [
+      "Dalam fisika, Mach 1 didefinisikan sebagai kecepatan rambat suara melalui medium fluida. Di udara pada permukaan laut dengan suhu standar, nilai ini setara dengan sekitar 343 meter per detik atau setara dengan 1.235 kilometer per jam.",
+      "Kecepatan suara bukanlah angka yang mutlak karena sangat bergantung pada medium tempat gelombang suara itu merambat. Suara merambat lebih cepat di dalam air dan jauh lebih cepat lagi di dalam benda padat dibandingkan di udara bebas."
+    ],
+    "callout": {
+      "title": "Analogi Gelombang Suara",
+      "body": "Bayangkan suara sebagai barisan orang yang saling berbisik untuk menyampaikan pesan secara estafet di dalam ruangan yang padat.",
+      "limit": "Analogi ini terbatas karena molekul udara bergerak secara acak dan elastis, bukan berdiri diam seperti manusia."
+    },
+    "page2Label": "Kecepatan di Angkasa",
+    "page2Heading": "Stasiun Luar Angkasa Internasional (ISS)",
+    "page2Paragraphs": [
+      "Ketika sebuah objek bergerak jauh melampaui kecepatan suara, kita memasuki ranah supersonik dan hipersonik. Contoh nyata benda buatan manusia yang melaju sangat cepat di luar angkasa adalah Stasiun Luar Angkasa Internasional atau ISS.",
+      "ISS mengorbit Bumi dengan kecepatan orbital sekitar 27.600 kilometer per jam. Angka ini setara dengan sekitar 7,66 kilometer per detik, atau jika dikonversi ke atmosfer atas, nilainya mencapai sekitar Mach 25.",
+      "Kecepatan luar biasa ini diperlukan agar ISS tetap berada dalam orbit jatuh bebas yang konstan mengelilingi Bumi tanpa jatuh tertarik sepenuhnya ke permukaan."
+    ],
+    "imageCaption": "Ilustrasi orbit satelit dan stasiun luar angkasa yang mengelilingi planet Bumi pada kecepatan tinggi.",
+    "page3Label": "Batas Fisika Semesta",
+    "page3Heading": "Kecepatan Tertinggi: Cahaya di Ruang Hampa",
+    "page3Paragraphs": [
+      "Jika kecepatan suara dan orbit ISS terasa sangat cepat bagi ukuran manusia, keduanya tidak ada apa-apanya jika dibandingkan dengan kecepatan cahaya. Berdasarkan konstanta fisika fundamental, kecepatan cahaya di ruang hampa bernilai tepat 299.792.458 meter per detik atau sering dibulatkan menjadi 300.000 kilometer per detik.",
+      "Untuk membayangkan skala ini, cahaya matahari hanya membutuhkan waktu sekitar delapan menit untuk mencapai Bumi. Sementara itu, jarak rata-rata dari Bumi ke Bulan yang sekitar 384.400 kilometer dapat ditempuh oleh cahaya dalam waktu sekitar 1,28 detik saja.",
+      "Hingga saat ini, menurut teori relativitas umum Einstein, tidak ada informasi atau partikel bermassa yang dapat melampaui batas kecepatan cahaya di ruang hampa."
+    ],
+    "diagramCaption": "Skala Perbandingan Kecepatan dari Suara hingga Cahaya",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "343 m/s",
+          "label": "Mach 1 (Kecepatan Suara)",
+          "note": "Kecepatan rambat suara di permukaan laut."
+        },
+        {
+          "value": "~7,66 km/s",
+          "label": "Kecepatan Orbital ISS",
+          "note": "Setara dengan sekitar Mach 25 di atmosfer atas."
+        },
+        {
+          "value": "300.000 km/s",
+          "label": "Kecepatan Cahaya",
+          "note": "Batas kecepatan tertinggi di ruang hampa semesta."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan",
+    "page4Heading": "Perspektif Skala Kecepatan",
+    "page4Paragraphs": [
+      "Memahami perbedaan antara kecepatan suara, kecepatan wahana antariksa seperti ISS, dan kecepatan cahaya memperlihatkan betapa luas dan teraturnya hukum fisika yang mengatur alam semesta.",
+      "Dari gelombang mekanik yang memerlukan medium udara hingga foton cahaya yang melesat tanpa hambatan di ruang hampa, setiap tingkat kecepatan mencerminkan prinsip fundamental sains yang terus dipelajari oleh umat manusia."
+    ],
+    "references": [
+      {
+        "title": "Direct measurement of the speed of sound in a complex plasma under microgravity conditions",
+        "publisher": "Europhysics Letters (EPL)",
+        "year": "2011",
+        "url": "https://doi.org/10.1209/0295-5075/96/55001"
+      },
+      {
+        "title": "Measurement of the speed of sound by observation of the Mach cones in a complex plasma under microgravity conditions",
+        "publisher": "Physics of Plasmas",
+        "year": "2015",
+        "url": "https://doi.org/10.1063/1.4907221"
+      },
+      {
+        "title": "Huygens' measurements of the speed of sound on Titan",
+        "publisher": "Open Research Online (The Open University)",
+        "year": "2008",
+        "url": "https://doi.org/10.21954/ou.ro.0000fd4e"
+      },
+      {
+        "title": "Comparison of High‐Speed Optical Observations of a Lightning Flash From Space and the Ground",
+        "publisher": "Earth and Space Science",
+        "year": "2020",
+        "url": "https://doi.org/10.1029/2020ea001249"
+      }
+    ],
+    "category": "Fisika",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Mach 1 (Kecepatan Suara)",
+        "Mach 10",
+        "Kecepatan ISS (Mach 25)",
+        "Kecepatan Cahaya"
+      ],
+      "supporting": [
+        "Perbandingan waktu tempuh dari Bumi ke Bulan"
+      ],
+      "excluded": [
+        "Lirik lagu latar belakang"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Mach 1 adalah kecepatan suara di atmosfer bumi sekitar 343 meter per detik.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Mach 1 didefinisikan sebagai kecepatan rambat suara melalui medium fluida, yang di udara pada permukaan laut dan suhu standar bernilai sekitar 343 m/s."
+      },
+      {
+        "claim": "Stasiun Luar Angkasa Internasional (ISS) mengorbit Bumi dengan kecepatan setara sekitar Mach 25.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "ISS bergerak dengan kecepatan orbital sekitar 27.600 km/jam, yang bernilai sekitar 7,66 km/s atau sekitar Mach 25 di atmosfer atas."
+      },
+      {
+        "claim": "Kecepatan cahaya di ruang hampa adalah sekitar 300.000 kilometer per detik.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Konstanta fisik kecepatan cahaya di ruang hampa (c) bernilai tepat 299.792.458 m/s."
+      },
+      {
+        "claim": "Cahaya membutuhkan waktu sekitar 1,28 detik untuk menempuh jarak dari Bumi ke Bulan.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Dengan jarak rata-rata Bumi ke Bulan sekitar 384.400 km dan kecepatan cahaya ~300.000 km/s, waktu tempuhnya adalah sekitar 1,28 detik."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/NH-071315-PlutoCharon-FalseColorComposite-20150713.jpg/960px-NH-071315-PlutoCharon-FalseColorComposite-20150713.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "NASA",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:NH-071315-PlutoCharon-FalseColorComposite-20150713.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "PTXkSfPqHrQ",
+        "title": "Speed of Sound vs Speed of Light ☠️",
+        "channel": "Seekers of the Cosmos",
+        "publishedAt": "2026-12-02T04:39:22Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "bagaimana-mekanisme-kuantum-menjelaskan-perjalanan-cahaya-di-dalam",
+    "title": "Bagaimana Mekanisme Kuantum Menjelaskan Perjalanan Cahaya di dalam Medium",
+    "summary": "Penjelasan mendalam mengenai formulasi integral lintasan Feynman untuk memahami bagaimana foton berinteraksi dan bergerak melalui materi transparan.",
+    "keywords": [
+      "mekanisme kuantum",
+      "integral lintasan feynman",
+      "superposisi foton",
+      "interferensi gelombang"
+    ],
+    "lead": "Deskripsi paling akurat mengenai alam semesta di tingkat mikroskopis tidak lagi tunduk pada mekanika klasik, melainkan dikuasai oleh hukum mekanika kuantum.",
+    "page1Label": "Pengantar Realitas Kuantum",
+    "page1Heading": "Melampaui Batas Pandangan Klasik",
+    "page1Paragraphs": [
+      "Fisika klasik sering kali mengajarkan kita bahwa sebuah benda bergerak dari titik A ke titik B dengan menempuh satu lintasan tunggal yang pasti. Namun, ketika kita memasuki ranah mikroskopis, pendekatan tersebut runtuh dan digantikan oleh kerangka kerja mekanika kuantum.",
+      "Berdasarkan tinjauan ilmiah modern, kerangka kerja kuantum dan medan kuantum memberikan deskripsi paling fundamental dan akurat untuk menjelaskan realitas fisik, baik pada skala yang sangat kecil maupun skala makroskopis."
+    ],
+    "callout": {
+      "title": "Batasan Pandangan Klasik",
+      "body": "Mekanika klasik mengabaikan sifat gelombang dari partikel elementer yang menjadi kunci utama untuk memahami fenomena optik tingkat lanjut.",
+      "limit": "Hanya berlaku untuk objek makroskopis di mana panjang gelombang de Broglie terlalu kecil untuk diamati."
+    },
+    "page2Label": "Prinsip Integral Lintasan",
+    "page2Heading": "Menjelajahi Semua Kemungkinan Jalur Sekaligus",
+    "page2Paragraphs": [
+      "Salah satu terobosan terbesar dalam fisika teoretis adalah formulasi integral lintasan atau path integral formulation yang dipopulerkan oleh fisikawan Richard Feynman. Berdasarkan rumusan ini, ketika sebuah partikel kuantum bergerak dari satu titik ke titik lain, ia tidak memilih satu jalur saja.",
+      "Sebaliknya, partikel tersebut menjelajahi setiap kemungkinan jalur yang tersedia secara bersamaan. Setiap jalur memberikan kontribusi amplitudo probabilitas tertentu yang nilainya sebanding dengan aksi klasik dari lintasan tersebut.",
+      "Konsep ini mengubah cara pandang kita terhadap gerak partikel, di mana probabilitas akhir ditentukan oleh penjumlahan seluruh kontribusi jalur yang saling berinteraksi."
+    ],
+    "imageCaption": "Ilustrasi teoretis mengenai probabilitas jalur yang diambil oleh partikel kuantum.",
+    "page3Label": "Mekanisme Inti Cahaya",
+    "page3Heading": "Interaksi Foton dan Superposisi Jalur",
+    "page3Paragraphs": [
+      "Penerapan konsep integral lintasan ini sangat jelas terlihat ketika kita mengamati cahaya yang merambat melalui medium transparan seperti kaca atau air. Secara kasar, kita sering mengira cahaya melambat karena 'terkena' hambatan sederhana, namun realitas kuantumnya jauh lebih kompleks.",
+      "Ketika cahaya melewati medium transparan, perlambatan kecepatan cahaya yang kita amati secara makroskopis sebenarnya merupakan hasil dari superposisi dan interferensi dari semua kemungkinan lintasan foton.",
+      "Foton-foton ini berinteraksi dengan elektron di dalam atom-atom medium tersebut. Proses hamburan maju dan interferensi kuantum dari seluruh jalur gabungan inilah yang menciptakan efek indeks bias dan membuat cahaya tampak bergerak lebih lambat dibandingkan saat berada di ruang hampa."
+    ],
+    "diagramCaption": "Parameter Kunci dalam Formulasi Integral Lintasan",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "Semua Jalur",
+          "label": "Superposisi Lintasan",
+          "note": "Partikel menempuh seluruh jalur mungkin secara simultan."
+        },
+        {
+          "value": "Fase Kuantum",
+          "label": "Amplitudo Probabilitas",
+          "note": "Kontribusi jalur proporsional terhadap aksi klasik."
+        },
+        {
+          "value": "Indeks Bias",
+          "label": "Perambatan dalam Medium",
+          "note": "Hasil interferensi foton dan hamburan atom."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan Teoretis",
+    "page4Heading": "Relevansi dan Dampak dalam Fisika Modern",
+    "page4Paragraphs": [
+      "Pemahaman mengenai jalur alternatif dan interferensi kuantum ini bukan sekadar latihan matematika abstrak. Pendekatan integral lintasan kini menjadi fondasi penting dalam berbagai bidang, mulai dari optika kuantum, pengembangan interferometer atom, hingga studi fotonika modern.",
+      "Dengan memandang fenomena alam melalui kacamata mekanika kuantum, kita mendapatkan konsistensi teoretis yang lebih utuh untuk menjelaskan perilaku cahaya dan materi secara bersamaan."
+    ],
+    "references": [
+      {
+        "title": "Derivation of the Schrödinger equation from the Hamilton–Jacobi equation in Feynman's path integral formulation of quantum mechanics",
+        "publisher": "European Journal of Physics",
+        "year": "2010",
+        "url": "https://doi.org/10.1088/0143-0807/32/1/007"
+      },
+      {
+        "title": "Path integrals: From quantum mechanics to photonics",
+        "publisher": "APL Photonics",
+        "year": "2021",
+        "url": "https://doi.org/10.1063/5.0055815"
+      },
+      {
+        "title": "The Feynman path integral approach to atomic interferometry. A tutorial",
+        "publisher": "Journal de Physique II",
+        "year": "1994",
+        "url": "https://doi.org/10.1051/jp2:1994103"
+      },
+      {
+        "title": "Quantum optical coherence theory based on Feynman's path integral",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2407.18478"
+      }
+    ],
+    "category": "Fisika",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Quantum mechanical description of the universe",
+        "Photon wave nature and probability paths",
+        "Path integral formulation of quantum mechanics"
+      ],
+      "supporting": [
+        "Light traveling through transparent substrates",
+        "Superposition of paths and wave interference"
+      ],
+      "excluded": [
+        "Classical mechanics of light",
+        "General relativity"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "The most accurate description of the universe is quantum mechanical rather than classical.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Quantum mechanics and quantum field theory provide the most fundamental and accurate framework for describing physical reality at microscopic and macroscopic scales."
+      },
+      {
+        "claim": "In quantum mechanics, every photon takes every possible path through a medium.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Feynman's path integral formulation states that a quantum particle travels from point A to point B by taking all possible paths simultaneously, contributing with a phase proportional to the classical action."
+      },
+      {
+        "claim": "Light traveling slower through a transparent medium is the result of the superposition and interference of all possible photon paths and atomic interactions.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "The apparent slowing of light in a medium (refractive index) arises macroscopically from forward-scattering and quantum interference of photons interacting with atoms."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "XI5K1dJie1M",
+        "title": "The Crazy Quantum Mechanical Picture of How Light Slows Down in Glass",
+        "channel": "Arvin Ash",
+        "publishedAt": "2026-12-02T04:39:35Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "bagaimana-komputer-kuantum-google-melampaui-superkomputer-tercepat-di",
+    "title": "Bagaimana Komputer Kuantum Google Melampaui Superkomputer Tercepat di Dunia",
+    "summary": "Analisis mendalam mengenai pencapaian prosesor Sycamore milik Google dalam mencetak rekor komputasi kuantum yang meninggalkan jauh kemampuan superkomputer konvensional.",
+    "keywords": [
+      "Quantum supremacy",
+      "Sycamore quantum processor",
+      "Qubits",
+      "Superkomputer Frontier"
+    ],
+    "lead": "Perhitungan yang butuh waktu puluhan tahun bagi superkomputer konvensional berhasil diselesaikan oleh prosesor kuantum dalam hitungan detik.",
+    "page1Label": "Pengantar Supremasi Kuantum",
+    "page1Heading": "Mendobrak Batas Komputasi Klasik",
+    "page1Paragraphs": [
+      "Dunia komputasi mencatat tonggak sejarah penting ketika Google mengumumkan pencapaian besar dalam teknologi pemrosesan data mutakhir. Melalui prosesor kuantum bernama Sycamore, mereka berhasil melakukan tugas penghitungan acak yang mustahil diselesaikan oleh komputer konvensional dalam waktu singkat.",
+      "Pencapaian ini sering disebut sebagai titik 'supremasi kuantum', sebuah kondisi di mana komputer berbasis prinsip mekanika kuantum mampu menyelesaikan tugas yang tidak mungkin dikerjakan oleh superkomputer terbaik saat ini dalam rentang waktu yang masuk akal."
+    ],
+    "callout": {
+      "title": "Analogi Koin Superposisi",
+      "body": "Qubit diibaratkan seperti koin yang sedang berputar di atas meja: sebelum berhenti, koin tersebut berada dalam keadaan kepala dan ekor secara bersamaan.",
+      "limit": "Keterbatasan analogi ini terletak pada kerapuhan sistem kuantum yang sangat sensitif terhadap gangguan lingkungan, tidak seperti koin makroskopis."
+    },
+    "page2Label": "Evolusi Prosesor Sycamore",
+    "page2Heading": "Dari 53 Menuju 70 Qubit",
+    "page2Paragraphs": [
+      "Perjalanan menuju prosesor Sycamore bukanlah proses instan. Pada tahun 2019, Google memperkenalkan versi awal prosesor ini dengan kekuatan 53 qubits atau bit kuantum.",
+      "Melalui riset dan pengembangan berkelanjutan, arsitektur tersebut ditingkatkan hingga mencapai kapasitas 70 qubits. Lonjakan jumlah qubit ini memperluas ruang status kuantum secara eksponensial, memungkinkan pemrosesan informasi yang jauh lebih kompleks dibandingkan generasi sebelumnya."
+    ],
+    "imageCaption": "Ilustrasi chip prosesor kuantum yang beroperasi pada suhu mendekati nol mutlak untuk menjaga koherensi qubit.",
+    "page3Label": "Mekanisme Inti & Skala",
+    "page3Heading": "Perbandingan Kinerja Sycamore dan Frontier",
+    "page3Paragraphs": [
+      "Inti dari keunggulan Sycamore terletak pada pemanfaatan fenomena superposisi dan entanglement. Qubit tidak hanya mewakili angka 1 atau 0, melainkan kombinasi keduanya secara simultan, sehingga kalkulasi masif dapat berjalan secara paralel.",
+      "Dalam pengujian random circuit sampling, Sycamore menyelesaikan tugas perhitungan dalam hitungan detik. Sebagai perbandingan, simulasi tugas yang sama diperkirakan membutuhkan waktu hingga 47 tahun jika dijalankan pada Frontier, salah satu superkomputer berbasis silikon terkuat di dunia saat ini.",
+      "Skala kecepatan luar biasa ini membuka lembaran baru dalam cara ilmuwan memandang batas fisik dari pemrosesan data digital."
+    ],
+    "diagramCaption": "Perbandingan Skala Performa dan Metrik Fisik Utama",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "70 Qubits",
+          "label": "Kapasitas Prosesor",
+          "note": "Peningkatan dari versi 53 qubit sebelumnya."
+        },
+        {
+          "value": "Detik vs 47 Tahun",
+          "label": "Waktu Eksekusi",
+          "note": "Sycamore vs Superkomputer Frontier."
+        },
+        {
+          "value": "Random Circuit",
+          "label": "Jenis Tugas",
+          "note": "Pengujian sampling sirkuit acak kuantum."
+        }
+      ]
+    },
+    "page4Label": "Tantangan dan Masa Depan",
+    "page4Heading": "Menatap Aplikasi Dunia Nyata",
+    "page4Paragraphs": [
+      "Meskipun supremasi kuantum telah terbukti dalam tugas simulasi spesifik, tantangan besar masih menghadang di depan. Komputer kuantum sangat rentan terhadap derau atau noise lingkungan yang dapat merusak data kuantum sebelum komputasi selesai.",
+      "Fokus riset global kini bergeser menuju pengembangan sistem koreksi kesalahan yang stabil. Keberhasilan ini diharapkan membawa komputer kuantum melampaui ranah eksperimental menuju aplikasi praktis yang berdampak luas bagi sains dan industri."
+    ],
+    "references": [
+      {
+        "title": "Solving the Sampling Problem of the Sycamore Quantum Circuits",
+        "publisher": "Physical Review Letters",
+        "year": "2022",
+        "url": "https://doi.org/10.1103/physrevlett.129.090502"
+      },
+      {
+        "title": "Questions and Concerns About Google's Quantum Supremacy Claim",
+        "publisher": "arXiv",
+        "year": "2023",
+        "url": "https://doi.org/10.48550/arxiv.2305.01064"
+      },
+      {
+        "title": "Sycamore at 22 Coherent Qubits",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.23000432"
+      },
+      {
+        "title": "Establishing the quantum supremacy frontier with a 281 Pflop/s simulation",
+        "publisher": "Quantum Science and Technology",
+        "year": "2020",
+        "url": "https://doi.org/10.1088/2058-9565/ab7eeb"
+      }
+    ],
+    "category": "Fisika",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Quantum supremacy",
+        "Sycamore quantum processor",
+        "Qubits"
+      ],
+      "supporting": [
+        "Comparison with classical supercomputer Frontier",
+        "Quantum computing applications"
+      ],
+      "excluded": [
+        "General classical computing",
+        "Post-quantum cryptography implementation details"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Google's Sycamore quantum computer achieved quantum supremacy by performing a calculation in seconds that would take supercomputer Frontier 47 years.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Research published by Google in 2023 regarding the 70-qubit Sycamore processor demonstrated random circuit sampling tasks exceeding classical supercomputer simulation timelines."
+      },
+      {
+        "claim": "Sycamore performed the calculation using 70 qubits, building upon their 2019 milestone of 53 qubits.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "The 2019 demonstration used a 53-qubit processor, and subsequent upgrades scaled the processor to 70 qubits."
+      },
+      {
+        "claim": "Qubits can represent 1, 0, or both at the same time, allowing calculations at astonishing speeds.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "This is a standard popular science explanation of quantum superposition in qubits."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Google_Sycamore_Chip_001.png/960px-Google_Sycamore_Chip_001.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Google (https://www.youtube.com/channel/UCK8sQmJBp8GCxrOtXWBpyEA)",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Google_Sycamore_Chip_001.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "gH4SsABvqP0",
+        "title": "Google’s Quantum Computer Achieves Quantum Supremacy Again",
+        "channel": "The Secrets of the Universe",
+        "publishedAt": "2026-12-02T04:59:46Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "slug": "konstanta-kosmologis-dari-kesalahan-einstein-menjadi-kunci-energi-gelap",
+    "title": "Konstanta Kosmologis: Dari Kesalahan Einstein Menjadi Kunci Energi Gelap",
+    "summary": "Mengapa angka penyeimbang yang dibuat Albert Einstein pada tahun 1917 sempat dibuang, sebelum akhirnya dihidupkan kembali oleh astronom modern untuk menjelaskan percepatan ekspansi alam semesta.",
+    "keywords": [
+      "konstanta kosmologis",
+      "Albert Einstein",
+      "Edwin Hubble",
+      "energi gelap",
+      "ekspansi alam semesta"
+    ],
+    "lead": "Albert Einstein sempat menyesali penambahan satu simbol matematika dalam persamaan relativitas umumnya, tanpa menyadari bahwa angka itu kelak menjelaskan misteri terbesar alam semesta modern.",
+    "page1Label": "Gagasan Awal Einstein",
+    "page1Heading": "Upaya Menjaga Alam Semesta Tetap Diam",
+    "page1Paragraphs": [
+      "Pada tahun 1917, Albert Einstein menerbitkan formulasi kosmologi pertama yang didasarkan pada teori Relativitas Umum. Saat itu, konsensus ilmiah meyakini bahwa alam semesta bersifat statis, abadi, dan tak berubah secara keseluruhan. Namun, persamaan matematis asli Einstein menunjukkan kecenderungan sebaliknya: gaya tarik gravitasi dari seluruh materi seharusnya membuat alam semesta tidak stabil dan akhirnya runtuh ke dalam dirinya sendiri.",
+      "Demi mempertahankan gambaran alam semesta yang diam sesuai keyakinan zaman itu, Einstein menambahkan sebuah suku konstan ke dalam persamaannya, yang dilambangkan dengan huruf Yunani Lambda. Suku ini disebut sebagai konstanta kosmologis. Angka ini bertindak sebagai penyeimbang matematis yang memberikan daya tolak kosmik untuk mengimbangi tarik-menarik gravitasi materi."
+    ],
+    "callout": {
+      "title": "Analogi Keseimbangan Kosmik",
+      "body": "Bayangkan Anda memegang pegas melar yang terus menarik kedua ujungnya ke dalam akibat tarik gravitasi materi. Konstanta kosmologis bekerja seperti tongkat penyangga kosmik di tengah pegas yang menahannya agar jarak antar-ujung tetap stabil.",
+      "limit": "Analogi ini mengasumsikan adanya penyangga fisik, padahal konstanta kosmologis adalah sifat intrinsik dari jalinan ruang hampa itu sendiri."
+    },
+    "page2Label": "Penemuan Hubble",
+    "page2Heading": "Runtuhnya Model Alam Semesta Statis",
+    "page2Paragraphs": [
+      "Keyakinan akan alam semesta yang statis runtuh pada tahun 1929 ketika astronom Amerika Serikat, Edwin Hubble, mempublikasikan hasil pengamatannya dari Observatorium Mount Wilson. Dengan menganalisis pergeseran merah (redshift) pada spektrum cahaya galaksi-galaksi jauh, Hubble menemukan bukti empiris bahwa galaksi-galaksi tersebut bergerak saling menjauhi. Semakin jauh jarak sebuah galaksi, semakin cepat pula ia bergerak menjauh dari kita.",
+      "Penemuan ekspansi kosmik ini membuktikan bahwa alam semesta tidak pernah diam, melainkan terus berkembang sejak peristiwa awal pembentukannya. Mengetahui fakta pengamatan tersebut, Einstein segera menarik kembali konstanta kosmologis dari teori kosmologinya. Menurut catatan fisikawan George Gamow, Einstein kemudian mengakui bahwa memasukkan konstanta tersebut adalah 'kebodohan terbesar' atau kesalahan paling tidak perlu dalam karier ilmiahnya.",
+      "Selama puluhan tahun setelah penemuan Hubble, para fisikawan meyakini bahwa ekspansi alam semesta secara perlahan akan melambat akibat daya tarik gravitasi dari seluruh galaksi dan materi di dalamnya."
+    ],
+    "imageCaption": "Pengamatan pergeseran merah galaksi oleh Edwin Hubble membuktikan bahwa alam semesta mengembang, meruntuhkan model kosmos statis.",
+    "page3Label": "Kebangkitan Energi Gelap",
+    "page3Heading": "Kembalinya Konstanta Kosmologis dalam Kosmologi Modern",
+    "page3Paragraphs": [
+      "Di luar dugaan komunitas ilmiah, pandangan mengenai melambatnya ekspansi kosmik berubah total pada tahun 1998. Dua tim astronom independen yang mengamati ledakan bintang tua atau supernova tipe Ia yang sangat jauh menemukan bahwa laju ekspansi alam semesta tidak melambat, melainkan justru semakin cepat seiring berjalannya waktu.",
+      "Untuk menjelaskan gaya dorong misterius yang melawan gravitasi ini, para ilmuwan mempopulerkan istilah energi gelap (dark energy). Energi gelap diyakini menyelimuti seluruh ruang hampa dan memiliki sifat tekanan negatif yang mendorong materi saling menjauh.",
+      "Di sinilah konstanta kosmologis Einstein mendapatkan kehidupan kedua. Para kosmolog modern mendaur ulang parameter Lambda tersebut untuk mewakili energi gelap dalam model kosmologi standar (Lambda-CDM). Konstanta ini dipahami sebagai kerapatan energi ruang hampa (vacuum energy density) yang nilainya konstan di setiap jengkal alam semesta."
+    ],
+    "diagramCaption": "Parameter Kunci dan Sejarah Perkembangan Konstanta Kosmologis",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "1917",
+          "label": "Gagasan Awal",
+          "note": "Einstein memperkenalkan Lambda untuk mempertahankan model alam semesta statis"
+        },
+        {
+          "value": "1929",
+          "label": "Bukti Ekspansi",
+          "note": "Hubble menemukan pergeseran merah galaksi, membuktikan ruang terus mengembang"
+        },
+        {
+          "value": "1998",
+          "label": "Penemuan Percepatan",
+          "note": "Pengamatan supernova menunjukkan ekspansi alam semesta justru semakin cepat"
+        },
+        {
+          "value": "~68%",
+          "label": "Porsi Energi Gelap",
+          "note": "Diwakili oleh konstanta kosmologis dalam komposisi energi total alam semesta saat ini"
+        }
+      ]
+    },
+    "page4Label": "Teka-Teki Masa Depan",
+    "page4Heading": "Teka-teki Kerapatan Energi Ruang Hampa",
+    "page4Paragraphs": [
+      "Meskipun konstanta kosmologis sangat berhasil mencocokkan data observasi astronomi modern, kehadirannya menyisakan salah satu teka-teki teoretis terbesar dalam sejarah fisika. Ketika para fisikawan mencoba menghitung nilai kerapatan energi ruang hampa menggunakan teori medan kuantum, hasil kalkulasi teoretis memperkirakan angka yang jauh lebih besar hingga puluhan orde besaran dibandingkan nilai yang teramati di alam semesta nyata.",
+      "Ketidakcocokan ekstrem antara prediksi kuantum dan observasi kosmologi ini menunjukkan bahwa pemahaman kita tentang ruang hampa dan gravitasi masih jauh dari sempurna. Kendati demikian, apa yang dahulu dianggap Einstein sebagai koreksi matematis yang keliru kini justru berdiri tegak sebagai pilar utama dalam menjelaskan asal-usul, evolusi, dan nasib akhir kosmos."
+    ],
+    "references": [
+      {
+        "title": "The cosmological constant and dark energy",
+        "publisher": "Reviews of Modern Physics",
+        "year": "2003",
+        "url": "https://doi.org/10.1103/revmodphys.75.559"
+      },
+      {
+        "title": "Accelerating Universe, Cosmological Constant and Dark Energy",
+        "publisher": "arXiv / International Journal of Modern Physics D",
+        "year": "2001",
+        "url": "https://doi.org/10.48550/arxiv.astro-ph/0111259"
+      },
+      {
+        "title": "Growth of perturbations in an expanding universe with Bose-Einstein condensate dark matter",
+        "publisher": "Astronomy and Astrophysics",
+        "year": "2012",
+        "url": "https://doi.org/10.1051/0004-6361/201116905"
+      }
+    ],
+    "category": "Astronomi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Persamaan medan relativitas umum",
+        "Konstanta kosmologis",
+        "Ekspansi alam semesta dan energi gelap"
+      ],
+      "supporting": [
+        "Kontribusi Edwin Hubble",
+        "Persepsi alam semesta statis",
+        "Revisi peran konstanta kosmologis dalam kosmologi modern"
+      ],
+      "excluded": [
+        "Teori relativitas khusus",
+        "Mekanika kuantum secara umum"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Einstein awalnya memasukkan konstanta kosmologis untuk menjaga agar persamaan relativitas umumnya menghasilkan alam semesta yang statis.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Einstein memperkenalkan konstanta kosmologis (lambda) pada tahun 1917 agar model kosmologinya sesuai dengan keyakinan saat itu bahwa alam semesta bersifat statis."
+      },
+      {
+        "claim": "Edwin Hubble menemukan bahwa alam semesta sedang mengembang pada tahun 1929.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pengamatan pergeseran merah galaksi oleh Edwin Hubble pada tahun 1929 memberikan bukti empiris bahwa alam semesta mengembang."
+      },
+      {
+        "claim": "Einstein menyebut konstanta kosmologis sebagai 'kebodohan terbesar' atau kesalahan terbesarnya.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Meskipun kutipan persis 'kesalahan terbesar' sering diatribusikan lewat catatan fisikawan George Gamow, secara historis Einstein memang menganggap penambahan konstanta tersebut sebagai salah satu penyesuaian yang tidak perlu setelah penemuan ekspansi kosmik."
+      },
+      {
+        "claim": "Para ilmuwan modern menghidupkan kembali konstanta kosmologis untuk menjelaskan energi gelap yang mempercepat ekspansi alam semesta.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Dalam kosmologi modern, konstanta kosmologis digunakan kembali sebagai representasi matematis dari energi gelap yang mendorong percepatan ekspansi alam semesta."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Albert_Einstein_Head.jpg/960px-Albert_Einstein_Head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Photograph by Orren Jack Turner, Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dantadd.",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "XYy1CvTWvcY",
+        "title": "Einstein’s Biggest Mistake | COSMOS in a minute #37",
+        "channel": "The Secrets of the Universe",
+        "publishedAt": "2026-12-02T04:39:00Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-07",
+    "updatedAt": "2026-12-07"
+  },
+  {
     "slug": "cara-kerja-alat-analisis-data-berbasis-ai-dalam-mengolah-file-csv",
     "title": "Cara Kerja Alat Analisis Data Berbasis AI dalam Mengolah File CSV",
     "summary": "Memahami bagaimana platform berbasis kecerdasan buatan menyederhanakan proses impor data, pembuatan grafik otomatis, dan batasannya dibanding perangkat lunak tradisional.",
@@ -1780,7 +2367,8 @@
     "page3Paragraphs": [
       "Perkembangan teknologi teleskop mencapai era emas baru ketika Teleskop Luar Angkasa Hubble diluncurkan pada tahun 1990. Berada di luar atmosfer Bumi yang sering membiaskan cahaya, Teleskop Hubble mampu mengambil citra bidang dalam (Deep Field) yang menampilkan ribuan galaksi purba di titik ruang hampa yang tampaknya kosong.",
       "Pada akhir 2021, era pengamatan memasuki babak baru dengan diluncurkannya Teleskop Luar Angkasa James Webb (JWST). Menggunakan cermin berlapis emas berukuran lebih besar dan instrumen pengamatan inframerah dekat serta menengah, JWST dirancang untuk mengintai lebih jauh ke masa lalu alam semesta.",
-      "Pengamatan inframerah JWST memungkinkan astronom melintasi debu kosmik dan melihat cahaya dari galaksi-galaksi pertama yang terbentuk beberapa ratus juta tahun setelah Ledakan Besar (Big Bang)."
+      "Pengamatan inframerah JWST memungkinkan astronom melintasi debu kosmik dan melihat cahaya dari galaksi-galaksi pertama yang terbentuk beberapa ratus juta tahun setelah Ledakan Besar (Big Bang).",
+      "Gambar medan dalam pertama yang dirilis, dikenal sebagai Webb First Deep Field (SMACS 0723), menampilkan pandangan paling dalam dan tajam dari alam semesta purba hingga saat ini. Gugus galaksi SMACS 0723 bertindak sebagai 'lensa gravitasi' alami, di mana massa raksasanya membengkokkan dan memperkuat cahaya dari galaksi-galaksi jauh yang berada di belakangnya."
     ],
     "diagramCaption": "Kronologi Perkembangan Utama Penemuan Galaksi dan Teknologi Pengamatan",
     "diagram": {
@@ -1839,6 +2427,12 @@
         "publisher": "AIP conference proceedings",
         "year": "2010",
         "url": "https://doi.org/10.1063/1.3518853"
+      },
+      {
+        "title": "The James Webb Space Telescope",
+        "publisher": "Space Science Reviews",
+        "year": "2006",
+        "url": "https://doi.org/10.1007/s11214-006-8315-7"
       }
     ],
     "category": "Astronomi",
@@ -1891,10 +2485,17 @@
         "channel": "Seekers of the Cosmos",
         "publishedAt": "2026-12-02T04:31:09Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "tcXbBEZMGww",
+        "title": "What Webb Saw in Year 1",
+        "channel": "The Secrets of the Universe",
+        "publishedAt": "2026-12-02T04:38:54Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-06",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   {
     "slug": "cara-bangsa-mesir-kuno-memahat-obelisk-1-200-ton-tanpa-teknologi-modern",

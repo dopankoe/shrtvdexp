@@ -1,5 +1,651 @@
 [
   {
+    "slug": "cara-kerja-kabel-bawah-laut-dalam-mengalirkan-data-internet-global",
+    "title": "Cara Kerja Kabel Bawah Laut dalam Mengalirkan Data Internet Global",
+    "summary": "Sebagian besar lalu lintas internet antarbenua bergantung pada kabel serat optik dasar laut yang mampu mentransmisikan data lintas samudra hanya dalam hitungan milidetik.",
+    "keywords": [
+      "kabel laut",
+      "serat optik",
+      "transmisi data",
+      "latensi jaringan",
+      "infrastruktur internet"
+    ],
+    "lead": "Meski teknologi satelit berkembang pesat, hampir seluruh komunikasi digital antarbenua masih mengalir melalui urat-urat kaca serat optik yang terbentang di dasar samudra.",
+    "page1Label": "Infrastruktur Global",
+    "page1Heading": "Tulang Punggung Tersembunyi Internet Dunia",
+    "page1Paragraphs": [
+      "Banyak orang membayangkan bahwa koneksi internet antarbenua sebagian besar ditransmisikan secara nirkabel melalui satelit di ruang angkasa. Namun kenyataannya, sekitar 99% data internet internasional bergantung sepenuhnya pada jaringan kabel serat optik bawah laut yang terbentang di dasar samudra.",
+      "Kabel-kabel ini menghubungkan pusat data global dengan bandwidth yang sangat besar dan latensi yang jauh lebih rendah ketimbang jaringan nirkabel satelit. Tanpa keberadaan infrastruktur bawah laut ini, akses data antarnegara akan mengalami kelambatan yang signifikan."
+    ],
+    "callout": {
+      "title": "Analogi Jalan Tol Kaca Bertingkat",
+      "body": "Pengiriman data melalui kabel laut mirip dengan meluncurkan truk-truk kargo mini dalam bentuk pulsa cahaya melalui lorong kaca kedap udara tanpa hambatan lalu lintas.",
+      "limit": "Analogi ini menyederhanakan proses fisik pembiasan gelombang elektromagnetik dan pengikisan intensitas cahaya seiring jarak tempuh."
+    },
+    "page2Label": "Perkembangan & Fisika",
+    "page2Heading": "Dari Telegraf 1858 hingga Serat Optik Modern",
+    "page2Paragraphs": [
+      "Teknologi transmisi data dasar laut memiliki akar sejarah yang panjang. Pada tahun 1858, kabel telegraf transatlantik pertama berhasil digelar untuk menghubungkan Eropa dan Amerika Utara. Keterbatasan teknologi saat itu membuat pengiriman pesan ucapan selamat sepanjang 98 kata antara Ratu Victoria dan Presiden AS James Buchanan membutuhkan waktu hingga 16 jam.",
+      "Bandingkan dengan kabel serat optik modern yang memanfaatkan prinsip pemantulan internal sempurna di dalam serat kaca silika. Transmisi data dari Shanghai ke Los Angeles sepanjang belasan ribu kilometer kini dapat menempuh perjalanan hanya dalam waktu sekitar 0,2 detik atau 150 hingga 200 milidetik.",
+      "Kendati cahaya bergerak sangat cepat—sekitar 200.000 kilometer per detik di dalam serat kaca—sinyal optik tetap mengalami atenuasi atau pelemahan seiring bertambahnya jarak. Oleh sebab itu, kabel serat optik bawah laut dilengkapi dengan perangkat penguat sinyal (repeater) setiap beberapa puluh kilometer untuk meregenerasi daya cahaya."
+    ],
+    "imageCaption": "Struktur kabel laut modern memperlihatkan lapisan pelindung luar yang tebal untuk melindungi inti serat optik di dasar samudra.",
+    "page3Label": "Mekanisme Transmisi",
+    "page3Heading": "Bagaimana Paket Data Dipecah, Diteruskan, dan Diarahkan",
+    "page3Paragraphs": [
+      "Sebelum meluncur ke dasar samudra, informasi digital dipecah oleh protokol jaringan menjadi jutaan paket data kecil. Masing-masing paket diberi label berisi alamat IP asal, alamat tujuan, serta nomor urut agar dapat disusun kembali secara presisi di tempat tujuan.",
+      "Router di stasiun pendaratan pantai bertindak sebagai pengarah lalu lintas. Perangkat ini memeriksa header setiap paket dan menentukan rute optik paling efisien. Laser kemudian merubah sinyal biner menjadi denyut cahaya yang dipancarkan ke serat optik.",
+      "Selama melintasi dasar laut, repeater optik secara konstan memperkuat gelombang foton tanpa perlu mengubahnya menjadi sinyal listrik. Hal ini memastikan transmisi data berlangsung stabil meskipun menempuh jarak ribuan kilometer.",
+      "Apabila terdapat paket data yang hilang atau rusak akibat gangguan sinyal, mekanisme pengulangan otomatis pada protokol TCP akan meminta pemancar untuk mengirimkan kembali paket spesifik tersebut tanpa mengganggu paket lainnya."
+    ],
+    "diagramCaption": "Perbandingan Evolusi Transmisi Data Bawah Laut (1858 vs Modern)",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Kabel Telegraf Transatlantik (1858)",
+      "leftSteps": [
+        "Pesan diubah menjadi Kode Morse",
+        "Arus listrik lemah dikirim via kawat tembaga",
+        "Sinyal diterima dan ditranskripsi manual"
+      ],
+      "leftPoints": [
+        {
+          "label": "Kapasitas",
+          "desc": "Beberapa kata per jam"
+        },
+        {
+          "label": "Waktu Tempuh",
+          "desc": "16 jam untuk 98 kata"
+        },
+        {
+          "label": "Media Transmisi",
+          "desc": "Kawat tembaga berisolasi gutta-percha"
+        }
+      ],
+      "rightTitle": "Kabel Serat Optik Bawah Laut Modern",
+      "rightSteps": [
+        "Data dipecah menjadi paket-paket IP",
+        "Laser memancarkan pulsa cahaya ke serat kaca",
+        "Repeater memperkuat sinyal di dasar laut",
+        "Router menyusun kembali paket di tujuan"
+      ],
+      "rightPoints": [
+        {
+          "label": "Kapasitas",
+          "desc": "Ratusan Terabit per detik (Tbps)"
+        },
+        {
+          "label": "Waktu Tempuh",
+          "desc": "~0,2 detik (Shanghai ke LA)"
+        },
+        {
+          "label": "Media Transmisi",
+          "desc": "Serat kaca silika ultra-murni"
+        }
+      ]
+    },
+    "page4Label": "Ketahanan & Masa Depan",
+    "page4Heading": "Kerentanan Fisik dan Pengembangan Rute Baru",
+    "page4Paragraphs": [
+      "Meskipun terletak di kedalaman ribuan meter, jaringan kabel bawah laut rentan terhadap bahaya fisik. Akitivitas komersial seperti jangkar kapal pukat, aktivitas gempa bumi tektonik, serta longsoran bawah laut merupakan penyebab utama rusaknya jalur transmisi ini.",
+      "Proses perbaikan kabel terputus membutuhkan kapal perbaikan khusus yang melacak lokasi kerusakan, mengangkat kabel dari dasar laut, lalu menyambungkan serat kaca seukuran helai rambut dengan tingkat presisi mikron sebelum diturunkan kembali.",
+      "Untuk meningkatkan keandalan, para peneliti dan konsorsium teknologi kini terus mengembangkan jalur redundansi baru, termasuk eksplorasi rute melintasi Samudra Arktik untuk memotong jalur latensi antara Asia dan Eropa."
+    ],
+    "references": [
+      {
+        "title": "Submarine Cables",
+        "publisher": "Cambridge University Press eBooks",
+        "year": "2026",
+        "url": "https://doi.org/10.1017/9781009651110"
+      },
+      {
+        "title": "Calypso’s Voyage: Charting Traceroute Paths to Submarine Cables",
+        "publisher": "ACM Internet Measurement Conference (IMC)",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3777912.3809135"
+      },
+      {
+        "title": "GEOGRAPHY OF THE GLOBAL SUBMARINE FIBER-OPTIC CABLE NETWORK: THE CASE FOR ARCTIC OCEAN SOLUTIONS",
+        "publisher": "Geographical Review",
+        "year": "2020",
+        "url": "https://doi.org/10.1080/00167428.2020.1773266"
+      },
+      {
+        "title": "Digital Disasters: The Macroeconomic Costs of Submarine Cable Breaks",
+        "publisher": "SSRN Electronic Journal",
+        "year": "2026",
+        "url": "https://doi.org/10.2139/ssrn.6349818"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Transmisi data global melalui kabel optik bawah laut",
+        "Enkripsi dan pemecahan data menjadi paket-paket digital",
+        "Peran router dalam meneruskan paket data jaringan"
+      ],
+      "supporting": [
+        "Perbandingan kecepatan dengan kabel telegraf transatlantik tahun 1858",
+        "Struktur fisik kabel serat optik bawah laut",
+        "Penanganan paket data yang hilang dan mekanisme pengulangan"
+      ],
+      "excluded": [
+        "Konstruksi satelit komunikasi luar angkasa",
+        "Detail perangkat keras komputer di tingkat komponen silikon"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sekitar 99% data antar benua ditransmisikan melalui kabel bawah laut, bukan satelit.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Mayoritas besar komunikasi global dan trafik internet memang bergantung pada jaringan kabel serat optik bawah laut karena kapasitas bandwidth yang jauh lebih tinggi dan latensi lebih rendah dibandingkan satelit."
+      },
+      {
+        "claim": "Transmisi data dari Shanghai ke Los Angeles melalui kabel serat optik bawah laut dapat menempuh jarak ribuan kilometer dalam waktu sekitar 0,2 detik.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Kecepatan propagasi cahaya dalam serat kaca sekitar 200.000 km/detik, sehingga perjalanan lintas samudra sepanjang belasan ribu kilometer memakan waktu ratusan milidetik (orde 150-200 ms termasuk pemrosesan jaringan)."
+      },
+      {
+        "claim": "Kabel serat optik bawah laut modern dilengkapi dengan perangkat penguat sinyal (repeater) setiap beberapa puluh kilometer karena cahaya melemah saat merambat.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Atenuasi (atenuasi sinyal optik) terjadi seiring jarak dalam serat kaca, sehingga repeater optik diperlukan untuk meregenerasi sinyal agar tetap terbaca di tujuan jarak jauh."
+      },
+      {
+        "claim": "Kabel telegraf transatlantik pertama pada tahun 1858 membutuhkan waktu 16 jam untuk mengirimkan pesan sebanyak 98 kata.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Catatan sejarah mencatat pengiriman pesan ucapan selamat antara Ratu Victoria dan Presiden AS James Buchanan pada tahun 1858 memakan waktu berjam-jam karena keterbatasan teknologi telegraf awal."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "Harry Robert Kempe (section author)",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "OesG7uzvSJA",
+        "title": "The Photo Your Mom Just Sent Is 4,000 m Under the Pacific 🌊 How a Photo Crosses the World in 0.2 s",
+        "channel": "Practical life Wisdom",
+        "publishedAt": "2026-12-08T03:04:49Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "mengapa-industri-ai-mulai-kehabisan-teks-manusia-untuk-melatih-model",
+    "title": "Mengapa Industri AI Mulai Kehabisan Teks Manusia untuk Melatih Model Bahasa",
+    "summary": "Model bahasa besar modern mengonsumsi puluhan triliun token data dari internet, mendekati batas total teks publik yang pernah ditulis manusia.",
+    "keywords": [
+      "kelangkaan data",
+      "model bahasa besar",
+      "data sintetis",
+      "Epoch AI",
+      "LLM"
+    ],
+    "lead": "Perkembangan pesat kecerdasan buatan kini membentur tembok tak terduga: persediaan teks publik di internet yang ditulis manusia hampir habis dilahap oleh model bahasa besar.",
+    "page1Label": "Batas Konsumsi Data",
+    "page1Heading": "Laju Konsumsi Teks yang Melampaui Pertumbuhan Teks Manusia",
+    "page1Paragraphs": [
+      "Dalam beberapa tahun terakhir, pengembangan model bahasa besar (large language model atau LLM) sangat mengandalkan peningkatan skala data. Untuk membuat sistem AI mampu memahami konteks tata bahasa, pengetahuan umum, hingga penalaran rumit, para peneliti memberi makan model tersebut dengan miliaran hingga ribuan miliar potongan kata yang disebut token. Token merupakan unit dasar berupa kata atau fragmen kata yang diproses oleh algoritma pembelajaran mesin.",
+      "Namun, tuntutan kapasitas model modern meningkat jauh lebih cepat daripada kemampuan manusia dalam menghasilkan tulisan baru di dunia digital. Pengembang kecerdasan buatan kini tidak hanya menyerap artikel berita dan ensiklopedia, tetapi juga forum diskusi, dokumen publik, serta berbagai repositori ilmiah demi memenuhi kebutuhan pelatihan."
+    ],
+    "callout": {
+      "title": "Analogi Perpustakaan dan Mesin Penyerap Teks",
+      "body": "Bayangkan seluruh teks publik di internet sebagai perpustakaan raksasa yang dibangun manusia selama puluhan tahun. Model AI beraksi seperti mesin pembaca super cepat yang melahap ribuan buku setiap jam. Ketika seluruh isi perpustakaan selesai dibaca, mesin tersebut kehabisan bahan baru untuk dipelajari.",
+      "limit": "Analogi ini hanya menggambarkan keterbatasan volume bahan bacaan, bukan cara AI menghitung probabilitas statistik kata."
+    },
+    "page2Label": "Estimasi Ketersediaan Data",
+    "page2Heading": "Perhitungan Cadangan Teks Manusia di Dunia Digital",
+    "page2Paragraphs": [
+      "Lembaga riset Epoch AI memperkirakan total volume teks publik yang pernah ditulis manusia dan dapat diakses untuk pelatihan AI berada pada kisaran 300 triliun token. Angka ini mencakup seluruh situs web terbuka, buku digital, artikel ilmiah, dan arsip publik yang ada di jagat maya saat ini.",
+      "Di sisi lain, konsumsi token oleh model kecerdasan buatan generasi terbaru meroket secara drastis. Model-model mutakhir seperti Meta Llama 3.1 dan Alibaba Qwen3 telah menggunakan puluhan triliun token hanya untuk satu siklus pelatihan. Jika tren peningkatan skala ini berlanjut tanpa hambatan, para peneliti memperkirakan cadangan data teks berkualitas tinggi buatan manusia akan sepenuhnya habis dieksploitasi dalam waktu dekat."
+    ],
+    "imageCaption": "Ketersediaan data teks terbuka manusia mulai mendekati ambang jenuh seiring masifnya pelatihan model AI generasi baru.",
+    "page3Label": "Strategi Data Sintetis",
+    "page3Heading": "Beralih ke Data Sintetis dan Pelatihan Berbasis Pembuktian",
+    "page3Paragraphs": [
+      "Menghadapi ancaman kelangkaan data alami, industri kecerdasan buatan mulai mengadopsi pendekatan baru. Salah satu solusi utama adalah pembuatan data sintetis, yaitu teks yang dihasilkan secara otomatis oleh model AI yang lebih murni untuk melatih model lainnya.",
+      "Selain data sintetis umum, pengembang AI semakin mengandalkan skenario latihan mandiri berbasis domain terpuji seperti kode pemrograman dan matematika. Dalam domain ini, kebenaran suatu jawaban dapat diverifikasi secara objektif oleh komputer melalui kompilasi kode atau pembuktian rumus matematika, sehingga AI dapat belajar secara mandiri tanpa risiko menyerap bias informasi manusia.",
+      "Strategi berbasis pembuktian objektif ini memungkinkan model untuk terus mengasah kemampuan bernalar dan memecahkan masalah kompleks, meskipun pasokan teks naratif buatan manusia di internet tidak lagi bertambah secara signifikan."
+    ],
+    "diagramCaption": "Perbandingan Sumber Data Pelatihan AI: Data Alami Manusia vs Data Sintetis Terverifikasi",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Data Teks Manusia (Alami)",
+      "leftSteps": [
+        "Pengumpulan dari Web & Buku",
+        "Pembersihan Teks & Filtering",
+        "Pelatihan Model LLM"
+      ],
+      "leftPoints": [
+        {
+          "label": "Batas Volume",
+          "desc": "Terbatas ~300 triliun token publik"
+        },
+        {
+          "label": "Tantangan",
+          "desc": "Mengandung kebiasan, kebisingan, dan duplikasi"
+        }
+      ],
+      "rightTitle": "Data Sintetis & Pembuktian Logika",
+      "rightSteps": [
+        "Penjanaan Teks oleh AI",
+        "Verifikasi Kode/Matematika",
+        "Umpan Balik & Pelatihan Mandiri"
+      ],
+      "rightPoints": [
+        {
+          "label": "Batas Volume",
+          "desc": "Tidak terbatas dan dapat diperbanyak"
+        },
+        {
+          "label": "Keunggulan",
+          "desc": "Tersaring ketat lewat verifikasi sistem matematika & kode"
+        }
+      ]
+    },
+    "page4Label": "Arah Masa Depan AI",
+    "page4Heading": "Shift Paradigma dari Kuantitas ke Efisiensi Pembelajaran",
+    "page4Paragraphs": [
+      "Fenomena kelangkaan data teks publik ini menandai akhir dari era penambahan data mentah secara membabi buta. Industri kini bergeser dari sekadar menambah kuantitas data menuju efisiensi arsitektur dan peningkatan kualitas data pelatihan.",
+      "Riset masa depan tidak lagi berfokus pada seberapa banyak teks yang bisa diunduh dari internet, melainkan bagaimana melatih kecerdasan buatan agar mampu bernalar secara mandiri dengan jumlah data yang lebih efisien dan terverifikasi."
+    ],
+    "references": [
+      {
+        "title": "Will we run out of data? Limits of LLM scaling based on human-generated data",
+        "publisher": "International Conference on Machine Learning",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2211.04325"
+      },
+      {
+        "title": "Beyond Data Moore’s Law: Towards Sustainable Scaling of Foundation Models",
+        "publisher": "Preprints.org",
+        "year": "2025",
+        "url": "https://doi.org/10.20944/preprints202511.1245.v1"
+      },
+      {
+        "title": "Scaling Laws in Generative AI: How Model Size and Data Influence Performance and Cost",
+        "publisher": "International Journal of Science and Research (IJSR)",
+        "year": "2025",
+        "url": "https://doi.org/10.21275/sr25727102615"
+      },
+      {
+        "title": "Legal Considerations in the Use of Synthetic Data for AI Development and Finetuning: The Case of LLMs4EU",
+        "publisher": "Language Resources and Evaluation Conference (LREC)",
+        "year": "2026",
+        "url": "https://doi.org/10.63317/3vwisn8odtmp"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Kapasitas teks publik internet yang dapat dibaca AI",
+        "Konsumsi token oleh model bahasa besar (LLM)",
+        "Solusi data sintetis dan pembelajaran berbasis masalah"
+      ],
+      "supporting": [
+        "Estimasi Epoch AI tentang volume data teks manusia",
+        "Perbandingan konsumsi token model seperti Llama 3.1 dan Qwen3"
+      ],
+      "excluded": [
+        "Arsitektur jaringan saraf tiruan secara mendalam",
+        "Aspek legal hak cipta data pelatihan"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Epoch AI memperkirakan total teks publik yang ditulis manusia mencapai sekitar 300 triliun token.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Perkiraan dari lembaga riset Epoch AI menempatkan estimasi ketersediaan data teks publik manusia pada kisaran ratusan triliun token."
+      },
+      {
+        "claim": "Model bahasa besar seperti Meta Llama 3.1 dan Alibaba Qwen3 menggunakan puluhan triliun token untuk pelatihannya.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Dokumentasi teknis dari rilis model modern mengonfirmasi peningkatan drastis jumlah token pelatihan hingga puluhan triliun."
+      },
+      {
+        "claim": "Model AI yang kehabisan data teks internet beralih menggunakan data sintetis dan latihan mandiri berbasis kode serta matematika.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Penggunaan data sintetis buatan AI dan verifikasi otomatis melalui program komputer (math/code) adalah strategi utama yang kini diadopsi industri AI untuk mengatasi kelangkaan data."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "vFIFhy2IkF0",
+        "title": "AI is running out of internet to read",
+        "channel": "Unboxing the New World",
+        "publishedAt": "2026-12-08T03:16:22Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "mengapa-agen-ai-membutuhkan-pola-eksekusi-tahan-lama-agar-tidak",
+    "title": "Mengapa Agen AI Membutuhkan Pola Eksekusi Tahan Lama Agar Tidak Menguras Memori",
+    "summary": "Penggunaan perintah jeda konvensional pada agen AI yang menunggu keputusan manusia dapat menyebabkan keborosan RAM dan risiko kehilangan data saat pembaruan sistem.",
+    "keywords": [
+      "Agen AI",
+      "Durable Execution",
+      "Manajemen Memori",
+      "RAM",
+      "State Persistence"
+    ],
+    "lead": "Saat agen kecerdasan buatan (AI) harus berhenti sejenak menunggu verifikasi dari manusia, cara agen tersebut diistirahatkan menentukan efisiensi sistem dan keandalan data.",
+    "page1Label": "Risiko Eksekusi Konvensional",
+    "page1Heading": "Bahaya Mengistirahatkan Agen AI di Memori RAM",
+    "page1Paragraphs": [
+      "Agen kecerdasan buatan modern tidak hanya menjawab pertanyaan ringkas, tetapi juga mampu menjalankan alur kerja kompleks secara mandiri. Dalam banyak skenario bisnis—seperti persetujuan transaksi keuangan atau validasi dokumen—agen AI harus menghentikan prosesnya sejenak untuk menunggu konfirmasi atau keputusan dari pengawas manusia.",
+      "Praktik pemrograman tradisional kerap menyelesaikan jeda ini dengan fungsi sederhana seperti time.sleep(). Namun, metode ini memaksa seluruh proses dan status variabel agen tetap mengendap di dalam memori acak (RAM). Jika proses pengawasan manusia memakan waktu berjam-jam atau berhari-hari, memori server akan terus terbebankan oleh proses yang tidak aktif melakukan kalkulasi fisik."
+    ],
+    "callout": {
+      "title": "Analogi Membiarkan Mesin Mobil Menyala Saat Parkir",
+      "body": "Menjalankan time.sleep() pada agen AI mirip seperti membiarkan mesin mobil tetap menyala saat memarkirnya selama berhari-hari hanya untuk menunggu penumpang kembali. Bahan bakar (RAM) terbuang sia-sia dan ada risiko mobil mendadak mati jika pasokan listrik terputus.",
+      "limit": "Analogi ini terbatas karena proses komputer tidak mengalami keausan fisik seperti komponen mesin kendaraan."
+    },
+    "page2Label": "Dampak Sistemik",
+    "page2Heading": "Kerentanan Data Saat Pembaruan Server",
+    "page2Paragraphs": [
+      "Masalah dari metode pengistirahatan di RAM tidak berhenti pada pemborosan kapasitas memori semata. Dalam arsitektur awan modern yang mengandalkan wadah perangkat lunak (container), infrastruktur server sering mengalami restart berkala atau deployment ulang otomatis ketika ada pembaruan kode.",
+      "Ketika server di-restart di tengah proses jeda, semua status agen AI yang tersimpan di dalam memori RAM akan langsung terhapus. Akibatnya, alur kerja agen terputus secara mendadak, menyebabkan persetujuan manusia yang sedang diproses menjadi hilang tanpa jejak dan memerlukan eksekusi ulang dari langkah awal."
+    ],
+    "imageCaption": "Ilustrasi alur pemutusan proses in-memory versus penyimpanan status persisten pada arsitektur agen AI.",
+    "page3Label": "Mekanisme Durable Execution",
+    "page3Heading": "Mengosongkan RAM Melalui Eksekusi Tahan Lama",
+    "page3Paragraphs": [
+      "Untuk mengatasi kelemahan ini, para pengembang mulai menerapkan pola durable execution (eksekusi tahan lama). Prinsip dasar dari pola ini adalah memindahkan status agen secara persisten dari RAM ke media penyimpanan fisik (seperti basis data atau disk) sebelum agen memasuki fase tunggu.",
+      "Saat agen AI membutuhkan input dari manusia, sistem durable execution mencatat tanda waktu (timestamp) dan status variabel terkini ke penyimpanan non-volatile, lalu secara aman mematikan proses aktif agen dari RAM. Memori server pun langsung terbebas untuk menangani tugas-tugas lain yang lebih mendesak.",
+      "Ketika sinyal persetujuan dari manusia akhirnya diterima, kerangka kerja durable execution akan membaca kembali status yang tersimpan di disk dan membangkitkan agen persis di titik terakhir sebelum ia dihentikan. Pendekatan ini memastikan alur kerja AI tetap tahan banting terhadap kegagalan server sekaligus hemat daya komputasi."
+    ],
+    "diagramCaption": "Perbandingan Antara Jeda In-Memory Konvensional dan Pola Durable Execution",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Metode Konvensional (time.sleep)",
+      "leftSteps": [
+        "Agen AI meminta persetujuan manusia",
+        "Memanggil fungsi time.sleep()",
+        "Proses tetap menggantung di RAM",
+        "Risiko crash saat server di-restart"
+      ],
+      "leftPoints": [
+        {
+          "label": "Penggunaan RAM",
+          "desc": "Tinggi dan terus mengonsumsi sumber daya selama jeda"
+        },
+        {
+          "label": "Ketahanan Sistem",
+          "desc": "Rendah, data hilang jika terjadi restart server"
+        }
+      ],
+      "rightTitle": "Pola Durable Execution",
+      "rightSteps": [
+        "Agen AI meminta persetujuan manusia",
+        "Simpan status dan timestamp ke Disk/DB",
+        "Proses dikeluarkan (evicted) dari RAM",
+        "Status dipulihkan otomatis saat respons tiba"
+      ],
+      "rightPoints": [
+        {
+          "label": "Penggunaan RAM",
+          "desc": "Nol selama masa tunggu manusia"
+        },
+        {
+          "label": "Ketahanan Sistem",
+          "desc": "Sangat tinggi, aman dari kegagalan kontainer atau deploy ulang"
+        }
+      ]
+    },
+    "page4Label": "Arsitektur Agen Modern",
+    "page4Heading": "Membangun Agen AI yang Efisien dan Tahan Banting",
+    "page4Paragraphs": [
+      "Penerapan pola eksekusi tahan lama kini menjadi standar baru dalam pembuatan sistem multi-agen berskala industri. Kerangka kerja modern seperti LangGraph dan platform eksekusi terdistribusi telah mengintegrasikan mekanisme penyimpanan status (state persistence) secara otomatis untuk mendukung alur kerja yang andal.",
+      "Dengan memisahkan proses tunggu dari konsumsi RAM, pengembang dapat mengoperasikan ribuan agen AI secara bersamaan tanpa khawatir akan kehabisan memori server atau kehilangan data saat terjadi pemeliharaan infrastruktur."
+    ],
+    "references": [
+      {
+        "title": "BEGIN AI TRANSACTION: Semantic Isolation for Durable AI Workflows",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2608.05412"
+      },
+      {
+        "title": "Agent Memory & State Management: A Unified Framework for Persistent Memory, Stateful Execution, and Reliable Autonomous AI Systems",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24368985"
+      },
+      {
+        "title": "SKILL.nb: Selective Formalization and Gated Execution for Durable Agent Workflows",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2606.08049"
+      },
+      {
+        "title": "AI Workflow Automation Agent & Multi-Agent System using LangChain and LangGraph",
+        "publisher": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+        "year": "2026",
+        "url": "https://doi.org/10.55041/ijsrem60971"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Menggunakan time.sleep() dalam agen AI",
+        "Pola eksekusi tahan lama (durable execution)",
+        "Penyimpanan status ke disk versus memori RAM"
+      ],
+      "supporting": [
+        "Manajemen kontainer dan proses deploy",
+        "Efisiensi penggunaan memori RAM untuk agen aktif",
+        "Pemulihan status setelah restart server"
+      ],
+      "excluded": [
+        "Keamanan jaringan umum",
+        "Pengembangan antarmuka pengguna Slack"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Menggunakan time.sleep() pada agen AI untuk menunggu persetujuan manusia membuat proses berjalan di memori RAM dan rentan hilang saat deploy ulang server.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Menjalankan fungsi tidur standar dalam proses in-memory membebani RAM dan akan terputus jika kontainer atau server di-restart."
+      },
+      {
+        "claim": "Pola eksekusi tahan lama menyimpan timestamp ke disk dan mengeluarkan agen dari RAM selama masa tunggu untuk menghemat sumber daya.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pendekatan durable execution (seperti Temporal atau Flux) memang menulis status ke penyimpanan persisten dan mengosongkan pekerja dari memori saat menunggu kejadian eksternal."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "R4OIBj39psQ",
+        "title": "Never Use time.sleep() in an AI Agent (0 MB RAM Durable Timers)",
+        "channel": "TheVibeDevIo",
+        "publishedAt": "2026-12-08T03:38:01Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "cara-kerja-model-context-protocol-dan-agen-ai-dalam-mengotomatiskan",
+    "title": "Cara Kerja Model Context Protocol dan Agen AI dalam Mengotomatiskan Pekerjaan Digital",
+    "summary": "Artikel ini mengulas bagaimana kecerdasan buatan berevolusi dari sekadar merangkum teks menjadi agen otonom yang mampu mengeksekusi tugas nyata melalui integrasi konektor, keterampilan kustom, dan standar terbuka Model Context Protocol (MCP).",
+    "keywords": [
+      "Agen AI",
+      "Model Context Protocol",
+      "Otomatisasi Tugas",
+      "API",
+      "Plugin AI"
+    ],
+    "lead": "Asisten kecerdasan buatan kini tidak hanya mahir merangkai kata, tetapi juga mulai bertindak sebagai eksekutor otomatis yang mengelola email, jadwal, dan basis data perusahaan secara mandiri.",
+    "page1Label": "Evolusi Kemampuan AI",
+    "page1Heading": "Dari Sekadar Menjawab Teks ke Eksekusi Tugas Otomatis",
+    "page1Paragraphs": [
+      "Selama bertahun-tahun, model bahasa besar (Large Language Models atau LLM) dikenal sebagai sistem yang handal dalam merangkum dokumen dan menjawab pertanyaan teknis. Namun, fungsi tersebut terisolasi di dalam ruang percakapan teks tanpa akses langsung ke aplikasi kerja pengguna. Ketika pengguna meminta sistem untuk menjadwalkan rapat atau memproses pesanan barang, AI hanya bisa memberikan petunjuk langkah-langkah tanpa mampu mengeksekusinya secara langsung.",
+      "Kelemahan ini mendorong pergeseran paradigma menuju pembangunan agen AI (AI agents), yaitu sistem cerdas yang dilengkapi kemampuan membuat keputusan dan mengambil tindakan nyata. Melalui integrasi konektor perangkat lunak dan protokol komunikasi modern, kecerdasan buatan kini mampu mengontrol berbagai aplikasi produktivitas untuk mengotomatiskan alur kerja yang rumit secara terencana."
+    ],
+    "callout": {
+      "title": "Analogi Port USB-C untuk Otomatisasi AI",
+      "body": "Model Context Protocol (MCP) bekerja layaknya kabel USB-C universal yang menghubungkan berbagai perangkat keras tanpa perlu adaptor khusus. MCP memungkinkan AI terhubung langsung ke beragam basis data dan perangkat lunak menggunakan satu format standar yang seragam.",
+      "limit": "Analogi ini terbatas pada fungsi konektivitas fisik. Pada sistem AI, MCP tidak hanya mengalirkan data mentah, tetapi juga menyelaraskan konteks instruksi dan skema izin keamanan secara dinamis."
+    },
+    "page2Label": "Konteks dan Standar Terbuka",
+    "page2Heading": "Lahirnya Model Context Protocol sebagai Standar Komunikasi Baru",
+    "page2Paragraphs": [
+      "Sebelum muncul standar universal, menghubungkan AI dengan aplikasi pihak ketiga seperti Gmail, Google Drive, atau sistem manajemen inventaris memerlukan pembuatan konektor khusus (custom connectors). Setiap aplikasi membutuhkan kode integrasi yang unik, sehingga pengembang harus memperbarui konektor tersebut secara manual setiap kali terjadi perubahan antarmuka pemrograman aplikasi (Application Programming Interface atau API).",
+      "Pada akhir tahun 2024, perusahaan riset AI Anthropic memperkenalkan Model Context Protocol (MCP) sebagai sebuah standar terbuka (open standard). Kehadiran MCP bertujuan memangkas fragmentasi teknologi ini dengan menyediakan cara universal bagi AI untuk membaca data dan mengeksekusi perintah pada perangkat lunak eksternal tanpa perlu membuat integrasi khusus untuk tiap platform.",
+      "Melalui mekanisme ini, pengembang dapat membundel konektor dan instruksi kerja berulang (skills) ke dalam paket plugin siap pakai. Pengguna cukup memberikan izin keamanan berbasis token (OAuth consent), lalu agen AI dapat membaca konteks email secara aman, mengekstrak data pesanan pelanggan, dan memperbarui basis data perusahaan dalam hitungan detik."
+    ],
+    "imageCaption": "Ilustrasi keterhubungan ekosistem agen AI dengan berbagai aplikasi pihak ketiga melalui standar protokol terbuka.",
+    "page3Label": "Mekanisme Inti Integrasi",
+    "page3Heading": "Arsitektur Integrasi: Konektor Kustom versus Standar Terbuka MCP",
+    "page3Paragraphs": [
+      "Struktur otomatisasi agen AI bertumpu pada tiga komponen utama: konektor data, instruksi keterampilan (skills), dan protokol pertukaran informasi. Konektor berfungsi sebagai pintu masuk yang memungkinkan sistem AI membaca status aplikasi eksternal melalui otorisasi pengguna, sementara skills merupakan panduan logis yang menentukan urutan aksi yang harus diambil oleh AI saat menangani skenario tertentu.",
+      "Dalam model konektor kustom lama, setiap koneksi dibangun secara tertutup dan kaku. Jika sebuah agen AI perlu berinteraksi dengan lima aplikasi yang berbeda, pengembang harus menulis lima antarmuka khusus yang rentan mengalami keretakan fungsi saat API aplikasi asal berubah. Pendekatan ini membutuhkan biaya pemeliharaan tinggi dan membatasi skalabilitas sistem otomatisasi.",
+      "Sebaliknya, MCP menerapkan arsitektur klien-server yang menstandarkan bagaimana instruksi dan konteks dikirimkan kepada model kecerdasan buatan. Agen AI bertindak sebagai klien yang secara dinamis meminta daftar fungsi yang tersedia dari server MCP eksternal. Pendekatan terstandar ini membuat proses penambahan aplikasi baru menjadi instan tanpa perlu memodifikasi model dasar AI yang digunakan."
+    ],
+    "diagramCaption": "Perbandingan pendekatan integrasi konektor khusus kaku dengan standar terbuka Model Context Protocol (MCP).",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Konektor Kustom (Sistem Lama)",
+      "leftSteps": [
+        "Pembuatan kode integrasi khusus per aplikasi",
+        "Pengelolaan otorisasi terpisah-pisah",
+        "Rentan patah saat API pihak ketiga berubah"
+      ],
+      "leftPoints": [
+        {
+          "label": "Kompleksitas",
+          "desc": "Tinggi, membutuhkan penulisan ulang kode untuk setiap platform"
+        },
+        {
+          "label": "Skalabilitas",
+          "desc": "Terbatas oleh beban pemeliharaan antarmuka API yang terus berubah"
+        }
+      ],
+      "rightTitle": "Model Context Protocol / MCP (Standar Terbuka)",
+      "rightSteps": [
+        "Protokol seragam berbasis arsitektur klien-server",
+        "Manajemen izin terpusat dengan otentikasi OAuth",
+        "Interoperabilitas tinggi antar berbagai platform"
+      ],
+      "rightPoints": [
+        {
+          "label": "Kompleksitas",
+          "desc": "Rendah, cukup memasang paket plugin dan konektor terstandar"
+        },
+        {
+          "label": "Skalabilitas",
+          "desc": "Tinggi, mendukung integrasi instan ke berbagai sumber data dan alat"
+        }
+      ]
+    },
+    "page4Label": "Tantangan dan Masa Depan",
+    "page4Heading": "Keamanan Data dan Tata Kelola Agen AI di Masa Depan",
+    "page4Paragraphs": [
+      "Meskipun integrasi agen AI membawa lonjakan efisiensi yang signifikan dalam pemrosesan pesanan dan otomatisasi email, pembukaan jalur akses AI ke basis data privat menimbulkan tantangan keamanan baru. Peneliti keamanan menemukan bahwa protokol komunikasi agen dapat rentan terhadap celah eksekusi perintah tak sah atau penyusupan instruksi (prompt injection) jika mekanisme verifikasi izin tidak diterapkan secara ketat.",
+      "Oleh karena itu, penerapan agen AI di industri masa depan akan sangat bergantung pada kendali otorisasi yang berlapis. Penggabungan standar terbuka seperti MCP dengan enkripsi otentikasi serta konfirmasi eksekusi tingkat manusia (human-in-the-loop) akan menjadi fondasi utama dalam menciptakan sistem otomatisasi yang aman, andal, dan dapat dipercaya oleh ekosistem bisnis."
+    ],
+    "references": [
+      {
+        "title": "A Survey of the Model Context Protocol (MCP): Standardizing Context to Enhance Large Language Models (LLMs)",
+        "publisher": "Preprints.org",
+        "year": "2025",
+        "url": "https://doi.org/10.20944/preprints202504.0245.v1"
+      },
+      {
+        "title": "MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2504.03767"
+      },
+      {
+        "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+        "publisher": "IEEE Access",
+        "year": "2026",
+        "url": "https://doi.org/10.1109/access.2026.3698694"
+      },
+      {
+        "title": "MCPToolBench++: A Large Scale AI Agent Model Context Protocol MCP Tool Use Benchmark",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2508.07575"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Konektor AI untuk menghubungkan aplikasi",
+        "Model Context Protocol (MCP) sebagai standar komunikasi AI",
+        "Keterampilan (Skills) AI untuk kustomisasi instruksi berulang",
+        "Plugin sebagai paket konektor dan keterampilan"
+      ],
+      "supporting": [
+        "Otomatisasi email dan manajemen pesanan",
+        "Perbandingan antara konektor kustom dan standar terbuka"
+      ],
+      "excluded": [
+        "Pengembangan model dasar LLM dari nol",
+        "Arsitektur perangkat keras GPU"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Model Context Protocol (MCP) adalah standar terbuka yang dibuat oleh Anthropic pada tahun 2024 agar berbagai aplikasi dan AI dapat saling terhubung dengan mudah.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Anthropic memperkenalkan Model Context Protocol (MCP) pada akhir 2024 sebagai standar terbuka untuk menghubungkan model AI ke sumber data dan alat."
+      },
+      {
+        "claim": "Konektor AI memberikan akses bagi asisten AI ke aplikasi pihak ketiga seperti Gmail, Google Drive, atau Kalender melalui izin pengguna.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Integrasi alat modern pada LLM memang menggunakan API dan OAuth token yang dikendalikan oleh izin pengguna (user consent)."
+      },
+      {
+        "claim": "Plugin AI menggabungkan konektor dan keterampilan (skills) ke dalam satu paket siap pakai yang dapat diinstal dengan mudah.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Konsep plugin dalam ekosistem AI berfungsi sebagai bundel ekstensi yang memuat integrasi layanan dan instruksi kustom."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "kF2mQhiSmM0",
+        "title": "Skills vs MCP vs Plugins vs Connectors, Explained for Beginners",
+        "channel": "AI School 101",
+        "publishedAt": "2026-12-09T02:11:16Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "slug": "menghubungkan-claude-desktop-ke-api-model-ai-gratis-lewat-gateway-lokal",
     "title": "Menghubungkan Claude Desktop ke API Model AI Gratis Lewat Gateway Lokal",
     "summary": "Panduan teknis memanfaatkan fitur pengembang Claude Desktop untuk merutekan kueri ke API model bahasa gratis seperti Google AI Studio dan Groq melalui router FreeLLMAPI.",
@@ -6909,7 +7555,8 @@
       "Lembaga Standar dan Teknologi Nasional AS (NIST) telah memelopori proses seleksi ketat secara global untuk menetapkan standar algoritma PQC. Pendekatan paling dominan yang terpilih dalam proses ini adalah kriptografi berbasis kisi (lattice-based cryptography).",
       "Kriptografi berbasis kisi menyembunyikan kunci rahasia di dalam struktur geometri titik ruang berdimensi tinggi yang sangat rumit. Memecahkan masalah kisi berarti mencari titik terdekat dalam ruang berdimensi ratusan yang acak—sebuah persoalan matematika yang sangat sulit hingga Algoritma Shor maupun algoritma kuantum lainnya tidak mampu menyelesaikannya secara efisien.",
       "Proses penggantian fondasi enkripsi global ini merupakan tantangan teknologis raksasa. Setiap server web, aplikasi perbankan, peramban internet, dan infrastruktur kritis di seluruh dunia harus memperbarui protokol enkripsi mereka sebelum komputer kuantum yang praktis benar-benar terwujud.",
-      "Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik."
+      "Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik.",
+      "Kriptografi konvensional seperti RSA bergantung pada kesulitan memfaktorkan angka primer berukuran besar. Sebaliknya, standar PQC menggunakan permasalahan matematika berdimensi tinggi yang jauh lebih rumit, seperti pencarian titik terdekat dalam kisi multi-dimensi. Kompleksitas ini dirancang agar tidak bisa diselesaikan efisien oleh komputer kuantum maupun model pemelajaran mesin."
     ],
     "diagramCaption": "Perbandingan Karakteristik Utama Enkripsi Klasik RSA dan Kriptografi Pasca-Kuantum Berbasis Kisi",
     "diagram": {
@@ -6995,6 +7642,30 @@
         "publisher": "International Journal For Multidisciplinary Research",
         "year": "2023",
         "url": "https://doi.org/10.36948/ijfmr.2023.v05i06.9440"
+      },
+      {
+        "title": "Post-Quantum Cryptography: Securing AI Systems against Quantum Threats",
+        "publisher": "Journal of Science Technology and Engineering Research",
+        "year": "2024",
+        "url": "https://doi.org/10.64206/zwxpfw41"
+      },
+      {
+        "title": "AI Powered Post-Quantum Cryptography: Strengthening U.S. Cybersecurity with Quantum Computing",
+        "publisher": "Soft Computing Research Society eBooks",
+        "year": "2025",
+        "url": "https://doi.org/10.56155/978-81-975670-6-3-6"
+      },
+      {
+        "title": "Quantum Computing Threats to Cryptography: A Comprehensive Analysis of Vulnerabilities, Countermeasures, and Future-Proofing Strategies",
+        "publisher": "Research Square",
+        "year": "2025",
+        "url": "https://doi.org/10.21203/rs.3.rs-6795420/v1"
+      },
+      {
+        "title": "Post-Quantum Cryptography for AI Agent Security: Vulnerabilities, Integration Points, and Market Opportunity",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20162840"
       }
     ],
     "category": "Keamanan Komputer",
@@ -7056,10 +7727,17 @@
         "channel": "Cleo Abram",
         "publishedAt": "2026-12-02T04:30:37Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "dxFYR7gLp3g",
+        "title": "AI Found Cracks in the Math That Locks the Internet",
+        "channel": "AlbertaStudio",
+        "publishedAt": "2026-12-08T03:02:00Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-06",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-10"
   },
   {
     "slug": "dampak-otomatisasi-ai-pada-pekerjaan-kerah-putih-dan-batas-risiko",

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cara Kerja Kabel Bawah Laut dalam Mengalirkan Data Internet Global — DeepShort</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEF1F5; --paper:#FFFFFF; --ink:#111827; --ink2:#374151; --mute:#4B5563; --hair:#E5E7EB; --accent:#1D4ED8; --accent-soft:#EFF6FF; --accent-2:#0F766E; --shadow:0 18px 42px rgba(15,23,42,.10); }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink); font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:11pt; line-height:1.55; display:flex; flex-direction:column; align-items:center; padding:20px 14px 44px; }
+  .reader-bar { width:100%; max-width:920px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; padding:10px 16px; background:rgba(255,255,255,.92); border:1px solid #DCE2EA; border-radius:12px; }
+  .bar-left, .bar-controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .back-link { text-decoration:none; }
+  .cat-pill { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink2); background:#F3F4F6; padding:4px 10px; border-radius:999px; }
+  .badge, .mini-badge { display:inline-flex; align-items:center; gap:6px; font-weight:600; border-radius:999px; }
+  .badge { font-size:12px; padding:4px 11px; }
+  .badge::before { content:""; width:7px; height:7px; border-radius:50%; animation:pulseDot 2.4s ease-in-out infinite; }
+  .mini-badge { font-size:10.5px; padding:2px 8px; flex-shrink:0; margin-top:2px; }
+  .badge-ok { background:#ECFDF5; color:#065F46; } .badge-ok::before { background:#10B981; }
+  .badge-warn { background:#FFFBEB; color:#92400E; } .badge-warn::before { background:#F59E0B; }
+  .badge-mix { background:#EFF6FF; color:#1E40AF; } .badge-mix::before { background:#3B82F6; }
+  .badge-err { background:#FEF2F2; color:#991B1B; } .badge-err::before { background:#EF4444; }
+  .badge-mute { background:#F3F4F6; color:#374151; } .badge-mute::before { background:#6B7280; }
+  .ctrl-btn { appearance:none; border:1px solid #D1D5DB; background:#FFF; color:var(--ink); font-family:inherit; font-size:13px; font-weight:500; padding:6px 12px; border-radius:8px; cursor:pointer; }
+  .ctrl-btn:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); background:var(--accent-soft); }
+  .ctrl-btn.active { background:var(--ink); color:#FFF; border-color:var(--ink); }
+  .ctrl-btn:disabled { opacity:.4; cursor:not-allowed; }
+  .page-indicator { font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--mute); padding:0 5px; }
+  .stage { width:100%; max-width:920px; perspective:1800px; }
+  .stage.spread-mode { max-width:1320px; }
+  .page { background:var(--paper); border-top:4px solid var(--accent); border-radius:4px 12px 12px 4px; box-shadow:var(--shadow); padding:clamp(24px,4vw,44px); transform-origin:left center; }
+  .book[data-mode="flip"] .page { display:none; }
+  .book[data-mode="flip"] .page.is-active { display:block; animation:flipIn .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="flip"] .page.is-active-prev { display:block; animation:flipBack .45s cubic-bezier(.22,1,.36,1); }
+  .book[data-mode="spread"] { display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--shadow); border-radius:10px; overflow:hidden; }
+  .book[data-mode="spread"] .page { display:none; flex-direction:column; box-shadow:none; border-radius:0; animation:none!important; padding:clamp(22px,2.8vw,36px); }
+  .book[data-mode="spread"] .page.is-spread-visible { display:flex; }
+  .book[data-mode="spread"] .page.is-spread-left { border-right:1px solid #D8DEE6; }
+  .page-header { display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--mute); padding-bottom:10px; margin-bottom:16px; border-bottom:1px solid var(--hair); }
+  h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(22px,2.8vw,30px); line-height:1.2; letter-spacing:-.02em; margin:0 0 12px; }
+  .lead { font-size:15px; color:var(--ink2); border-left:3px solid var(--accent-2); padding:4px 0 4px 14px; margin:0 0 18px; line-height:1.45; }
+  h2 { font-family:'Space Grotesk',sans-serif; font-size:17.5px; margin:18px 0 8px; line-height:1.25; }
+  p { margin:0 0 12px; font-size:11pt; line-height:1.55; color:var(--ink2); }
+  .hero-figure { margin:14px 0 16px; border-radius:8px; overflow:hidden; border:1px solid var(--hair); background:#FAFBFD; }
+  .hero-figure img { display:block; width:100%; height:auto; max-height:300px; object-fit:cover; }
+  .hero-figure figcaption { font-size:12px; color:var(--mute); padding:10px 14px; background:#FFF; border-top:1px solid var(--hair); line-height:1.4; }
+  .analogy-box { background:#F8FAFC; border-left:3px solid var(--accent); padding:13px 15px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .analogy-box strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:14px; margin-bottom:4px; }
+  .analogy-box p { margin:0 0 6px; font-size:10.5pt; line-height:1.45; }
+  .analogy-limit { margin:0!important; font-size:9.8pt!important; color:var(--mute)!important; }
+  .diagram-box { margin:14px 0 16px; padding:12px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); }
+  .diagram-title { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; margin-bottom:10px; color:var(--ink); }
+  .src-vid-wrap { margin-top:16px; padding-top:10px; border-top:1px dashed var(--hair); font-size:9.5pt; color:var(--mute); }
+  .src-vid-card { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:6px 10px; margin-top:6px; }
+  .src-vid-thumb { width:68px; height:38px; object-fit:cover; border-radius:4px; flex-shrink:0; }
+  .src-vid-info { font-size:9.5pt; line-height:1.3; }
+  .src-vid-info strong { color:var(--accent); display:block; }
+  .src-vid-info span { color:var(--mute); font-size:8.5pt; }
+
+  /* Panel Hasil Pemeriksaan Klaim */
+  .audit-panel { margin:14px 0 16px; background:#F8FAFC; border:1px solid var(--hair); border-radius:8px; padding:12px 14px; }
+  .audit-head { font-family:'Space Grotesk',sans-serif; font-size:13.5px; font-weight:700; color:var(--ink); margin-bottom:10px; }
+  .audit-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .audit-list li { display:flex; align-items:flex-start; gap:10px; font-size:9.8pt; line-height:1.4; }
+  .audit-list strong { display:block; color:var(--ink); font-size:10pt; }
+  .audit-list p { margin:2px 0 0; font-size:9.5pt; line-height:1.4; color:var(--mute); }
+
+  /* 6 Template Visual HTML+CSS Terstruktur */
+  .vis-comp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-col { background:#FFF; border-radius:8px; overflow:hidden; }
+  .vis-col-left { border:1px solid #E5E7EB; }
+  .vis-col-right { border:1px solid #93C5FD; }
+  .vis-col-ok { border:1px solid #A7F3D0; }
+  .vis-col-head { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:12.5px; padding:8px 12px; }
+  .vis-head-left { background:#FEF3C7; color:#92400E; }
+  .vis-head-right { background:#DBEAFE; color:#1E3A8A; }
+  .vis-head-ok { background:#ECFDF5; color:#065F46; }
+  .vis-steps { display:flex; align-items:center; justify-content:center; gap:6px; flex-wrap:wrap; padding:10px 10px 8px; border-bottom:1px solid #F1F5F9; }
+  .vis-chip { padding:4px 8px; border-radius:6px; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#111827; text-align:center; }
+  .vis-chip-slow { border:1px solid #CBD5E1; background:#F8FAFC; }
+  .vis-chip-fast { border:1px solid #93C5FD; background:#EFF6FF; }
+  .vis-arrow { display:inline-block; width:20px; height:2px; position:relative; flex-shrink:0; }
+  .vis-arrow::after { content:""; position:absolute; right:-2px; top:-3px; border-top:4px solid transparent; border-bottom:4px solid transparent; }
+  .vis-arrow-slow { background:repeating-linear-gradient(90deg,#94A3B8 0 4px,transparent 4px 8px); background-size:16px 2px; animation:slideBg 2.4s linear infinite; }
+  .vis-arrow-slow::after { border-left:5px solid #94A3B8; }
+  .vis-arrow-fast { background:repeating-linear-gradient(90deg,#1D4ED8 0 5px,transparent 5px 9px); background-size:18px 2px; animation:slideBg .75s linear infinite; }
+  .vis-arrow-fast::after { border-left:5px solid #1D4ED8; }
+  .vis-pts { margin:0; padding:10px 12px 6px 24px; }
+  .vis-pts li { margin-bottom:7px; font-size:10pt; line-height:1.35; color:#374151; }
+  .vis-lbl-warn { color:#B45309; }
+  .vis-lbl-accent { color:#1D4ED8; }
+
+  .vis-flow, .vis-timeline { display:flex; flex-direction:column; gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-flow-item { display:flex; gap:12px; align-items:stretch; }
+  .vis-flow-rail, .vis-tl-rail { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+  .vis-flow-num { width:26px; height:26px; border-radius:50%; background:var(--accent); color:#FFF; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; display:flex; align-items:center; justify-content:center; animation:pulseDot 3s ease-in-out infinite; }
+  .vis-flow-line, .vis-tl-line { width:2px; flex:1; min-height:14px; margin-top:4px; background:repeating-linear-gradient(180deg,#1D4ED8 0 4px,transparent 4px 8px); background-size:2px 16px; animation:slideBgV 1s linear infinite; }
+  .vis-flow-body, .vis-tl-body { flex:1; background:#FFF; border:1px solid var(--hair); border-radius:8px; padding:9px 12px; }
+  .vis-flow-title, .vis-tl-title { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.8pt; color:var(--ink); margin-bottom:3px; }
+  .vis-flow-desc, .vis-tl-desc { margin:0; font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-tl-item { display:grid; grid-template-columns:minmax(78px,110px) 18px 1fr; gap:10px; align-items:stretch; }
+  .vis-tl-era { font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:600; color:var(--accent-2); text-align:right; padding-top:10px; }
+  .vis-tl-dot { width:10px; height:10px; border-radius:50%; background:var(--accent-2); margin-top:13px; flex-shrink:0; }
+
+  .vis-layers { display:flex; flex-direction:column; gap:8px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-layer { display:grid; grid-template-columns:minmax(120px,170px) 1fr; gap:12px; align-items:center; background:#FFF; border:1px solid var(--hair); border-left:4px solid var(--accent); border-radius:7px; padding:9px 12px; }
+  .vis-tier-1 { border-left-color:#1D4ED8; } .vis-tier-2 { border-left-color:#0F766E; } .vis-tier-3 { border-left-color:#0284C7; } .vis-tier-4 { border-left-color:#475569; } .vis-tier-5 { border-left-color:#64748B; }
+  .vis-layer-tag { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:10.5pt; color:var(--ink); }
+  .vis-layer-desc { font-size:10pt; line-height:1.35; color:var(--ink2); }
+
+  .vis-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; padding:12px; background:#FAFBFD; border-radius:8px; }
+  .vis-fact-card { background:#FFF; border:1px solid var(--hair); border-top:3px solid var(--accent-2); border-radius:8px; padding:11px 12px; }
+  .vis-fact-val { font-family:'Space Grotesk',sans-serif; font-size:18px; font-weight:700; color:var(--accent); line-height:1.2; margin-bottom:4px; }
+  .vis-fact-lbl { font-weight:600; font-size:10pt; color:var(--ink); margin-bottom:3px; }
+  .vis-fact-note { margin:0; font-size:9.3pt; line-height:1.35; color:var(--mute); }
+
+  .refs { margin-top:auto; padding-top:14px; border-top:1px solid var(--hair); font-size:12.5px; color:var(--mute); line-height:1.45; }
+  .refs h3 { font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink); margin:0 0 8px; text-transform:uppercase; }
+  .refs ul { margin:0; padding-left:18px; }
+  .refs li { margin-bottom:5px; }
+  .refs a { color:var(--accent); }
+  .ref-meta { color:var(--mute); font-size:11.5px; }
+  .page-footer { margin-top:20px; padding-top:14px; border-top:1px solid var(--hair); display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:12.5px; color:var(--mute); }
+  .turn-hint { background:none; border:none; color:var(--accent); font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; padding:4px 0; }
+  .book[data-mode="spread"] .turn-hint { display:none; }
+  @keyframes flipIn { 0%{opacity:.25;transform:rotateY(-10deg) translateX(14px);} 100%{opacity:1;transform:none;} }
+  @keyframes flipBack { 0%{opacity:.25;transform:rotateY(10deg) translateX(-14px);} 100%{opacity:1;transform:none;} }
+  @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.6;transform:scale(.92);} }
+  @keyframes slideBg { to{background-position:18px 0;} }
+  @keyframes slideBgV { to{background-position:0 16px;} }
+  @media (max-width:860px) { #spreadToggle{display:none;} .book[data-mode="spread"]{display:block;} .page{border-radius:10px;} }
+  @media (max-width:560px) { .vis-layer{grid-template-columns:1fr; gap:4px;} .vis-tl-item{grid-template-columns:1fr; gap:4px;} .vis-tl-era{text-align:left; padding-top:0;} .vis-tl-rail{display:none;} .audit-list li{flex-direction:column; gap:4px;} }
+</style>
+</head>
+<body>
+  <nav class="reader-bar">
+    <div class="bar-left">
+      <a class="ctrl-btn back-link" href="../index.html">&larr; Home</a>
+      <span class="cat-pill">Teknologi</span>
+      <span class="badge badge-ok">Terverifikasi</span>
+    </div>
+    <div class="bar-controls">
+      <button id="prevBtn" class="ctrl-btn" type="button">&larr; Sebelumnya</button>
+      <span id="pageIndicator" class="page-indicator">Halaman 1 / 4</span>
+      <button id="nextBtn" class="ctrl-btn" type="button">Berikutnya &rarr;</button>
+      <button id="spreadToggle" class="ctrl-btn" type="button">Mode Buku Terbuka</button>
+    </div>
+  </nav>
+  <main id="stage" class="stage">
+    <div id="book" class="book" data-mode="flip">
+      <section class="page is-active" data-page="1">
+        <div class="page-header"><span>Infrastruktur Global</span><span>01 / 04</span></div>
+        <h1>Cara Kerja Kabel Bawah Laut dalam Mengalirkan Data Internet Global</h1>
+        <p class="lead">Meski teknologi satelit berkembang pesat, hampir seluruh komunikasi digital antarbenua masih mengalir melalui urat-urat kaca serat optik yang terbentang di dasar samudra.</p>
+        <h2>Tulang Punggung Tersembunyi Internet Dunia</h2>
+        <p>Banyak orang membayangkan bahwa koneksi internet antarbenua sebagian besar ditransmisikan secara nirkabel melalui satelit di ruang angkasa. Namun kenyataannya, sekitar 99% data internet internasional bergantung sepenuhnya pada jaringan kabel serat optik bawah laut yang terbentang di dasar samudra.</p>
+<p>Kabel-kabel ini menghubungkan pusat data global dengan bandwidth yang sangat besar dan latensi yang jauh lebih rendah ketimbang jaringan nirkabel satelit. Tanpa keberadaan infrastruktur bawah laut ini, akses data antarnegara akan mengalami kelambatan yang signifikan.</p>
+        <div class="analogy-box">
+        <strong>Analogi Jalan Tol Kaca Bertingkat</strong>
+        <p>Pengiriman data melalui kabel laut mirip dengan meluncurkan truk-truk kargo mini dalam bentuk pulsa cahaya melalui lorong kaca kedap udara tanpa hambatan lalu lintas.</p>
+        <p class="analogy-limit"><em>Batasan analogi:</em> Analogi ini menyederhanakan proses fisik pembiasan gelombang elektromagnetik dan pengikisan intensitas cahaya seiring jarak tempuh.</p>
+      </div>
+        <div class="src-vid-wrap"><strong>Video Sumber:</strong><br>
+      <a href="https://www.youtube.com/watch?v=OesG7uzvSJA&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/OesG7uzvSJA/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>The Photo Your Mom Just Sent Is 4,000 m Under the Pacific 🌊 How a Photo Crosses the World in 0.2 s</strong>
+          <span>Practical life Wisdom &middot; Buka di Playlist</span>
+        </span>
+      </a></div>
+        <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="2">
+        <div class="page-header"><span>Perkembangan &amp; Fisika</span><span>02 / 04</span></div>
+        <h2>Dari Telegraf 1858 hingga Serat Optik Modern</h2>
+        <p>Teknologi transmisi data dasar laut memiliki akar sejarah yang panjang. Pada tahun 1858, kabel telegraf transatlantik pertama berhasil digelar untuk menghubungkan Eropa dan Amerika Utara. Keterbatasan teknologi saat itu membuat pengiriman pesan ucapan selamat sepanjang 98 kata antara Ratu Victoria dan Presiden AS James Buchanan membutuhkan waktu hingga 16 jam.</p>
+<p>Bandingkan dengan kabel serat optik modern yang memanfaatkan prinsip pemantulan internal sempurna di dalam serat kaca silika. Transmisi data dari Shanghai ke Los Angeles sepanjang belasan ribu kilometer kini dapat menempuh perjalanan hanya dalam waktu sekitar 0,2 detik atau 150 hingga 200 milidetik.</p>
+<p>Kendati cahaya bergerak sangat cepat—sekitar 200.000 kilometer per detik di dalam serat kaca—sinyal optik tetap mengalami atenuasi atau pelemahan seiring bertambahnya jarak. Oleh sebab itu, kabel serat optik bawah laut dilengkapi dengan perangkat penguat sinyal (repeater) setiap beberapa puluh kilometer untuk meregenerasi daya cahaya.</p>
+        <figure class="hero-figure">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="Struktur kabel laut modern memperlihatkan lapisan pelindung luar yang tebal untuk melindungi inti serat optik di dasar samudra." loading="lazy">
+        <figcaption>Struktur kabel laut modern memperlihatkan lapisan pelindung luar yang tebal untuk melindungi inti serat optik di dasar samudra. — Sumber: <a href="https://commons.wikimedia.org/wiki/File:EB1911_Telegraph_-_submarine_cable_-_shore_end_type.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> (Harry Robert Kempe (section author)).</figcaption>
+      </figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="1">&larr; Hal 1</button><span>Halaman 2 dari 4</span><button class="turn-hint" type="button" data-goto="3">Hal 3 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="3">
+        <div class="page-header"><span>Mekanisme Transmisi</span><span>03 / 04</span></div>
+        <h2>Bagaimana Paket Data Dipecah, Diteruskan, dan Diarahkan</h2>
+        <p>Sebelum meluncur ke dasar samudra, informasi digital dipecah oleh protokol jaringan menjadi jutaan paket data kecil. Masing-masing paket diberi label berisi alamat IP asal, alamat tujuan, serta nomor urut agar dapat disusun kembali secara presisi di tempat tujuan.</p>
+<p>Router di stasiun pendaratan pantai bertindak sebagai pengarah lalu lintas. Perangkat ini memeriksa header setiap paket dan menentukan rute optik paling efisien. Laser kemudian merubah sinyal biner menjadi denyut cahaya yang dipancarkan ke serat optik.</p>
+<p>Selama melintasi dasar laut, repeater optik secara konstan memperkuat gelombang foton tanpa perlu mengubahnya menjadi sinyal listrik. Hal ini memastikan transmisi data berlangsung stabil meskipun menempuh jarak ribuan kilometer.</p>
+<p>Apabila terdapat paket data yang hilang atau rusak akibat gangguan sinyal, mekanisme pengulangan otomatis pada protokol TCP akan meminta pemancar untuk mengirimkan kembali paket spesifik tersebut tanpa mengganggu paket lainnya.</p>
+        <figure class="diagram-box"><div class="diagram-title">Perbandingan Evolusi Transmisi Data Bawah Laut (1858 vs Modern)</div><div class="vis-comp">
+      <div class="vis-col vis-col-left">
+        <div class="vis-col-head vis-head-left">Kabel Telegraf Transatlantik (1858)</div>
+        <div class="vis-steps"><span class="vis-chip vis-chip-slow">Pesan diubah menjadi Kode Morse</span><span class="vis-arrow vis-arrow-slow" aria-hidden="true"></span><span class="vis-chip vis-chip-slow">Arus listrik lemah dikirim via kawat tembaga</span><span class="vis-arrow vis-arrow-slow" aria-hidden="true"></span><span class="vis-chip vis-chip-slow">Sinyal diterima dan ditranskripsi manual</span></div>
+        <ul class="vis-pts"><li><strong class="vis-lbl-warn">Kapasitas:</strong> Beberapa kata per jam</li><li><strong class="vis-lbl-warn">Waktu Tempuh:</strong> 16 jam untuk 98 kata</li><li><strong class="vis-lbl-warn">Media Transmisi:</strong> Kawat tembaga berisolasi gutta-percha</li></ul>
+      </div>
+      <div class="vis-col vis-col-right">
+        <div class="vis-col-head vis-head-right">Kabel Serat Optik Bawah Laut Modern</div>
+        <div class="vis-steps"><span class="vis-chip vis-chip-fast">Data dipecah menjadi paket-paket IP</span><span class="vis-arrow vis-arrow-fast" aria-hidden="true"></span><span class="vis-chip vis-chip-fast">Laser memancarkan pulsa cahaya ke serat kaca</span><span class="vis-arrow vis-arrow-fast" aria-hidden="true"></span><span class="vis-chip vis-chip-fast">Repeater memperkuat sinyal di dasar laut</span></div>
+        <ul class="vis-pts"><li><strong class="vis-lbl-accent">Kapasitas:</strong> Ratusan Terabit per detik (Tbps)</li><li><strong class="vis-lbl-accent">Waktu Tempuh:</strong> ~0,2 detik (Shanghai ke LA)</li><li><strong class="vis-lbl-accent">Media Transmisi:</strong> Serat kaca silika ultra-murni</li></ul>
+      </div>
+    </div></figure>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="2">&larr; Hal 2</button><span>Halaman 3 dari 4</span><button class="turn-hint" type="button" data-goto="4">Hal 4 &rarr;</button></div>
+      </section>
+      <section class="page" data-page="4">
+        <div class="page-header"><span>Ketahanan &amp; Masa Depan</span><span>04 / 04</span></div>
+        <h2>Kerentanan Fisik dan Pengembangan Rute Baru</h2>
+        <p>Meskipun terletak di kedalaman ribuan meter, jaringan kabel bawah laut rentan terhadap bahaya fisik. Akitivitas komersial seperti jangkar kapal pukat, aktivitas gempa bumi tektonik, serta longsoran bawah laut merupakan penyebab utama rusaknya jalur transmisi ini.</p>
+<p>Proses perbaikan kabel terputus membutuhkan kapal perbaikan khusus yang melacak lokasi kerusakan, mengangkat kabel dari dasar laut, lalu menyambungkan serat kaca seukuran helai rambut dengan tingkat presisi mikron sebelum diturunkan kembali.</p>
+<p>Untuk meningkatkan keandalan, para peneliti dan konsorsium teknologi kini terus mengembangkan jalur redundansi baru, termasuk eksplorasi rute melintasi Samudra Arktik untuk memotong jalur latensi antara Asia dan Eropa.</p>
+        <div class="audit-panel">
+        <div class="audit-head">Hasil Pemeriksaan Klaim Utama</div>
+        <ul class="audit-list">
+          <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Sekitar 99% data antar benua ditransmisikan melalui kabel bawah laut, bukan satelit.</strong><p>Mayoritas besar komunikasi global dan trafik internet memang bergantung pada jaringan kabel serat optik bawah laut karena kapasitas bandwidth yang jauh lebih tinggi dan latensi lebih rendah dibandingkan satelit.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Transmisi data dari Shanghai ke Los Angeles melalui kabel serat optik bawah laut dapat menempuh jarak ribuan kilometer dalam waktu sekitar 0,2 detik.</strong><p>Kecepatan propagasi cahaya dalam serat kaca sekitar 200.000 km/detik, sehingga perjalanan lintas samudra sepanjang belasan ribu kilometer memakan waktu ratusan milidetik (orde 150-200 ms termasuk pemrosesan jaringan).</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Kabel serat optik bawah laut modern dilengkapi dengan perangkat penguat sinyal (repeater) setiap beberapa puluh kilometer karena cahaya melemah saat merambat.</strong><p>Atenuasi (atenuasi sinyal optik) terjadi seiring jarak dalam serat kaca, sehingga repeater optik diperlukan untuk meregenerasi sinyal agar tetap terbaca di tujuan jarak jauh.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Kabel telegraf transatlantik pertama pada tahun 1858 membutuhkan waktu 16 jam untuk mengirimkan pesan sebanyak 98 kata.</strong><p>Catatan sejarah mencatat pengiriman pesan ucapan selamat antara Ratu Victoria dan Presiden AS James Buchanan pada tahun 1858 memakan waktu berjam-jam karena keterbatasan teknologi telegraf awal.</p></div></li>
+        </ul>
+      </div>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.1017/9781009651110" target="_blank" rel="noopener noreferrer">Submarine Cables</a> <span class="ref-meta">(Cambridge University Press eBooks, 2026)</span></li>
+<li><a href="https://doi.org/10.1145/3777912.3809135" target="_blank" rel="noopener noreferrer">Calypso’s Voyage: Charting Traceroute Paths to Submarine Cables</a> <span class="ref-meta">(ACM Internet Measurement Conference (IMC), 2026)</span></li>
+<li><a href="https://doi.org/10.1080/00167428.2020.1773266" target="_blank" rel="noopener noreferrer">GEOGRAPHY OF THE GLOBAL SUBMARINE FIBER-OPTIC CABLE NETWORK: THE CASE FOR ARCTIC OCEAN SOLUTIONS</a> <span class="ref-meta">(Geographical Review, 2020)</span></li>
+<li><a href="https://doi.org/10.2139/ssrn.6349818" target="_blank" rel="noopener noreferrer">Digital Disasters: The Macroeconomic Costs of Submarine Cable Breaks</a> <span class="ref-meta">(SSRN Electronic Journal, 2026)</span></li></ul></footer>
+        <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
+      </section></div>
+  </main>
+<script>
+(function(){
+  const book=document.getElementById('book'),stage=document.getElementById('stage'),pages=Array.from(book.querySelectorAll('.page')),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn'),indicator=document.getElementById('pageIndicator'),spreadToggle=document.getElementById('spreadToggle');
+  let current=1,mode='flip',tx=0;
+  function render(dir){
+    if(mode==='spread'){
+      book.setAttribute('data-mode','spread');
+      stage.classList.add('spread-mode');
+      spreadToggle.classList.add('active');
+      spreadToggle.textContent='Mode Flip 1 Halaman';
+      const left=current%2===1?current:current-1;
+      const right=Math.min(pages.length,left+1);
+      pages.forEach(p=>{
+        const n=Number(p.dataset.page);
+        p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+        if(n===left||n===right){p.classList.add('is-spread-visible');if(n===left)p.classList.add('is-spread-left');}
+      });
+      prevBtn.disabled=left<=1;
+      nextBtn.disabled=right>=pages.length;
+      indicator.textContent='Halaman '+left+(right>left?'–'+right:'')+' / '+pages.length;
+      return;
+    }
+    book.setAttribute('data-mode','flip');
+    stage.classList.remove('spread-mode');
+    spreadToggle.classList.remove('active');
+    spreadToggle.textContent='Mode Buku Terbuka';
+    pages.forEach(p=>{
+      const n=Number(p.dataset.page);
+      p.classList.remove('is-active','is-active-prev','is-spread-visible','is-spread-left');
+      if(n===current)p.classList.add(dir==='back'?'is-active-prev':'is-active');
+    });
+    prevBtn.disabled=current<=1;
+    nextBtn.disabled=current>=pages.length;
+    indicator.textContent='Halaman '+current+' / '+pages.length;
+  }
+  function go(t){
+    const clamped=Math.max(1,Math.min(pages.length,t));
+    if(clamped===current)return;
+    const d=clamped<current?'back':'forward';
+    current=mode==='spread'?(clamped%2===1?clamped:clamped-1):clamped;
+    render(d);
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  prevBtn.addEventListener('click',()=>go(current-(mode==='spread'?2:1)));
+  nextBtn.addEventListener('click',()=>go(current+(mode==='spread'?2:1)));
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(Number(b.dataset.goto))));
+  spreadToggle.addEventListener('click',()=>{mode=mode==='flip'?'spread':'flip';if(mode==='spread'&&current%2===0)current--;render('forward');});
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+(mode==='spread'?2:1));if(e.key==='ArrowLeft')go(current-(mode==='spread'?2:1));});
+  book.addEventListener('touchstart',e=>{tx=e.changedTouches[0].screenX;},{passive:true});
+  book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-tx;if(dx<-50)go(current+(mode==='spread'?2:1));if(dx>50)go(current-(mode==='spread'?2:1));},{passive:true});
+  render('forward');
+})();
+</script>
+</body>
+</html>

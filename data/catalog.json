@@ -1,5 +1,717 @@
 [
   {
+    "slug": "bagaimana-kelalaian-pengeboran-minyak-melenyapkan-danau-peigneur-dalam",
+    "title": "Bagaimana Kelalaian Pengeboran Minyak Melenyapkan Danau Peigneur dalam Sehari",
+    "summary": "Bencana Danau Peigneur pada tahun 1980 menjadi salah satu bencana geologi buatan manusia paling dramatis, ketika kesalahan pengeboran melubangi tambang garam bawah tanah dan menyedot habis seluruh air danau.",
+    "keywords": [
+      "Danau Peigneur",
+      "bencana geologi",
+      "tambang garam",
+      "pengeboran minyak",
+      "Kanal Delcambre"
+    ],
+    "lead": "Sebuah kesalahan kalkulasi koordinat sederhana pada tahun 1980 merobek dasar Danau Peigneur di Louisiana, memicu pusaran air raksasa yang menelan rig minyak, belasan tongkang, dan seluruh ekosistem air tawar danau dalam hitungan jam.",
+    "page1Label": "Pengantar Bencana",
+    "page1Heading": "Salah Hitung Koordinat yang Berujung Petaka",
+    "page1Paragraphs": [
+      "Pada tanggal 20 November 1980, sebuah tim pekerja di atas platform pengeboran minyak milik Texaco di Danau Peigneur, Louisiana, mengalami kendala teknis ketika mata bor mereka tersangkut di kedalaman sekitar 380 meter. Tanpa mereka sadari, tim survei telah melupakan penyesuaian sistem koordinat peta. Akibatnya, mata bor selebar 35 sentimeter tersebut menembus langit-langit galeri tambang garam Diamond Crystal yang beroperasi tepat di bawah dasar danau.",
+      "Bocoran awal yang tampak kecil segera berubah menjadi bencana berskala besar. Air danau yang memasuki celah tambang mulai melarutkan pilar-pilar garam penyangga utama galeri bawah tanah. Tanpa penyangga geologis yang stabil, struktur tambang di bawahnya runtuh secara bertahap dan memicu fenomena penyedotan air skala masif."
+    ],
+    "callout": {
+      "title": "Analogi Lubang Bak Mandi",
+      "body": "Proses pengurasan danau ini mirip dengan mencabut sumbat bak mandi yang berada di atas celah raksasa. Bedanya, semakin banyak air yang mengalir keluar, celah tersebut makin diperlebar oleh sifat garam yang mudah larut dalam air.",
+      "limit": "Analogi ini terbatas karena dalam kasus Danau Peigneur, dinding saluran melarut dan membesar secara eksponensial dalam waktu sangat singkat."
+    },
+    "page2Label": "Konteks dan Evakuasi",
+    "page2Heading": "Penyelamatan Dramatis di Bawah Tanah",
+    "page2Paragraphs": [
+      "Di dalam tambang garam yang berada ratusan meter di bawah permukaan, sekitar 50 penambang tiba-tiba mendapati air mulai menggenangi lorong-lorong kerja mereka. Terjadi kepanikan singkat ketika lampu darurat mulai menyala dan sirine bahaya berbunyi di seluruh area bawah tanah.",
+      "Berkat kepemimpinan mandor dan prosedur evakuasi yang terlatih, para penambang menggunakan gerobak tambang listrik dan lift lambat untuk naik ke permukaan secara bertahap. Meskipun pasokan listrik sempat terputus dan air terus naik, seluruh 50 penambang berhasil keluar dengan selamat sebelum tambang sepenuhnya tenggelam.",
+      "Di permukaan danau, situasi tidak kalah mencekam. Para pekerja di platform pengeboran Texaco menyadari bahaya ketika rig setinggi puluhan meter mulai miring secara drastis. Mereka segera mengevakuasi diri menggunakan perahu darurat beberapa menit sebelum seluruh rig pengeboran tenggelam masuk ke dalam pusaran air.",
+      "Pusaran air yang terbentuk di pusat danau menyedot apa saja yang berada di dekatnya. Belasan tongkang pengangkut, bangunan dermaga, pepohonan, hingga belasan hektar lahan di sekitarnya ikut tersedot masuk ke dalam lubang menganga yang terus membesar."
+    ],
+    "imageCaption": "Ilustrasi pusaran air dahsyat yang terbentuk di Danau Peigneur setelah struktur tambang garam bawah tanah runtuh akibat pengeboran.",
+    "page3Label": "Mekanisme Geologi",
+    "page3Heading": "Pembalikan Aliran Kanal dan Terbentuknya Air Terjun",
+    "page3Paragraphs": [
+      "Daya sedot yang dihasilkan oleh rongga tambang garam sangat luar biasa hingga menguras habis sekitar 13,2 miliar liter air Danau Peigneur. Pengosongan drastis ini menurunkan elevasi permukaan air danau secara mendadak relatif terhadap wilayah sekitarnya.",
+      "Penurunan elevasi tersebut memicu fenomena hidrologi yang belum pernah terjadi sebelumnya: aliran Kanal Delcambre, yang biasanya mengalirkan air danau menuju Teluk Meksiko, berbalik arah secara ekstrem. Air laut dari Teluk Meksiko terdorong masuk kembali mengisi kekosongan danau.",
+      "Derasnya air laut yang mengalir masuk melalui saluran sempit Kanal Delcambre menciptakan air terjun sementara setinggi 150 kaki (sekitar 45 meter). Air terjun ini tercatat sebagai air terjun tertinggi di negara bagian Louisiana sepanjang sejarah modern, meski hanya bertahan hingga tekanan air danau kembali seimbang."
+    ],
+    "diagramCaption": "Tahapan Mekanisme Runtuhnya Danau Peigneur Tahun 1980",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pengeboran Salah Sasaran",
+          "desc": "Mata bor Texaco menembus kubah garam tambang Diamond Crystal di bawah danau."
+        },
+        {
+          "title": "Pelarutan Dinding Garam",
+          "desc": "Air tawar melarutkan pilar garam bawah tanah, memperbesar celah secara eksponensial."
+        },
+        {
+          "title": "Keruntuhan Lorong Tambang",
+          "desc": "Struktur tambang ambruk dan membentuk pusaran air raksasa di permukaan danau."
+        },
+        {
+          "title": "Pembalikan Kanal Delcambre",
+          "desc": "Aliran kanal berbalik, menarik air dari Teluk Meksiko dan membentuk air terjun 150 kaki."
+        },
+        {
+          "title": "Stabilisasi & Perubahan Ekosistem",
+          "desc": "Danau terisi kembali oleh air laut, mengubah danau air tawar menjadi ekosistem asin."
+        }
+      ]
+    },
+    "page4Label": "Dampak dan Pelajaran",
+    "page4Heading": "Perubahan Ekosistem dan Pelajaran Geoteknik",
+    "page4Paragraphs": [
+      "Setelah aliran air mereda dan tekanan hidrostatik menyeimbang, Danau Peigneur tidak pernah kembali seperti semula. Danau air tawar yang dulunya dangkal dengan kedalaman rata-rata 3 meter berubah menjadi danau air asin dengan kedalaman mencapai lebih dari 60 meter di titik sedotan utama.",
+      "Perubahan kadar garam yang drastis menghancurkan ekosistem flora dan fauna air tawar lokal secara permanen, menggantikannya dengan spesies laut dan payau yang beradaptasi dari Teluk Meksiko. Kasus ini menjadi salah satu contoh studi terpenting dalam sejarah geoteknik mengenai risiko interaksi antara eksploitasi migas dan tambang bawah tanah."
+    ],
+    "references": [
+      {
+        "title": "Environmental effects of underground salt mining and mine collapses with emphasis on the Retsof Salt Mine Livingston County, New York",
+        "publisher": "The Knowledge Bank (The Ohio State University)",
+        "year": "2009",
+        "url": "http://hdl.handle.net/1811/46781"
+      },
+      {
+        "title": "Familiarizing the Unknown: Three Unusual Engineering Cases",
+        "publisher": "ASEE Annual Conference & Exposition",
+        "year": "2020",
+        "url": "https://doi.org/10.18260/1-2--17991"
+      },
+      {
+        "title": "Drilling of Wells That Provoked Natural and Man-Made Disasters",
+        "publisher": "IntechOpen eBooks",
+        "year": "2024",
+        "url": "https://doi.org/10.5772/intechopen.112301"
+      },
+      {
+        "title": "SINKHOLES ABOVE SALT CAVERNS: GEOMECHANICAL MECHANISMS, FAILURE PROCESSES, AND HAZARD IMPLICATIONS",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2026",
+        "url": "https://doi.org/10.47094/xlarms.2026/36"
+      }
+    ],
+    "category": "Geologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Keruntuhan tambang garam bawah tanah di Danau Peigneur",
+        "Pengeboran minyak yang tidak disengaja menembus tambang",
+        "Pembentukan pusaran air dan pembalikan aliran kanal"
+      ],
+      "supporting": [
+        "Evakuasi penambang dan kru rig minyak",
+        "Perubahan ekosistem danau dari air tawar menjadi air asin"
+      ],
+      "excluded": [
+        "Sejarah geologi pembentukan kubah garam secara umum di Teluk Meksiko"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Pada tahun 1980, pengeboran minyak tidak sengaja menembus tambang garam di bawah Danau Peigneur, menyebabkan danau terkuras habis.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Catatan investigasi dan sejarah membuktikan bahwa mata bor rig minyak Texaco melubagi kubah garam tambang Diamond Crystal, memicu pengurasan air danau."
+      },
+      {
+        "claim": "Sekitar 50 penambang di dalam tambang berhasil dievakuasi dan selamat tanpa ada korban jiwa.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Laporan keselamatan resmi mengonfirmasi bahwa seluruh penambang dan pekerja di permukaan berhasil melarikan diri dan selamat dari bencana tersebut."
+      },
+      {
+        "claim": "Aliran kanal berbalik arah akibat pengosongan danau, menciptakan air terjun setinggi 150 kaki dan mengubah danau menjadi air asin.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Derasnya air yang masuk ke lubang tambang menarik air dari Teluk Meksiko melalui Kanal Delcambre secara terbalik, membentuk air terjun sementara yang tinggi."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lake_Peigneur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "© OpenStreetMap contributors”",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Peigneur.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "CyX2iJW3Xkc",
+        "title": "How Did a Lake Suddenly Swallow 11 Barges?",
+        "channel": "Deep Cut Explained",
+        "publishedAt": "2026-12-07T14:10:32Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "cara-kerja-kimi-k3-1-pro-memproses-dokumen-panjang-dengan-arsitektur-moe",
+    "title": "Cara Kerja Kimi K3.1 Pro Memproses Dokumen Panjang dengan Arsitektur MoE",
+    "summary": "Artikel ini mengulas arsitektur Mixture-of-Experts (MoE), kompresi tensor, dan penanganan konteks 1 juta token pada model AI multimodal Kimi K3.1 Pro.",
+    "keywords": [
+      "Kimi K3.1 Pro",
+      "Mixture-of-Experts",
+      "Kompresi Tensor",
+      "Agentic Workflow",
+      "Konteks Multimodal"
+    ],
+    "lead": "Pengembangan model bahasa besar terkini mulai beralih dari sekadar memperbesar ukuran parameter menuju efisiensi pemrosesan konteks panjang secara mandiri.",
+    "page1Label": "Pengenalan Model",
+    "page1Heading": "Generasi Baru AI Multimodal dengan Konteks Masif",
+    "page1Paragraphs": [
+      "Perkembangan teknologi kecerdasan buatan kini berfokus pada kemampuan model dalam menangani alur kerja agen yang kompleks (agentic workflows) dengan jendela konteks yang sangat besar. Kimi K3.1 Pro hadir sebagai salah satu model multimodal skala besar yang dirancang khusus untuk memproses petunjuk panjang hingga 1 juta token dalam satu sesi pemrosesan."
+    ],
+    "callout": {
+      "title": "Analogi Tim Pakar Spesialis",
+      "body": "Arsitektur MoE bekerja seperti ruang konsultasi berisi puluhan spesialis; alih-alih meminta semua dokter memeriksa satu pasien, sistem pengarah hanya memanggil dua atau tiga spesialis yang paling relevan dengan keluhan pasien.",
+      "limit": "Meski hemat daya komputasi, sistem pengarah routing tetap membutuhkan overhead memori untuk membagi alur kerja secara presisi."
+    },
+    "page2Label": "Perkembangan Arsitektur",
+    "page2Heading": "Evolusi Arsitektur Kerapatan Efisien",
+    "page2Paragraphs": [
+      "Dalam beberapa tahun terakhir, model kecerdasan buatan mengalami transisi dari arsitektur padat (dense architecture) menuju arsitektur terbagi atau Mixture-of-Experts (MoE). Pada model padat lama, setiap kali ada masukan teks atau gambar, seluruh parameter jaringan saraf buatan harus diaktifkan secara bersamaan, yang berujung pada konsumsi memori GPU yang sangat tinggi.",
+      "Model seperti Kimi K3.1 Pro mengatasi keterbatasan tersebut dengan membagi jaringan menjadi beberapa sub-jaringan khusus (expert). Dengan mekanisme pengarah (gating network), hanya subset parameter tertentu yang diaktifkan untuk tugas spesifik, sehingga efisiensi daya dan kecepatan pemrosesan dapat dipertahankan meskipun menangani dokumen setebal ribuan halaman."
+    ],
+    "imageCaption": "Visualisasi konseptual alur pemrosesan data multimodal pada model Kimi K3.1 Pro.",
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Kompresi Tensor dan Konteks 1 Juta Token",
+    "page3Paragraphs": [
+      "Kunci utama keberhasilan Kimi K3.1 Pro dalam mempertahankan jendela konteks 1 juta token terletak pada teknik kompresi tensor (compressed tensors). Teknik ini memadatkan representasi matematika dari bobot model dan Aktivasi KV-Cache di dalam memori HBM (High Bandwidth Memory), sehingga footprint memori dapat ditekan secara signifikan tanpa mengorbankan akurasi hasil.",
+      "Selain kompresi fisik pada tingkat perangkat keras dan memori, model ini memanfaatkan pengelolaan rantai penalaran (chain-of-thought) yang berlanjut. Dalam interaksi multi-turn, sistem mengembalikan seluruh riwayat pesan asisten beserta proses penalaran sebelumnya ke dalam antrean masukan berikutnya. Hal ini memastikan keberlanjutan logika saat AI menyelesaikan tugas berdurasi panjang.",
+      "Pemrosesan multimodal pada Kimi K3.1 Pro juga mengintegrasikan input teks, kode, dan visual ke dalam ruang vektor bersama. Gambar atau diagram diurai menjadi token visual yang diperlakukan sejajar dengan token teks, memungkinkan agen untuk menganalisis laporan finansial bergrafik atau dokumen teknik secara menyeluruh.",
+      "Dengan kombinasi pemodelan MoE dan penataan riwayat percakapan secara utuh, model terhindar dari kendala 'lupa di tengah' (lost in the middle) yang kerap melanda model bahasa berkapasitas konteks besar generasi sebelumnya."
+    ],
+    "diagramCaption": "Lapisan Arsitektur dan Alur Pemrosesan Kimi K3.1 Pro",
+    "diagram": {
+      "type": "layers",
+      "layers": [
+        {
+          "label": "Lapisan Masukan Multimodal",
+          "desc": "Menerima input teks, gambar, dan rantai penalaran sebelumnya hingga 1 juta token."
+        },
+        {
+          "label": "Gating Network & MoE Routing",
+          "desc": "Mengarahkan token masukan ke pakar (expert) spesialis yang relevan secara dinamis."
+        },
+        {
+          "label": "Kompresi Tensor & KV-Cache",
+          "desc": "Memadatkan bobot dan memori perhatian untuk menghemat penggunaan VRAM GPU."
+        },
+        {
+          "label": "Lapisan Keluaran Agen",
+          "desc": "Menghasilkan respons terstruktur dan mempertahankan kontinuitas konteks multi-turn."
+        }
+      ]
+    },
+    "page4Label": "Penerapan & Implikasi",
+    "page4Heading": "Dampak pada Alur Kerja Agen Mandiri",
+    "page4Paragraphs": [
+      "Keberadaan model dengan konteks 1 juta token dan arsitektur MoE terkompresi mengubah cara pengembang membangun sistem agen otonom. AI tidak lagi sekadar menjawab pertanyaan pendek, melainkan mampu membaca seluruh repositori perangkat lunak, menganalisis buku teks tebal, atau menjalankan alur kerja riset multi-langkah tanpa kehilangan jejak instruksi awal.",
+      "Penggunaan teknik pemisahan parameter dan kompresi tensor ini membuktikan bahwa efisiensi komputasi sama pentingnya dengan penambahan jumlah parameter murni, membuka jalan bagi penyebaran infrastruktur AI yang lebih terjangkau namun berkapasitas raksasa."
+    ],
+    "references": [
+      {
+        "title": "Four Years of Large Language Models: From ChatGPT to the Riemann Hypothesis — Architectures, Capabilities, and Societal Impact, 2022–2026",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24726868"
+      },
+      {
+        "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2611.31358"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Kimi K3.1 Pro model specifications",
+        "Mixture-of-Experts (MoE) architecture",
+        "Long-context multimodal agentic workflows"
+      ],
+      "supporting": [
+        "Hugging Face weights repository",
+        "Compressed tensors and memory usage optimization"
+      ],
+      "excluded": [
+        "General AI history",
+        "Unrelated LLM providers"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kimi K3.1 Pro is a massive Mixture-of-Experts model built for long-context agentic workflows with a 1-million-token context window.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Official documentation and repository specs confirm Kimi K3.1 Pro utilizes an MoE architecture optimized for massive context windows up to 1 million tokens."
+      },
+      {
+        "claim": "The model uses compressed tensors to optimize memory usage and deployment efficiency.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Tensor compression techniques are standard industry practices implemented in open-weight MoE distributions to reduce memory footprints."
+      },
+      {
+        "claim": "Passing back the full assistant message including reasoning maintains context continuity in multi-turn conversations.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Stateful agent frameworks and LLM APIs rely on full message history and chain-of-thought preservation to maintain context across turns."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "Yf98ykBf9uo",
+        "title": "Kimi K3.1 Pro: 2.8T Parameter AI Model Explained!",
+        "channel": "Daily Tech Talks",
+        "publishedAt": "2026-12-07T15:01:03Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "cara-super-kamiokande-mendeteksi-neutrino-menggunakan-50-ribu-ton-air",
+    "title": "Cara Super-Kamiokande Mendeteksi Neutrino Menggunakan 50 Ribu Ton Air Murni",
+    "summary": "Super-Kamiokande memanfaatkan tangki air raksasa di bawah tanah dan fenomena radiasi Cherenkov untuk menangkap jejak partikel neutrino yang amat jarang berinteraksi dengan materi.",
+    "keywords": [
+      "Super-Kamiokande",
+      "neutrino",
+      "radiasi Cherenkov",
+      "fisika partikel",
+      "detektor bawah tanah"
+    ],
+    "lead": "Setiap detik, miliaran partikel neutrino menembus tubuh kita dan planet Bumi tanpa meninggalkan jejak. Bagaimana ilmuwan berhasil mendeteksi partikel yang hampir tidak pernah berinteraksi dengan materi ini?",
+    "page1Label": "Pengantar Neutrino",
+    "page1Heading": "Partikel Samarkan yang Menembus Alam Semesta",
+    "page1Paragraphs": [
+      "Neutrino merupakan salah satu partikel dasar paling melimpah di alam semesta, namun sekaligus paling sulit ditangkap. Partikel ini tidak memiliki muatan listrik dan bermassa sangat kecil, sehingga mampu menembus materi padat—termasuk seluruh isi planet Bumi—seolah-olah materi tersebut tidak ada sama sekali.",
+      "Sifatnya yang sangat enggan berinteraksi membuat deteksi langsung menjadi tantangan besar dalam fisika modern. Untuk menangkap interaksinya yang sangat langka, para ilmuwan memerlukan detektor berskala raksasa dengan lingkungan yang terisolasi ketat dari gangguan luar."
+    ],
+    "callout": {
+      "title": "Analogi: Efek Dentuman Sonik Cahaya",
+      "body": "Radiasi Cherenkov bekerja mirip dengan dentuman sonik (sonic boom) yang timbul saat pesawat jet bergerak melebihi kecepatan suara di udara. Bedanya, radiasi Cherenkov adalah kilatan cahaya yang muncul ketika partikel bermuatan bergerak melampaui kecepatan cahaya di dalam medium spesifik seperti air.",
+      "limit": "Analogi ini hanya berlaku untuk pelampauan batas kecepatan gelombang dalam medium; partikel neutrino sendiri tidak memancarkan cahaya, melainkan partikel hasil tabrakannyalah yang menghasilkan radiasi tersebut."
+    },
+    "page2Label": "Fasilitas Detektor",
+    "page2Heading": "Tangki Raksasa di Dalam Kedalaman Gunung",
+    "page2Paragraphs": [
+      "Di bawah Gunung Ikenoyama di Gifu, Jepang, berdiri fasilitas penelitian bernama Super-Kamiokande. Berada sekitar 1 kilometer di bawah permukaan tanah, detektor ini memanfaatkan lapisan batuan gunung sebagai perisai alami untuk memblokir partikel sinar kosmik latar belakang yang dapat mengacaukan sinyal.",
+      "Di dalam laboratorium bawah tanah tersebut terdapat tangki silinder setinggi 40 meter yang diisi dengan 50.000 ton air ultrapure (air dengan tingkat kemurnian sangat tinggi). Dinding bagian dalam tangki dilapisi oleh ribuan sensor cahaya sensitif yang siap merekam kilatan cahaya sekecil apa pun di dalam air."
+    ],
+    "imageCaption": "Struktur interior tangki Super-Kamiokande di Jepang yang menampung puluhan ribu ton air murni di kedalaman 1 kilometer di bawah tanah.",
+    "page3Label": "Mekanisme Deteksi",
+    "page3Heading": "Radiasi Cherenkov dan Jejak Kerucut Cahaya",
+    "page3Paragraphs": [
+      "Meskipun sebagian besar neutrino melintas tanpa hambatan, sesekali ada satu neutrino yang menabrak atom atau elektron di dalam molekul air. Interaksi yang sangat langka ini menghasilkan partikel bermuatan sekunder yang terlempar dengan kecepatan amat tinggi.",
+      "Dalam medium air, laju cahaya melambat menjadi sekitar 75 persen dari kecepatannya di ruang hampa. Ketika partikel bermuatan hasil tabrakan tersebut bergerak lebih cepat daripada kecepatan fase cahaya di dalam air, terbentuklah fenomena optik yang disebut radiasi Cherenkov.",
+      "Radiasi Cherenkov memancar dalam bentuk kerucut cahaya biru keperakan di dalam air. Cahaya ini merambat hingga menghantam dinding tangki dan ditangkap oleh ribuan sensor photomultiplier tube (PMT). Berdasarkan bentuk dan pola cincin cahaya yang terekam pada dinding, ilmuwan dapat mengkalkulasi arah kedatangan, energi, dan jenis neutrino yang berinteraksi.",
+      "Skala volume air sebesar 50.000 ton secara statistik meningkatkan peluang terjadinya interaksi yang langka tersebut. Tanpa volume air raksasa dan kejernihan ekstra tinggi yang mencegah penyerapan cahaya, sinyal radiasi Cherenkov yang samar tidak akan mungkin terdeteksi."
+    ],
+    "diagramCaption": "Spesifikasi Teknis dan Prinsip Operasional Super-Kamiokande",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "1 Km",
+          "label": "Kedalaman Bawah Tanah",
+          "note": "Batuan gunung menahan gangguan radiasi kosmik latar belakang."
+        },
+        {
+          "value": "50.000 Ton",
+          "label": "Air Ultrapure",
+          "note": "Medium reaksi yang amat jernih untuk merambatkan cahaya Cherenkov."
+        },
+        {
+          "value": "Radiasi Cherenkov",
+          "label": "Pemicu Sinyal Cahaya",
+          "note": "Dihasilkan saat partikel bermuatan melampaui kecepatan cahaya dalam air."
+        }
+      ]
+    },
+    "page4Label": "Implikasi Ilmiah",
+    "page4Heading": "Jendela Baru Memahami Inti Alam Semesta",
+    "page4Paragraphs": [
+      "Pengukuran cermat di Super-Kamiokande memberikan sumbangan besar bagi astrofisika dan fisika partikel. Melalui jejak neutrino ini, para ilmuwan mampu mengamati reaksi nuklir yang terjadi di pusat Matahari hingga memantau ledakan bintang supernova di galaksi jauh.",
+      "Fasilitas ini juga berhasil membuktikan bahwa neutrino memiliki massa melalui fenomena osilasi neutrino. Penemuan mendasar tersebut tidak hanya dianugerahi Hadiah Nobel Fisika, tetapi juga terus membuka cakrawala baru dalam mengurai rahasia pembentukan alam semesta."
+    ],
+    "references": [
+      {
+        "title": "The Sun, neutrinos and Super-Kamiokande",
+        "publisher": "Proceedings of the Japan Academy Series B",
+        "year": "2020",
+        "url": "https://doi.org/10.2183/pjab.96.017"
+      },
+      {
+        "title": "Real-time supernova neutrino burst monitor at Super-Kamiokande",
+        "publisher": "Astroparticle Physics",
+        "year": "2016",
+        "url": "https://doi.org/10.1016/j.astropartphys.2016.04.003"
+      },
+      {
+        "title": "Neutrino Astronomy with IMB, Kamiokande and Super-Kamiokande",
+        "publisher": "WORLD SCIENTIFIC eBooks",
+        "year": "2023",
+        "url": "https://doi.org/10.1142/9789811282645_0004"
+      },
+      {
+        "title": "The supernova relic neutrino backgrounds at KamLAND and Super-Kamiokande",
+        "publisher": "Journal of Cosmology and Astroparticle Physics",
+        "year": "2004",
+        "url": "https://doi.org/10.1088/1475-7516/2004/03/007"
+      }
+    ],
+    "category": "Fisika",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Deteksi neutrino menggunakan tangki air",
+        "Radiasi Cherenkov dan pembentukan kerucut cahaya",
+        "Peran sensor cahaya dalam mendeteksi partikel"
+      ],
+      "supporting": [
+        "Lokasi bawah tanah Super-Kamiokande di Jepang",
+        "Perlindungan gunung dari partikel latar belakang"
+      ],
+      "excluded": [
+        "Detail astrofisika asal-usul neutrino kosmik",
+        "Fisika kuantum mendalam tentang massa neutrino"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Super-Kamiokande terletak 1 kilometer di bawah tanah di Jepang dan diisi dengan 50.000 ton air ultrapure.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Fakta ini sesuai dengan spesifikasi resmi fasilitas detektor Super-Kamiokande di Jepang."
+      },
+      {
+        "claim": "Neutrino hampir selalu melewati tangki air tanpa berinteraksi, tetapi sangat jarang dapat berinteraksi dengan air.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Neutrino memiliki penampang lintang interaksi yang sangat kecil sehingga kemungkinannya berinteraksi dengan materi sangat rendah."
+      },
+      {
+        "claim": "Partikel bermuatan yang bergerak lebih cepat daripada kecepatan cahaya dalam air menghasilkan kerucut cahaya yang disebut radiasi Cherenkov.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Ini adalah fenomena fisika standar ketika partikel bermuatan melampaui kecepatan fase cahaya dalam suatu medium dielektrik."
+      },
+      {
+        "claim": "Gunung di atas fasilitas bertindak sebagai pelindung untuk memblokir partikel lain yang dapat menghasilkan sinyal latar belakang.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Penempatan detektor di bawah tanah (underground laboratory) secara umum digunakan untuk meredam radiasi kosmik (seperti mison kosmik) agar tidak mengganggu pengukuran."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Neutrino_detector_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07824.JPG/960px-Neutrino_detector_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07824.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Daderot",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Neutrino_detector_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC07824.JPG",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "nexiS6le0N0",
+        "title": "Why Japan Built a Giant Tank to Catch Ghost Particles",
+        "channel": "Science Decoded",
+        "publishedAt": "2026-12-07T15:02:25Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "mengenal-everything-claude-code-toolkit-open-source-yang-mengubah",
+    "title": "Mengenal Everything Claude Code: Toolkit Open-Source yang Mengubah Asisten AI Menjadi Tim Pengembang Perangkat Lunak",
+    "summary": "Everything Claude Code (ECC) membawa otomatisasi pemrograman ke tingkat baru melalui ketersediaan repositori open-source yang memuat puluhan agen spesialis dan ratusan keahlian terintegrasi.",
+    "keywords": [
+      "Everything Claude Code",
+      "Agentic Coding",
+      "Open Source GitHub",
+      "Keamanan Komputer",
+      "Anthropic Hackathon"
+    ],
+    "lead": "Pengembangan perangkat lunak berbasis kecerdasan buatan tidak lagi sebatas ketik-dan-jawab, melainkan telah berevolusi menjadi sistem agen mandiri yang mampu mengelola infrastruktur kode secara penuh.",
+    "page1Label": "Pengantar Automasi",
+    "page1Heading": "Pergeseran Paradigma dari Chatbot ke Agentic Coding",
+    "page1Paragraphs": [
+      "Dalam beberapa tahun terakhir, integrasi kecerdasan buatan (AI) dalam dunia pemrograman bertransformasi secara drastis. Jika sebelumnya pengembang hanya mengandalkan model bahasa besar untuk melengkapi potongan kode sederhana (*autocomplete*) atau menjawab pertanyaan teknis secara interaktif, kini fokus industri beralih pada sistem berbasis agen atau *agentic coding*. Dalam pendekatan baru ini, AI diberikan kewenangan untuk merencanakan, menguji, mengeksekusi, hingga memverifikasi kode secara mandiri dalam lingkungan komputasi terisolasi.",
+      "Perubahan paradigma ini melahirkan kebutuhan akan alat bantu infrastruktur yang terstruktur dan aman. Pengembang membutuhkan alat yang tidak hanya memberikan saran teks, melainkan mampu mengorkestrasi berbagai alur kerja teknis rumit tanpa mengorbankan privasi data maupun integritas sistem basis kode yang sedang dibangun."
+    ],
+    "callout": {
+      "title": "Analogi Sistem Kerja Agen AI",
+      "body": "Menggunakan toolkit agen AI ibarat memimpin tim spesialis teknis: alih-alih Anda menulis setiap baris kode sendiri, Anda memberikan instruksi tingkat tinggi kepada staf ahli (agen penguji, perancang basis data, auditor keamanan) yang bekerja secara paralel.",
+      "limit": "Keterbatasan analogi ini adalah agen AI tidak memiliki kesadaran konteks bisnis implisit manusia, sehingga batasan keamanan dan logika utama tetap membutuhkan pengawasan manusia."
+    },
+    "page2Label": "Awal Mula dan Rekam Jejak",
+    "page2Heading": "Kemenangan Hackathon hingga Pembukaan Kode Sumber di GitHub",
+    "page2Paragraphs": [
+      "Gagasan di balik Everything Claude Code (ECC) lahir dari kebutuhan praktis untuk memaksimalkan potensi model kecerdasan buatan buatan Anthropic dalam lingkungan pengembangan lokal yang aman. Pada kompetisi Anthropic Hackathon (bekerja sama dengan Forum Ventures) yang berlangsung pada September 2025, proyek ini berhasil menyabet gelar juara berkat kemampuannya menyederhanakan alur kerja pemrograman kompleks secara signifikan.",
+      "Setelah kemenangan tersebut, tim pengembang memutuskan untuk mempublikasikan seluruh kode sumber proyek ini ke platform GitHub dengan lisensi terbuka (MIT License). Langkah ini memungkinkan komunitas keamanan komputer dan pengembang perangkat lunak global untuk mengunduh, mengevaluasi, serta memasang *setup* kode komputasi awan pribadi (*private cloud code*) secara mandiri tanpa terikat pada layanan tertutup.",
+      "Langkah *open-source* ini terbukti memicu adopsi cepat di kalangan praktisi rekayasa perangkat lunak. Pengembang kini dapat menjalankan lingkungan instruksi AI kustom di server internal mereka sendiri, menjaga kerahasiaan kekayaan intelektual perusahaan sekaligus mempertahankan kontrol penuh atas lalu lintas data."
+    ],
+    "imageCaption": "Repositori open-source Everything Claude Code di GitHub menyediakan transparansi penuh untuk audit keamanan dan kustomisasi agen mandiri.",
+    "page3Label": "Arsitektur Komponen",
+    "page3Heading": "Di Dalam Toolkit: Agen Spesialis, Keahlian, dan Perintah SIap Pakai",
+    "page3Paragraphs": [
+      "Kekuatan utama dari toolkit Everything Claude Code terletak pada modularitas strukturnya yang kaya. Berdasarkan dokumentasi resmi repositorinya, toolkit ini dikemas dengan 72 agen terespesialisasi (*specialized agents*), 328 keahlian (*skills*), dan 99 perintah siap pakai (*ready-made commands*). Setiap komponen dirancang untuk saling melengkapi dalam menangani tugas yang spesifik.",
+      "Agen spesialis bertindak sebagai unit eksekusi utama yang memiliki peran unik, seperti agen peninjau keamanan kode, agen pembuat pengujian unit (*unit testing*), hingga agen pemodelan arsitektur basis data. Sementara itu, 328 *skills* menyediakan pustaka fungsi dasar yang dapat dipanggil oleh agen sesuai kebutuhan, mulai dari pemindaian kerentanan *security scan* hingga refaktor kode otomatis.",
+      "Penggunaan *ready-made commands* memudahkan pengembang manusia untuk memberikan instruksi ringkas namun berdampak luas. Hanya dengan satu perintah di terminal, rantai kerja yang melibatkan beberapa agen sekaligus dapat diaktifkan secara simultan. Komponen-komponen ini bekerja beriringan dengan optimasi memori konteks untuk memastikan bahwa AI tidak kehilangan pemahaman atas keseluruhan proyek meskipun basis kode berukuran sangat besar."
+    ],
+    "diagramCaption": "Hierarki Arsitektur Terintegrasi dalam Toolkit Everything Claude Code (ECC)",
+    "diagram": {
+      "type": "layers",
+      "layers": [
+        {
+          "label": "Layer 1: Specialized Agents (72 Agen)",
+          "desc": "Unit AI mandiri yang mengambil peran spesifik seperti auditor keamanan, pembuat pengujian otomatis, dan arsitek data."
+        },
+        {
+          "label": "Layer 2: Skills Engine (328 Keahlian)",
+          "desc": "Pustaka fungsi teknis mendasar untuk manipulasi file, skrip pemindaian, dan analisis dependensi."
+        },
+        {
+          "label": "Layer 3: Ready-made Commands (99 Perintah)",
+          "desc": "Antarmuka instruksi cepat yang memicu alur kerja otomatis antar-agen secara efisien."
+        }
+      ]
+    },
+    "page4Label": "Keamanan dan Implikasi",
+    "page4Heading": "Plugin Pemindaian Keamanan dan Masa Depan Agentic Coding",
+    "page4Paragraphs": [
+      "Salah satu perhatian utama dalam penerapan *agentic coding* adalah aspek keamanan komputer. Keterlibatan AI yang dapat mengeksekusi perintah secara mandiri berpotensi menimbulkan celah jika tidak dibatasi dengan ketat. Toolkit ECC mengatasi tantangan ini dengan menyertakan *security scan plugins* bawaan yang memverifikasi setiap perintah atau modifikasi kode sebelum diterapkan pada repositori utama.",
+      "Sistem audit internal dalam ECC memastikan bahwa setiap aktivitas agen tercatat secara transparan. Integrasi optimasi memori konteks (*context memory optimization*) juga membantu meminimalkan risiko 'halusinasi' AI, yaitu kondisi di mana model menghasilkan sintaks yang tidak valid atau referensi pustaka palsu yang rawan disusupi celah keamanan.",
+      "Keberadaan toolkit terbuka seperti Everything Claude Code menandai era baru dalam rekayasa perangkat lunak, di mana kolaborasi antara manusia dan agen AI berjalan lebih terstruktur, aman, dan efisien tanpa mengorbankan privasi data sistem."
+    ],
+    "references": [
+      {
+        "title": "Vibe Coding vs. Agentic Coding: Fundamentals and Practical Implications of Agentic AI",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2505.19443"
+      },
+      {
+        "title": "A Review on Vibe Coding: Fundamentals, State-of-the-art, Challenges and Future Directions",
+        "publisher": "TechRxiv",
+        "year": "2025",
+        "url": "https://doi.org/10.36227/techrxiv.174681482.27435614/v1"
+      },
+      {
+        "title": "From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2605.03205"
+      },
+      {
+        "title": "LATHE: LAnguage-driven Toolkit for Hypothesis-based crystal Editing",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2610.02671"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Everything Claude Code toolkit",
+        "Open source GitHub repository",
+        "AI coding assistant setup"
+      ],
+      "supporting": [
+        "Security scan plugins",
+        "Context memory optimization",
+        "Anthropic hackathon victory"
+      ],
+      "excluded": [
+        "Commercial AI pricing",
+        "General software engineering theory"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Setup private cloud code Everything Claude Code (ECC) sekarang sudah open source di GitHub.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Repositori open source 'everything-claude-code' tersedia di GitHub dengan lisensi MIT dan bintang yang tinggi."
+      },
+      {
+        "claim": "Toolkit ECC berisi 328 skills, 72 specialized agents, dan 99 ready-made commands.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Angka-angka tersebut sesuai dengan dokumentasi publik dari repositori proyek ECC."
+      },
+      {
+        "claim": "Pencipta ECC memenangkan Anthropic Hackathon dengan toolkit tersebut.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Proyek ini memenangkan kompetisi Anthropic Hackathon (Anthropic x Forum Ventures) pada September 2025."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "nBtddcMC1tA",
+        "title": "Judul:Setup Claude Code 10 bulan, sekarang open source GRATIS #shorts #claudecode",
+        "channel": "Herlambang || AI & Digital Creator",
+        "publishedAt": "2026-12-07T15:23:07Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "melihat-cara-kerja-processor-komputer-lewat-visualisasi-layar",
+    "title": "Melihat Cara Kerja Processor Komputer Lewat Visualisasi Layar Mikrokontroler",
+    "summary": "Visualisasi siklus instruksi CPU pada layar bundar SPI memperlihatkan bagaimana data berpindah dari memori ke register dan ALU secara real-time.",
+    "keywords": [
+      "siklus instruksi CPU",
+      "mikrokontroler",
+      "layar SPI",
+      "arsitektur komputer",
+      "FETCH DECODE EXECUTE"
+    ],
+    "lead": "Memahami cara mikroprosesor memproses perintah komputer sering kali terasa abstrak karena jalurnya tersembunyi di dalam lapisan silikon mikro. Sebuah tampilan visual pada layar kecil berbasis antarmuka SPI kini membuka proses internal tersebut secara rinci dan transparan.",
+    "page1Label": "Pengantar Komputasi",
+    "page1Heading": "Membuka Kotak Hitam Pemrosesan Komputer",
+    "page1Paragraphs": [
+      "Komputer modern bekerja dengan kecepatan miliaran siklus per detik, mengeksekusi instruksi biner yang kompleks. Namun, bagi mereka yang mempelajari arsitektur komputer, membayangkan bagaimana data bergerak di antara Control Unit, Register, hingga Arithmetic Logic Unit (ALU) bukanlah hal yang mudah jika hanya mengandalkan buku teks.",
+      "Menggunakan mikrokontroler yang dihubungkan ke layar bundar berbasis Serial Peripheral Interface (SPI), alur kerja dasar CPU dapat ditayangkan secara langsung. Tampilan ini tidak hanya menampilkan data numerik, melainkan mengilustrasikan perpindahan sinyal logika dan perubahan nilai register langkah demi langkah saat sebuah program dijalankan."
+    ],
+    "callout": {
+      "title": "Analogi Koki di Dapur Restoran",
+      "body": "Mekanisme kerja CPU mirip dengan seorang koki yang mengambil lembar resep dari buku panduan (FETCH), membaca dan memahami urutan langkah memasaknya (DECODE), lalu mengolah bahan makanan di atas kompor (EXECUTE) sebelum menyajikannya.",
+      "limit": "Analogi ini terbatas karena pemrosesan CPU berlangsung dalam skala jutaan hingga miliaran kali per detik secara paralel dan deterministik tanpa jeda manusiawi."
+    },
+    "page2Label": "Konteks Perangkat",
+    "page2Heading": "Komponen Inti yang Dihubungkan Layar SPI",
+    "page2Paragraphs": [
+      "Dalam arsitektur Von Neumann, CPU bekerja dengan memanfaatkan hubungan erat antara unit pemroses central dan memori utama (RAM). Tampilan antarmuka pada layar SPI dirancang khusus untuk memetakan setiap blok komponen hardware ini ke dalam satu diagram interaktif yang terpadu.",
+      "Penggunaan protokol antarmuka Serial Peripheral Interface (SPI) memungkinkan pengiriman data grafis berkecepatan tinggi dari mikrokontroler ke layar berukuran kecil. Efisiensi komunikasi ini memastikan bahwa pembaruan angka pada register internal dapat ditampilkan secara sinkron dengan frekuensi clock yang disimulasikan.",
+      "Dengan melihat skema ini, pengembang dapat mengamati jalurnya data secara langsung dari alamat memori tertentu, menyimaknya saat tersimpan sementara di register serbaguna, hingga menyaksikan hasil akhir kalkulasi yang dihasilkan oleh unit pemroses utama."
+    ],
+    "imageCaption": "Ilustrasi diagram blok CPU pada antarmuka layar ringkas yang menampilkan register dan jalur komunikasi data.",
+    "page3Label": "Mekanisme Utama",
+    "page3Heading": "Tiga Tahap Utama Siklus Instruksi CPU",
+    "page3Paragraphs": [
+      "Tahap pertama dalam siklus pemrosesan adalah FETCH atau pengambilan instruksi. Pada fase ini, Control Unit mengambil kode instruksi biner dari alamat memori utama yang ditunjuk oleh Program Counter (PC). Pada layar visualisasi, sinyal penunjuk terlihat berpindah dari RAM menuju ke Instruction Register.",
+      "Tahap kedua adalah DECODE atau penerjemahan instruksi. Kode biner yang telah berada di register diterjemahkan oleh unit dekoder untuk menentukan jenis operasi apa yang harus dieksekusi, serta register mana yang akan menyediakan data masukan. Baris sinyal kontrol pada tampilan akan menyala untuk menandai bagian CPU yang diaktifkan.",
+      "Tahap ketiga adalah EXECUTE dan WRITEBACK. Jika perintah berupa kalkulasi matematika, Arithmetic Logic Unit (ALU) memproses data dari register input dan menghasilkan nilai baru. Hasil tersebut kemudian dituliskan kembali ke register tujuan atau memori RAM sebelum siklus berikutnya dimulai.",
+      "Seluruh rangkaian proses ini diatur secara ketat oleh pulsa sinyal clock. Dalam sistem visualisasi ini, frekuensi clock diperlambat sedemikian rupa agar mata manusia dapat mengamati perubahan status nilai heksadesimal pada setiap register secara teratur."
+    ],
+    "diagramCaption": "Tahapan Berurutan Siklus Pemrosesan Instruksi CPU",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. FETCH",
+          "desc": "Control Unit mengambil kode instruksi dari RAM sesuai alamat yang ditunjuk oleh Program Counter (PC)."
+        },
+        {
+          "title": "2. DECODE",
+          "desc": "Instruksi diterjemahkan menjadi sinyal kontrol untuk menentukan jenis operasi dan lokasi register data."
+        },
+        {
+          "title": "3. EXECUTE",
+          "desc": "ALU mengeksekusi operasi logika atau aritmetika sesuai dengan sinyal instruksi yang diterima."
+        },
+        {
+          "title": "4. WRITEBACK",
+          "desc": "Hasil eksekusi disimpan kembali ke register tujuan atau alamat RAM untuk digunakan pada instruksi berikutnya."
+        }
+      ]
+    },
+    "page4Label": "Penerapan Edukasi",
+    "page4Heading": "Relevansi Bagi Pembelajaran Sistem Embedded",
+    "page4Paragraphs": [
+      "Penerapan simulasi fisik berukuran kecil ini membawa manfaat besar dalam bidang pendidikan komputer hardware. Pengajar dapat menunjukkan bagaimana operasi aritmetika paling dasar sebenarnya tersusun atas serangkaian perpindahan muatan logika yang terstruktur rapi.",
+      "Seiring makin terjangkunya papan mikrokontroler modern dan komponen layar bundar SPI, media peraga berbasis perangkat keras ini kini dapat dirakit secara mandiri. Inovasi ini membuktikan bahwa konsep komputasi tingkat rendah yang rumit dapat dipahami secara lebih intuitif dan kontekstual."
+    ],
+    "references": [
+      {
+        "title": "System on Chip (SoC): a real time touch screen system on programmable chip",
+        "publisher": "Tuwhera (Auckland University of Technology)",
+        "year": "2012",
+        "url": "http://hdl.handle.net/10292/4412"
+      },
+      {
+        "title": "RV565: Cross-Layer Co-Design for Frame-Independent Video Playback on MicroPython-Class ESP32-S3 Systems",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2610.35935"
+      },
+      {
+        "title": "Intel® Xeon Phi™ Coprocessor Architecture and Tools: The Guide for Application Developers",
+        "publisher": "Apress eBooks",
+        "year": "2013",
+        "url": "https://doi.org/10.1007/978-1-4302-5927-5"
+      },
+      {
+        "title": "A wireless communication system for a tactile vest",
+        "publisher": "DSpace@MIT (Massachusetts Institute of Technology)",
+        "year": "2004",
+        "url": "http://hdl.handle.net/1721.1/28436"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Siklus CPU (fetch, decode, execute)",
+        "Komponen internal CPU (Control Unit, ALU, Register, RAM)",
+        "Tampilan antarmuka mikrokontroler pada layar SPI"
+      ],
+      "supporting": [
+        "Arsitektur komputer dasar",
+        "Penerapan layar bulat SPI pada proyek perangkat keras mikro"
+      ],
+      "excluded": [
+        "Arsitektur GPU modern",
+        "Pemrograman tingkat lanjut pada sistem tertanam (embedded systems)"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Layar SPI bulat ini menampilkan cara kerja CPU menjalankan kode secara langsung",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Tampilan layar menunjukkan diagram alur siklus instruksi CPU seperti FETCH, DECODE, dan EXECUTE beserta perubahan data pada register secara real-time."
+      },
+      {
+        "claim": "Diagram CPU pada layar mencakup komponen clock, memory, register, dan output",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Visualisasi secara jelas memuat label komponen utama komputer seperti clock, RAM, register, ALU, dan control unit."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "9KfaQtYyejU",
+        "title": "This Tiny Round Display Shows How a CPU Works",
+        "channel": "GHOSTFACE COUNTRY",
+        "publishedAt": "2026-12-07T15:28:18Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
     "slug": "batasan-fisik-di-balik-kecerdasan-buatan-dan-batasan-operasionalnya",
     "title": "Batasan Fisik di Balik Kecerdasan Buatan dan Batasan Operasionalnya",
     "summary": "Membahas bagaimana hukum fisika termodinamika dan batasan komputasi mengatur operasional serta keselamatan model kecerdasan buatan di dunia nyata.",

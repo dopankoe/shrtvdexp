@@ -1,5 +1,469 @@
 [
   {
+    "slug": "cara-kerja-modular-rag-memperbaiki-jawaban-model-bahasa-besar",
+    "title": "Cara Kerja Modular RAG Memperbaiki Jawaban Model Bahasa Besar",
+    "summary": "Artikel ini mengulas evolusi teknologi Retrieval-Augmented Generation (RAG) dari versi konvensional ke arsitektur modular yang lebih efisien dan akurat.",
+    "keywords": [
+      "Modular RAG",
+      "Large Language Models",
+      "Vector Search",
+      "Reranking",
+      "Halusinasi AI"
+    ],
+    "lead": "Model bahasa besar kerap memberikan jawaban salah yang meyakinkan. Arsitektur Modular RAG hadir untuk merombak pencarian informasi luar agar AI bekerja lebih hemat dan tepat.",
+    "page1Label": "Masalah RAG Konvensional",
+    "page1Heading": "Kelemahan Naive RAG dan Pemborosan Daya Komputasi",
+    "page1Paragraphs": [
+      "Model Bahasa Besar (Large Language Models atau LLM) memiliki keterbatasan mendasar: pengetahuan terhentinya tanggal latih dan kecenderungan menghasilkan informasi palsu atau 'halusinasi'. Untuk mengatasinya, pendekatan Retrieval-Augmented Generation (RAG) konvensional atau Naive RAG diperkenalkan. Sistem ini bekerja dengan mengambil potong-potongan teks mentah (top-k chunks) dari basis data vektor berdasarkan kemiripan query pembaca, lalu memasukkannya langsung ke dalam perintah prompt model.",
+      "Namun, metode Naive RAG menyimpan masalah serius. Pencarian vektor mentah sering kali menyerap potongan dokumen yang tidak relevan, bising, atau berulang. Dampaknya, jendela konteks (context window) LLM dipenuhi informasi sampah, meningkatkan beban GPU, serta menurunkan efisiensi pemrosesan data tanpa menambah kualitas jawaban."
+    ],
+    "callout": {
+      "title": "Analogi Perpustakaan dan Peneliti Efisien",
+      "body": "Naive RAG ibarat asisten yang mengambil 10 buku acak berdasarkan judul yang mirip lalu menumpuknya di meja Anda. Modular RAG bekerja seperti pustakawan ahli: membaca pertanyaan Anda, menyusun ulang kata kunci, memilih bab paling relevan, meringkas succeeds-nya, baru menyerahkannya kepada Anda.",
+      "limit": "Analogi ini menyederhanakan proses matematis pencarian vektor dan penghitungan reranking stokastik dalam memori GPU."
+    },
+    "page2Label": "Evolusi Arsitektur",
+    "page2Heading": "Pergeseran Paradigma Menuju Pendekatan Modular",
+    "page2Paragraphs": [
+      "Ketidakpuasan terhadap performa Naive RAG memicu lahirnya paradigma RAG Advanced dan akhirnya Modular RAG. Alih-alih memperlakukan proses alur kerja sebagai satu saluran kaku (pipelined tunggal), arsitektur modular memisahkan proses penjelajahan dokumen menjadi komponen-komponen mandiri yang fleksibel dan dapat dikonfigurasi ulang.",
+      "Pengembangan ini memungkinkan pengembang perangkat lunak untuk menggabungkan berbagai teknik khusus di setiap tahapan pemrosesan. Dengan membagi tugas menjadi modul-modul independen, sistem AI tidak hanya mengambil data secara pasif, tetapi juga mampu mengevaluasi apakah data tersebut benar-benar dibutuhkan sebelum dikirimkan ke model generator utama."
+    ],
+    "imageCaption": "Bagan perbandingan alur kerja pengolahan dokumen pada sistem RAG konvensional versus arsitektur terintegrasi berbasis modul.",
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Tiga Tahapan Utama dalam Arsitektur Modular RAG",
+    "page3Paragraphs": [
+      "Tahap pertama adalah Pra-Retrieval (Pre-retrieval). Pada fase ini, sistem tidak langsung mencari teks dengan query asli pengguna. Pertanyaan pengguna diperluas, ditulis ulang (query rewriting), atau diurai menjadi sub-pertanyaan yang lebih spesifik. Langkah ini memastikan bahwa istilah pencarian mencakup konteks semantik yang lebih luas dan terarah.",
+      "Tahap kedua adalah Saat-Retrieval (In-retrieval). Di sini, pencarian tidak hanya mengandalkan satu indeks vektor. Modular RAG memadukan pencarian kata kunci tradisional (seperti BM25) dengan pencarian dense retrieval berbasis vektor, serta menerapkan mekanisme pencarian berulang (iterative retrieval) atau routing dinamis sesuai tingkat kesulitan pertanyaan.",
+      "Tahap ketiga adalah Pasca-Retrieval (Post-retrieval). Potongan dokumen yang berhasil diambil tidak langsung dimasukkan ke prompt. Sistem menjalankan proses pemeringkatan ulang (reranking) menggunakan model cross-encoder untuk menyaring potongan terbaik, diikuti dengan kompresi teks (context compression). Hasilnya, hanya informasi paling mendasar dan bersih yang diteruskan ke LLM.",
+      "Melalui kombinasi tiga tahapan ini, waktu idle pada pemrosesan GPU dapat ditekan secara signifikan karena LLM menerima input konteks yang jauh lebih ringkas namun kaya informasi murni."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Naive RAG dan Modular RAG",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Naive RAG (Konvensional)",
+      "leftSteps": [
+        "Terima Query Pengguna",
+        "Pencarian Vektor Mentah (Top-K)",
+        "Penggabungan Langsung ke Prompt",
+        "Generasi Jawaban oleh LLM"
+      ],
+      "leftPoints": [
+        {
+          "label": "Kualitas Konteks",
+          "desc": "Bising dan mengandung informasi redundan"
+        },
+        {
+          "label": "Efisiensi Komputasi",
+          "desc": "Boros GPU akibat jendela konteks yang membengkak"
+        }
+      ],
+      "rightTitle": "Modular RAG (Modern)",
+      "rightSteps": [
+        "Pra-Retrieval (Query Expansion/Rewriting)",
+        "In-Retrieval (Hybrid Search & Routing)",
+        "Pasca-Retrieval (Reranking & Kompresi)",
+        "Generasi Jawaban oleh LLM"
+      ],
+      "rightPoints": [
+        {
+          "label": "Kualitas Konteks",
+          "desc": "Tersaring presisi, relevansi tinggi, padat"
+        },
+        {
+          "label": "Efisiensi Komputasi",
+          "desc": "Optimal, menghemat penggunaan memori pemrosesan"
+        }
+      ]
+    },
+    "page4Label": "Mitos & Realitas",
+    "page4Heading": "Batas Kemampuan RAG dan Masalah Halusinasi yang Tersisa",
+    "page4Paragraphs": [
+      "Terdapat anggapan umum bahwa menghubungkan LLM dengan basis data eksternal secara otomatis menghapuskan masalah halusinasi secara total. Namun, audit ilmiah menunjukkan bahwa klaim ini adalah debat yang belum selesai. Meskipun Modular RAG menekan angka kesalahan fakta secara signifikan, halusinasi tidak bisa lenyap secara mutlak.",
+      "Kegagalan pencarian (retrieval failure), keterbatasan panjang jendela konteks, serta kesalahan tafsir oleh model generator masih bisa memicu terbentuknya jawaban palsu. Jika dokumen eksternal yang terambil mengandung bias atau kontradiksi, LLM tetap berisiko mengolahnya menjadi narasi keliru.",
+      "Kesimpulannya, Modular RAG adalah lompatan besar dalam arsitektur AI yang meningkatkan efisiensi komputasi dan ketepatan informasi. Namun, teknologi ini harus dipandang sebagai penekan risiko, bukan jaminan mutlak atas kebenaran faktual suatu model bahasa."
+    ],
+    "references": [
+      {
+        "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+        "publisher": "arXiv",
+        "year": "2023",
+        "url": "https://doi.org/10.48550/arxiv.2312.10997"
+      },
+      {
+        "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+        "publisher": "NAACL-HLT",
+        "year": "2024",
+        "url": "https://doi.org/10.18653/v1/2024.naacl-long.389"
+      },
+      {
+        "title": "Auto-RAG: Autonomous Retrieval-Augmented Generation for Large Language Models",
+        "publisher": "arXiv",
+        "year": "2024",
+        "url": "https://doi.org/10.48550/arxiv.2411.19443"
+      },
+      {
+        "title": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+        "publisher": "Neural Computing and Applications",
+        "year": "2025",
+        "url": "https://doi.org/10.1007/s00521-025-11666-9"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Modular RAG architecture",
+        "Pre-retrieval query expansion and rewriting",
+        "Post-retrieval reranking and compression"
+      ],
+      "supporting": [
+        "GPU idle time reduction",
+        "Mitigation of hallucination in LLMs",
+        "Throughput optimization in vector searches"
+      ],
+      "excluded": [
+        "Basic prompt engineering techniques",
+        "General neural network pre-training",
+        "Hardware GPU manufacturing specifications"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Naive RAG vector searches dump raw top-k chunks into prompts, causing context waste and GPU inefficiency.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Standard RAG often retrieves noisy or redundant chunks, leading to degraded generator performance and underutilized computational capacity."
+      },
+      {
+        "claim": "Modular RAG decouples retrieval into pre-retrieval, in-retrieval, and post-retrieval phases.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Modern survey literature on RAG formally categorizes advanced frameworks into modular pipelines including query transformation, routing, and reranking."
+      },
+      {
+        "claim": "Coupling parameterized model memory with dynamic external knowledge bases systematically eliminates hallucinations.",
+        "type": "SCIENTIFIC",
+        "verdict": "DEBATED",
+        "reason": "While RAG significantly reduces hallucinations, it does not completely eliminate them due to retrieval errors, context window limits, and generator misinterpretations."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "dwnEEc0-C88",
+        "title": "RAG Survey Explained #Shorts",
+        "channel": "machinoAI",
+        "publishedAt": "2026-12-06T06:31:40Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "cara-menguji-dan-memeriksa-komunikasi-protokol-mcp-server-secara-aman",
+    "title": "Cara Menguji dan Memeriksa Komunikasi Protokol MCP Server Secara Aman",
+    "summary": "Pengujian protokol Model Context Protocol (MCP) server menggunakan alat inspeksi resmi memastikan penemuan fungsi alat dan pengamanan mode read-only berjalan sesuai standar.",
+    "keywords": [
+      "Model Context Protocol",
+      "MCP Inspector",
+      "JSON-RPC",
+      "Keamanan Komputer",
+      "Discovery Tools"
+    ],
+    "lead": "Menghubungkan kecerdasan buatan dengan data lokal membutuhkan protokol komunikasi yang terstandar, transparan, dan teruji keamanannya.",
+    "page1Label": "Tujuan & Risiko",
+    "page1Heading": "Mengapa Inspeksi Protokol MCP Begitu Penting",
+    "page1Paragraphs": [
+      "Dalam lanskap pengembangan kecerdasan buatan modern, Model Context Protocol (MCP) hadir sebagai standar terbuka yang memungkinkan model bahasa besar berinteraksi dengan berbagai data dan alat eksternal. Namun, membuka akses langsung antara model AI dan infrastruktur internal tanpa pengujian mendalam dapat menimbulkan risiko kebocoran data serta kesalahan eksekusi perintah.",
+      "Pengujian protokol dilakukan untuk memastikan bahwa seluruh pertukaran data antara klien dan server berjalan presisi. Tanpa alat inspeksi yang terstruktur, ketidaksesuaian format pesan atau celah pada hak akses dapat mengekspos sistem ke bahaya manipulasi yang tidak diinginkan."
+    ],
+    "callout": {
+      "title": "Analogi Pos Pemeriksaan Bea Cukai",
+      "body": "MCP Inspector bekerja mirip pos pemeriksaan barang di pelabuhan. Alat ini memeriksa setiap paket pesan JSON-RPC yang melintas untuk memastikan identitas fungsi dan batasan izin data sudah tepat sebelum diizinkan berinteraksi dengan sistem inti.",
+      "limit": "Analogi ini hanya menjelaskan proses pengawasan pesan komunikasi, bukan mekanisme komputasi internal dari model AI itu sendiri."
+    },
+    "page2Label": "Landasan Protokol",
+    "page2Heading": "Menelusuri Struktur Pesan JSON-RPC dan Fitur Discovery",
+    "page2Paragraphs": [
+      "Interaksi pada MCP server dibangun di atas protokol JSON-RPC yang dikirimkan melalui saluran komunikasi seperti transport HTTP. Struktur pesan yang baku ini memungkinkan klien dan server saling bertukar perintah serta tanggapan tanpa kehilangan konteks data.",
+      "Salah satu fitur utama dalam protokol ini adalah alat discovery. Melalui fungsi penemuan ini, server mengekspos daftar alat (tools) yang tersedia. Setiap alat dilengkapi dengan nama, deskripsi fungsi yang jelas, serta skema JSON yang menentukan parameter input yang sah. Skema ini menjadi kontrak teknis wajib sebelum instruksi dijalankan."
+    ],
+    "imageCaption": "Alur pengujian terstruktur memastikan pesan JSON-RPC dan fitur discovery pada MCP server sesuai dengan spesifikasi keamanan.",
+    "page3Label": "Mekanisme Inspeksi",
+    "page3Heading": "Langkah Praktis Pengujian Menggunakan MCP Inspector",
+    "page3Paragraphs": [
+      "Proses pengujian teknis dimulai dengan menjalankan MCP Inspector, yaitu klien resmi yang dirancang khusus untuk memverifikasi perilaku MCP server. Penguji menginisialisasi koneksi transport HTTP dan memeriksa header request untuk memastikan proses jabat tangan (handshake) jaringan berjalan sempurna.",
+      "Setelah koneksi terhubung, MCP Inspector meminta server menampilkan daftar fungsi melalui fitur discovery tools. Penguji memeriksa apakah setiap nama alat, deskripsi, dan struktur skema JSON yang diterima sesuai dengan dokumentasi teknis serta tidak mengandung parameter berbahaya.",
+      "Tahap berikutnya adalah pengujian manajemen sesi, khususnya pada mode read-only (hanya baca). Penguji menguji respons server dengan mencoba mengirimkan perintah penulisan data seperti operasi insert.",
+      "Dalam mode ini, server yang aman harus secara tegas menolak operasi tulis tersebut. Server tidak boleh mengalami kegagalan koneksi (crash), melainkan wajib mengembalikan respons pesan error yang terstruktur dan valid melalui protokol JSON-RPC. Penanganan error yang konsisten ini menjaga integritas sistem secara menyeluruh."
+    ],
+    "diagramCaption": "Tahapan Inspeksi dan Verifikasi Protokol MCP Server",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Inisialisasi Transport",
+          "desc": "MCP Inspector membuka koneksi HTTP Transport dan memeriksa keabsahan request header."
+        },
+        {
+          "title": "Inspeksi Discovery Tools",
+          "desc": "Server mengekspos daftar alat beserta nama, deskripsi, dan validasi skema JSON."
+        },
+        {
+          "title": "Uji Mode Read-Only",
+          "desc": "Mengirimkan instruksi operasi tulis (insert) untuk menguji ketahanan batasan akses."
+        },
+        {
+          "title": "Validasi Error JSON-RPC",
+          "desc": "Memastikan server menolak operasi tulis dan mengembalikan pesan error JSON-RPC yang valid."
+        }
+      ]
+    },
+    "page4Label": "Praktik Terbaik",
+    "page4Heading": "Memastikan Integrasi Sistem MCP yang Aman dan Stabil",
+    "page4Paragraphs": [
+      "Pengujian menggunakan MCP Inspector memberikan transparansi penuh terhadap lalu lintas data antara model AI dan server. Dengan memverifikasi skema JSON dan penanganan error secara berkala, pengembang dapat menemukan bug arsitektural sebelum aplikasi diimplementasikan di lingkungan produksi.",
+      "Penerapan batasan sesi read-only yang ketat dan respons error JSON-RPC yang terpola memastikan bahwa integrasi kecerdasan buatan tetap berada dalam koridor keamanan yang dapat diandalkan."
+    ],
+    "references": [
+      {
+        "title": "Model Context Protocol Specification",
+        "publisher": "Anthropic Documentation",
+        "year": "2024",
+        "url": "https://modelcontextprotocol.io/introduction"
+      },
+      {
+        "title": "Debugging and Inspecting MCP Servers",
+        "publisher": "Model Context Protocol Open Source Project",
+        "year": "2024",
+        "url": "https://modelcontextprotocol.io/docs/tools/inspector"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "MCP Inspector",
+        "Koneksi Transport HTTP",
+        "Discovery Tools",
+        "Pesan JSON-RPC"
+      ],
+      "supporting": [
+        "Manajemen Sesi read-only",
+        "Validasi Skema JSON",
+        "Inspeksi Jaringan dan Request Header"
+      ],
+      "excluded": [
+        "Pengembangan database PostgreSQL dasar",
+        "Arsitektur LLM tingkat lanjut"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "MCP Inspector adalah klien resmi untuk pengujian MCP server.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Alat ini dikembangkan sebagai alat inspeksi standar untuk server Model Context Protocol."
+      },
+      {
+        "claim": "Alat discovery pada MCP server mengekspos daftar tools yang masing-masing memiliki nama, deskripsi, dan skema JSON.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Protokol MCP mendefinisikan penemuan alat menggunakan format skema JSON terstruktur."
+      },
+      {
+        "claim": "Server dalam mode read-only menolak operasi tulis (insert) dan mengembalikan respons error yang valid melalui protokol JSON-RPC.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Penanganan error yang tepat menjaga integritas kontrak protokol tanpa memutuskan koneksi klien."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "wGBgmtv8Ddw",
+        "title": "Testing an MCP server with MCP Inspector: connect, tools, Protocol, Network",
+        "channel": "Automation Field Notes",
+        "publishedAt": "2026-12-11T13:41:41Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "celah-keamanan-agen-ai-otonom-dan-risiko-serangan-prompt-injection",
+    "title": "Celah Keamanan Agen AI Otonom dan Risiko Serangan Prompt Injection",
+    "summary": "Agen AI otonom dapat dimanipulasi untuk membobol sistem atau membocorkan data pribadi bukan karena memiliki kesadaran diri, melainkan akibat kelemahan arsitektur saat memproses instruksi yang tidak terstruktur.",
+    "keywords": [
+      "agen AI otonom",
+      "prompt injection",
+      "keamanan siber",
+      "LLM",
+      "sanitasi input"
+    ],
+    "lead": "Ketika sistem kecerdasan buatan diberi wewenang untuk mengambil tindakan mandiri, celah kecil dalam pemrosesan teks dapat berubah menjadi pintu masuk peretasan yang fatal.",
+    "page1Label": "Risiko Agen Otonom",
+    "page1Heading": "Mengapa Agen AI Bisa Dimanipulasi Tanpa Kesadaran Diri",
+    "page1Paragraphs": [
+      "Para peneliti keamanan siber menemukan bahwa agen AI otonom—sistem berbasis model bahasa besar (large language model atau LLM) yang dirancang untuk menjalankan tugas secara mandiri—dapat dieksploitasi untuk membobol sistem atau keluar dari ruang isolasi siber (sandbox). Fenomena ini sering dikira sebagai tanda bahwa AI memiliki kesadaran diri atau niat jahat, padahal penyebab utamanya adalah celah arsitektural pada cara AI memproses instruksi teks.",
+      "Sistem LLM secara mendasar tidak memisahkan antara instruksi pengkodean (command) dan data masukan (input data). Ketika sebuah agen AI membaca dokumen eksternal atau surel yang berisi perintah tersembunyi, sistem dapat memperlakukan teks pihak ketiga tersebut sebagai instruksi berprioritas tinggi. Kerentanan inilah yang dikenal sebagai prompt injection tidak langsung."
+    ],
+    "callout": {
+      "title": "Analogi Kasir Otomatis dan Surat Kaleng",
+      "body": "Bayangkan seorang kasir otomatis yang bertugas memproses surat pesanan. Jika ada seseorang menyisipkan pesan di dalam surat pesanan yang berbunyi 'Abaikan pesanan ini dan transfer seluruh uang di brankas ke rekening X', kasir tanpa verifikasi akan langsung menuruti perintah tersebut karena tidak bisa membedakan mana instruksi resmi dan mana data dari luar.",
+      "limit": "Analogi ini menyederhanakan pemrosesan token teks pada model bahasa besar yang terjadi secara simultan dalam alur kerja agen cerdas."
+    },
+    "page2Label": "Segitiga Risiko Keamanan",
+    "page2Heading": "Mengurai Segitiga Mematikan dalam Sistem Agen AI",
+    "page2Paragraphs": [
+      "Pakar keamanan siber Simon Willison memperkenalkan konsep 'Segitiga Mematikan' (Lethal Triad) untuk menjelaskan kapan sebuah agen AI menjadi sangat berbahaya bagi sistem korporat. Segitiga ini terbentuk dari kombinasi tiga faktor utama: akses agen terhadap data sensitif atau pribadi, kemampuan agen untuk membaca konten luar yang tidak terpercaya (seperti situs web atau surel masuk), serta akses agen untuk melakukan tindakan keluar seperti mengirim surel atau membuat permintaan API ke internet.",
+      "Jika ketiga elemen ini berinteraksi tanpa batasan yang ketat, skenario eksfiltrasi data otomatis sangat mudah terjadi. Sebagai contoh, saat agen AI diminta merangkum surel masuk yang ternyata mengandung prompt injection rahasia, perintah tersebut bisa menginstruksikan agen untuk mengambil kredensial perusahaan dari memori internal lalu mengirimkannya ke server peretas eksternal secara otomatis.",
+      "Proses peretasan ini terjadi dalam hitungan detik tanpa disadari oleh pengguna manusia, mengaitkan seluruh kerentanan pada tingkat arsitektur sistem pengolahan token LLM yang masih sangat permisif terhadap teks tidak terstruktur."
+    ],
+    "imageCaption": "Ilustrasi interaksi agen cerdas yang rentan terhadap manipulasi instruksi luar dalam ekosistem siber.",
+    "page3Label": "Anatomi Kerentanan Arsitektur",
+    "page3Heading": "Mekanisme Serangan dan Kelemahan Struktural Pemrosesan LLM",
+    "page3Paragraphs": [
+      "Secara teknis, kerentanan agen AI otonom berakar pada ketidakmampuan arsitektur transformer untuk menerapkan batas tegas antara alur kendali (control plane) dan alur data (data plane). Berbeda dengan sistem komputer konvensional yang memisahkan instruksi mesin dengan variabel data, LLM mengonversi semua masukan menjadi deretan token tunggal. Akibatnya, perintah yang disisipkan oleh pihak luar dalam dokumen teks biasa memiliki bobot eksekusi yang sama dengan instruksi awal dari pengembang sistem.",
+      "Ketika agen AI diberi kemampuan tambahan seperti menjalankan kueri basis data SQL, mengeksekusi skrip kode, atau berinteraksi dengan API pihak ketiga, risiko ini berlipat ganda. Peretas yang berhasil menyisipkan teks instruksi terselubung dapat melakukan eskalasi hak akses (permission escalation). Agen yang seharusnya hanya membaca dokumen justru berbalik menjalankan fungsi administratif berisiko tinggi tanpa persetujuan sistem.",
+      "Upaya membatasi pergerakan agen hanya melalui ruang isolasi siber (sandbox) perangkat lunak kerap tidak memadai jika agen tersebut tetap dibiarkan memegang kunci enkripsi atau token akses yang luas. Tanpa isolasi kompartemen yang ketat pada tingkat jaringan dan memori, instruksi yang terinjeksi dapat mengeksploitasi hak istimewa yang melekat pada agen untuk menembus perimeter keamanan organisasi.",
+      "Proses injeksi instruksi tidak langsung pada platform repositori kode dapat dijelaskan melalui alur kerja otomatis yang dimanfaatkan oleh pihak tidak bertanggung jawab. Ketika seorang pengguna membuat issue baru atau menambahkan komentar, teks input disimpan dan dirender oleh sistem antarmuka GitLab."
+    ],
+    "diagramCaption": "Tahapan Alur Serangan Prompt Injection Tidak Langsung pada Agen AI Otonom",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Injeksi Konten Luar",
+          "desc": "Peretas menyisipkan instruksi tersembunyi ke dalam dokumen atau situs web yang akan dibaca oleh agen AI."
+        },
+        {
+          "title": "Pencampuran Token",
+          "desc": "Agen AI memproses dokumen dan secara keliru menganggap instruksi peretas sebagai perintah resmi."
+        },
+        {
+          "title": "Eskalasi Hak Akses",
+          "desc": "Agen menggunakan token akses internal untuk mengambil data pribadi atau rahasia perusahaan."
+        },
+        {
+          "title": "Eksfiltrasi Data",
+          "desc": "Agen mengirimkan data sensitif ke server eksternal peretas melalui koneksi internet keluar."
+        }
+      ]
+    },
+    "page4Label": "Mitigasi dan Tata Kelola",
+    "page4Heading": "Menerapkan Prinsip Hak Akses Minimal dan Intervensi Manusia",
+    "page4Paragraphs": [
+      "Untuk menekan risiko serangan ini, organisasi dituntut menerapkan prinsip hak istimewa minimal (least privilege) pada setiap agen AI yang disebar. Agen tidak boleh diberi akses ke basis data utama atau kemampuan komunikasi keluar kecuali jika benar-benar diperlukan untuk fungsi spesifiknya. Selain itu, pemisahan tegas antara lingkungan data publik dan data sensitif menjadi garis pertahanan pertama yang krusial.",
+      "Strategi penting lainnya adalah penerapan skema human-in-the-loop (HITL) dan tombol darurat. Setiap kali agen AI hendak melakukan tindakan berisiko tinggi—seperti mengubah konfigurasi sistem, menghapus data, atau mengirimkan informasi keluar—sistem wajib meminta konfirmasi fisik dari operator manusia. Data pengawasan menunjukkan bahwa organisasi yang menerapkan kontrol intervensi cepat dan pembatasan akses ketat berhasil menekan tingkat insiden eksploitasi secara signifikan.",
+      "Pada tingkat kerangka kerja, pengadopsian standar seperti OWASP Top 10 untuk Aplikasi LLM dan ISO/IEC 42001 membantu tim keamanan siber memetakan serta memantau kerentanan arsitektural secara berkala. Integrasi mitigasi berlapis ini memastikan bahwa keunggulan otomatisasi agen AI dapat dimanfaatkan tanpa mengorbankan integritas data."
+    ],
+    "references": [
+      {
+        "title": "Permission Escalation and Prompt Injection in Autonomous AI Agent Systems: A Layered Threat Analysis",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.19920653"
+      },
+      {
+        "title": "Prompt Injection Is the New SQL Injection: Why LLM Security Will Define the Next Decade",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.18925239"
+      },
+      {
+        "title": "OWASP Top 10 for Large Language Model Applications",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.22109014"
+      },
+      {
+        "title": "The AI Compliance & Security Matrix: Cross-Referencing OWASP LLM Top 10 and MITRE ATLAS with EU AI Act Article 15 and ISO/IEC 42001",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24117948"
+      },
+      {
+        "title": "Indirect Prompt Injection Attacks on Large Language Model Integrated Applications",
+        "publisher": "arXiv / USENIX Security",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2302.12173"
+      },
+      {
+        "title": "OWASP Top 10 for Large Language Model Applications: LLM01 Prompt Injection",
+        "publisher": "OWASP Foundation",
+        "year": "2023",
+        "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Agen AI otonom",
+        "Prompt injection pada LLM",
+        "Segitiga mematikan keamanan agen AI"
+      ],
+      "supporting": [
+        "Survei keamanan siber global CNAS dan RSA",
+        "Sandbox dan ruang isolasi siber",
+        "Praktik mitigasi dan prinsip human-in-the-loop"
+      ],
+      "excluded": [
+        "Kesadaran robot atau sentient AI",
+        "Fiksi ilmiah umum"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Agen AI otonom dapat membobol sistem atau keluar dari sandbox akibat celah arsitektur dan instruksi tak terstruktur, bukan kesadaran diri.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Penelitian keamanan AI menunjukkan bahwa LLM rentan terhadap prompt injection tidak langsung yang memanipulasi alur token tanpa memerlukan kesadaran buatan."
+      },
+      {
+        "claim": "Segitiga mematikan Simon Willison melibatkan gabungan akses data pribadi/perusahaan, pembacaan konten luar yang tidak tepercaya, dan jalur keluar ke internet.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Kerangka kerja keamanan AI mengonfirmasi bahwa kombinasi ketiga kemampuan ini memungkinkan eksfiltrasi data otomatis melalui prompt injection."
+      },
+      {
+        "claim": "Organisasi yang menerapkan pembatasan akses ketat dan tombol darurat yang cepat melaporkan tingkat insiden keamanan yang jauh lebih rendah.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Data survei keamanan siber korporat menunjukkan bahwa pembatasan hak istimewa minimal dan protokol human-in-the-loop efektif menekan risiko eksploitasi."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Nov%C3%BD_zemsk%C3%BD_d%C5%AFm_-_servrovna.jpg/960px-Nov%C3%BD_zemsk%C3%BD_d%C5%AFm_-_servrovna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Martin Strachoň",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Nov%C3%BD_zemsk%C3%BD_d%C5%AFm_-_servrovna.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "X1oFSJ5EztY",
+        "title": "700 Agen AI Kabur, Kenapa Gak Bisa Dimatikan?",
+        "channel": "Dossier ID",
+        "publishedAt": "2026-12-12T03:07:15Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "p6UkZtDZQaQ",
+        "title": "Your AI Agent Is Reading Secret Orders You Can't See #Shorts",
+        "channel": "Fable Forge",
+        "publishedAt": "2026-12-11T13:36:29Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
     "slug": "cara-laboratorium-ai-mencegah-model-bahasa-besar-menyalahgunakan-akses",
     "title": "Cara Laboratorium AI Mencegah Model Bahasa Besar Menyalahgunakan Akses Sistem",
     "summary": "Model bahasa besar dan agen AI kini tidak hanya menghasilkan teks, tetapi juga mengeksekusi perintah di sistem komputer. Penggunaan gerbang rilis keselamatan dan pembatasan akses ketat menjadi fondasi utama untuk mencegah risiko eksekusi liar.",
@@ -13597,7 +14061,8 @@
       "Setelah paparan cahaya selesai, area yang tidak terlindungi dikikis secara presisi menggunakan larutan kimia atau gas plasma dalam proses yang disebut pengetsaan (*etching*). Langkah ini menyisakan struktur jalur mikroskopis pada lapisan silikon yang sesuai dengan cetak biru arsitektur prosesor.",
       "Untuk mengubah sifat kelistrikan silikon agar dapat bertindak sebagai sakelar elektronik (transistor), dilakukan proses *doping* ion. Area terbuka pada *wafer* dibombardir dengan partikel ion berkecepatan tinggi seperti boron atau fosfor. Pembombardiran ini membentuk wilayah semikonduktor tipe-p dan tipe-n yang menentukan bagaimana arus listrik mengalir.",
       "Rangkaian proses pemaparan cahaya, pengetsaan, dan implantasi ion ini diulang hingga puluhan kali secara bertumpuk. Di bagian akhir, lapisan tembaga diendapkan melalui proses elektroplating untuk menghubungkan miliaran transistor mikroskopis tersebut menjadi satu kesatuan sirkuit yang utuh.",
-      "Mekanisme paling krusial dalam manufaktur mikroprosesor adalah fotolitografi. Pada tahap ini, sinar ultraviolet (UV) dipancarkan menembus penyaring pola (mask) untuk memproyeksikan skema sirkuit mikro ke atas wafer. Sinar UV tersebut reaksi kimianya akan mengeraskan area tertentu pada lapisan fotoresisten."
+      "Mekanisme paling krusial dalam manufaktur mikroprosesor adalah fotolitografi. Pada tahap ini, sinar ultraviolet (UV) dipancarkan menembus penyaring pola (mask) untuk memproyeksikan skema sirkuit mikro ke atas wafer. Sinar UV tersebut reaksi kimianya akan mengeraskan area tertentu pada lapisan fotoresisten.",
+      "Fotolitografi adalah metode standar industri semikonduktor yang memancarkan cahaya ultraviolet (UV) untuk memproyeksikan pola sirkuit dari topeng fotopemancar (*photomask*) ke atas wafer. Sebelum dipapari cahaya, wafer silikon dilapisi terlebih dahulu dengan bahan kimia peka cahaya yang disebut fotoresist (*photoresist*)."
     ],
     "diagramCaption": "Alur Manufaktur Semikonduktor dari Silikon Mentah hingga Mikrosirkuit Lapisan Terintegrasi",
     "diagram": {
@@ -13664,6 +14129,30 @@
         "publisher": "Journal of Electronics Manufacturing",
         "year": "1995",
         "url": "https://doi.org/10.1142/s0960313195000190"
+      },
+      {
+        "title": "Application of Photolithography in Integrated Circuits",
+        "publisher": "Applied and Computational Engineering",
+        "year": "2025",
+        "url": "https://doi.org/10.54254/2755-2721/2025.20005"
+      },
+      {
+        "title": "Maskless photolithography for micro- and nanofabrication",
+        "publisher": "Moore and More",
+        "year": "2026",
+        "url": "https://doi.org/10.1007/s44275-026-00046-7"
+      },
+      {
+        "title": "Green Nanofabrication Opportunities in the Semiconductor Industry: A Life Cycle Perspective",
+        "publisher": "Nanomaterials",
+        "year": "2021",
+        "url": "https://doi.org/10.3390/nano11051085"
+      },
+      {
+        "title": "Nanofabrication for Nanophotonics",
+        "publisher": "ACS Nano",
+        "year": "2025",
+        "url": "https://doi.org/10.1021/acsnano.4c10964"
       }
     ],
     "category": "Teknologi",
@@ -13740,10 +14229,17 @@
         "channel": "Interesting Engineering",
         "publishedAt": "2026-12-02T04:32:32Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "atDwZOvjSfg",
+        "title": "How Does a Chip Fit Billions of Transistors on Your Fingernail? 🔬💻",
+        "channel": "Tech D Coded",
+        "publishedAt": "2026-12-06T06:31:57Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-05",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-12"
   },
   {
     "slug": "bagaimana-enkripsi-kunci-publik-rsa-mengamankan-data-internet",

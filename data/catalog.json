@@ -1,5 +1,718 @@
 [
   {
+    "slug": "menggabungkan-sel-saraf-hidup-dan-chip-komputer-untuk-komputasi-masa",
+    "title": "Menggabungkan Sel Saraf Hidup dan Chip Komputer untuk Komputasi Masa Depan",
+    "summary": "Eksplorasi penggabungan kultur sel saraf biologis dengan sistem semikonduktor untuk menciptakan paradigma baru dalam biokomputasi dan efisiensi algoritma.",
+    "keywords": [
+      "biokomputasi",
+      "jaringan neuron",
+      "chip silikon",
+      "kecerdasan buatan"
+    ],
+    "lead": "Para peneliti mulai memadukan jaringan saraf biologis hidup dengan perangkat keras komputer guna merekam aktivitas listrik dan menginspirasi arsitektur kecerdasan buatan yang lebih efisien.",
+    "page1Label": "Antarmuka Biologi",
+    "page1Heading": "Menghubungkan Jaringan Saraf Hidup ke Perangkat Keras",
+    "page1Paragraphs": [
+      "Perkembangan teknologi komputasi modern menuntut efisiensi daya yang semakin tinggi, mendorong para ilmuwan melirik sistem alami paling efisien di bumi: otak makhluk hidup. Melalui pemanfaatan elektroda mikro, para peneliti berhasil menghubungkan kultur sel jaringan saraf atau neuron ke atas chip komputer berbahan silikon.",
+      "Dalam praktiknya, antarmuka ini memungkinkan ilmuwan untuk merekam serta menerjemahkan aktivitas listrik yang dihasilkan oleh sel-sel saraf tersebut. Eksperimen semacam ini membuktikan bahwa jaringan biologis dapat merespons rangsangan digital secara langsung dalam sebuah lingkungan laboratorium yang terkendali."
+    ],
+    "callout": {
+      "title": "Analogika Biokomputasi",
+      "body": "Sistem biokomputasi dapat diibaratkan seperti menerjemahkan bahasa organik sel saraf menjadi sinyal biner komputer, di mana chip silikon bertindak sebagai penerjemah bahasa.",
+      "limit": "Namun, sel saraf biologis membutuhkan nutrisi cair dan rentan mati, sangat berbeda dengan transistor silikon yang tahan lama dan stabil."
+    },
+    "page2Label": "Keluasan Riset",
+    "page2Heading": "Kronologi dan Perkembangan Model Jaringan Saraf",
+    "page2Paragraphs": [
+      "Riset mengenai penggabungan jaringan saraf biologis dengan sistem komputasi bukanlah gagasan yang muncul kemarin sore. Sejak awal tahun 2000-an, para akademisi telah menerbitkan berbagai model teoretis mengenai jaringan saraf biologis yang mampu berkembang secara mandiri.",
+      "Pada masa-masa awal tersebut, fokus utama para peneliti adalah memahami bagaimana jaringan sel saraf berinteraksi secara fisik dengan permukaan chip semikonduktor. Penelitian dasar ini menjadi fondasi penting bagi eksperimen antarmuka sinyal listrik yang lebih kompleks di era modern.",
+      "Seiring berjalan waktu, pendekatan ini berkembang dari sekadar pengamatan pasif menjadi upaya aktif untuk mereplikasi pola pemrosesan informasi biologis ke dalam arsitektur perangkat keras modern."
+    ],
+    "imageCaption": "",
+    "page3Label": "Mekanisme Sinyal",
+    "page3Heading": "Penerapan Pola Aktivitas Saraf untuk Algoritma",
+    "page3Paragraphs": [
+      "Selain menghubungkan sel secara fisik, prinsip pemrosesan informasi dari jaringan saraf biologis kini banyak menginspirasi pengembangan algoritma kecerdasan buatan. Otak manusia memproses informasi menggunakan impuls listrik berbentuk lonjakan atau spiking neural networks yang sangat hemat energi.",
+      "Para pengembang memanfaatkan pola aktivitas saraf ini untuk merancang arsitektur komputasi baru yang mampu meniru cara kerja sinapsis alami. Dengan cara ini, sistem kecerdasan buatan diharapkan dapat memproses data kompleks secara paralel tanpa memerlukan daya listrik sebesar pusat data konvensional.",
+      "Meskipun demikian, penerapan komersial dalam skala besar masih menghadapi tantangan teknis yang berat, terutama dalam hal menjaga stabilitas kultur sel hidup di luar inkubator biologis yang steril."
+    ],
+    "diagramCaption": "Fakta Kunci Skala dan Karakteristik Biokomputasi",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "Mikro",
+          "label": "Skala Antarmuka",
+          "note": "Menggunakan elektroda skala mikro untuk merekam sinyal listrik sel."
+        },
+        {
+          "value": "Spiking",
+          "label": "Model Sinyal",
+          "note": "Meniru impuls lonjakan listrik saraf biologis yang hemat energi."
+        },
+        {
+          "value": "Inkubasi",
+          "label": "Kebutuhan Lingkungan",
+          "note": "Sel hidup memerlukan suplai nutrisi dan suhu stabil agar tetap berfungsi."
+        }
+      ]
+    },
+    "page4Label": "Tantangan Masa Depan",
+    "page4Heading": "Antara Fakta Ilmiah dan Klaim Pemasaran",
+    "page4Paragraphs": [
+      "Dalam ekosistem teknologi saat ini, berbagai perusahaan rintisan biokomputasi mulai bermunculan dan menawarkan solusi inovatif. Kendati demikian, masyarakat perlu bersikap kritis terhadap berbagai klaim performa fantastis yang sering digaungkan oleh materi pemasaran industri.",
+      "Sebagai contoh, klaim bahwa pendekatan berbasis neuron biologis dapat melipatgandakan kecepatan pemrosesan model video buatan secara drastis masih memerlukan validasi independen yang luas. Validasi ilmiah yang ketat tetap menjadi penentu utama sebelum teknologi hibrida ini dapat diterapkan secara massal di luar ranah akademis."
+    ],
+    "references": [
+      {
+        "title": "Modeling self-developing biological neural networks",
+        "publisher": "Neurocomputing",
+        "year": "2007",
+        "url": "https://doi.org/10.1016/j.neucom.2006.06.013"
+      },
+      {
+        "title": "Modeling of neuron-semiconductor interactions in neuronal networks interfaced with silicon chips",
+        "publisher": "arXiv",
+        "year": "2009",
+        "url": "https://doi.org/10.48550/arxiv.0901.2159"
+      },
+      {
+        "title": "A Reconfigurable and Biologically Inspired Paradigm for Computation Using Network‐On‐Chip and Spiking Neural Networks",
+        "publisher": "International Journal of Reconfigurable Computing",
+        "year": "2009",
+        "url": "https://doi.org/10.1155/2009/908740"
+      },
+      {
+        "title": "Characterizing Self-developing Biological Neural Networks: A First Step Towards Their Application to Computing Systems",
+        "publisher": "Lecture notes in computer science",
+        "year": "2005",
+        "url": "https://doi.org/10.1007/11494669_38"
+      }
+    ],
+    "category": "Biologi",
+    "complexity": "menengah",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Penggunaan sel saraf hidup atau neuron dalam chip komputer",
+        "Penerapan pola aktivitas biologis untuk mengoptimalkan algoritma AI"
+      ],
+      "supporting": [
+        "Kolaborasi perusahaan biokomputasi dengan penyedia layanan awan (seperti AWS)",
+        "Peningkatan kecepatan pemrosesan model video AI menggunakan pendekatan biologis"
+      ],
+      "excluded": [
+        "Prinsip kerja deep learning murni pada silikon konvensional",
+        "Struktur biologi otak tikus secara menyeluruh"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Chip komputer dikembangkan dengan menggunakan kultur sel saraf hidup (neuron tikus) untuk merekam dan menerjemahkan aktivitas listrik.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teknologi elektroda mikro yang dikombinasikan dengan kultur sel jaringan saraf (seperti eksperimen DishBrain) telah berhasil mendemonstrasikan antarmuka antara jaringan biologis dan sinyal digital."
+      },
+      {
+        "claim": "Pola aktivitas dari neuron biologis dapat diterjemahkan untuk membantu mengembangkan teknik dan algoritma kecerdasan buatan.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Peneliti memanfaatkan prinsip pemrosesan informasi saraf biologis (biocomputing) untuk menginspirasi arsitektur jaringan saraf tiruan yang lebih efisien."
+      },
+      {
+        "claim": "Penerapan pendekatan berbasis neuron biologis pada model video AI dapat meningkatkan kecepatan pemrosesan hingga lima kali lipat.",
+        "type": "PREDICTIVE",
+        "verdict": "SPECULATIVE",
+        "reason": "Klaim peningkatan performa ini berasal dari materi pemasaran perusahaan rintisan (startup) dan masih memerlukan validasi independen yang luas dalam skala industri."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "UDHxvFaM920",
+        "title": "TBC develops AI software from living rat brain cells with AWS partnership #AI #Neuroscience",
+        "channel": "Tim Harrison | Ai News & Smart Hacks",
+        "publishedAt": "2026-12-06T06:30:52Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "cara-kerja-redfish-api-dan-bmc-dalam-mengelola-server-dari-jarak-jauh",
+    "title": "Cara Kerja Redfish API dan BMC dalam Mengelola Server dari Jarak Jauh",
+    "summary": "Mengenal teknologi Out-of-Band Server Management melalui standar Redfish API dan peran vital Baseboard Management Controller saat sistem operasi utama mati.",
+    "keywords": [
+      "Redfish API",
+      "BMC",
+      "Server Management",
+      "Out-of-band"
+    ],
+    "lead": "Pengelolaan pusat data modern menuntut efisiensi tinggi, di mana administrator harus dapat merespons gangguan perangkat keras tanpa harus mendatangi ruang server secara fisik.",
+    "page1Label": "Pengantar & Risiko",
+    "page1Heading": "Tantangan Akses Fisik pada Server Modern",
+    "page1Paragraphs": [
+      "Dalam infrastruktur teknologi informasi skala besar, kegagalan sistem operasi atau macetnya proses <i>booting</i> sering kali membuat administrator kehilangan akses kendali jarak jauh konvensional melalui jaringan utama (in-band). Ketika server mengalami kegagalan total dan mati, metode manajemen standar yang bergantung pada sistem operasi yang berjalan tidak lagi dapat diandalkan.",
+      "Untuk mengatasi kendala ini, pusat data modern mengandalkan manajemen di luar jalur utama atau yang dikenal sebagai <i>out-of-band server management</i>. Pendekatan ini memungkinkan teknisi memantau dan memperbaiki perangkat keras bahkan ketika mesin utama dalam keadaan mati."
+    ],
+    "callout": {
+      "title": "Analogi Peran BMC pada Server",
+      "body": "Baseboard Management Controller (BMC) bagaikan petugas keamanan malam yang berjaga di dalam gedung dengan sistem kelistrikan cadangan sendiri, tetap siaga dan memantau kondisi gedung meskipun lampu utama dan seluruh aktivitas perkantoran telah dipadamkan.",
+      "limit": "Petugas keamanan manusia dapat mengambil keputusan kompleks secara mandiri, sedangkan BMC sepenuhnya berjalan berdasarkan instruksi terprogram dan protokol baku."
+    },
+    "page2Label": "Peran Vital BMC",
+    "page2Heading": "Menjaga Pengawasan Saat Sistem Utama Padam",
+    "page2Paragraphs": [
+      "Komponen kunci yang memungkinkan fungsi ini adalah Baseboard Management Controller (BMC), sebuah mikrokontroler khusus yang tertanam langsung di papan induk server. BMC beroperasi menggunakan daya siaga tambahan yang terpisah dari CPU utama dan sistem operasi.",
+      "Karena pasokan listriknya independen, BMC tetap aktif dan dapat melaporkan berbagai metrik penting server—seperti suhu komponen, status kipas, dan kesehatan catu daya—meskipun sistem operasi utama sedang lumpuh total atau server dalam posisi mati."
+    ],
+    "imageCaption": "Ilustrasi arsitektur perangkat keras server yang memperlihatkan jalur independen antara BMC dan komponen utama.",
+    "page3Label": "Mekanisme Redfish API",
+    "page3Heading": "Standarisasi Perintah Melalui Protokol Redfish",
+    "page3Paragraphs": [
+      "Dulu, setiap produsen perangkat keras menggunakan antarmuka kepemilikan yang rumit untuk manajemen out-of-band. Untuk mengatasi masalah fragmentasi ini, Distributed Management Task Force (DMTF) mengembangkan Redfish API sebagai standar terbuka modern.",
+      "Redfish menggunakan protokol HTTPS yang aman untuk transmisi data serta format JSON yang ringan dan mudah dibaca oleh mesin maupun manusia. Hal ini membuat integrasi otomatisasi pusat data menjadi jauh lebih konsisten lintas merek perangkat keras.",
+      "Standar ini juga memungkinkan eksekusi perintah yang kompleks secara andal, termasuk instalasi sistem operasi jarak jauh yang diinisiasi dengan melampirkan URL citra media virtual, mengatur pengaturan boot ke sumber CD, dan mengirimkan perintah reset perangkat secara instan."
+    ],
+    "diagramCaption": "Alur Kerja Instalasi Sistem Operasi Jarak Jauh Menggunakan Redfish API",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Lampirkan Virtual Media",
+          "desc": "Administrator mengirimkan URL citra instalasi sistem operasi melalui perintah HTTPS ke Redfish API."
+        },
+        {
+          "title": "Atur Boot Source Override",
+          "desc": "Mengonfigurasi target boot server berikutnya agar mengarah langsung ke media instalasi virtual."
+        },
+        {
+          "title": "Kirim Perintah Reset",
+          "desc": "BMC memicu siklus ulang daya (power reset) agar server melakukan booting ulang menggunakan media virtual."
+        }
+      ]
+    },
+    "page4Label": "Masa Depan Manajemen",
+    "page4Heading": "Skalabilitas dan Otomatisasi Pusat Data",
+    "page4Paragraphs": [
+      "Implementasi kerangka kerja berbasis Redfish tidak hanya menyederhanakan tugas pemeliharaan harian, tetapi juga membuka jalan bagi otomatisasi skala besar. Melalui integrasi dengan sistem pemantauan seperti Nagios, ribuan peladen dapat dipantau parameternya secara real-time tanpa membebani jaringan produksi.",
+      "Dengan efisiensi, keamanan, dan standarisasi yang ditawarkan, kombinasi antara ketahanan perangkat keras BMC dan fleksibilitas RESTful API Redfish telah menjadi fondasi krusial dalam arsitektur komputasi awan dan pusat data generasi masa kini."
+    ],
+    "references": [
+      {
+        "title": "The RedFish API and vSphere Hypervisor API: A Unified Framework for Policy-Based Server Monitoring",
+        "publisher": "Electronics",
+        "year": "2024",
+        "url": "https://doi.org/10.3390/electronics13234624"
+      },
+      {
+        "title": "Redfish-Nagios: A Scalable Out-of-Band Data Center Monitoring Framework Based on Redfish Telemetry Model",
+        "publisher": "International Workshop on Systems and Network Telemetry and Analytics (SNTA)",
+        "year": "2022",
+        "url": "https://doi.org/10.1145/3526064.3534108"
+      },
+      {
+        "title": "A Scalable, Distributed Monitoring Framework for HPC Clusters Using Redfish-Nagios Integration",
+        "publisher": "Research Square",
+        "year": "2023",
+        "url": "https://doi.org/10.21203/rs.3.rs-2749012/v1"
+      },
+      {
+        "title": "An Empirical Study of Power Characterization Approaches for Servers",
+        "publisher": "HAL",
+        "year": "2019",
+        "url": "https://inria.hal.science/hal-02120589"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "BMC (Baseboard Management Controller)",
+        "Redfish API standard",
+        "Out-of-band server management"
+      ],
+      "supporting": [
+        "OpenBMC",
+        "HTTP and JSON for management",
+        "Serial console over SSH/IPMI"
+      ],
+      "excluded": [
+        "Operating system installation troubleshooting",
+        "General server hardware assembly"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "The BMC stays awake on standby power and can report server metrics even when the main operating system and server power are off.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "A BMC operates on auxiliary standby power independently of the host CPU and operating system, allowing out-of-band monitoring."
+      },
+      {
+        "claim": "Redfish is a standard API that uses HTTPS for transport and JSON for data payloads to manage servers.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "DMTF's Redfish standard is explicitly designed as a RESTful API using HTTPS and JSON format."
+      },
+      {
+        "claim": "Remote OS installation via Redfish can be initiated by attaching a virtual media image URL, setting boot source override to CD, and sending a reset command.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "This sequence accurately reflects the standard Redfish workflow for virtual media attachment and boot override management."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/IPMI-Block-Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "U. Vezzani",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:IPMI-Block-Diagram.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "WWjniAGvsro",
+        "title": "what is redfish #linux #computerscience",
+        "channel": "Professor Linux",
+        "publishedAt": "2026-12-06T06:31:00Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "bagaimana-industri-semikonduktor-taiwan-menguasai-rantai-pasok-global",
+    "title": "Bagaimana Industri Semikonduktor Taiwan Menguasai Rantai Pasok Global",
+    "summary": "Analisis peran strategis Taiwan dan TSMC dalam produksi semikonduktor canggih dunia serta dampak ketergantungan rantai pasok global.",
+    "keywords": [
+      "semikonduktor",
+      "TSMC",
+      "Taiwan",
+      "Silicon Shield",
+      "rantai pasok global"
+    ],
+    "lead": "Ketergantungan dunia modern pada teknologi canggih bertumpu pada fasilitas manufaktur semikonduktor di Taiwan.",
+    "page1Label": "Fondasi Teknologi Global",
+    "page1Heading": "Ketergantungan pada Manufaktur Chip Canggih",
+    "page1Paragraphs": [
+      "Di balik kemajuan pesat perangkat elektronik modern seperti ponsel pintar, kecerdasan buatan, dan pusat data, terdapat komponen mikroskopis yang memegang kendali penuh: semikonduktor canggih. Sebagian besar pasokan chip canggih dunia diproduksi di Taiwan oleh Taiwan Semiconductor Manufacturing Company (TSMC), yang menguasai pangsa pasar mayoritas global untuk semikonduktor berukuran sub-7nm.",
+      "Dominasi ini menciptakan sebuah struktur ketergantungan ekonomi dan teknologi yang sangat tinggi di tingkat internasional. Ketika sebuah kawasan memonopoli produksi komponen yang menjadi nyawa ekonomi digital global, gangguan sekecil apa pun pada lini produksi tersebut dapat memicu krisis rantai pasok yang melumpuhkan berbagai industri manufaktur lain di seluruh dunia."
+    ],
+    "callout": {
+      "title": "Analogi Rantai Pasok Semikonduktor",
+      "body": "Industri semikonduktor global dapat diibaratkan sebagai sebuah jembatan gantung raksasa yang seluruh bebannya ditopang oleh satu pilar utama di tengahnya.",
+      "limit": "Analogi ini menyederhanakan kompleksitas jaringan logistik multinasional yang juga melibatkan riset di AS, desain di berbagai negara, serta pasokan bahan kimia khusus dari Jepang dan Eropa."
+    },
+    "page2Label": "Skala dan Kompleksitas",
+    "page2Heading": "Arsitektur Fabrikasi Skala Nanometer",
+    "page2Paragraphs": [
+      "Memproduksi chip berukuran nano menuntut tingkat presisi fisika dan rekayasa material yang melampaui batas konvensional. Satu chip canggih berukuran 3nm dapat memuat sekitar 100 miliar transistor di atas sepotong silikon sekecil kuku jari, menuntut penggunaan mesin litografi Ultraviolet Ekstrem (EUV) yang sangat mahal.",
+      "Pembangunan fasilitas fabrikasi atau gigafab semacam ini membutuhkan investasi modal hingga puluhan miliar dolar serta ekosistem pendukung yang matang. Faktor biaya dan kerumitan teknis inilah yang membuat negara lain tidak bisa begitu saja meniru atau memindahkan kapasitas produksi tersebut dalam waktu singkat."
+    ],
+    "imageCaption": "Ilustrasi wafer silikon yang menjadi bahan baku utama dalam industri manufaktur semikonduktor modern.",
+    "page3Label": "Mekanisme dan Strategi",
+    "page3Heading": "Konsep Silicon Shield dalam Geopolitik Teknologi",
+    "page3Paragraphs": [
+      "Dalam literatur ekonomi politik internasional, peran sentral industri semikonduktor Taiwan sering kali diistilahkan sebagai 'Silicon Shield' atau perisai silikon. Istilah ini merujuk pada ketergantungan strategis kekuatan global terhadap pasokan chip Taiwan, yang secara tidak langsung berfungsi sebagai faktor penjaga stabilitas kawasan.",
+      "Kendati demikian, tingginya konsentrasi geografis ini juga mendorong berbagai negara adidaya untuk membangun fasilitas fabrikasi domestik demi mengurangi kerentanan. Namun, memindahkan ekosistem manufaktur yang telah dibangun TSMC selama berpuluh-puluh tahun bukanlah perkara mudah karena melibatkan rantai pasok global yang sangat terintegrasi."
+    ],
+    "diagramCaption": "Fakta Kunci Skala Manufaktur Semikonduktor Canggih",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "3nm",
+          "label": "Node Proses Canggih",
+          "note": "Ukuran gerbang transistor terkecil yang diproduksi secara massal."
+        },
+        {
+          "value": "100 Miliar",
+          "label": "Jumlah Transistor",
+          "note": "Perkiraan jumlah transistor dalam satu cip canggih modern."
+        },
+        {
+          "value": "Mayoritas",
+          "label": "Pangsa Pasar Global",
+          "note": "Dominasi kapasitas produksi TSMC untuk semikonduktor sub-7nm."
+        }
+      ]
+    },
+    "page4Label": "Prospek Masa Depan",
+    "page4Heading": "Dinamika Rantai Pasok dan Masa Depan Industri",
+    "page4Paragraphs": [
+      "Upaya diversifikasi rantai pasok kini tengah dilakukan oleh berbagai negara melalui subsidi besar-besaran untuk membangun pabrik chip di Amerika Serikat, Eropa, dan Jepang. Meskipun langkah ini bertujuan mendistribusikan risiko geopolitik, efisiensi biaya dan keunggulan talenta teknik di Taiwan tetap menjadi tantangan terbesar.",
+      "Ke depan, industri semikonduktor global akan terus berada dalam transisi yang menuntut keseimbangan antara ekspansi geografis demi keamanan pasokan dan efisiensi tinggi yang selama ini menjadi keunggulan utama manufaktur di Taiwan."
+    ],
+    "references": [
+      {
+        "title": "Taiwan's ‘Silicon Shield’: Techno-authoritarian territories in the global semiconductor supply chain",
+        "publisher": "Dialogues on Digital Society",
+        "year": "2025",
+        "url": "https://doi.org/10.1177/29768640251379546"
+      },
+      {
+        "title": "Geopolitics and geospatial strategies: the rise of regulatory supply chain controls for semiconductor GPN in Japan, South Korea and Taiwan",
+        "publisher": "ZFW – Advances in Economic Geography",
+        "year": "2024",
+        "url": "https://doi.org/10.1515/zfw-2024-0046"
+      },
+      {
+        "title": "The Silicon Shield and Global Tech's Most Exploitable Slaves: Deconstructing Taiwan's Vanishing Discourse Power and the Delusion of Semiconductor Complacency",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.21650250"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Dominasi pasokan chip canggih oleh TSMC Taiwan",
+        "Ketergantungan rantai pasok global terhadap industri semikonduktor Taiwan (Silicon Shield)",
+        "Dampak ekonomi global jika terjadi gangguan pasokan chip"
+      ],
+      "supporting": [
+        "Kompleksitas manufaktur dan teknologi litografi EUV 3nm",
+        "Biaya investasi pembangunan fasilitas fabrikasi semikonduktor (gigafab)"
+      ],
+      "excluded": [
+        "Analisis mendalam kebijakan militer dan geopolitik bilateral secara komprehensif"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sebagian besar pasokan chip canggih dunia diproduksi di Taiwan oleh TSMC",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "TSMC memegang pangsa pasar mayoritas global untuk semikonduktor canggih berukuran sub-7nm."
+      },
+      {
+        "claim": "Satu chip canggih berukuran 3nm dapat memuat sekitar 100 miliar transistor",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Arsitektur chip modern tingkat lanjut seperti node 3nm memang mengintegrasikan puluhan hingga ratusan miliar transistor."
+      },
+      {
+        "claim": "Konsep 'Silicon Shield' merujuk pada ketergantungan strategis kekuatan global terhadap industri semikonduktor Taiwan",
+        "type": "INTERPRETATIVE",
+        "verdict": "VERIFIED",
+        "reason": "Istilah ini umum digunakan dalam literatur geopolitik untuk menggambarkan bagaimana peran sentral industri cip Taiwan berfungsi sebagai faktor pencegah strategis."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/US_Semiconductor_Economy.webp/960px-US_Semiconductor_Economy.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Wikideas1",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:US_Semiconductor_Economy.webp",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "k3onZfxQD88",
+        "title": "Pasokan chip tercanggih di dunia ternyata bergantung pada Taiwan.",
+        "channel": "cim_labs",
+        "publishedAt": "2026-12-06T06:31:07Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "bagaimana-komputer-menemukan-alamat-situs-web-di-internet",
+    "title": "Bagaimana Komputer Menemukan Alamat Situs Web di Internet",
+    "summary": "Memahami mekanisme di balik layar saat peramban web menerjemahkan nama domain menjadi alamat IP, mengamankan koneksi, hingga merender halaman.",
+    "keywords": [
+      "Resolusi DNS",
+      "TCP Handshake",
+      "TLS Handshake",
+      "Permintaan HTTP",
+      "Keamanan Web"
+    ],
+    "lead": "Setiap kali kita mengetikkan alamat web, sebuah sistem cemplung digital bekerja seketika untuk menghubungkan perangkat dengan peladen tujuan.",
+    "page1Label": "Gerbang Awal Akses",
+    "page1Heading": "Mengenal Peran Domain dan Alamat IP",
+    "page1Paragraphs": [
+      "Saat berselancar di dunia maya, manusia lebih mudah mengingat nama domain seperti contoh.com daripada harus menghafal deretan angka IP address yang rumit. Komputer sebenarnya tidak mengetahui alamat IP situs web berdasarkan nama domain secara langsung, sehingga memerlukan DNS untuk menerjemahkannya menjadi deretan angka yang dapat dibaca oleh perangkat jaringan.",
+      "Proses ini dimulai dari pemeriksaan cache lokal pada perangkat atau peramban web Anda. Jika informasi alamat IP tersebut tidak ditemukan, peramban akan bertanya kepada server DNS rekursif untuk melacak keberadaan alamat IP yang valid dari domain yang dituju."
+    ],
+    "callout": {
+      "title": "Analog Buku Alamat Telepon",
+      "body": "DNS bekerja layaknya buku telepon raksasa yang mencocokkan nama seseorang dengan nomor kontak mereka.",
+      "limit": "Buku telepon fisik bersifat statis, sementara DNS bekerja secara terdistribusi dan dinamis di seluruh dunia dalam hitungan milidetik."
+    },
+    "page2Label": "Koneksi dan Pengamanan",
+    "page2Heading": "Menjalin Sambungan Aman dengan TLS",
+    "page2Paragraphs": [
+      "Setelah alamat IP ditemukan, perangkat pengguna mengirimkan sinyal awal untuk membuka jalur komunikasi menggunakan protokol TCP. Tahap ini memastikan kedua belah pihak siap bertukar data sebelum informasi yang sebenarnya dikirimkan lewat jaringan publik.",
+      "Bagi situs web modern yang menggunakan protokol HTTPS, proses sambungan mencakup pertukaran pesan untuk verifikasi dan menetapkan kunci enkripsi (TLS Handshake) untuk HTTPS. Langkah krusial ini melindungi data pengguna dari potensi penyadapan pihak ketiga di tengah jalan."
+    ],
+    "imageCaption": "Ilustrasi alur komunikasi data aman antara peramban web dan peladen jarak jauh.",
+    "page3Label": "Mekanisme Inti Permintaan",
+    "page3Heading": "Alur Pertukaran Data dan Rendering Halaman",
+    "page3Paragraphs": [
+      "Begitu sambungan aman terbentuk, peramban mengirimkan permintaan HTTP secara spesifik kepada peladen. Permintaan ini berisi instruksi data apa yang ingin diambil oleh pengguna dari peladen pusat.",
+      "Browser meminta halaman utama berupa dokumen HTML, lalu server mengirimkan HTML beserta aset pendukung seperti gaya, skrip, dan gambar untuk dirender di layar. Berkas-berkas tersebut diterjemahkan oleh peramban menjadi tampilan visual yang interaktif dan nyaman dibaca oleh pengguna."
+    ],
+    "diagramCaption": "Alur tahapan dari permintaan pengguna hingga halaman web tampil di layar",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pencarian DNS",
+          "desc": "Menerjemahkan nama domain menjadi alamat IP numerik."
+        },
+        {
+          "title": "Koneksi TCP & TLS",
+          "desc": "Membangun sambungan jaringan yang aman dan terenkripsi."
+        },
+        {
+          "title": "Permintaan HTTP",
+          "desc": "Mengirim permintaan dokumen HTML ke peladen web."
+        },
+        {
+          "title": "Rendering Peramban",
+          "desc": "Menampilkan struktur halaman web beserta aset pendukungnya."
+        }
+      ]
+    },
+    "page4Label": "Optimalisasi Masa Depan",
+    "page4Heading": "Evolusi Protokol Jaringan dan Keamanan DNS",
+    "page4Paragraphs": [
+      "Infrastruktur web terus berkembang untuk mempercepat waktu muat sekaligus memperketat privasi pengguna. Kehadiran teknologi enkripsi DNS modern membantu mencegah manipulasi data di sepanjang jalur permintaan.",
+      "Dengan memahami tahapan teknis ini, kita dapat mengapresiasi kerumitan teknologi di balik kesederhanaan berselancar di internet sehari-hari."
+    ],
+    "references": [
+      {
+        "title": "Chronos-DNS: An Open-Source, Distributed Telemetry Fabric for Auditing Encrypted DNS Performance and Security",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20729608"
+      },
+      {
+        "title": "On Cross-Layer Interactions of QUIC, Encrypted DNS and HTTP/3: Design, Evaluation, and Dataset",
+        "publisher": "IEEE Transactions on Network and Service Management",
+        "year": "2024",
+        "url": "https://doi.org/10.1109/tnsm.2024.3383787"
+      },
+      {
+        "title": "Towards Securing the DNS Resolution Process",
+        "publisher": "Carleton University's Institutional Repository (MacOdrum Library, Carleton University)",
+        "year": "2025",
+        "url": "https://doi.org/10.22215/etd/2025-16532"
+      },
+      {
+        "title": "Reliable and Decentralized Certificate Revocation via DNS: The Case for RevDNS",
+        "publisher": "ACM SIGCOMM Conference (SIGCOMM)",
+        "year": "2025",
+        "url": "https://doi.org/10.1145/3718958.3754351"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Resolusi DNS (Domain Name System)",
+        "Koneksi TCP dan TLS Handshake",
+        "Permintaan HTTP dan Rendering Halaman Web"
+      ],
+      "supporting": [
+        "Penyimpanan Cache Browser",
+        "Keamanan HTTPS"
+      ],
+      "excluded": [
+        "Konfigurasi Server DNS mendalam",
+        "Bahasa Pemrograman Web (HTML/CSS/JS mendalam)"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Komputer tidak mengetahui alamat IP situs web berdasarkan nama domain, sehingga memerlukan DNS untuk menerjemahkannya menjadi deretan angka.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "DNS berfungsi menerjemahkan nama domain yang mudah dibaca manusia menjadi alamat IP numerik yang digunakan oleh perangkat jaringan."
+      },
+      {
+        "claim": "Proses sambungan mencakup pertukaran pesan untuk verifikasi dan menetapkan kunci enkripsi (TLS Handshake) untuk HTTPS.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "HTTPS menggunakan TLS (Transport Layer Security) untuk membuat kunci sesi rahasia guna mengamankan pertukaran data antara klien dan server."
+      },
+      {
+        "claim": "Browser meminta halaman utama (HTML), lalu server mengirimkan HTML beserta aset pendukung seperti gaya, skrip, dan gambar untuk dirender di layar.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Ini adalah alur standar pemuatan halaman web di mana browser mengurai dokumen HTML dan kemudian mengambil sumber daya tambahan yang direferensikan."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "B4rsrBzrx7E",
+        "title": "What Happens When You Type a URL? 6 Steps in Under a Second #computernetworking  #systemdesign",
+        "channel": "VanshDevTalks",
+        "publishedAt": "2026-12-06T06:31:25Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "mengapa-ai-agent-bisa-bekerja-sendiri-tanpa-menunggu-prompt-seperti",
+    "title": "Mengapa AI Agent Bisa Bekerja Sendiri Tanpa Menunggu Prompt Seperti ChatGPT",
+    "summary": "Artikel ini mengulas perbedaan mendasar antara model bahasa reaktif seperti ChatGPT dan AI agent proaktif yang mampu menjalankan tugas di latar belakang secara otonom.",
+    "keywords": [
+      "AI Agent",
+      "ChatGPT",
+      "Otonomi AI",
+      "Automation",
+      "Prompt Engineering"
+    ],
+    "lead": "Banyak yang mengira kecerdasan buatan hanya sebatas kotak obrolan tempat kita mengetikkan perintah. Padahal, generasi baru berbentuk AI agent kini mampu bekerja secara mandiri di latar belakang tanpa menunggu instruksi terus-menerus.",
+    "page1Label": "Pengenalan Sistem",
+    "page1Heading": "Berpindah dari Kotak Obrolan ke Agen Otonom",
+    "page1Paragraphs": [
+      "Selama beberapa tahun terakhir, interaksi manusia dengan kecerdasan buatan didominasi oleh antarmuka percakapan seperti ChatGPT. Model bahasa besar ini bekerja secara reaktif: pengguna mengetikkan teks prompt, lalu sistem memproses instruksi tersebut dan memberikan jawaban secara seketika.",
+      "Namun, paradigma ini mulai bergeser dengan hadirnya AI agent. Berbeda dari model obrolan konvensional, AI agent dirancang untuk memiliki tingkat otonomi yang jauh lebih tinggi. Sistem ini tidak sekadar menunggu instruksi langsung, melainkan dapat memantau keadaan, mengambil keputusan, dan menyelesaikan alur kerja secara proaktif di latar belakang."
+    ],
+    "callout": {
+      "title": "Analogi Kasir dan Asisten Pribadi",
+      "body": "ChatGPT dapat dianalogikan seperti kasir toko yang baru bergerak mengambil barang saat pembeli bertanya. Sebaliknya, AI agent adalah asisten pribadi yang memantau stok barang di gudang secara berkesinambungan dan otomatis memesan pasokan baru sebelum barang habis.",
+      "limit": "Analogi ini menyederhanakan kompleksitas pemrosesan bahasa dan arsitektur memori internal yang dimiliki oleh AI agent modern."
+    },
+    "page2Label": "Evolusi Paradigma",
+    "page2Heading": "Dari Model Reaktif Menuju Eksekusi Latar Belakang",
+    "page2Paragraphs": [
+      "Perbedaan paling mendasar antara ChatGPT dan AI agent terletak pada cara kedua sistem ini merespons lingkungan tempat mereka beroperasi. ChatGPT merupakan sistem prompt-based execution berbasis pemicu tunggal. Ketika satu permintaan selesai dijawab, pemrosesan berhenti total hingga pengguna mengirimkan perintah berikutnya.",
+      "Di sisi lain, AI agent beroperasi melalui background process automation yang berjalan secara terus-menerus. Agen ini dilengkapi dengan kemampuan memantau peristiwa tertentu, seperti masuknya surel baru, perubahan data pada basis data internal, atau pergeseran jadwal.",
+      "Saat pemicu tersebut terdeteksi, AI agent secara otomatis menguraikan tugas besar menjadi langkah-langkah kecil, menentukan alat eksternal yang perlu digunakan, dan mengeksekusinya tanpa perlu perintah langsung dari pengguna pada setiap tahapan."
+    ],
+    "imageCaption": "Alur kerja proaktif tempat sistem AI agent memantau data di latar belakang dan membuat keputusan tanpa perlu intervensi pengguna secara berulang.",
+    "page3Label": "Mekanisme Kerja",
+    "page3Heading": "Membedakan Arsitektur Reaktif dan Agen Agentik",
+    "page3Paragraphs": [
+      "Secara teknis, ChatGPT berfokus pada prediksi kata berikutnya berdasarkan ruang konteks yang diberikan dalam satu jendela percakapan. Karakteristik semi-otonom yang dimilikinya terbatas pada pemanggilan fungsi saat diminta secara eksplisit dalam respons obrolan.",
+      "Sementara itu, arsitektur AI agent menggabungkan model bahasa sebagai pengambil keputusan dengan sistem memori jangka panjang, mesin perencanaan, dan integrasi API (Application Programming Interface). Komponen ini memungkinkan agen menyimpan riwayat tindakan sebelumnya dan memperkirakan konsekuensi dari tindakan selanjutnya.",
+      "Kemampuan proaktif ini memungkinkan AI agent menangani skenario rumit, seperti mengidentifikasi kesalahan pada server dan menjalankan skrip perbaikan secara otomatis pada malam hari tanpa menunggu instruksi manusia.",
+      "Meski demikian, otonomi ini juga membawa tantangan teknis baru, terutama terkait kendali batas eksekusi dan risiko kesalahan beruntun jika rencana awal agen mengalami kegagalan logika."
+    ],
+    "diagramCaption": "Perbandingan Arsitektur Operasional ChatGPT Reaktif dan AI Agent Proaktif",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "ChatGPT (Reaktif)",
+      "leftSteps": [
+        "Pengguna mengirim prompt eksplisit",
+        "Model memproses konteks tunggal",
+        "Sistem menghasilkan jawaban teks",
+        "Sesi pemrosesan berhenti total"
+      ],
+      "leftPoints": [
+        {
+          "label": "Pemicu",
+          "desc": "Instruksi langsung dari pengguna"
+        },
+        {
+          "label": "Mode Operasi",
+          "desc": "Satu sesi interaktif pasif"
+        }
+      ],
+      "rightTitle": "AI Agent (Proaktif)",
+      "rightSteps": [
+        "Pemantauan pemicu latar belakang",
+        "Perencanaan alur tugas mandiri",
+        "Eksekusi fungsi & API eksternal",
+        "Evaluasi hasil & tindakan berulang"
+      ],
+      "rightPoints": [
+        {
+          "label": "Pemicu",
+          "desc": "Peristiwa terdeteksi di latar belakang"
+        },
+        {
+          "label": "Mode Operasi",
+          "desc": "Berjalan kontinu secara mandiri"
+        }
+      ]
+    },
+    "page4Label": "Implikasi Masa Depan",
+    "page4Heading": "Batas Kendali dan Keamanan Sistem Otonom",
+    "page4Paragraphs": [
+      "Transisi dari sistem obrolan reaktif ke agen proaktif mengubah cara manusia memanfaatkan perangkat lunak. Tugas-tugas rutin yang semula membutuhkan pengawasan ketat kini dapat diserahkan kepada agen perangkat lunak yang bekerja secara independen.",
+      "Namun, tingginya tingkat otonomi pada AI agent memicu diskusi serius di kalangan peneliti terkait masalah keselamatan dan etika. Karena agen mampu mengambil tindakan nyata di dunia digital—seperti mengirimkan dokumen atau menyunting basis data—kesalahan kecil dalam proses perencanaan dapat berdampak luas.",
+      "Oleh karena itu, penentuan batas antara otonomi penuh dan pengawasan manusia tetap menjadi perhatian utama. Masa depan teknologi ini tidak hanya ditentukan oleh seberapa pintar agen bekerja di latar belakang, tetapi juga oleh seberapa aman sistem tersebut dapat dikendalikan."
+    ],
+    "references": [
+      {
+        "title": "AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges",
+        "publisher": "Information Fusion",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.inffus.2025.103599"
+      },
+      {
+        "title": "Fully Autonomous AI Agents Should Not be Developed",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2502.02649"
+      },
+      {
+        "title": "Modelling social action for AI agents",
+        "publisher": "Artificial Intelligence",
+        "year": "1998",
+        "url": "https://doi.org/10.1016/s0004-3702(98)00056-3"
+      },
+      {
+        "title": "AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",
+        "publisher": "SuperIntelligence - Robotics - Safety & Alignment",
+        "year": "2025",
+        "url": "https://doi.org/10.70777/si.v2i3.15161"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI Agent proaktif",
+        "Perbedaan ChatGPT dan AI Agent"
+      ],
+      "supporting": [
+        "Background process automation",
+        "Prompt-based execution"
+      ],
+      "excluded": [
+        "General AI training methodologies"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "AI agent dapat berjalan di background secara proaktif dan menyelesaikan pekerjaan tanpa perintah langsung.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "AI agent modern dirancang dengan kemampuan otonom untuk memantau tugas latar belakang dan memicu tindakan tanpa intervensi pengguna terus-menerus."
+      },
+      {
+        "claim": "ChatGPT bersifat reaktif karena memerlukan perintah eksplisit dari pengguna untuk mulai bekerja.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Model bahasa konvensional seperti ChatGPT pada dasarnya bersifat reaktif, merespons prompt yang dimasukkan oleh pengguna."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "v-oai54Qgec",
+        "title": "Hermes vs Chatgpt",
+        "channel": "Yugie Nugraha | AI for Business",
+        "publishedAt": "2026-12-06T06:31:33Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
     "slug": "cara-kerja-modular-rag-memperbaiki-jawaban-model-bahasa-besar",
     "title": "Cara Kerja Modular RAG Memperbaiki Jawaban Model Bahasa Besar",
     "summary": "Artikel ini mengulas evolusi teknologi Retrieval-Augmented Generation (RAG) dari versi konvensional ke arsitektur modular yang lebih efisien dan akurat.",

@@ -1,5 +1,427 @@
 [
   {
+    "slug": "bagaimana-sinar-x-menembus-jaringan-tubuh-dan-mengubah-dunia-kedokteran",
+    "title": "Bagaimana Sinar-X Menembus Jaringan Tubuh dan Mengubah Dunia Kedokteran",
+    "summary": "Penemuan sinar-X oleh Wilhelm Röntgen pada akhir abad ke-19 membuka era baru diagnosis medis tanpa pembedahan melalui prinsip penyerapan radiasi oleh jaringan tubuh.",
+    "keywords": [
+      "sinar-X",
+      "Wilhelm Röntgen",
+      "atenuasi radiasi",
+      "radiografi medis",
+      "fisika gelombang"
+    ],
+    "lead": "Sebelum akhir abad ke-19, tidak ada cara untuk melihat bagian dalam tubuh manusia tanpa melakukan pembedahan. Semuanya berubah ketika sebuah eksperimen fisika sederhana secara tidak sengaja mengungkap jenis sinar misterius yang menembus daging tetapi tertahan oleh tulang.",
+    "page1Label": "Penemuan Tidak Sengaja",
+    "page1Heading": "Kilatan Misterius di Laboratorium Würzburg",
+    "page1Paragraphs": [
+      "Pada bulan November 1895, fisikawan Jerman Wilhelm Conrad Röntgen sedang bereksperimen dengan tabung sinar katode di laboratoriumnya di Universitas Würzburg. Untuk mengamati gejala kelistrikan tertentu, ia membungkus tabung kaca tersebut rapat-rapat menggunakan karton hitam tebal agar cahaya tampak tidak keluar dari tabung.",
+      "Namun, saat arus listrik dialirkan dalam ruangan yang gelap gulita, Röntgen terkejut melihat selembar pelat kertas berbahan barium platinosianida di meja dekatnya berpendar terang. Karena jenis radiasi ini belum pernah terdokumentasikan dalam literatur sains mana pun, Röntgen menamakannya 'sinar-X', menggunakan simbol matematika 'X' yang melambangkan variabel tak dikenal."
+    ],
+    "callout": {
+      "title": "Analogi Sederhana: Cahaya dan Kertas Kalkir vs Papan Kayu",
+      "body": "Membayangkan sinar-X mirip dengan mengarahkan senter terang ke lembaran kertas kalkir tipis dan papan kayu tebal. Kertas kalkir meneruskan sebagian besar cahaya, sedangkan papan kayu menahannya. Dalam tubuh manusia, jaringan lunak bertindak seperti kertas kalkir, sementara tulang bertindak seperti papan kayu.",
+      "limit": "Keterbatasan analogi: Sinar-X bukan cahaya tampak melainkan gelombang elektromagnetik berenergi jauh lebih tinggi yang tidak bisa dilihat langsung oleh mata manusia."
+    },
+    "page2Label": "Sejarah dan Dokumentasi",
+    "page2Heading": "Potret Tangan Bertha dan Awal Radiologi Medis",
+    "page2Paragraphs": [
+      "Setelah menyadari bahwa sinar misterius ini sanggup menembus berbagai benda padat seperti buku dan kayu, Röntgen mulai menguji dampaknya pada jaringan manusia. Pada tanggal 22 Desember 1895, ia meminta istrinya, Anna Bertha Ludwig, untuk menempatkan tangannya di atas pelat fotografi yang disinari sinar-X selama beberapa menit.",
+      "Hasilnya menjadi salah satu gambar paling ikonik dalam sejarah ilmu pengetahuan. Foto rontgen tersebut memperlihatkan bayangan hitam kelam dari tulang-tulang jari Bertha serta bayangan tebal cincin kawin yang melingkar di jarinya, sementara jaringan otot dan kulit tampak samar-samar transparan.",
+      "Ketika melihat gambar rangka tangannya sendiri untuk pertama kali, Bertha kabarnya berseru kaget. Berita penemuan ini menyebar ke seluruh dunia dalam hitungan minggu, memicu revolusi besar dalam praktik diagnostik medis yang memungkinkan dokter mendeteksi patah tulang dan benda asing di dalam tubuh tanpa operasi."
+    ],
+    "imageCaption": "Foto rontgen bersejarah tangan Bertha Röntgen pada 22 Desember 1895, memperlihatkan struktur tulang jari dan bayangan cincin kawin.",
+    "page3Label": "Mekanisme Fisika",
+    "page3Heading": "Prinsip Kerja dan Perbedaan Atenuasi Jaringan",
+    "page3Paragraphs": [
+      "Secara fisika, sinar-X adalah bentuk radiasi elektromagnetik yang memiliki panjang gelombang sangat pendek dan energi yang sangat tinggi. Perbedaan visual yang tampak pada foto rontgen disebabkan oleh fenomena yang dikenal sebagai atenuasi, yaitu pengurangan intensitas radiasi saat melewati suatu medium.",
+      "Tingkat atenuasi ini sangat bergantung pada kerapatan massa dan nomor atom unsur pembentuk jaringan. Tulang manusia kaya akan kalsium, unsur yang memiliki nomor atom jauh lebih tinggi dibandingkan karbon, hidrogen, dan oksigen yang mendominasi jaringan lunak seperti otot, lemak, dan organ dalam.",
+      "Saat sinar-X dipancarkan melewati tubuh, atom-atom kalsium pada tulang menyerap sebagian besar foton radiasi melalui efek fotolistrik. Sebaliknya, jaringan lunak hanya menyerap sedikit foton dan meneruskan sisanya menuju film atau detektor digital.",
+      "Hasil perbedaan penyerapan ini menghasilkan kontras pada gambar radiografi: area yang menerima banyak foton (dibelakang jaringan lunak) akan tampak gelap, sedangkan area yang terlindungi dari radiasi karena diserap tulang akan tampak putih terang."
+    ],
+    "diagramCaption": "Tahapan Alur Pembentukan Gambar Radiografi Sinar-X",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Emisi Foton",
+          "desc": "Tabung rontgen memancarkan gelombang sinar-X berenergi tinggi ke arah tubuh target."
+        },
+        {
+          "title": "2. Penetrasi Jaringan Lunak",
+          "desc": "Foton menembus air, lemak, dan otot dengan tingkat penyerapan (atenuasi) yang rendah."
+        },
+        {
+          "title": "3. Penyerapan oleh Tulang",
+          "desc": "Atom kalsium bernomor atom tinggi pada tulang menyerap foton radiasi secara signifikan."
+        },
+        {
+          "title": "4. Proyeksi Detektor",
+          "desc": "Detektor menangkap perbedaan intensitas radiasi, menghasilkan bayangan kontras terang-gelap."
+        }
+      ]
+    },
+    "page4Label": "Perkembangan Modern",
+    "page4Heading": "Dari Pelat Kaca ke Teknologi Detektor Digital",
+    "page4Paragraphs": [
+      "Sejak penemuannya pada tahun 1895, teknologi sinar-X telah mengalami lompatan besar. Pada era awal, pencitraan mengandalkan pelat fotografi kaca yang membutuhkan pemaparan radiasi berdurasi lama dan proses pencucian kimiawi yang rumit.",
+      "Saat ini, sistem radiografi modern telah beralih sepenuhnya ke detektor panel datar digital. Teknologi ini mampu menangkap sinyal radiasi dengan presisi sangat tinggi, menghasilkan gambar instan pada layar komputer, serta memangkas dosis pemaparan radiasi hingga ke tingkat paling aman bagi pasien.",
+      "Meskipun alat diagnostik modern lain telah berkembang pesat, prinsip dasar fisika yang ditemukan Wilhelm Röntgen tetap menjadi fondasi utama keselamatan dan kepastian tindakan medis di seluruh dunia hingga hari ini."
+    ],
+    "references": [
+      {
+        "title": "Claims of priority – The scientific path to the discovery of X-rays",
+        "publisher": "Zeitschrift für Medizinische Physik",
+        "year": "2023",
+        "url": "https://doi.org/10.1016/j.zemedi.2022.12.002"
+      },
+      {
+        "title": "Discovery of X-rays—Its Impact in India and History of X-ray Research in Colonial India",
+        "publisher": "Quantum Beam Science",
+        "year": "2022",
+        "url": "https://doi.org/10.3390/qubs6020016"
+      },
+      {
+        "title": "IVAN PULUJ AND THE DISCOVERY OF X-RAYS",
+        "publisher": "Proceedings of the Shevchenko Scientific Society Medical Sciences",
+        "year": "2021",
+        "url": "https://doi.org/10.25040/ntsh2021.01.18"
+      }
+    ],
+    "category": "Fisika",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penemuan sinar-X oleh Wilhelm Röntgen tahun 1895",
+        "Prinsip kerja rontgen berdasarkan perbedaan penyerapan gelombang elektromagnetik oleh jaringan lunak dan tulang"
+      ],
+      "supporting": [
+        "Pemotretan tangan Bertha Röntgen",
+        "Penggunaan detektor digital modern pada alat rontgen"
+      ],
+      "excluded": [
+        "Teknologi CT scan lanjutan",
+        "Efek radiasi nuklir berbahaya secara mendalam"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Wilhelm Röntgen menemukan sinar-X pada tahun 1895 saat bereksperimen dengan tabung tertutup karton hitam.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Wilhelm Conrad Röntgen secara resmi menemukan sinar-X pada November 1895 di Universitas Würzburg, Jerman."
+      },
+      {
+        "claim": "Sinar-X menembus jaringan lunak lebih mudah dibandingkan tulang karena perbedaan tingkat penyerapan (atenuasi).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Tulang mengandung kalsium bernomor atom lebih tinggi sehingga menyerap radiasi sinar-X jauh lebih kuat daripada jaringan lunak."
+      },
+      {
+        "claim": "Foto rontgen pertama yang terkenal adalah foto tangan istri Röntgen, Bertha, pada tanggal 22 Desember 1895.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Dokumentasi sejarah mengonfirmasi pemotretan tangan Bertha Röntgen dengan cincin kawinnya dilakukan pada tanggal tersebut."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Wilhelm_Conrad_R%C3%B6ntgen_%281845--1923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "Wikimedia Commons",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Wilhelm_Conrad_R%C3%B6ntgen_(1845--1923).jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "ZdDauzt13kw",
+        "title": "Kenapa Tulang Terlihat di Foto Rontgen?",
+        "channel": "Fakta 30 Detik",
+        "publishedAt": "2026-12-14T23:31:27Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "cara-membangun-dasbor-power-bi-yang-rapi-dan-estetik-menggunakan",
+    "title": "Cara Membangun Dasbor Power BI yang Rapi dan Estetik Menggunakan Bantuan AI",
+    "summary": "Panduan terstruktur memadukan sistem desain visual dan otomasi kecerdasan buatan melalui format PBIP untuk menghasilkan laporan Power BI yang fungsional sekaligus nyaman dibaca.",
+    "keywords": [
+      "Power BI",
+      "Design System",
+      "PBIP",
+      "Visualisasi Data",
+      "Kecerdasan Buatan"
+    ],
+    "lead": "Banyak laporan analitik data gagal menggerakkan keputusan bisnis bukan karena kesalahan angka, melainkan tata visual yang semrawut dan melelahkan pembaca.",
+    "page1Label": "Tantangan Visual",
+    "page1Heading": "Mengapa Tampilan Laporan Analitik Kerap Membingungkan",
+    "page1Paragraphs": [
+      "Analis data dan praktisi intelijen bisnis sering menghabiskan sebagian besar waktu kerja mereka untuk menyusun kueri, membersihkan data mentah, dan merumuskan kalkulasi rumit menggunakan DAX (Data Analysis Expressions). Ketika data telah siap, visualisasi kerap disusun terburu-buru dengan menaruh grafik batang, bagan pai, dan kartu metrik dalam kanvas kosong tanpa hierarki informasi yang jelas.",
+      "Beban kognitif pengguna meningkat drastis ketika sebuah dasbor dipenuhi warna-warna mencolok tanpa aturan baku, jarak antarelemen yang tidak seragam, serta ukuran teks yang tidak proporsional. Visualisasi data yang efektif membutuhkan pendekatan tata visual yang konsisten agar pembaca dapat langsung menangkap anomali atau tren krusial dalam hitungan detik tanpa tersesat dalam kerumitan tata letak."
+    ],
+    "callout": {
+      "title": "Analogi Kisi Tata Letak Majalah",
+      "body": "Membangun dasbor analitik mirip dengan merancang tata letak majalah profesional; setiap kartu metrik dan grafik membutuhkan margin, hierarki ukuran judul, serta palet warna yang seragam agar mata pembaca mengalir secara alami dari metrik utama ke rincian pendukung.",
+      "limit": "Meski tata letak estetik memudahkan navigasi visual, desain yang rapi tidak dapat memperbaiki cacat logika pada model relasi data di belakangnya."
+    },
+    "page2Label": "Fondasi Desain",
+    "page2Heading": "Menyusun Sistem Desain dan Pustaka Komponen",
+    "page2Paragraphs": [
+      "Langkah awal menghasilkan dasbor bisnis yang profesional adalah menetapkan sistem desain (design system) sebelum memasukkan bagan data pertama. Sistem ini mencakup palet warna terbatas—biasanya terdiri dari satu warna primer korporat, dua warna netral untuk latar dan garis batas, serta warna kontras khusus untuk status peringatan—ditambah standarisasi jenis font dan jarak pembatas (padding).",
+      "Inspirasi tata letak modern dapat diadaptasi dari pola antarmuka pengguna pada platform desain seperti Dribbble, terutama dalam memanfaatkan ruang kosong (whitespace) agar kanvas laporan bernapas dan tidak terasa sesak. Alih-alih mendesain ulang setiap elemen berulang kali, analis dapat membangun pustaka komponen mandiri yang berisi wadah kartu metrik (KPI cards), navigasi tombol, dan judul seksi yang siap digunakan kembali lintas halaman laporan.",
+      "Seluruh aturan visual ini kemudian dikemas ke dalam berkas tema visual berbasis format JSON (JavaScript Object Notation). Lembar gaya JSON memastikan setiap visualisasi bawaan Power BI otomatis mewarisi warna, margin, dan tipografi seragam sejak pertama kali disematkan ke lembar kerja."
+    ],
+    "imageCaption": "",
+    "page3Label": "Mekanisme Otomasi",
+    "page3Heading": "Pemanfaatan Format PBIP dan Integrasi Agen AI",
+    "page3Paragraphs": [
+      "Transformasi terbesar dalam alur kerja Power BI modern adalah kehadiran format penyimpanan Power BI Project (PBIP). Berbeda dari berkas biner tunggal PBIX tradisional yang tertutup, PBIP membongkar struktur laporan dan model data ke dalam kumpulan berkas teks terbuka, seperti JSON dan TMDL (Tabular Model Definition Language). Struktur berbasis teks ini memungkinkan alat dan agen kecerdasan buatan membaca, menganalisis, serta memanipulasi susunan visual laporan secara langsung.",
+      "Dengan akses terprogram terhadap definisi berkas tersebut, agen AI dapat dimanfaatkan untuk memeriksa inkonsistensi tata letak, merekomendasikan penyesuaian kontras warna sesuai standar aksesibilitas web, atau bahkan menyusun blok kode tema visual secara presisi. Pengembang tidak perlu lagi menggeser visual piksel demi piksel secara manual melalui antarmuka grafis untuk menyelaraskan puluhan kartu metrik.",
+      "Integrasi ini menjadi jauh lebih andal jika ditopang oleh model semantik data yang terdefinisi dengan baik. Saat agen AI memahami metadata bisnis—seperti tabel fakta penjualan, dimensi waktu, dan target kinerja—alat bantu tersebut dapat menyarankan bentuk bagan yang paling tepat secara fungsional, mencegah penggunaan grafik berlebihan yang mengaburkan pesan utama data."
+    ],
+    "diagramCaption": "Alur Kerja Pembuatan Dasbor Power BI Berbasis Sistem Desain dan Bantuan AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Standarisasi Sistem Desain",
+          "desc": "Menentukan palet warna terarah, tipografi, dan mengekspornya ke dalam berkas tema JSON."
+        },
+        {
+          "title": "Ekspor Proyek Berbasis PBIP",
+          "desc": "Menyimpan laporan ke format Power BI Project agar struktur visual dan model terbaca sebagai teks."
+        },
+        {
+          "title": "Penyempurnaan Bersama AI",
+          "desc": "Menginstruksikan agen AI membaca metadata dan merapikan komponen tata letak secara terprogram."
+        },
+        {
+          "title": "Validasi Model Semantik",
+          "desc": "Menguji kesesuaian visual dengan hierarki metrik bisnis sebelum dasbor dipublikasikan."
+        }
+      ]
+    },
+    "page4Label": "Iterasi Berkelanjutan",
+    "page4Heading": "Penyempurnaan Berulang dan Batasan Peran Analis",
+    "page4Paragraphs": [
+      "Pemanfaatan AI dalam perancangan dasbor bukan proses sekali jadi, melainkan siklus evaluasi berkelanjutan. Dengan memberikan umpan balik korektif secara konsisten terhadap hasil keluaran visual agen AI, analis dapat melatih templat perintah (prompt) dan skrip otomasi yang semakin presisi dari waktu ke waktu, secara nyata memangkas durasi produksi laporan rutin di masa mendatang.",
+      "Kendati demikian, kecerdasan buatan tetap berfungsi sebagai asisten percepatan teknis, bukan pengganti intuisi bisnis. Keputusan mengenai metrik mana yang paling kritis bagi jajaran manajemen, bagaimana menginterpretasikan deviasi target anggaran, serta tanggung jawab etis atas privasi data tetap berada sepenuhnya di tangan analis manusia."
+    ],
+    "references": [
+      {
+        "title": "Pro Power BI Theme Creation: JSON Stylesheets for Automated Dashboard Formatting",
+        "publisher": "Apress eBooks",
+        "year": "2023",
+        "url": "https://doi.org/10.1007/978-1-4842-9633-2"
+      },
+      {
+        "title": "Dashboard Design Patterns",
+        "publisher": "IEEE Transactions on Visualization and Computer Graphics",
+        "year": "2022",
+        "url": "https://doi.org/10.1109/tvcg.2022.3209448"
+      },
+      {
+        "title": "BUSINESS INTELLIGENCE SYSTEMS IN FINANCE AND ACCOUNTING: A REVIEW OF REAL-TIME DASHBOARDING USING POWER BI & TABLEAU",
+        "publisher": "American Journal of Scholarly Research and Innovation",
+        "year": "2024",
+        "url": "https://doi.org/10.63125/fy4w7w04"
+      },
+      {
+        "title": "Enhancing Inventory Management through Real-Time Power BI Dashboards and KPI Tracking",
+        "publisher": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+        "year": "2025",
+        "url": "https://doi.org/10.32628/cseit25112458"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penggunaan design system untuk Power BI",
+        "Pembuatan komponen library laporan",
+        "Pemanfaatan model semantik dan AI untuk pelaporan"
+      ],
+      "supporting": [
+        "Inspirasi desain dari Dribbble",
+        "Iterasi peningkatan laporan secara berkala"
+      ],
+      "excluded": [
+        "Analisis data tingkat lanjut menggunakan Python atau R",
+        "Administrasi server Power BI enterprise"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Penggunaan design system (warna, font, latar belakang) membantu membuat laporan Power BI terlihat lebih profesional dan terstruktur.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Penerapan panduan desain konsisten merupakan praktik standar dalam visualisasi data untuk meningkatkan keterbacaan."
+      },
+      {
+        "claim": "Penyimpanan file proyek Power BI (PBIP) memungkinkan alat berbasis AI membaca kode di balik visualisasi untuk iterasi otomatis.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Format Power BI Project (PBIP) menyimpan laporan dan model data dalam format file berbasis teks yang dapat dibaca oleh alat eksternal."
+      },
+      {
+        "claim": "Iterasi berkelanjutan dan pelatihan umpan balik pada agen AI mempercepat proses pembuatan laporan visual di masa mendatang.",
+        "type": "PREDICTIVE",
+        "verdict": "VERIFIED",
+        "reason": "Pendekatan berbasis pembelajaran penguat dan penyempurnaan prompt terbukti meningkatkan efisiensi alur kerja otomatisasi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "m6BNlyV6syk",
+        "title": "Stop Making AI Slop in Power BI",
+        "channel": "Lukas Reese",
+        "publishedAt": "2026-12-15T03:35:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "slug": "cara-mencegah-agent-ai-terjebak-dalam-perulangan-tanpa-akhir-saat",
+    "title": "Cara Mencegah Agent AI Terjebak dalam Perulangan Tanpa Akhir Saat Mengakses Alat Eksternal",
+    "summary": "Artikel ini mengulas bahaya perulangan tak terbatas pada agent AI saat memanggil fungsi eksternal serta bagaimana penerapan batasan pemanggilan fungsi dan tata kelola SDK Python mampu menghentikannya.",
+    "keywords": [
+      "Agent AI",
+      "Tool Call Limit",
+      "Infinite Loop",
+      "Traccia",
+      "Keamanan AI"
+    ],
+    "lead": "Ketika agen berbasis model bahasa besar diberi kewenangan menggunakan alat eksternal, satu kesalahan logika dapat membuatnya memanggil alat yang sama berulang kali tanpa henti dan membuang sumber daya komputasi.",
+    "page1Label": "Risiko Perulangan Agent",
+    "page1Heading": "Potensi Bahaya Loop Tanpa Akhir pada Agen Otonom",
+    "page1Paragraphs": [
+      "Sistem agen kecerdasan buatan (AI) modern tidak lagi sebatas menghasilkan teks jawaban, melainkan mampu mengambil tindakan mandiri dengan memanggil berbagai alat eksternal (tool call) seperti API web, basis data, atau eksekutor kode Python. Kemampuan ini memungkinkan agen menyelesaikan tugas kompleks secara mandiri.",
+      "Namun, ancaman serius muncul ketika luaran dari alat eksternal tersebut gagal memenuhi kriteria penyelesaian yang diharapkan oleh model bahasa besar (LLM). Dalam situasi ini, agen dapat terjebak dalam perulangan tanpa akhir (infinite loop) yang memanggil fungsi atau alat yang sama secara terus-menerus, menguras kuota API, dan membengkakkan biaya komputasi dalam waktu singkat."
+    ],
+    "callout": {
+      "title": "Analogi Mesin Kasir Otomatis yang Macet",
+      "body": "Bayangkan robot kasir yang terus-menerus menggesek kartu kredit yang ditolak akibat gangguan jaringan. Tanpa batas percobaan otomatis, robot tersebut akan mencoba menggesek kartu jutaan kali tanpa henti hingga mesin hancur atau saldo rekening terkuras.",
+      "limit": "Analogi ini mengasumsikan perulangan linier sederhana, sedangkan perulangan pada agen AI dapat melibatkan percabangan variabel yang lebih rumit."
+    },
+    "page2Label": "Konteks dan Tata Kelola",
+    "page2Heading": "Kronologi Munculnya Pengawasan Agen Berbasis Telemetri",
+    "page2Paragraphs": [
+      "Transisi arsitektur AI dari penglengkap teks pasif menjadi pengatur alur kerja mandiri (agentic orchestration) telah mengubah lanskap risiko keamanan komputer. Pada generasi awal pengembangan agen, kontrol eksekusi sering kali diserahkan sepenuhnya kepada penalaran LLM tanpa dilengkapi mekanisme pengereman di tingkat kode dasar.",
+      "Ketika LLM mengalami kesalahan representasi logika atau memproses format data yang tidak sesuai, model tersebut terus mencoba memanggil alat yang sama dengan harapan mendapatkan hasil berbeda. Karena tidak ada kerangka pembatas internal, sistem aplikasi di sekitarnya ikut terkunci dalam proses yang berulang.",
+      "Untuk mengatasi kerentanan ini, arsitektur pengawasan modern seperti platform Traccia mulai menggunakan standar OpenTelemetry. Metode ini memungkinkan pengembang merekam setiap garis waktu eksekusi pemanggilan alat secara transparan dan terukur."
+    ],
+    "imageCaption": "Ilustrasi alur pemantauan telemetri untuk mencatat setiap iterasi pemanggilan alat eksternal oleh agen AI.",
+    "page3Label": "Mekanisme Batasan Eksekusi",
+    "page3Heading": "Menetapkan Batasan Tool Call Melalui SDK Python dan Mode Penegakan Kebijakan",
+    "page3Paragraphs": [
+      "Solusi paling langsung untuk mencegah agen mengalami perulangan tak terbatas adalah menerapkan batas ketat (hard limit) pada jumlah tool call per sesi eksekusi. Melalui integrasi SDK Python, pengembang dapat menetapkan ambang batas maksimum pemanggilan fungsi sebelum suatu proses dihentikan secara paksa.",
+      "Platform pengawasan agen umumnya menyediakan tiga mode penegakan kebijakan keamanan: Observe, Warn, dan Block. Pada mode Observe, sistem hanya mencatat siklus panggilan alat untuk keperluan audit. Mode Warn memberikan peringatan saat mendekati ambang batas, sedangkan mode Block secara aktif memotong eksekusi begitu batas dilampaui.",
+      "Dengan menerapkan mode Block, jika sebuah agen memanggil fungsi eksternal yang sama melampaui batas yang diizinkan—misalnya maksimum 5 kali panggilan—SDK akan memicu penanganan kesalahan (error handling) yang menghentikan alur kerja agen dan mengembalikan kontrol ke sistem utama."
+    ],
+    "diagramCaption": "Alur penegakan batas pemanggilan alat eksternal untuk menghentikan perulangan agen AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Inisiasi Tugas Agen",
+          "desc": "LLM menganalisis instruksi dan menentukan alat eksternal yang perlu dipanggil."
+        },
+        {
+          "title": "Verifikasi Batas via SDK",
+          "desc": "Sistem memeriksa apakah pemanggilan alat masih di bawah ambang batas maksimum per run."
+        },
+        {
+          "title": "Eksekusi dan Evaluasi",
+          "desc": "Fungsi dijalankan dan hasilnya dikembalikan ke LLM untuk diproses lebih lanjut."
+        },
+        {
+          "title": "Pemblokiran Perulangan",
+          "desc": "Jika panggilan berulang melampaui batas, mode Block memutus proses dan memicu error handling."
+        }
+      ]
+    },
+    "page4Label": "Implikasi Keamanan",
+    "page4Heading": "Pentingnya Pengereman Programatik demi Keamanan Komputer",
+    "page4Paragraphs": [
+      "Menerapkan pembatasan pemanggilan alat bukanlah bentuk pembatasan terhadap kemampuan AI, melainkan landasan keamanan wajib dalam pengembangan perangkat lunak modern. Pengereman programatik memastikan bahwa kegagalan penalaran pada LLM tidak merembet menjadi gangguan layanan total (Denial of Service) pada infrastruktur perusahaan.",
+      "Dengan mengombinasikan pelacakan telemetri yang presisi dan pembatasan eksplisit melalui SDK, pengembang dapat menyebarkan agen AI yang andal, aman, dan efisien secara biaya di berbagai lingkungan produksi."
+    ],
+    "references": [
+      {
+        "title": "Traccia: An OpenTelemetry-Based Governance Platform for AI Systems",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2607.14309"
+      },
+      {
+        "title": "From Autocomplete to Agentic Orchestration: Architectural Analysis and Security of OS-Level Agents",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20098283"
+      },
+      {
+        "title": "THE SENTINEL SYSTEM: A GLOBAL ARCHITECTURE FOR AI GOVERNANCE AND SAFETY",
+        "publisher": "SSRN Electronic Journal",
+        "year": "2026",
+        "url": "https://doi.org/10.2139/ssrn.6028834"
+      },
+      {
+        "title": "AgentStripes: An Evidence-Graded Maturity Model for AI Agents",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2610.18603"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Agent infinite loops caused by recurring tool calls",
+        "Setting tool call limits per execution run",
+        "Python SDK integration for AI agent governance"
+      ],
+      "supporting": [
+        "Error handling and policy enforcement modes (Observe, Warn, Block)",
+        "Execution timeline tracking for LLM tool invocations"
+      ],
+      "excluded": [
+        "General LLM prompt engineering techniques",
+        "Model training and fine-tuning methodologies"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "AI agents can become stuck in infinite loops repeatedly invoking the same tool call.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Autonomous agents driven by LLMs frequently encounter infinite execution loops when tool outputs do not satisfy the model's completion criteria."
+      },
+      {
+        "claim": "Setting a maximum limit on tool calls per run can stop and prevent agent loops.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Enforcing hard rate limits or execution count thresholds on tool calls is a standard programmatic safeguard against runaway agent processes."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "1LFl-SlYYXY",
+        "title": "How to stop an AI agent loop (Traccia) #shorts",
+        "channel": "Traccia",
+        "publishedAt": "2026-12-15T04:34:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-15",
+    "updatedAt": "2026-12-15"
+  },
+  {
     "slug": "analisis-pola-desain-website-buatan-ai-dan-ciri-khas-ai-slop",
     "title": "Analisis Pola Desain Website Buatan AI dan Ciri Khas AI Slop",
     "summary": "Mengenal ciri khas visual dan pola desain situs web buatan kecerdasan buatan atau AI slop yang semakin mendominasi ruang digital.",
@@ -6522,7 +6944,8 @@
       "Saat pengguna memberikan perintah kompleks yang melibatkan analisis atau pembuatan dokumen, sistem tidak langsung menghasilkan respons secara acak. Langkah pertama dimulai dengan pembacaan metadata pada berkas SKILL.md untuk memverifikasi apakah spesifikasi keterampilan yang dipanggil sudah sesuai dengan konteks tugas yang diminta.",
       "Setelah modul teridentifikasi, Claude mengeksekusi urutan instruksi operasional yang tertulis di dalam berkas tersebut. Pada penanganan berkas spesifik seperti lembar kerja Excel (.xlsx) atau presentasi PowerPoint (.pptx), instruksi akan mengarahkan AI untuk memilah struktur internal dokumen, menerapkan format data yang benar, serta memastikan hasil keluaran bebas dari kesalahan penulisan.",
       "Penggunaan format spesifikasi berbasis Markdown, yang sering disebut sebagai Agent-Flavored Markdown, memungkinkan penulisan aturan kerja menggunakan bahasa alami yang tetap terstruktur lugas. Format ini mempermudah model dalam memahami batas-batas kontekstual serta urutan prioritas eksekusi tanpa memerlukan perantara kode program yang rumit.",
-      "Pengujian independen menunjukkan bahwa standardisasi instruksi berbasis repositori secara signifikan mengurangi tingkat kesalahan penafsiran AI saat melakukan manipulasi dokumen berstruktur kompleks dan pengolahan data teknis."
+      "Pengujian independen menunjukkan bahwa standardisasi instruksi berbasis repositori secara signifikan mengurangi tingkat kesalahan penafsiran AI saat melakukan manipulasi dokumen berstruktur kompleks dan pengolahan data teknis.",
+      "Salah satu keunggulan model bahasa besar modern adalah kemampuannya untuk melakukan konteks meta-engineering, yaitu merancang dokumen pengarahan bagi dirinya sendiri. Anda tidak perlu menyusun isi file skill.md secara manual kata demi kata dari awal."
     ],
     "diagramCaption": "Alur pemrosesan tugas agen AI memanfaatkan spesifikasi modul SKILL.md.",
     "diagram": {
@@ -6576,6 +6999,30 @@
         "publisher": "arXiv",
         "year": "2026",
         "url": "https://doi.org/10.48550/arxiv.2602.12670"
+      },
+      {
+        "title": "Meta Context Engineering via Agentic Skill Evolution",
+        "publisher": "International Conference on Machine Learning",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2601.21557"
+      },
+      {
+        "title": "SkillNet: Create, Evaluate, and Connect AI Skills",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2603.04448"
+      },
+      {
+        "title": "SkillJect: Effectively Automating Skill-Based Prompt Injection for Skill-Enabled Agents",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2602.14211"
+      },
+      {
+        "title": "The Devil Wears Markdown: Detecting Malicious Intent Hidden in AI Agent Skill Instructions through Hybrid Static, Dynamic, and Agentic Analysis",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2611.10830"
       }
     ],
     "category": "Teknologi",
@@ -6628,10 +7075,17 @@
         "channel": "ClassAI",
         "publishedAt": "2026-12-07T22:47:09Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "qbkjtzGcOPw",
+        "title": "modal 3 langkah simpel di claude.ai, kamu bisa bikin file SKILL.md siap pakai tanpa ngerti coding",
+        "channel": "To Kecer",
+        "publishedAt": "2026-12-14T22:33:59Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-15"
   },
   {
     "slug": "cara-menggunakan-repositori-github-untuk-mengeliminasi-teks-dan-desain",
@@ -7320,7 +7774,8 @@
     "page3Paragraphs": [
       "Struktur otomatisasi agen AI bertumpu pada tiga komponen utama: konektor data, instruksi keterampilan (skills), dan protokol pertukaran informasi. Konektor berfungsi sebagai pintu masuk yang memungkinkan sistem AI membaca status aplikasi eksternal melalui otorisasi pengguna, sementara skills merupakan panduan logis yang menentukan urutan aksi yang harus diambil oleh AI saat menangani skenario tertentu.",
       "Dalam model konektor kustom lama, setiap koneksi dibangun secara tertutup dan kaku. Jika sebuah agen AI perlu berinteraksi dengan lima aplikasi yang berbeda, pengembang harus menulis lima antarmuka khusus yang rentan mengalami keretakan fungsi saat API aplikasi asal berubah. Pendekatan ini membutuhkan biaya pemeliharaan tinggi dan membatasi skalabilitas sistem otomatisasi.",
-      "Sebaliknya, MCP menerapkan arsitektur klien-server yang menstandarkan bagaimana instruksi dan konteks dikirimkan kepada model kecerdasan buatan. Agen AI bertindak sebagai klien yang secara dinamis meminta daftar fungsi yang tersedia dari server MCP eksternal. Pendekatan terstandar ini membuat proses penambahan aplikasi baru menjadi instan tanpa perlu memodifikasi model dasar AI yang digunakan."
+      "Sebaliknya, MCP menerapkan arsitektur klien-server yang menstandarkan bagaimana instruksi dan konteks dikirimkan kepada model kecerdasan buatan. Agen AI bertindak sebagai klien yang secara dinamis meminta daftar fungsi yang tersedia dari server MCP eksternal. Pendekatan terstandar ini membuat proses penambahan aplikasi baru menjadi instan tanpa perlu memodifikasi model dasar AI yang digunakan.",
+      "Guna mengalihkan beban pemrosesan dari LLM, arsitektur modern mulai mengadopsi pola eksekusi kode (seperti eksekusi berbasis TypeScript atau Code Mode). Daripada meminta LLM memanggil API satu per satu secara berurutan, LLM diarahkan untuk menulis satu blok kode lengkap yang mencakup perulangan, penyaringan data, dan logika kondisi."
     ],
     "diagramCaption": "Perbandingan pendekatan integrasi konektor khusus kaku dengan standar terbuka Model Context Protocol (MCP).",
     "diagram": {
@@ -7388,6 +7843,30 @@
         "publisher": "arXiv",
         "year": "2025",
         "url": "https://doi.org/10.48550/arxiv.2508.07575"
+      },
+      {
+        "title": "MCP Servers in Agentic AI - Architecture, Adoption, and Security of the Model Context Protocol",
+        "publisher": "Zenodo (CERN)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.22305899"
+      },
+      {
+        "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+        "publisher": "Proceedings of the ACM on Software Engineering",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3808103"
+      },
+      {
+        "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48366/r1596648"
+      },
+      {
+        "title": "A Survey of AI Agent Protocols",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2504.16736"
       }
     ],
     "category": "Teknologi",
@@ -7437,10 +7916,17 @@
         "channel": "AI School 101",
         "publishedAt": "2026-12-09T02:11:16Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "aEw4FgP8XZU",
+        "title": "MCP Is Dying. Here's What's Replacing It 🤯 #shorts #ai #mcp #cloudflare #anthropic #ainews",
+        "channel": "Himanshu Arora",
+        "publishedAt": "2026-12-14T22:34:50Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-15"
   },
   {
     "slug": "menghubungkan-claude-desktop-ke-api-model-ai-gratis-lewat-gateway-lokal",

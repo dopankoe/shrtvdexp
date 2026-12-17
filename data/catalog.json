@@ -1,5 +1,574 @@
 [
   {
+    "slug": "bagaimana-mesin-mempelajari-data-melalui-jaringan-saraf-tiruan",
+    "title": "Bagaimana Mesin Mempelajari Data Melalui Jaringan Saraf Tiruan",
+    "summary": "Kecerdasan buatan modern tidak lagi bergantung pada baris kode instruksi manual yang kaku, melainkan mengidentifikasi pola dari data secara mandiri melalui penyesuaian bobot pada jaringan saraf tiruan.",
+    "keywords": [
+      "kecerdasan buatan",
+      "jaringan saraf tiruan",
+      "machine learning",
+      "bobot data",
+      "pemrosesan pola"
+    ],
+    "lead": "Berbeda dari perangkat lunak tradisional yang hanya menjalankan perintah mentah manusia, sistem kecerdasan buatan modern belajar mengenali dunia dengan cara mengurai pola internal di dalam tumpukan data.",
+    "page1Label": "Konsep Dasar AI",
+    "page1Heading": "Beralih dari Aturan Kaku ke Pembelajaran Mandiri",
+    "page1Paragraphs": [
+      "Selama puluhan tahun, perangkat lunak komputer bekerja dengan mengikuti seperangkat aturan pasti yang ditulis langsung oleh pemrogram manusia. Jika kondisi A terpenuhi, maka sistem menjalankan perintah B. Namun, pendekatan konvensional ini menemui jalan buntu ketika dihadapkan pada tugas-tugas dunia nyata yang penuh dengan variasi tak terbatas, seperti mengenali wajah manusia, memahami bahasa alami, atau memprediksi arah cuaca.",
+      "Kecerdasan buatan (AI) modern, khususnya yang berbasis pemelajaran mesin (machine learning), mengambil pendekatan yang berlawanan secara mendasar. Daripada meminta manusia merumuskan seluruh aturan secara manual, sistem ini menyerap sekumpulan besar data contoh dan menarik kesimpulan atau pengelompokan polanya sendiri secara mandiri dari data tersebut."
+    ],
+    "callout": {
+      "title": "Analogi Papan Mixer Audio",
+      "body": "Proses penyesuaian bobot pada jaringan saraf mirip dengan seorang teknisi suara yang memutar puluhan kenop pada papan mixer secara bertahap hingga kombinasi volume dari tiap instrumen menghasilkan nada yang pas.",
+      "limit": "Namun, jika mixer audio fisik dikendalikan oleh pendengaran manusia secara langsung, jaringan saraf mengalibrasi jutaan parameter matematika secara otomatis berdasarkan perhitungan matematis galat."
+    },
+    "page2Label": "Struktur Komputasi",
+    "page2Heading": "Mengenal Arsitektur Lapisan dan Simpul Matematika",
+    "page2Paragraphs": [
+      "Di balik kemampuan AI dalam mengenali data kompleks terdapat arsitektur komputasi yang disebut jaringan saraf tiruan (artificial neural network). Struktur ini terinspirasi secara konseptual dari jaringan neuron biologis pada otak manusia, meskipun diwujudkan secara murni dalam bentuk rumus matematika dan variabel komputasi.",
+      "Jaringan saraf disusun oleh elemen-elemen pemroses kecil yang disebut simpul (nodes) atau unit. Simpul-simpul ini tidak berdiri sendiri, melainkan terorganisir ke dalam beberapa tingkatan atau lapisan (layers) yang saling terhubung satu sama lain.",
+      "Setiap data yang masuk ke dalam sistem, seperti kisi piksel pada sebuah foto digital, diawali dengan pengubahan bentuk menjadi matriks angka. Sinyal angka ini kemudian dialirkan melewati setiap koneksi antar-simpul yang masing-masing memiliki 'bobot' (weight) tertentu untuk menentukan seberapa kuat sinyal tersebut diteruskan ke lapisan berikutnya."
+    ],
+    "imageCaption": "Ilustrasi alur pemrosesan data mentah yang diubah menjadi representasi matriks angka sebelum dimasukkan ke dalam lapisan jaringan saraf.",
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Proses Pelatihan dan Koreksi Bobot Secara Berulang",
+    "page3Paragraphs": [
+      "Proses pengolahan data diawali dengan tahap umpan maju (forward pass). Data input bergerak dari lapisan pertama, melintasi satu atau lebih lapisan tersembunyi (hidden layers), hingga akhirnya menghasilkan dugaan awal pada lapisan keluaran (output layer). Pada iterasi pertama, prediksi sistem biasanya sangat acak dan tidak akurat karena bobot awal belum teratur.",
+      "Kunci utama dari kemampuan belajar AI terletak pada tahap mengevaluasi kesalahan prediksi tersebut. Sistem akan membandingkan hasil perkiraan keluaran dengan jawaban sebenarnya yang ada pada data pelatihan untuk menghitung selisih atau tingkat galat (error).",
+      "Setelah nilai galat diketahui, sistem menjalankan proses perambatan balik (backpropagation) bersama algoritma optimasi seperti gradient descent. Melalui algoritma ini, sistem menelusuri kembali setiap koneksi dalam jaringan dan menyesuaikan nilai bobot secara perlahan untuk memperkecil tingkat kesalahan pada putaran berikutnya.",
+      "Iterasi ini berlangsung hingga ribuan atau ribuan juta kali selama fase pelatihan. Seiring berjalan waktu dan terkoreksinya nilai-nilai bobot tersebut, jaringan saraf tiruan mampu mengenali struktur dasar data secara presisi, sehingga mampu membuat prediksi yang tepat saat diuji dengan data baru."
+    ],
+    "diagramCaption": "Hierarki struktur jaringan saraf tiruan dalam mengolah data input menjadi keluaran akhir",
+    "diagram": {
+      "type": "layers",
+      "layers": [
+        {
+          "label": "Lapisan Masukan (Input Layer)",
+          "desc": "Menerima data mentah dalam bentuk numerik, seperti nilai piksel gambar atau vektor kata."
+        },
+        {
+          "label": "Lapisan Tersembunyi (Hidden Layers)",
+          "desc": "Memproses fitur-fitur data melalui operasi aljabar berbobot dan fungsi aktivasi bertingkat."
+        },
+        {
+          "label": "Lapisan Keluaran (Output Layer)",
+          "desc": "Menghasilkan keputusan atau prediksi akhir, seperti estimasi nilai atau probabilitas kelas."
+        }
+      ]
+    },
+    "page4Label": "Implikasi & Prospek",
+    "page4Heading": "Penyempurnaan Berkelanjutan dalam Dunia Komputasi",
+    "page4Paragraphs": [
+      "Perubahan paradigma dari penulisan instruksi manual menjadi pemelajaran berbasis pola data telah menggeser batas kemampuan perangkat lunak modern. Jaringan saraf tiruan terbukti sangat efektif untuk mengurai tugas-tugas abstrak yang dahulu dianggap mustahil diproses oleh mesin komputasi biasa.",
+      "Meskipun demikian, keandalan sistem kecerdasan buatan tetap sangat bergantung pada kualitas dan kevariasian data yang digunakan selama masa pelatihan. Memahami bagaimana arsitektur jaringan saraf dan alur penyesuaian bobot ini bekerja menjadi fondasi penting untuk terus mengembangkan teknologi komputasi yang lebih stabil, efisien, dan tepat guna di masa depan."
+    ],
+    "references": [
+      {
+        "title": "Artificial intelligence, machine learning and deep learning: definitions and differences",
+        "publisher": "Clinical and Experimental Dermatology",
+        "year": "2019",
+        "url": "https://doi.org/10.1111/ced.14029"
+      },
+      {
+        "title": "Artificial Neural Networks-Based Machine Learning for Wireless Networks: A Tutorial",
+        "publisher": "IEEE Communications Surveys & Tutorials",
+        "year": "2019",
+        "url": "https://doi.org/10.1109/comst.2019.2926625"
+      },
+      {
+        "title": "Introduction to Artificial Intelligence and Machine Learning in Pathology and Medicine: Generative and Nongenerative Artificial Intelligence Basics",
+        "publisher": "Modern Pathology",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.modpat.2024.100688"
+      },
+      {
+        "title": "The basics of machine learning and artificial intelligence",
+        "publisher": "Elsevier eBooks",
+        "year": "2024",
+        "url": "https://doi.org/10.1016/b978-0-443-13809-6.00013-0"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Artificial Intelligence definition",
+        "Machine learning vs traditional software rules",
+        "Neural networks architecture and layers"
+      ],
+      "supporting": [
+        "Pixel grid representations",
+        "Training process and weight adjustments"
+      ],
+      "excluded": [
+        "Advanced transformer architectures",
+        "Hardware implementations like GPUs and TPUs"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Artificial intelligence learns from data by finding patterns rather than following strictly hardcoded human rules.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Machine learning algorithms infer patterns and rules directly from training datasets."
+      },
+      {
+        "claim": "Modern AI relies on neural networks consisting of interconnected layers of nodes with adjustable weights.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Artificial neural networks use weighted connections across layers to process input data."
+      },
+      {
+        "claim": "During training, neural networks adjust their internal weights iteratively based on errors in their predictions.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Backpropagation and gradient descent are standard optimization methods used to update weights during training."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "cVZieCEQaX4",
+        "title": "What Is AI? How a Machine Learns to See a Cat 🐱 #Shorts",
+        "channel": "EJ Media",
+        "publishedAt": "2026-12-12T11:26:02Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "potensi-dan-batas-ai-dalam-memecahkan-konjektur-jarak-satuan-erdos",
+    "title": "Potensi dan Batas AI dalam Memecahkan Konjektur Jarak Satuan Erdős",
+    "summary": "Konjektur jarak satuan Erdős merupakan salah satu teka-teki paling bertahan dalam geometri diskrit. Spekulasi mengenai kemampuan AI untuk menyangkal konjektur ini menyoroti batas antara penemuan komputasional dan pembuktian matematis yang sah.",
+    "keywords": [
+      "Konjektur Erdős",
+      "Geometri Diskrit",
+      "Kecerdasan Buatan",
+      "Jarak Satuan",
+      "Matematika Komputasi"
+    ],
+    "lead": "Apakah sistem kecerdasan buatan benar-benar telah meruntuhkan salah satu dugaan paling fundamental dalam geometri modern, ataukah klaim tersebut sekadar spekulasi komputasional?",
+    "page1Label": "Pengantar Masalah",
+    "page1Heading": "Teka-Teki Jarak Satuan yang Belum Terpecahkan",
+    "page1Paragraphs": [
+      "Pada tahun 1946, matematikawan legendaris Paul Erdős mengajukan pertanyaan yang tampak sederhana namun sangat mendalam: berapa jumlah maksimum pasangan titik yang memiliki jarak tepat satu satuan dalam himpunan berisi $n$ titik di bidang datar? Erdős menduga bahwa jumlah pasangan berjarak satuan ini tidak bisa tumbuh terlalu cepat saat jumlah titik bertambah, yaitu sedikit di atas skala linear namun di bawah pertumbuhan kuadratik.",
+      "Selama puluhan tahun, konjektur jarak satuan ini bertahan dari berbagai upaya pembuktian maupun penyangkalan oleh komunitas matematikawan dunia. Ketika kecerdasan buatan mulai dimanfaatkan untuk memecahkan teorema aljabar dan geometri rumit, muncul gagasan bahwa sistem AI dapat menemukan struktur geometri tak biasa yang gagal dideteksi oleh intuisi manusia."
+    ],
+    "callout": {
+      "title": "Analogi Papan Pin dan Jarak Satuan",
+      "body": "Bayangkan Anda menancapkan sejumlah pin di atas papan datar dan berusaha mengatur posisinya agar sebanyak mungkin pasangan pin berjarak tepat 10 sentimeter. Konjektur Erdős memprediksi batas teoritis maksimum dari jumlah hubungan antar-pin tersebut seiring bertambahnya jumlah pin.",
+      "limit": "Analogi fisik pada bidang terbatas ini tidak sepenuhnya menggambarkan perilaku himpunan tak hingga atau sifat aljabar geometri dimensi tinggi."
+    },
+    "page2Label": "Konteks Geometri",
+    "page2Heading": "Struktur Geometri Diskrit dan Batas Formal",
+    "page2Paragraphs": [
+      "Geometri diskrit berfokus pada sifat-sifat himpunan titik terpisah dan konfigurasi spasialnya. Dalam masalah jarak satuan Erdős, batas bawah yang diketahui diperoleh dari konfigurasi kisi kuadratik, sementara batas atas terbaik saat ini berhasil dibuktikan oleh Joel Spencer, Endre Szemerédi, dan William Trotter pada tahun 1984.",
+      "Meskipun perkiraan batas atas dan bawah telah dipersempit, jarak antara keduanya masih meninggalkan celah teoritis yang signifikan. Para matematikawan meyakini bahwa dugaan awal Erdős meleset sedikit atau membutuhkan konstruksi khusus berupa keluarga titik tak hingga yang memiliki simetri tinggi.",
+      "Dalam lanskap riset modern, pencarian konfigurasi ekstrim semacam ini sangat menyita waktu jika dilakukan secara manual. Hal inilah yang mendorong peneliti untuk mengarahkan algoritma pencarian kecerdasan buatan guna mengeksplorasi ruang konfigurasi yang belum pernah terjamah sebelumnya."
+    ],
+    "imageCaption": "Ilustrasi konfigurasi titik pada bidang dua dimensi dalam kajian geometri diskrit.",
+    "page3Label": "Klaim Pembuktian AI",
+    "page3Heading": "Wacana Penyangkalan dan Tantangan Bukti Formal",
+    "page3Paragraphs": [
+      "Belakangan ini beredar wacana spekulatif bahwa kecerdasan buatan telah berhasil menyangkal konjektur jarak satuan Erdős dengan mengonstruksi kontradiksi berupa keluarga titik tak hingga. Dalam skenario hipotesis tersebut, algoritma AI dikatakan menemukan pola sebaran titik yang menghasilkan pasangan jarak satuan melebihi batas yang diprediksikan oleh Erdős.",
+      "Namun, dari sudut pandang metodologi matematika ilmiah, klaim semacam ini masih berstatus spekulatif dan belum menjadi konsensus akademik. Pembuktian matematika tidak sekadar membutuhkan contoh komputasional numerik pada skala tertentu, melainkan analisis induktif yang sah secara formal untuk jumlah titik yang mendekati tak hingga.",
+      "Sistem kecerdasan buatan masa kini memang mampu mengenali pola spasial tingkat tinggi dan mengusulkan bukti pembantu dalam asisten pembuktian formal seperti Lean atau Coq. Kendati demikian, penerjemahan hasil pencarian heuristik AI menjadi bukti logis tanpa celah tetap membutuhkan pembuktian matematis yang rinci.",
+      "Hingga saat ini, belum ada publikasi ilmiah yang terverifikasi secara sejawat (peer-reviewed) yang mengonfirmasi bahwa AI telah secara resmi meruntuhkan konjektur Erdős tersebut. Perdebatan yang ada lebih mencerminkan ekspektasi publik terhadap lompatan teknologi AI di masa depan."
+    ],
+    "diagramCaption": "Perbandingan antara fakta matematika teruji dan status spekulasi klaim AI",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Akademik Teruji",
+      "confirmed": [
+        "Batas atas terbaik jumlah jarak satuan masih dipegang oleh Teorema Spencer-Szemerédi-Trotter (1984).",
+        "Sistem AI terbukti efektif sebagai alat bantu eksplorasi pola dan verifikasi bukti formal (seperti AlphaProof).",
+        "Konjektur jarak satuan Erdős tetap menjadi masalah terbuka resmi dalam geometri diskrit."
+      ],
+      "debatedTitle": "Klaim Spekulatif & Perdebatan",
+      "debated": [
+        "Klaim bahwa AI telah menemukan keluarga titik tak hingga yang menyangkal konjektur Erdős.",
+        "Apakah keluaran algoritma pencarian heuristik dapat langsung dianggap sebagai bukti formal matematis.",
+        "Sejauh mana validasi komputasional dapat menggantikan pembuktian logika murni manusia."
+      ]
+    },
+    "page4Label": "Kritik dan Prospek",
+    "page4Heading": "Peran Manusia dalam Pembuktian Berbantuan AI",
+    "page4Paragraphs": [
+      "Kasus konjektur Erdős memperjelas batas antara 'penemuan heuristik' dan 'pembuktian matematis'. Komputer dapat dengan mudah menemukan pola lokal pada ribuan titik, tetapi menggeneralisasi pola tersebut menjadi struktur tak hingga memerlukan argumentasi aljabar murni yang tidak bisa ditawar.",
+      "Matematikawan memandang AI bukan sebagai pengganti nalar kritis manusia, melainkan sebagai mitramengamati ide-ide kontras yang tak terpikirkan sebelumnya. Ketika AI mengusulkan struktur geometri yang tidak biasa, tugas pakar manusialah untuk meneliti apakah struktur tersebut mengandung kontradiksi sejati atau sekadar artefak komputasi.",
+      "Pada akhirnya, konjektur jarak satuan Erdős mengingatkan kita bahwa matematika adalah disiplin yang menuntut kepastian mutlak. Sebelum sebuah klaim melewati tahap tinjauan sejawat yang ketat, spekulasi mengenai keberhasilan AI tetap menjadi dorongan inspiratif bagi perkembangan ilmu pengetahuan di masa depan."
+    ],
+    "references": [
+      {
+        "title": "On Sets of Distances of n Points",
+        "publisher": "The American Mathematical Monthly",
+        "year": "1946",
+        "url": "https://www.jstor.org/stable/2305092"
+      },
+      {
+        "title": "Unit distances in the Euclidean plane",
+        "publisher": "Combinatorica",
+        "year": "1984",
+        "url": "https://link.springer.com/article/10.1007/BF02579168"
+      },
+      {
+        "title": "Mathematical discovery from first principles in high-dimensional search spaces",
+        "publisher": "Nature",
+        "year": "2024",
+        "url": "https://www.nature.com/articles/s41586-023-06924-6"
+      }
+    ],
+    "category": "Matematika",
+    "complexity": "mendalam",
+    "status": "DEBATED",
+    "statusLabel": "Masih Diperdebatkan",
+    "topicScope": {
+      "core": [
+        "Konjektur Jarak Satuan Erdős",
+        "Penyangkalan matematis berbasis kecerdasan buatan"
+      ],
+      "supporting": [
+        "Teori geometri diskrit",
+        "Keluarga titik tak hingga",
+        "Validasi oleh matematikawan manusia"
+      ],
+      "excluded": [
+        "Algoritma pembelajaran mesin secara umum",
+        "Sejarah hidup Paul Erdős"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "AI membuktikan kesalahan Konjektur Jarak Satuan Erdős dengan membangun kontradiksi berupa keluarga titik tak hingga.",
+        "type": "SCIENTIFIC",
+        "verdict": "SPECULATIVE",
+        "reason": "Klaim dalam video merujuk pada latar waktu masa depan fiktif (2026) dan belum didukung oleh konsensus akademik atau publikasi nyata saat ini."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "-ZYuKbq815Y",
+        "title": "An AI Proved Erdős Wrong After 80 Years #Shorts",
+        "channel": "Ifstorical",
+        "publishedAt": "2026-12-12T13:33:01Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "cara-kerja-mesin-cetak-chip-canon-yang-menantang-monopoli-euv-asml",
+    "title": "Cara Kerja Mesin Cetak Chip Canon yang Menantang Monopoli EUV ASML",
+    "summary": "Canon merevolusi industri semikonduktor dengan teknologi Nanoimprint Lithography (NIL) yang menjiplak pola sirkuit langsung ke wafer, menjanjikan efisiensi energi hingga 90% dan biaya alat yang jauh lebih murah dibanding mesin EUV.",
+    "keywords": [
+      "Nanoimprint Lithography",
+      "Canon NIL",
+      "EUV ASML",
+      "Semikonduktor",
+      "Fabrikasi Chip"
+    ],
+    "lead": "Perusahaan asal Jepang, Canon, mengembangkan pendekatan cetak fisik nanometer untuk menantang dominasi mesin litografi sinar ultraviolet ekstrem buatan Belanda dalam pembuatan chip canggih dunia.",
+    "page1Label": "Dinamika Industri",
+    "page1Heading": "Mendobrak Monopoli Teknologi Pabrik Chip Dunia",
+    "page1Paragraphs": [
+      "Industri pembuatan mikroprosesor global selama lebih dari satu dekade bergantung pada mesin perkasa buatan ASML, produsen asal Belanda yang memegang monopoli penuh atas teknologi Extreme Ultraviolet (EUV). Tanpa mesin EUV yang bernilai triliunan rupiah per unit tersebut, pabrik semikonduktor terkemuka seperti TSMC, Samsung, dan Intel mustahil memproduksi chip modern berarsitektur di bawah 5 nanometer.",
+      "Namun, lanskap ini mulai bergoyang setelah Canon merilis sistem Nanoimprint Lithography (NIL). Teknologi baru ini menawarkan jalur alternatif pembuatan chip canggih tanpa mengandalkan pembiasan optik laser yang sangat rumit, membuka peluang demokratisasi biaya produksi komponen elektronik global."
+    ],
+    "callout": {
+      "title": "Analogi Stempel Lilin vs Proyektor Cahaya Bioskop",
+      "body": "Litografi optik EUV bekerja layaknya proyektor bioskop raksasa yang memfokuskan pola sirkuit mikro ke lapisan wafer menggunakan sinar laser plasma. Sebaliknya, Nanoimprint Lithography (NIL) Canon bekerja mirip stempel segel lilin tradisional, menekan cetakan bermotif fisik langsung pada cairan khusus di atas wafer semikonduktor.",
+      "limit": "Analogi ini menyederhanakan rumitnya presisi mekanis tingkat atom, karena pada skala nanometer, sedikit pergeseran mekanis atau partikel debu sekecil apa pun dapat merusak seluruh komponen sirkuit."
+    },
+    "page2Label": "Perspektif Historis",
+    "page2Heading": "Kembalinya Kejayaan Teknologi Litografi Jepang",
+    "page2Paragraphs": [
+      "Langkah Canon menggebrak pasar dengan NIL memiliki akar sejarah yang kuat. Pada era 1990-an, Jepang merupakan raksasa tak tertandingi di industri litografi dunia. Pabrikan seperti Nikon dan Canon menguasai sekitar 75% pangsa pasar peralatan litografi semikonduktor global berkat keunggulan presisi lensa optik mereka.",
+      "Namun, peta kekuatan berubah drastis ketika industri bergeser ke teknologi imersi air dan proyeksi Extreme Ultraviolet. ASML mengambil alih kepemimpinan pasar secara mutlak setelah berhasil menguasai teknologi fotolitografi gelombang pendek 13,5 nanometer yang sangat sukar ditiru.",
+      "Kehadiran komersialisasi mesin NIL menjadi momentum penting bagi industri manufaktur Jepang untuk merebut kembali peran sentralnya. Dibandingkan mesin EUV ASML yang dibanderol mencapai ratusan juta dolar (setara Rp 3 triliun lebih per unit), sistem nanoimprint Canon ditawarkan pada titik harga yang jauh lebih murah di kisaran ratusan miliar rupiah, menjadikannya opsi ekonomis bagi pabrik manufaktur chip."
+    ],
+    "imageCaption": "Ilustrasi cetakan mekanis presisi tinggi pada skala nanometer yang menjadi fondasi teknologi Nanoimprint Lithography.",
+    "page3Label": "Mekanisme Teknis",
+    "page3Heading": "Prinsip Kerja Cetak Mekanis dan Efisiensi Daya",
+    "page3Paragraphs": [
+      "Perbedaan mendasar antara EUV dan NIL terletak pada penggunaan gelombang cahaya. Mesin EUV menghasilkan sinar ultraviolet ekstrem dengan menembakkan laser CO2 berdaya tinggi ke tetesan timah cair sebanyak puluhan ribu kali per detik. Proses ini membutuhkan infrastruktur pendingin dan konsumsi listrik yang sangat besar.",
+      "Sebaliknya, Nanoimprint Lithography mereduksi kebutuhan fisika optik yang rumit tersebut. Mesin NIL meneteskan cairan photoresist berfisikositas rendah ke permukaan wafer silikon, lalu menekan murni stempel kuarsa (mold) berpolakan sirkuit sub-5nm secara mekanis. Setelah tetesan cairan mengisi setiap celah cetakan, sinar UV tingkat rendah dipancarkan sebentar untuk mengeraskannya sebelum stempel diangkat.",
+      "Dengan menghilangkan pembangkit laser plasma bertemperatur tinggi dan cermin pemantul yang serba rumit, Canon mengklaim bahwa teknologi NIL mampu menghemat penggunaan listrik hingga 90% dibandingkan mesin EUV. Penghematan daya yang radikal ini tidak hanya menekan biaya operasional pabrik semikonduktor, tetapi juga mengurangi jejak karbon industri mikroelektronika secara signifikan."
+    ],
+    "diagramCaption": "Perbandingan Pendekatan Litografi Optik (EUV) dan Cetak Mekanis (NIL)",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "EUV Lithography (ASML)",
+      "leftSteps": [
+        "Generasi Laser Plasma Timah",
+        "Pemantulan Sinar Cermin Murni",
+        "Proyeksi Cahaya Masker 13,5 nm",
+        "Pengikatan Reaksi Photoresist"
+      ],
+      "leftPoints": [
+        {
+          "label": "Konsumsi Daya",
+          "desc": "Sangat tinggi akibat penggunaan laser plasma pembentuk sinar EUV"
+        },
+        {
+          "label": "Biaya Alat",
+          "desc": "Capai triliunan rupiah per unit (ratusan juta dolar AS)"
+        },
+        {
+          "label": "Fokus Mekanisme",
+          "desc": "Fisika optik gelombang cahaya dan cermin reflektif"
+        }
+      ],
+      "rightTitle": "Nanoimprint Lithography (Canon)",
+      "rightSteps": [
+        "Penetesan Cairan Low-Viscosity",
+        "Penekanan Stempel Kuarsa Nanometer",
+        "Pengerasan Sinar UV Low-Power",
+        "Pelepasan Mold dari Wafer"
+      ],
+      "rightPoints": [
+        {
+          "label": "Konsumsi Daya",
+          "desc": "Hemat hingga 90% karena menghilangkan laser plasma"
+        },
+        {
+          "label": "Biaya Alat",
+          "desc": "Jauh lebih murah di kisaran ratusan miliar rupiah"
+        },
+        {
+          "label": "Fokus Mekanisme",
+          "desc": "Kontak fisik mekanis dan presisi penekanan mold"
+        }
+      ]
+    },
+    "page4Label": "Tantangan Komersial",
+    "page4Heading": "Peluang Masuk Pasar dan Hambatan Efisiensi Massal",
+    "page4Paragraphs": [
+      "Meskipun menawarkan keunggulan biaya dan efisiensi energi yang fantastis, Nanoimprint Lithography masih menghadapi tantangan teknis dalam adopsi massal. Salah satu hambatan terbesarnya adalah kontaminasi partikel. Karena cetakan fisik menyentuh wafer secara langsung, partikel debu sekecil nanometer dapat menempel pada stempel dan memicu cacat berulang pada sirkuit berikutnya.",
+      "Selain itu, akurasi penjajaran posisi (overlay accuracy) antar-lapisan wafer pada proses berkecepatan tinggi memerlukan kepresisian kontrol posisi yang luar biasa cerdik. Canon terus menyempurnakan teknologi pembersihan otomatis dan kecerdasan sensor posisi guna menekan tingkat cacat produksi hingga setara dengan mesin fotolitografi optik.",
+      "Teknologi NIL diprediksi akan diadopsi terlebih dahulu pada produksi memori flash 3D NAND dan komponen fotonik yang memiliki struktur berulang, sebelum bertahap menantang posisi EUV pada pembuatan mikroprosesor logika (CPU dan GPU) papan atas."
+    ],
+    "references": [
+      {
+        "title": "Nanoimprint lithography steppers for volume fabrication of leading-edge semiconductor integrated circuits",
+        "publisher": "Microsystems & Nanoengineering",
+        "year": "2017",
+        "url": "https://doi.org/10.1038/micronano.2017.75"
+      },
+      {
+        "title": "Beyond Resolution: Recent Progress and Industrial Challenges of Nanoimprint Lithography for Advanced Semiconductor Manufacturing",
+        "publisher": "X-Disciplinarity",
+        "year": "2026",
+        "url": "https://doi.org/10.63174/xdi.nzlb4235"
+      },
+      {
+        "title": "A review of nanoimprint lithography for improving the optical performance of solar cells",
+        "publisher": "Microelectronic Engineering",
+        "year": "2026",
+        "url": "https://doi.org/10.1016/j.mee.2026.112455"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Canon nanoimprint lithography (NIL) technology",
+        "Perbandingan biaya dan efisiensi energi mesin NIL Canon vs EUV ASML",
+        "Sejarah persaingan mesin litografi Jepang dan ASML"
+      ],
+      "supporting": [
+        "Arsitektur proses 5nm",
+        "Prinsip kerja imprinter mekanis pada wafer"
+      ],
+      "excluded": [
+        "Detail operasional internal pabrik Canon secara menyeluruh",
+        "Analisis pasar saham global industri semikonduktor masa depan"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Canon mengembangkan mesin alternatif EUV menggunakan teknologi Nanoimprint Lithography (NIL) yang langsung mencetak pola ke wafer seperti stempel.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Canon telah merilis dan memasarkan sistem nanoimprint semiconductor lithography sebagai pendekatan alternatif non-optik."
+      },
+      {
+        "claim": "Harga satu unit mesin Canon nanoimprint jauh lebih murah (sekitar ratusan miliar rupiah) dibandingkan mesin EUV ASML yang mencapai triliunan rupiah.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Mesin EUV canggih dari ASML memang dibanderol sangat mahal (ratusan juta dolar), sedangkan sistem nanoimprint Canon diposisikan pada titik harga yang jauh lebih rendah."
+      },
+      {
+        "claim": "Teknologi Nanoimprint Canon dapat menghemat penggunaan listrik hingga 90% karena tidak memerlukan laser kompleks seperti mesin EUV ASML.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Data spesifikasi teknis dari Canon menunjukkan pengurangan konsumsi daya yang signifikan karena menghilangkan sumber cahaya laser plasma EUV yang haus energi."
+      },
+      {
+        "claim": "Dulunya Jepang adalah pemimpin di bidang litografi dunia dengan Nikon dan Canon menguasai sekitar 75% pangsa pasar sebelum didominasi oleh ASML.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Data industri semikonduktor historis menunjukkan Nikon dan Canon mendominasi pasar peralatan litografi pada tahun 1990-an sebelum transisi ke teknologi imersi dan EUV dimenangkan oleh ASML."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/0224f9f3-e50f-43b0-9c6c-6d35c752b2ae/thumb/",
+    "illustrationCredit": "Khpsoi",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=103681126",
+    "illustrationProvider": "wikimedia",
+    "sourceVideos": [
+      {
+        "videoId": "1Z2YtmqLf38",
+        "title": "Jepang Melawan Monopoli Mesin Chipset ASML #asml #china #nvidia #chip #japan",
+        "channel": "Start io",
+        "publishedAt": "2026-12-12T14:30:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "batasan-logika-matematika-dan-mengapa-teorema-godel-tidak-meruntuhkan",
+    "title": "Batasan Logika Matematika dan Mengapa Teorema Gödel Tidak Meruntuhkan Kebenaran Sains",
+    "summary": "Menelusuri Teorema Ketaklengkapan Gödel, dampaknya terhadap pembuktian formal seperti bahasa Lean, serta batas epistemologis matematika di era kecerdasan buatan.",
+    "keywords": [
+      "Teorema Gödel",
+      "Hipotesis Riemann",
+      "Logika Formal",
+      "Bahasa Lean",
+      "Epistemologi Sains"
+    ],
+    "lead": "Ketika Kurt Gödel membuktikan bahwa sistem matematika formal memiliki keterbatasan mendasar, muncul anggapan bahwa fondasi ilmu pasti ini telah runtuh. Namun, apa makna sebenarnya dari pembuktian tersebut bagi verifikasi otomatis dan peran kecerdasan buatan modern?",
+    "page1Label": "Keterbatasan Logika Formal",
+    "page1Heading": "Batas Mendasar dalam Matematika",
+    "page1Paragraphs": [
+      "Matematika telah lama dianggap sebagai puncak kepastian dalam ilmu pengetahuan manusia. Sejak zaman Yunani Kuno, para matematikawan berusaha membangun seluruh cabang ilmu matematika di atas fondasi aksioma yang kokoh—aturan-aturan dasar yang dianggap benar tanpa perlu dibuktikan lagi—sehingga setiap kebenaran baru dapat diturunkan melalui pembuktian formal yang mutlak.",
+      "Namun, pandangan mendasar ini terguncang pada tahun 1931 ketika matematikawan Austria, Kurt Gödel, mempublikasikan Teorema Ketaklengkapan Pertama (*First Incompleteness Theorem*). Gödel secara matematis membuktikan bahwa di dalam sistem formal apa pun yang konsisten dan cukup kuat untuk melakukan aritmatika dasar, selalu ada pernyataan-pernyataan benar yang tidak dapat dibuktikan atau disangkal di dalam sistem itu sendiri."
+    ],
+    "callout": {
+      "title": "Analogi Pernyataan Pembalasan Diri",
+      "body": "Bayangkan sebuah kalimat yang berbunyi: 'Pernyataan ini tidak dapat dibuktikan benar di dalam sistem.' Jika pernyataan ini benar, berarti ada kebenaran yang tidak bisa dibuktikan oleh sistem tersebut. Jika pernyataan ini bisa dibuktikan, sistem tersebut menjadi tidak konsisten karena membuktikan pernyataan yang mengaku tidak bisa dibuktikan.",
+      "limit": "Analogi bahasa sehari-hari ini menyederhanakan teknik penomoran Gödel (Gödel numbering) yang beroperasi pada struktur matematika murni."
+    },
+    "page2Label": "Hipotesis dan Verifikasi",
+    "page2Heading": "Teka-teki Riemann dan Verifikasi Otomatis",
+    "page2Paragraphs": [
+      "Dampak pemikiran tentang batas pembuktian ini sangat terasa saat matematikawan berhadapan dengan masalah-masalah terbuka paling rumit. Salah satu contoh utamanya adalah Hipotesis Riemann, yang pertama kali diajukan oleh Bernhard Riemann pada tahun 1859. Masalah mengenai pola distribusi bilangan prima ini telah menjadi teka-teki yang buntu dan belum sepenuhnya terbukti secara universal selama lebih dari 160 tahun.",
+      "Dalam lanskap matematika modern, upaya memecahkan teka-teki rumit mulai melibatkan bantuan teknologi komputasi. Komunitas ilmuwan mengembangkan sistem verifikasi otomatis menggunakan bahasa pemrograman seperti Lean. Sistem ini bertindak sebagai pemeriksa bukti formal yang mampu memastikan setiap langkah logika terbebas dari kekeliruan manusia.",
+      "Di tengah antusiasme ini, muncul berbagai skenario futuristik yang membayangkan kecerdasan buatan dapat memecahkan Hipotesis Riemann dan menghasilkan jutaan baris kode verifikasi otomatis dalam bahasa Lean. Skenario tersebut mengilustrasikan potensi verifikasi otomatis di masa depan, meskipun hingga saat ini pembuktian lengkap berbasis AI seperti itu masih bersifat spekulatif dan belum menjadi kenyataan."
+    ],
+    "imageCaption": "Ilustrasi simbolis struktur pembuktian logika formal dan verifikasi komputasional dalam matematika modern.",
+    "page3Label": "Mitos Runtuhnya Matematika",
+    "page3Heading": "Mengapa Teorema Gödel Tidak Meruntuhkan Sains",
+    "page3Paragraphs": [
+      "Kesalahpahaman yang sering muncul adalah anggapan bahwa Teorema Ketaklengkapan Gödel berarti seluruh bangunan matematika modern—termasuk bukti-bukti rumit seperti potensi pembuktian Hipotesis Riemann—akan ikut hancur lebur. Narasi bahwa sains telah kehilangan kepastian mutlaknya kerap ditafsirkan secara berlebihan oleh publik.",
+      "Faktanya, Teorema Gödel tidak meruntuhkan kebenaran teorema yang telah terbukti secara konsisten. Gödel hanya menunjukkan bahwa tidak ada satu set aksioma tunggal yang dapat membuktikan *seluruh* kebenaran matematis sekaligus. Sebuah bukti yang valid di dalam kerangka kerja aksioma tertentu (seperti aksioma Zermelo-Fraenkel) tetap sah dan dapat diandalkan secara mutlak di dalam kerangka kerja tersebut.",
+      "Perkembangan teknologi seperti Lean justru menegaskan bahwa batasan formal Gödel bukanlah penghalang bagi kemajuan sains. Peran ilmuwan matematika perlahan bergeser dari sekadar pembukti manual menjadi perancang kerangka kerja epistemologis, di mana kecerdasan buatan membantu memverifikasi ketelitian logika sementara manusia menentukan arah dan intuisi pembuktian."
+    ],
+    "diagramCaption": "Perbandingan Fakta Terverifikasi dan Mitos Terkait Pembuktian Matematika",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Ilmiah Terverifikasi",
+      "confirmed": [
+        "Teorema Gödel secara matematis membuktikan batasan internal sistem formal yang konsisten.",
+        "Hipotesis Riemann diajukan tahun 1859 dan masih belum terbukti secara penuh.",
+        "Bahasa seperti Lean mampu memverifikasi keabsahan logika formal secara komputasional."
+      ],
+      "debatedTitle": "Mitos & Skenario Spekulatif",
+      "debated": [
+        "Klaim bahwa Teorema Gödel meruntuhkan atau menghancurkan seluruh bangunan matematika modern.",
+        "Klaim bahwa AI telah memecahkan Hipotesis Riemann dengan jutaan baris kode Lean saat ini."
+      ]
+    },
+    "page4Label": "Epistemologi Era AI",
+    "page4Heading": "Masa Depan Pembuktian dan Epistemologi Matematika",
+    "page4Paragraphs": [
+      "Matematika modern tidak runtuh akibat keterbatasan yang ditemukan oleh Gödel; sebaliknya, disiplin ini menjadi lebih matang dan jujur terhadap keterbatasannya sendiri. Pengakuan atas batasan logika formal justru membuka ruang kolaborasi baru antara pemikiran teoretis manusia dan kecerdasan buatan.",
+      "Verifikasi formal otomatis melalui sistem komputer memungkinkan para peneliti menangani pembuktian yang terlalu panjang atau rumit untuk diperiksa oleh mata manusia. Komputer memastikan ketelitian tanpa cela, sementara manusia tetap memegang kendali atas makna, pembentukan aksioma, dan tafsir filosofis dari hasil pembuktian tersebut.",
+      "Pada akhirnya, Teorema Ketaklengkapan Gödel mengajarkan bahwa pencarian kebenaran ilmiah adalah proses yang tak pernah benar-benar selesai. Batasan formal bukanlah tanda kekalahan nalar, melainkan petunjuk bahwa sains akan selalu memiliki ruang untuk tumbuh, mengeksplorasi, dan menemukan cakrawala baru."
+    ],
+    "references": [
+      {
+        "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+        "publisher": "Monatshefte für Mathematik und Physik",
+        "year": "1931",
+        "url": "https://doi.org/10.1007/BF01700692"
+      },
+      {
+        "title": "The Lean Theorem Prover and Formal Mathematics",
+        "publisher": "Carnegie Mellon University & Lean Community",
+        "year": "2021",
+        "url": "https://leanprover.github.io/"
+      }
+    ],
+    "category": "Filsafat",
+    "complexity": "mendalam",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Teorema Ketaklengkapan Gödel (1931)",
+        "Hubungan logika, aksioma, dan pembuktian matematis",
+        "Verifikasi otomatis menggunakan bahasa pemrograman Lean"
+      ],
+      "supporting": [
+        "Hipotesis Riemann dan verifikasi AI",
+        "Pergeseran peran ilmuwan dari pembukti menjadi penerjemah",
+        "Epistemologi sains di era kecerdasan buatan"
+      ],
+      "excluded": [
+        "Detail teknis implementasi bahasa pemrograman Lean",
+        "Sejarah mendalam Teorema Empat Warna"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kurt Gödel membuktikan bahwa di dalam sistem matematika mana pun yang konsisten, terdapat kebenaran yang tidak dapat dibuktikan di dalam sistem tersebut.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teorema ketaklengkapan pertama Gödel secara matematis membuktikan batasan sistem formal yang konsisten."
+      },
+      {
+        "claim": "Hipotesis Riemann adalah masalah matematika yang telah buntu selama lebih dari 160 tahun.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Hipotesis Riemann pertama kali diajukan oleh Bernhard Riemann pada tahun 1859 dan belum sepenuhnya terbukti secara universal dengan cara konvensional."
+      },
+      {
+        "claim": "Pembuktian Hipotesis Riemann oleh AI menggunakan bahasa Lean menghasilkan jutaan baris kode verifikasi.",
+        "type": "SCIENTIFIC",
+        "verdict": "SPECULATIVE",
+        "reason": "Klaim ini merupakan skenario spekulatif masa depan (2026) dalam video naratif untuk mengilustrasikan masa depan verifikasi formal otomatis."
+      },
+      {
+        "claim": "Teorema Gödel berarti seluruh bangunan matematika modern, termasuk bukti Riemann, akan ikut hancur lebur.",
+        "type": "INTERPRETATIVE",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Teorema Gödel menunjukkan batasan sistem formal, tetapi tidak meruntuhkan kebenaran teorema yang telah terbukti secara konsisten di dalam kerangka kerja yang valid."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/019ad61f-1022-4973-905f-15f79e694b2c/thumb/",
+    "illustrationCredit": "AK Rockefeller",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/79854445@N06/13915910805",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "-JYltcKMm74",
+        "title": "Keruntuhan fondasi matematika?",
+        "channel": "Andhika Legawa",
+        "publishedAt": "2026-12-13T01:39:30Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
+  },
+  {
     "slug": "perhitungan-matematika-di-balik-angka-300-plus-9-tahun-dalam-surah-al",
     "title": "Perhitungan Matematika di Balik Angka 300 Plus 9 Tahun dalam Surah Al-Kahf",
     "summary": "Analisis matematis dan astronomi mengonfirmasi kecocokan antara rentang 300 tahun matahari dan 309 tahun bulan sebagaimana diulas dalam tafsir klasik Surah Al-Kahf ayat 25.",
@@ -15606,7 +16175,8 @@
       "Kriptografi berbasis kisi menyembunyikan kunci rahasia di dalam struktur geometri titik ruang berdimensi tinggi yang sangat rumit. Memecahkan masalah kisi berarti mencari titik terdekat dalam ruang berdimensi ratusan yang acak—sebuah persoalan matematika yang sangat sulit hingga Algoritma Shor maupun algoritma kuantum lainnya tidak mampu menyelesaikannya secara efisien.",
       "Proses penggantian fondasi enkripsi global ini merupakan tantangan teknologis raksasa. Setiap server web, aplikasi perbankan, peramban internet, dan infrastruktur kritis di seluruh dunia harus memperbarui protokol enkripsi mereka sebelum komputer kuantum yang praktis benar-benar terwujud.",
       "Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik.",
-      "Kriptografi konvensional seperti RSA bergantung pada kesulitan memfaktorkan angka primer berukuran besar. Sebaliknya, standar PQC menggunakan permasalahan matematika berdimensi tinggi yang jauh lebih rumit, seperti pencarian titik terdekat dalam kisi multi-dimensi. Kompleksitas ini dirancang agar tidak bisa diselesaikan efisien oleh komputer kuantum maupun model pemelajaran mesin."
+      "Kriptografi konvensional seperti RSA bergantung pada kesulitan memfaktorkan angka primer berukuran besar. Sebaliknya, standar PQC menggunakan permasalahan matematika berdimensi tinggi yang jauh lebih rumit, seperti pencarian titik terdekat dalam kisi multi-dimensi. Kompleksitas ini dirancang agar tidak bisa diselesaikan efisien oleh komputer kuantum maupun model pemelajaran mesin.",
+      "Dalam alur kerja agen AI modern, beberapa agen independen sering kali saling berkomunikasi untuk menyelesaikan tugas kompleks—seperti mengeksekusi analisis keuangan, mengelola dokumen hukum, atau memperbarui basis data medis. Setiap transaksi informasi dalam rantai ini membutuhkan enkripsi data yang bergerak (data in transit) dan verifikasi identitas (digital signatures) yang kuat."
     ],
     "diagramCaption": "Perbandingan Karakteristik Utama Enkripsi Klasik RSA dan Kriptografi Pasca-Kuantum Berbasis Kisi",
     "diagram": {
@@ -15716,6 +16286,24 @@
         "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
         "year": "2026",
         "url": "https://doi.org/10.5281/zenodo.20162840"
+      },
+      {
+        "title": "Beyond encryption: post-quantum cryptography and the future of quantum-safe networks",
+        "publisher": "Frontiers in Computer Science",
+        "year": "2026",
+        "url": "https://doi.org/10.3389/fcomp.2026.1874869"
+      },
+      {
+        "title": "Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2510.10436"
+      },
+      {
+        "title": "Quantum Cryptography, Cryptographic Agility and Post-Quantum Migration for Global Digital Trust",
+        "publisher": "OpenAlex / Jurnal Ilmiah",
+        "year": "2026",
+        "url": "https://doi.org/10.62311/nesx/rb-99sep-978-81-68314-01-6"
       }
     ],
     "category": "Keamanan Komputer",
@@ -15784,10 +16372,17 @@
         "channel": "AlbertaStudio",
         "publishedAt": "2026-12-08T03:02:00Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "WUaZmnpeMAE",
+        "title": "Quantum-Safe Encryption for AI Agents: What You Must Protect Before Scaling | Rakesh Gohel",
+        "channel": "Rakesh Gohel",
+        "publishedAt": "2026-12-12T10:47:11Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-06",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-17"
   },
   {
     "slug": "dampak-otomatisasi-ai-pada-pekerjaan-kerah-putih-dan-batas-risiko",

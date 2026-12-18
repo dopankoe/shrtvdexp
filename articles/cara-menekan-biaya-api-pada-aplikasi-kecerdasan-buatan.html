@@ -171,6 +171,13 @@
           <strong>5 ways to make an AI app cheaper.</strong>
           <span>Phani Gundamraj &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=j6FpHs5iGu8&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/j6FpHs5iGu8/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>What is Prompt Caching?</strong>
+          <span>Phani Gundamraj &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -189,6 +196,7 @@
 <p>Selain itu, pemisahan tugas menggunakan kode prosedural tradisional sangat dianjurkan untuk validasi data deterministik. Pengecekan format tanggal atau nomor identifikasi jauh lebih efisien dikerjakan dengan kode pemrograman biasa daripada memanggil model bahasa.</p>
 <p>Pemilihan ukuran model juga memegang peranan krusial. Tugas-tugas sederhana seperti klasifikasi niat pengguna sebaiknya diserahkan kepada model yang lebih kecil dan ringan, karena selain membutuhkan komputasi lebih rendah, tarif per tokennya jauh lebih murah.</p>
 <p>Terakhir, pembatasan panjang keluaran atau constrained output length memastikan model tidak menghasilkan teks yang bertele-tele, sehingga jumlah token yang ditagih pada sisi keluaran dapat diminimalkan.</p>
+<p>Di jantung efisiensi ini terdapat konsep pemetaan Key-Value (KV) cache. Saat LLM membaca token awal, model menghasilkan pasangan nilai vektor matematika untuk setiap token. Prompt caching bertugas menyimpan pasangan KV cache ini di dalam memori berkecepatan tinggi. Ketika instruksi baru masuk dengan awalan teks yang persis sama, model langsung mengambil data yang tersimpan tanpa menghitung ulang matriksnya.</p>
         <figure class="diagram-box"><div class="diagram-title">Perbandingan Pendekatan Efisiensi Biaya API</div><div class="vis-comp">
       <div class="vis-col vis-col-left">
         <div class="vis-col-head vis-head-left">Pendekatan Tanpa Optimasi</div>
@@ -217,7 +225,11 @@
         <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.48550/arxiv.2310.01801" target="_blank" rel="noopener noreferrer">Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs</a> <span class="ref-meta">(International Conference on Learning Representations, 2024)</span></li>
 <li><a href="https://doi.org/10.48550/arxiv.2603.20397" target="_blank" rel="noopener noreferrer">KV Cache Optimization Strategies for Scalable and Efficient LLM Inference</a> <span class="ref-meta">(arXiv, 2026)</span></li>
 <li><a href="https://doi.org/10.1007/978-3-032-01152-7_4" target="_blank" rel="noopener noreferrer">LLM as Recommender</a> <span class="ref-meta">(Springer eBooks, 2025)</span></li>
-<li><a href="https://doi.org/10.48550/arxiv.2411.19146" target="_blank" rel="noopener noreferrer">Puzzle: Distillation-Based NAS for Inference-Optimized LLMs</a> <span class="ref-meta">(International Conference on Machine Learning, 2025)</span></li></ul></footer>
+<li><a href="https://doi.org/10.48550/arxiv.2411.19146" target="_blank" rel="noopener noreferrer">Puzzle: Distillation-Based NAS for Inference-Optimized LLMs</a> <span class="ref-meta">(International Conference on Machine Learning, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2412.19442" target="_blank" rel="noopener noreferrer">A Survey on Large Language Model Acceleration based on KV Cache Management</a> <span class="ref-meta">(Transactions on Machine Learning Research, 2025)</span></li>
+<li><a href="https://doi.org/10.18653/v1/2025.acl-long.1563" target="_blank" rel="noopener noreferrer">Energy Considerations of Large Language Model Inference and Efficiency Optimizations</a> <span class="ref-meta">(Proceedings of the Association for Computational Linguistics, 2025)</span></li>
+<li><a href="https://doi.org/10.1145/3591300" target="_blank" rel="noopener noreferrer">Prompting Is Programming: A Query Language for Large Language Models</a> <span class="ref-meta">(Proceedings of the ACM on Programming Languages, 2023)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2510.03215" target="_blank" rel="noopener noreferrer">Cache-to-Cache: Direct Semantic Communication Between Large Language Models</a> <span class="ref-meta">(International Conference on Learning Representations, 2026)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

@@ -171,6 +171,13 @@
           <strong>Apa itu CUDA? Alasan NVIDIA jadi mesin di balik AI</strong>
           <span>Adaras Notes &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=Dq_xDf03U6I&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/Dq_xDf03U6I/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>CUDA: why Nvidia software locks in AI #Shorts</strong>
+          <span>daily_fitt0 &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -193,6 +200,7 @@
 <p>Untuk mengorganisasi eksekusi perangkat keras, CUDA mengelompokkan thread ke dalam block, dan sekumpulan block membentuk satu grid. Di tingkat fisik chip, GPU mengelompokkan 32 thread menjadi satu unit eksekusi terkoordinasi yang disebut warp. Seluruh thread dalam satu warp mengeksekusi instruksi yang sama secara bersamaan terhadap data yang berbeda (skema Single Instruction, Multiple Threads atau SIMT).</p>
 <p>Skema eksekusi SIMT inilah yang membuat GPU sangat efisien untuk tugas data-paralel. Apabila satu rumus matematika harus diterapkan pada jutaan piksel atau matriks data, GPU tidak perlu mengulang pengambilan instruksi dari memori, melainkan membagikan baris instruksi tersebut ke seluruh warp yang siap beroperasi.</p>
 <p>Selain hirarki eksekusi, manajemen memori pada arsitektur CUDA memegang peranan kunci. CUDA menyediakan register lokal berkecepatan tinggi, shared memory yang dibagi antar-thread dalam satu block, serta global memory berkapasitas besar. Kinerja optimal program CUDA sangat bergantung pada strategi pengembang dalam meminimalkan perpindahan data dari memori utama CPU (RAM host) ke memori GPU (VRAM device).</p>
+<p>Keunggulan sejati Nvidia terletak pada ekosistem pustaka khusus yang dibangun di atas CUDA. Pustaka seperti cuDNN mengoptimalkan operasi jaringan saraf tiruan, cuBLAS mempercepat aljabar linear, dan NCCL mengurusi komunikasi antar-GPU dalam klaster komputasi berskala besar. Pustaka-pustaka ini terus dioptimalkan selama belasan tahun untuk mengekstrak performa maksimal dari setiap generasi mikroarsitektur GPU Nvidia.</p>
         <figure class="diagram-box"><div class="diagram-title">Perbandingan arsitektur dan model pemrosesan antara CPU dan GPU berbasis CUDA</div><div class="vis-comp">
       <div class="vis-col vis-col-left">
         <div class="vis-col-head vis-head-left">Arsitektur CPU (Serial)</div>
@@ -220,7 +228,10 @@
         </ul>
       </div>
         <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.15584/jetacomps.2025.6.17" target="_blank" rel="noopener noreferrer">General Computing Using CUDA Technology on NVIDIA GPU</a> <span class="ref-meta">(Journal of Education Technology and Computer Science, 2025)</span></li>
-<li><a href="https://doi.org/10.4208/cicp.110113.010813a" target="_blank" rel="noopener noreferrer">A Survey on Parallel Computing and Its Applications in Data-Parallel Problems Using GPU Architectures</a> <span class="ref-meta">(Communications in Computational Physics, 2014)</span></li></ul></footer>
+<li><a href="https://doi.org/10.4208/cicp.110113.010813a" target="_blank" rel="noopener noreferrer">A Survey on Parallel Computing and Its Applications in Data-Parallel Problems Using GPU Architectures</a> <span class="ref-meta">(Communications in Computational Physics, 2014)</span></li>
+<li><a href="https://doi.org/10.1145/3723851.3723860" target="_blank" rel="noopener noreferrer">Cross-Vendor GPU Programming: Extending CUDA Beyond NVIDIA</a> <span class="ref-meta">(OpenAlex / Jurnal Ilmiah, 2025)</span></li>
+<li><a href="https://www.rroij.com/open-access/gpu-acceleration-using-cuda-framework.pdf" target="_blank" rel="noopener noreferrer">GPU Acceleration Using CUDA Framework</a> <span class="ref-meta">(International Journal of Innovative Research in Computer and Communication Engineering, 2014)</span></li>
+<li><a href="https://doi.org/10.36910/6775-2524-0560-2026-62-10" target="_blank" rel="noopener noreferrer">GPU-accelerated lemmatization with CUDA and RAPIDS accelerator for Spark.</a> <span class="ref-meta">(COMPUTER-INTEGRATED TECHNOLOGIES: EDUCATION, SCIENCE, PRODUCTION, 2026)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

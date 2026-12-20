@@ -1,5 +1,421 @@
 [
   {
+    "slug": "membongkar-misteri-gelombang-pendek-stasiun-angka-v32-dan-uvb-76",
+    "title": "Membongkar Misteri Gelombang Pendek Stasiun Angka V32 dan UVB-76",
+    "summary": "Menelusuri sejarah, karakteristik sinyal, dan tabir misteri di balik transmisi radio gelombang pendek rahasia yang masih mengudara hingga kini.",
+    "keywords": [
+      "stasiun angka",
+      "UVB-76",
+      "V32",
+      "gelombang pendek",
+      "kriptografi"
+    ],
+    "lead": "Di tengah dominasi komunikasi digital modern, gelombang radio analog frekuensi tinggi masih menyimpan sinyal-sinyal misterius yang memancarkan deretan angka dan suara dengung tanpa henti selama berpuluh-puluh tahun.",
+    "page1Label": "Pengantar Sinyal",
+    "page1Heading": "Suara Misterius di Udara",
+    "page1Paragraphs": [
+      "Dunia gelombang pendek atau high frequency (HF) telah lama menjadi ruang sunyi bagi masyarakat umum, namun sangat aktif bagi para penghobi radio amatir di seluruh dunia. Di antara ribuan frekuensi yang ada, terdapat stasiun-stasiun aneh yang dikenal sebagai stasiun angka atau numbers stations. Stasiun ini tidak memiliki identitas komersial, tidak menyiarkan musik, dan tidak melayani publik.",
+      "Para pemantau radio independen telah mencatat keberadaan transmisi ini sejak era Perang Dingin. Sinyal tersebut biasanya berupa suara perempuan, laki-laki, atau anak-anak yang membacakan deretan angka dalam berbagai bahasa secara berulang-ulang, diawali atau diakhiri dengan melodi musik pendek atau nada-nada elektronik yang khas."
+    ],
+    "callout": {
+      "title": "Fakta Konteks Kunci",
+      "body": "Stasiun angka menggunakan teknik transmisi gelombang pendek agar sinyalnya dapat memantul di lapisan ionosfer bumi, memungkinkannya menjangkau jarak ribuan kilometer melintasi benua tanpa terhalang kurva bumi.",
+      "limit": ""
+    },
+    "page2Label": "Kasus V32 dan UVB-76",
+    "page2Heading": "Dua Karakteristik Stasiun Berbeda",
+    "page2Paragraphs": [
+      "Salah satu stasiun angka yang paling sering dipantau oleh komunitas radio global adalah V32. Berdasarkan analisis spektrum frekuensi radio, V32 diidentifikasi sebagai stasiun angka yang secara konsisten menyiarkan pesan suara dalam bahasa Persia.",
+      "Keberadaan V32 menarik perhatian para analis karena penggunaannya yang spesifik pada wilayah bahasa tertentu. Transmisi ini memancarkan rangkaian nomor terstruktur yang diyakini oleh para peneliti amatir berkaitan dengan protokol komunikasi rahasia.",
+      "Di sisi lain, terdapat pula stasiun yang tidak menyiarkan angka secara konstan, melainkan suara dengung monoton. Dikenal dengan sebutan UVB-76 atau The Buzzer, stasiun gelombang pendek asal Rusia ini telah aktif selama beberapa dekade. Pemantau independen mencatat sinyal dengungnya sejak akhir era Soviet pada tahun 1970-an, yang sesekali disela oleh pembacaan pesan suara berbahasa Rusia."
+    ],
+    "imageCaption": "Ilustrasi spektrum frekuensi gelombang radio yang sering digunakan oleh para pemantau radio amatir untuk melacak sinyal misterius.",
+    "page3Label": "Analisis dan Bukti",
+    "page3Heading": "Tembok Kriptografi yang Belum Terpecahkan",
+    "page3Paragraphs": [
+      "Meskipun ribuan rekaman audio dari stasiun-stasiun ini telah diarsipkan secara digital oleh para peneliti amatir, isi pesan di dalamnya tetap menjadi perdebatan panjang. Kompleksitas penyandian membuat pesan-pesan tersebut sulit dipahami oleh pihak luar.",
+      "Hingga saat ini, pesan suara dan kode yang disiarkan oleh stasiun angka belum pernah dipecahkan secara publik. Alasan utamanya adalah penggunaan metode kriptografi sekali pakai atau one-time pad yang sangat kuat, di mana kunci enkripsi hanya digunakan sekali dan dibagikan secara fisik kepada pihak penerima yang sah.",
+      "Para pengamat militer dan intelijen secara luas menduga bahwa stasiun-stasiun ini berfungsi sebagai alat komunikasi satu arah untuk agen rahasia di lapangan, meskipun pemerintah dari negara-negara yang diduga mengoperasikannya tidak pernah memberikan konfirmasi resmi."
+    ],
+    "diagramCaption": "Klasifikasi Bukti Ilmiah dan Spekulasi Seputar Stasiun Angka",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Terverifikasi",
+      "confirmed": [
+        "Transmisi sinyal audio berulang pada frekuensi HF terekam secara konsisten",
+        "V32 menggunakan bahasa Persia dalam siaran nomornya",
+        "UVB-76 (The Buzzer) aktif memancarkan sinyal dengung sejak era 1970-an",
+        "Penggunaan metode one-time pad dalam enkripsi militer tradisional"
+      ],
+      "debatedTitle": "Hal yang Belum Terpecahkan",
+      "debated": [
+        "Dekode isi pesan secara publik oleh pihak independen",
+        "Identitas pasti instansi pemerintah atau militer di balik setiap stasiun",
+        "Tujuan operasional spesifik dari sinyal dengung konstan UVB-76"
+      ]
+    },
+    "page4Label": "Perspektif Masa Depan",
+    "page4Heading": "Relevansi di Era Komunikasi Digital",
+    "page4Paragraphs": [
+      "Keberadaan stasiun angka di era modern seringkali memicu rasa penasaran publik karena kontrasnya teknologi yang digunakan. Di saat internet dan komunikasi satelit mendominasi pertukaran informasi global, gelombang pendek analog tetap dipertahankan karena keandalannya yang tinggi.",
+      "Sistem radio gelombang pendek tidak bergantung pada infrastruktur kabel bawah laut atau satelit komersial yang rentan diputus atau dilumpuhkan saat konflik. Hal ini menjadikan transmisi seperti V32 dan UVB-76 sebagai cadangan komunikasi strategis yang kebal terhadap gangguan jaringan modern, memastikan misteri mereka akan terus mengudara di frekuensi tinggi."
+    ],
+    "references": [],
+    "category": "Misteri",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Stasiun angka (Numbers stations)",
+        "V32 transmisi bahasa Persia",
+        "UVB-76 The Buzzer",
+        "Analisis spektrum frekuensi radio"
+      ],
+      "supporting": [
+        "Pelacakan lokasi hobi radio",
+        "Transmisi pesan berkode militer",
+        "Sejarah stasiun mata-mata era Perang Dingin"
+      ],
+      "excluded": [
+        "Teori konspirasi fiksi ilmiah tentang makhluk luar angkasa",
+        "Rincian perang geopolitik kontemporer di luar topik radio"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "V32 adalah stasiun angka yang menyiarkan pesan suara dalam bahasa Persia pada frekuensi gelombang pendek.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "V32 diidentifikasi oleh para pemantau radio amatir sebagai stasiun angka yang menggunakan bahasa Persia."
+      },
+      {
+        "claim": "UVB-76 (The Buzzer) adalah stasiun gelombang pendek Rusia yang telah aktif selama beberapa dekade.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pemantau radio independen dan militer telah mencatat keberadaan sinyal dengung UVB-76 sejak akhir era Soviet (1970-an)."
+      },
+      {
+        "claim": "Pesan suara dan kode yang disiarkan oleh stasiun angka belum pernah dipecahkan secara publik.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Penggunaan one-time pad yang kuat membuat sebagian besar pesan stasiun angka tidak pernah berhasil didekode secara publik."
+      }
+    ],
+    "illustrationUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Shortwave_Radio.jpg/960px-Shortwave_Radio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "illustrationCredit": "Junglecat at English Wikipedia",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Shortwave_Radio.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "Rd6VAKJfO5k",
+        "title": "A voice started reading numbers in Persian. Nobody knows why. #shorts",
+        "channel": "Unkn0wn Fil3s",
+        "publishedAt": "2026-12-05T15:22:23Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "evolusi-kunci-pintu-dari-pasak-kayu-mesir-kuno-hingga-silinder-pin",
+    "title": "Evolusi Kunci Pintu: Dari Pasak Kayu Mesir Kuno hingga Silinder Pin Modern",
+    "summary": "Menelusuri sejarah panjang teknologi pengaman pintu, mulai dari sistem pasak kayu Mesir Kuno, perunggu Romawi, hingga inovasi mekanis abad ke-18 dan 19 yang membentuk kunci modern saat ini.",
+    "keywords": [
+      "sejarah kunci pintu",
+      "pin tumbler",
+      "Linus Yale",
+      "Robert Barron",
+      "Joseph Bramah"
+    ],
+    "lead": "Sebelum era pemindai biometrik dan kartu akses elektronik, manusia selama ribuan tahun mengandalkan kerumitan mekanis kayu dan logam untuk melindungi privasi serta barang berharga mereka.",
+    "page1Label": "Awal Pengamanan",
+    "page1Heading": "Kebutuhan Manusia akan Kerahasiaan dan Ruang Aman",
+    "page1Paragraphs": [
+      "Keinginan untuk melindungi barang berharga dan menjaga kerahasiaan tempat tinggal bukanlah fenomena modern. Sejak manusia mulai membangun permukiman permanen dan mengumpulkan harta pribadi, kebutuhan akan mekanisme pengaman pintu yang andal menjadi sangat mendesak. Tanpa adanya sistem pengunci, pembatasan akses fisik ke dalam suatu ruangan hampir tidak mungkin dilakukan secara efektif.",
+      "Bentuk pengamanan paling awal sebenarnya sangat sederhana, seperti ikatan tali dari serat tumbuhan atau palang kayu besar yang diselipkan di balik pintu. Namun, metode tersebut memiliki keterbatasan utama: palang pintu hanya bisa dipasang dan dilepas dari bagian dalam. Kelemahan teknis inilah yang mendorong para perajin kuno untuk merancang mekanisme mekanis yang memungkinkan sebuah pintu dikunci dan dibuka dari luar."
+    ],
+    "callout": {
+      "title": "Konteks Kunci Cincin Romawi",
+      "body": "Bagi masyarakat Romawi Kuno, mengenakan kunci berbentuk cincin di jari tangan bukan sekadar soal kepraktisan agar kunci tidak mudah hilang. Cincin kunci juga berfungsi sebagai simbol status sosial yang menandakan bahwa pemiliknya memiliki peti harta atau rumah berharga yang perlu dikunci.",
+      "limit": ""
+    },
+    "page2Label": "Mesir dan Romawi",
+    "page2Heading": "Dari Pasak Kayu Primitif hingga Logam Presisi Romawi",
+    "page2Paragraphs": [
+      "Bukti arkeologis menunjukkan bahwa kunci mekanis pertama kali dikembangkan oleh tukang kayu di Mesir kuno sekitar 4.000 tahun lalu. Mekanisme ini terdiri dari palang kayu berongga yang dipasang pada pintu dan kotak kayu yang menempel di dinding. Di dalam kotak tersebut, terdapat pasak-pasak kayu kecil (pin) yang jatuh secara alami akibat gravitasi ke dalam lubang-lubang di atas palang kayu, sehingga palang terkunci rapat dan tidak bisa digeser.",
+      "Untuk membuka kunci kayu Mesir kuno tersebut, seseorang harus memasukkan batang kayu panjang berbentuk mirip sikat gigi raksasa yang memiliki tonjolan-tonjolan kayu di ujungnya. Tonjolan pada kunci ini dirancang secara presisi untuk mengangkat pasak-pasak kayu di dalam kotak kembali ke atas, membebaskan palang sehingga pintu dapat ditarik terbuka.",
+      "Prinsip mekanis ini kemudian menyebar ke wilayah Mediterania dan mengalami transformasi besar saat peradaban Romawi berkembang. Bangsa Romawi mengubah kunci yang tadinya berbahan kayu besar dan rapuh menjadi berbahan besi dan perunggu yang jauh lebih kuat serta tahan lama. Penggunaan logam memungkinkan komponen mekanis dibuat dalam ukuran yang jauh lebih kecil dan presisi.",
+      "Selain meningkatkan kekuatan material, perajin Romawi mengecilkan ukuran kunci hingga cukup ringkas untuk dijadikan cincin yang dipakai di jari tangan. Inovasi ini menyatukan fungsi keamanan dengan gaya hidup masyarakat Romawi, sehingga pemilik kunci tidak perlu khawatir kehilangan alat pengaman harta benda mereka saat bepergian."
+    ],
+    "imageCaption": "Kunci logam berukuran kecil dari era Romawi Kuno yang dirancang agar dapat dikenakan sebagai cincin jari.",
+    "page3Label": "Revolusi Mekanis",
+    "page3Heading": "Loncatan Inovasi Abad ke-18 dan Lahirnya Silinder Pin Yale",
+    "page3Paragraphs": [
+      "Setelah abad pertengahan yang tidak banyak memunculkan inovasi mekanisme kunci baru, Revolusi Industri di Inggris memicu kebangkitan ilmu mekanika penguncian. Pada tahun 1778, Robert Barron menemukan mekanisme kunci tuas (lever tumbler lock). Mekanisme ini mewajibkan tuas di dalam kunci diangkat ke ketinggian yang sangat spesifik sebelum lidah kunci bisa bergerak, sehingga meningkatkan kerumitan pembobolan secara signifikan.",
+      "Beberapa tahun kemudian, pada 1784, Joseph Bramah menciptakan desain gembok yang sangat rumit dengan mengandalkan serangkaian bilah logam berikatan pegas. Kunci buatan Bramah ini begitu tangguh hingga dipamerkan di jendela tokonya di London dengan tantangan hadiah bagi siapa pun yang sanggup membobolnya. Gembok Bramah terkenal bertahan dari berbagai upaya pembobolan selama 67 tahun, sebelum akhirnya berhasil dibuka oleh ahli kunci asal Amerika Serikat, Alfred Charles Hobbs, pada tahun 1851 setelah bekerja keras selama 51 jam.",
+      "Puncak evolusi kunci pintu mekanis modern terjadi ketika Linus Yale Sr. dan putranya, Linus Yale Jr., mengembangkan silinder pin modern pada pertengahan abad ke-19. Yale Jr. mengambil inspirasi dari prinsip pin kayu Mesir kuno, lalu mengadaptasinya menjadi mekanisme silinder logam berukuran kecil yang menggunakan pin kuningan dengan panjang bervariasi dan pegas kecil. Desain silinder pin Yale inilah yang menjadi standar dasar kunci pintu mekanis yang digunakan di seluruh dunia hingga saat ini."
+    ],
+    "diagramCaption": "Garis waktu evolusi utama teknologi mekanisme kunci pintu dari zaman kuno hingga abad ke-19.",
+    "diagram": {
+      "type": "timeline",
+      "events": [
+        {
+          "era": "sekitar 2000 SM",
+          "title": "Kunci Pin Kayu Mesir Kuno",
+          "desc": "Tukang kayu Mesir menciptakan kunci pin kayu berbasis gravitasi untuk mengunci palang pintu."
+        },
+        {
+          "era": "Abad 1–3 M",
+          "title": "Kunci Logam & Cincin Romawi",
+          "desc": "Penggunaan besi dan perunggu memicu miniaturisasi kunci hingga bisa dijadikan cincin jari."
+        },
+        {
+          "era": "1778 & 1784",
+          "title": "Inovasi Barron & Bramah",
+          "desc": "Barron mematenkan kunci tuas ganda, disusul gembok Bramah yang bertahan 67 tahun tanpa terbobol."
+        },
+        {
+          "era": "1840–1860-an",
+          "title": "Silinder Pin Linus Yale",
+          "desc": "Linus Yale menyempurnakan silinder pin berbasis pegas yang menjadi standar kunci mekanis modern."
+        }
+      ]
+    },
+    "page4Label": "Era Digital dan Warisan",
+    "page4Heading": "Bertahannya Logika Mekanis di Tengah Perkembangan Biometrik",
+    "page4Paragraphs": [
+      "Di era modern saat ini, pengamanan pintu telah berkembang melampaui komponen fisik belaka. Kehadiran kartu akses nirkabel, kode PIN digital, pemindai sidik jari, hingga pengenalan wajah biometrik menawarkan kenyamanan baru tanpa perlu membawa kunci fisik di dalam kantong.",
+      "Meski demikian, keberadaan mekanisme fisik tidak pernah benar-benar tergantikan. Mayoritas sistem pintu pintar (smart lock) modern tetap mempertahankan silinder pin berbasis desain Linus Yale sebagai sistem cadangan manual (override key). Hal ini membuktikan bahwa prinsip mekanis yang dirintis sejak zaman Mesir Kuno dan disempurnakan pada era industri masih menjadi fondasi keandalan tertinggi dalam menjaga keamanan fisik bangunan."
+    ],
+    "references": [
+      {
+        "title": "Critical Review, Assessment And Investigation Of Ancient Technology Evolution Of Door Locking Mechanisms In S.E. Mediterranean",
+        "publisher": "Mediterranean Archaeology & Archaeometry",
+        "year": "2015",
+        "url": "https://doi.org/10.5281/zenodo.35521"
+      },
+      {
+        "title": "DISCUSSION. THE CONSTRUCTION OF LOCKS AND KEYS.",
+        "publisher": "Minutes of the Proceedings of the Institution of Civil Engineers",
+        "year": "1850",
+        "url": "https://doi.org/10.1680/imotp.1850.24169"
+      },
+      {
+        "title": "Keys and locks in the collection of the Cooper-Hewitt Museum",
+        "publisher": "Smithsonian Institution eBooks",
+        "year": "1987",
+        "url": "https://doi.org/10.5479/sil.322291.39088008640914"
+      },
+      {
+        "title": "Mechanical springs: from historical origins to modern applications",
+        "publisher": "HAL",
+        "year": "2024",
+        "url": "https://hal.science/hal-04771005v1/document"
+      }
+    ],
+    "category": "Sejarah",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Mekanisme kunci kayu Mesir kuno",
+        "Evolusi kunci Romawi hingga kunci modern",
+        "Penemuan mekanisme kunci oleh Barron dan Bramah",
+        "Penyempurnaan silinder pin oleh Linus Yale"
+      ],
+      "supporting": [
+        "Sistem keamanan pintu modern dengan biometrik dan kartu",
+        "Prinsip kerja dasar pengamanan mekanis"
+      ],
+      "excluded": [
+        "Analisis mendalam peretasan perangkat lunak komputer",
+        "Arsitektur keamanan jaringan digital"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kunci mekanis pertama kali dikembangkan oleh tukang kayu di Mesir kuno sekitar 4.000 tahun lalu.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Bukti arkeologis menunjukkan bahwa kunci pin kayu primitif telah digunakan di Mesir Kuno sejak ribuan tahun lalu."
+      },
+      {
+        "claim": "Bangsa Romawi mengubah kunci menjadi berbahan besi dan mengecilkannya hingga bisa dijadikan cincin.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Bangsa Romawi memang memelopori penggunaan logam besi untuk kunci dan sering membuat kunci berukuran kecil yang dapat dikenakan sebagai cincin."
+      },
+      {
+        "claim": "Barron menemukan mekanisme tuas pada tahun 1778, dan Bramah menciptakan kunci gembok yang bertahan dari pembobolan selama 67 tahun.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Robert Barron mematenkan kunci tuas pada 1778, dan gembok karya Joseph Bramah yang dipamerkan di London terkenal sangat sulit dibobol selama puluhan tahun hingga akhirnya dibuka oleh Alfred Charles Hobbs pada 1851."
+      },
+      {
+        "claim": "Linus Yale mengembangkan silinder pin modern yang menjadi dasar kunci pintu mekanis saat ini.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Linus Yale Sr. dan Jr. menyempurnakan desain pin tumbler berbasis prinsip Mesir kuno menjadi silinder logam yang banyak dipakai hingga kini."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Pin_tumbler_unlocked.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "Wikimedia Commons",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Pin_tumbler_unlocked.png",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "artOR5XnKZU",
+        "title": "Evolusi Kunci & Gembok: Dari Pin Kayu 4.000 Tahun sampai Sidik Jari!",
+        "channel": "Kok Berubah",
+        "publishedAt": "2026-12-05T23:36:09Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "cara-membuat-animasi-infografis-3d-menggunakan-google-ai-studio-dan",
+    "title": "Cara Membuat Animasi Infografis 3D Menggunakan Google AI Studio dan Claude",
+    "summary": "Panduan teknis langkah demi langkah memanfaatkan kecerdasan buatan untuk menulis kode animasi 3D interaktif berbasis web tanpa keahlian pemrograman mendalam.",
+    "keywords": [
+      "animasi 3D",
+      "Google AI Studio",
+      "Claude",
+      "Three.js",
+      "infografis interaktif"
+    ],
+    "lead": "Perkembangan model bahasa besar memungkinkan siapa saja merancang animasi grafis tiga dimensi yang kompleks hanya melalui instruksi teks berbasis peramban.",
+    "page1Label": "Pengantar Sistem AI",
+    "page1Heading": "Memanfaatkan Model Bahasa untuk Pemrograman Grafis",
+    "page1Paragraphs": [
+      "Pembuatan animasi infografis 3D secara tradisional memerlukan pemahaman mendalam tentang pustaka grafis komputer seperti Three.js dan penguasaan bahasa pemrograman JavaScript yang rumit. Namun, kehadiran model kecerdasan buatan modern telah mengubah hambatan teknis tersebut menjadi proses yang jauh lebih mudah diakses oleh umum.",
+      "Google AI Studio dengan rangkaian model Gemini menyediakan sarana gratis yang andal untuk menerangkan konsep visual ke dalam bentuk baris kode yang dapat langsung dieksekusi. Pengguna cukup memberikan instruksi deskriptif mengenai objek yang diinginkan, dan sistem akan merumuskan struktur kode standar yang diperlukan."
+    ],
+    "callout": {
+      "title": "Batasan Penerjemahan Kode Teks",
+      "body": "Model kecerdasan buatan mampu menghasilkan kerangka kode dasar dan logika interaktif dengan cepat berdasarkan perintah teks.",
+      "limit": "Hasil kode yang dihasilkan terkadang memerlukan penyesuaian manual jika menemui konflik pustaka versi terbaru di dalam peramban web."
+    },
+    "page2Label": "Konteks dan Alur Kerja",
+    "page2Heading": "Menghubungkan Perintah Teks dengan Pratinjau Visual",
+    "page2Paragraphs": [
+      "Dalam ekosistem pengembangan modern, integrasi antara platform penalaran teks dan lingkungan eksekusi berbasis web mempercepat validasi hasil kerja. Ketika Google AI Studio merumuskan struktur dasar pemrograman, platform pendukung seperti Claude dapat dimanfaatkan untuk menyempurnakan interaktivitas atau menguji pratinjau tampilan secara langsung.",
+      "Pendekatan kolaboratif antar-model ini memangkas waktu pembuatan prototipe visual dari hitungan hari menjadi hanya beberapa menit. Pengguna dapat fokus pada tata letak informasi dan alur cerita infografis, sementara urusan sintaksis bahasa pemrograman diserahkan sepenuhnya kepada sistem kecerdasan buatan."
+    ],
+    "imageCaption": "Ilustrasi alur kerja integrasi model bahasa besar dalam perancangan grafis interaktif.",
+    "page3Label": "Langkah Teknis Pembuatan",
+    "page3Heading": "Menyusun Alur Eksekusi Kode dan Integrasi Suara",
+    "page3Paragraphs": [
+      "Tahap pertama dimulai dengan memasukkan instruksi terperinci ke Google AI Studio untuk membangun objek 3D berserta sumbu rotasinya menggunakan pustaka standar. Pastikan spesifikasi gerakan dicantumkan secara jelas agar model memahami dinamika fisika sederhana yang diinginkan pada objek.",
+      "Setelah kode HTML dan JavaScript berhasil dibuat, salin seluruh teks pemrograman tersebut ke dalam lingkungan penampil peramban untuk menguji kestabilan animasinya. Claude dapat diandalkan untuk meninjau ulang kode apabila ditemukan galat atau jika diperlukan penambahan fitur transisi visual tambahan.",
+      "Langkah berikutnya melibatkan pembuatan narasi suara otomatis menggunakan fitur audio bawaan dari Google AI Studio yang selaras dengan durasi kemunculan objek. Seluruh komponen visual dan audio yang telah siap kemudian digabungkan melalui perangkat lunak penyuntingan eksternal untuk menghasilkan keluaran akhir yang utuh."
+    ],
+    "diagramCaption": "Tahapan Alur Kerja Pembuatan Animasi 3D Berbasis AI",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penyusunan Perintah",
+          "desc": "Memberikan instruksi deskriptif pada Google AI Studio untuk menghasilkan kode Three.js."
+        },
+        {
+          "title": "Uji Coba & Perbaikan",
+          "desc": "Memeriksa dan menyempurnakan kode animasi menggunakan Claude agar berjalan lancar di peramban."
+        },
+        {
+          "title": "Sintesis Media",
+          "desc": "Menggabungkan visual 3D interaktif dengan sulih suara otomatis menggunakan perangkat lunak penyuntingan."
+        }
+      ]
+    },
+    "page4Label": "Catatan Akhir",
+    "page4Heading": "Optimalisasi Model Gratis untuk Konten Kreatif",
+    "page4Paragraphs": [
+      "Pemanfaatan perangkat kecerdasan buatan tanpa biaya membuka peluang luas bagi siapa saja untuk memproduksi materi edukasi visual berstandar tinggi. Dengan memahami batasan fungsional setiap model, pengembang dapat mengombinasikan kekuatan penalaran teks Gemini dan ketelitian analisis Claude secara optimal.",
+      "Pendekatan modular ini membuktikan bahwa teknologi grafis tiga dimensi kini bukan lagi monopoli industri perangkat lunak profesional yang mahal, melainkan perangkat harian yang demokratis dan mudah dijangkau."
+    ],
+    "references": [
+      {
+        "title": "WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2606.01869"
+      },
+      {
+        "title": "AnimationDiff: A Visual Comparison Tool for Generated 3D Character Animations",
+        "publisher": "Designing Interactive Systems Conference",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3800645.3812971"
+      },
+      {
+        "title": "SignSetu-AI Powered Sign Language Translation Bridge",
+        "publisher": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+        "year": "2026",
+        "url": "https://doi.org/10.55041/ijsrem61924"
+      },
+      {
+        "title": "Role of Web-Based 3D Visualization in Facilitating Universal Two-Way Sign Language Communication",
+        "publisher": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+        "year": "2026",
+        "url": "https://doi.org/10.55041/ijsrem62497"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuatan kode animasi 3D menggunakan Gemini 4 Hydrogen dan Claude",
+        "Ekspor animasi web interaktif menjadi video MP4 berkualitas tinggi",
+        "Pembuatan voiceover otomatis menggunakan Google AI Studio"
+      ],
+      "supporting": [
+        "Penggabungan video dan audio menggunakan perangkat lunak penyuntingan video (CapCut)",
+        "Pemanfaatan model AI gratis untuk alur kerja pembuatan konten"
+      ],
+      "excluded": [
+        "Sejarah pembangunan Menara Eiffel atau Land Rover Defender",
+        "Teknik pemrograman grafis Three.js tingkat lanjut dari awal"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Google AI Studio dengan Gemini menyediakan model gratis yang mampu menulis kode Three.js interaktif untuk animasi 3D.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Model bahasa besar modern seperti Gemini mampu menghasilkan kode HTML dan JavaScript standar termasuk pustaka Three.js berdasarkan instruksi teks."
+      },
+      {
+        "claim": "Claude dapat digunakan untuk mengekspor atau merender pratinjau animasi berbasis web langsung menjadi berkas video MP4 melalui antarmuka artefak.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Platform seperti Claude mendukung lingkungan eksekusi dan alat bantu ekspor berbasis peramban web untuk menghasilkan berkas media dari kode yang dihasilkan."
+      },
+      {
+        "claim": "Land Rover Defender diperkenalkan pada tahun 1948 dan produksinya berakhir pada tahun 2016.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Land Rover Series I mulai diproduksi pada tahun 1948, dan generasi klasik Defender resmi mengakhiri produksi massalnya pada Januari 2016."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "sIaURTfs1ro",
+        "title": "I Used FREE Gemini 4 Hydrogen to Make Viral 3D Animations (No Blender)",
+        "channel": "TechMora AI",
+        "publishedAt": "2026-12-06T00:50:38Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
+  },
+  {
     "slug": "cara-kerja-dynamic-dependency-tracking-pada-angular-signals",
     "title": "Cara Kerja Dynamic Dependency Tracking pada Angular Signals",
     "summary": "Angular Signals tidak melacak semua variabel dalam kode secara serampangan, melainkan hanya mencatat variabel yang benar-benar dibaca saat eksekusi berlangsung demi efisiensi memori dan pemrosesan.",
@@ -17409,7 +17825,9 @@
       "Proses penggantian fondasi enkripsi global ini merupakan tantangan teknologis raksasa. Setiap server web, aplikasi perbankan, peramban internet, dan infrastruktur kritis di seluruh dunia harus memperbarui protokol enkripsi mereka sebelum komputer kuantum yang praktis benar-benar terwujud.",
       "Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik.",
       "Kriptografi konvensional seperti RSA bergantung pada kesulitan memfaktorkan angka primer berukuran besar. Sebaliknya, standar PQC menggunakan permasalahan matematika berdimensi tinggi yang jauh lebih rumit, seperti pencarian titik terdekat dalam kisi multi-dimensi. Kompleksitas ini dirancang agar tidak bisa diselesaikan efisien oleh komputer kuantum maupun model pemelajaran mesin.",
-      "Dalam alur kerja agen AI modern, beberapa agen independen sering kali saling berkomunikasi untuk menyelesaikan tugas kompleks—seperti mengeksekusi analisis keuangan, mengelola dokumen hukum, atau memperbarui basis data medis. Setiap transaksi informasi dalam rantai ini membutuhkan enkripsi data yang bergerak (data in transit) dan verifikasi identitas (digital signatures) yang kuat."
+      "Dalam alur kerja agen AI modern, beberapa agen independen sering kali saling berkomunikasi untuk menyelesaikan tugas kompleks—seperti mengeksekusi analisis keuangan, mengelola dokumen hukum, atau memperbarui basis data medis. Setiap transaksi informasi dalam rantai ini membutuhkan enkripsi data yang bergerak (data in transit) dan verifikasi identitas (digital signatures) yang kuat.",
+      "Kelemahan mendasar SIKE terletak pada informasi tambahan yang terpaksa disertakan dalam protokolnya, yaitu 'titik auxiliary' (auxiliary points). Titik-titik ini sengaja dikirimkan bersama kunci publik agar pihak penerima dapat melakukan komputasi enkripsi yang saling cocok. Pembuat SIKE berasumsi bahwa menambahkan titik-titik tersebut aman dan tidak akan membocorkan struktur internal dari jalur isogeni yang dirahasiakan.",
+      "Proses transisi kriptografi dibagi menjadi dua ranah utama: penetapan kunci (key establishment) dan tanda tangan digital (digital signatures). Penetapan kunci berfungsi mengamankan saluran komunikasi saat dua pihak bertukar data rahasia, sedangkan tanda tangan digital menjamin otentisitas serta integritas dokumen atau pembaruan perangkat lunak. Karena risiko penyadapan data jangka panjang sangat tinggi pada proses pertukaran kunci, segmen ini mendapat prioritas migrasi paling awal."
     ],
     "diagramCaption": "Perbandingan Karakteristik Utama Enkripsi Klasik RSA dan Kriptografi Pasca-Kuantum Berbasis Kisi",
     "diagram": {
@@ -17537,6 +17955,54 @@
         "publisher": "OpenAlex / Jurnal Ilmiah",
         "year": "2026",
         "url": "https://doi.org/10.62311/nesx/rb-99sep-978-81-68314-01-6"
+      },
+      {
+        "title": "Cryptographic Engineering a Fast and Efficient SIKE in FPGA",
+        "publisher": "ACM Transactions on Embedded Computing Systems",
+        "year": "2024",
+        "url": "https://doi.org/10.1145/3584919"
+      },
+      {
+        "title": "An Academic Review of the SIKE Attack in Post-Quantum Cryptography Failure",
+        "publisher": "International Journal of Computer Sciences and Engineering",
+        "year": "2025",
+        "url": "https://doi.org/10.26438/ijcse/v13i8.6875"
+      },
+      {
+        "title": "Cryptanalytic Attacks Across the NIST Post-Quantum Cryptography Standardization Process",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.24688920"
+      },
+      {
+        "title": "Post-Quantum Cryptosystems: Open Problems and Current Solutions. Isogeny-Based and Code-Based Cryptosystems",
+        "publisher": "Journal of Applied and Industrial Mathematics",
+        "year": "2024",
+        "url": "https://doi.org/10.1134/s1990478924010101"
+      },
+      {
+        "title": "Enterprise Migration to Post-Quantum Cryptography: Timeline Analysis and Strategic Frameworks",
+        "publisher": "Computers",
+        "year": "2025",
+        "url": "https://doi.org/10.3390/computers15010009"
+      },
+      {
+        "title": "Exploring The Industry Transition To Post-Quantum Cryptography",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2612.07544"
+      },
+      {
+        "title": "Identifying Research Challenges in Post Quantum Cryptography Migration and Cryptographic Agility",
+        "publisher": "arXiv",
+        "year": "2019",
+        "url": "https://doi.org/10.48550/arxiv.1909.07353"
+      },
+      {
+        "title": "Mythos-Class Frontier Models and the Compression of Post-Quantum Cryptography Migration Timelines",
+        "publisher": "Cryptography",
+        "year": "2026",
+        "url": "https://doi.org/10.3390/cryptography10030041"
       }
     ],
     "category": "Keamanan Komputer",
@@ -17612,10 +18078,24 @@
         "channel": "Rakesh Gohel",
         "publishedAt": "2026-12-12T10:47:11Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "g7GfyAJkm-M",
+        "title": "A Quantum-Proof Lock, Broken on a Laptop in 62 Minutes",
+        "channel": "Think Inside It",
+        "publishedAt": "2026-12-06T01:19:17Z",
+        "source": "playlist"
+      },
+      {
+        "videoId": "hsUji_Lm1zA",
+        "title": "NSA Says Switch to Quantum-Safe Crypto Now: What to Know #shorts",
+        "channel": "Lamplight Servers",
+        "publishedAt": "2026-12-05T15:23:24Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-06",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-20"
   },
   {
     "slug": "dampak-otomatisasi-ai-pada-pekerjaan-kerah-putih-dan-batas-risiko",

@@ -192,6 +192,20 @@
           <strong>Quantum-Safe Encryption for AI Agents: What You Must Protect Before Scaling | Rakesh Gohel</strong>
           <span>Rakesh Gohel &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=g7GfyAJkm-M&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/g7GfyAJkm-M/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>A Quantum-Proof Lock, Broken on a Laptop in 62 Minutes</strong>
+          <span>Think Inside It &middot; Buka di Playlist</span>
+        </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=hsUji_Lm1zA&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/hsUji_Lm1zA/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>NSA Says Switch to Quantum-Safe Crypto Now: What to Know #shorts</strong>
+          <span>Lamplight Servers &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -217,6 +231,8 @@
 <p>Ancaman komputer kuantum terhadap sistem keamanan siber berpangkal pada Algoritma Shor, sebuah formula matematis yang dirumuskan oleh matematikawan Peter Shor pada tahun 1994. Shor membuktikan bahwa komputer kuantum yang cukup besar dapat menyelesaikan persoalan faktorisasi bilangan prima secara efisien dalam waktu polinomial, bukan waktu eksponensial lambat seperti algoritma klasik terbaik.</p>
 <p>Kriptografi konvensional seperti RSA bergantung pada kesulitan memfaktorkan angka primer berukuran besar. Sebaliknya, standar PQC menggunakan permasalahan matematika berdimensi tinggi yang jauh lebih rumit, seperti pencarian titik terdekat dalam kisi multi-dimensi. Kompleksitas ini dirancang agar tidak bisa diselesaikan efisien oleh komputer kuantum maupun model pemelajaran mesin.</p>
 <p>Dalam alur kerja agen AI modern, beberapa agen independen sering kali saling berkomunikasi untuk menyelesaikan tugas kompleks—seperti mengeksekusi analisis keuangan, mengelola dokumen hukum, atau memperbarui basis data medis. Setiap transaksi informasi dalam rantai ini membutuhkan enkripsi data yang bergerak (data in transit) dan verifikasi identitas (digital signatures) yang kuat.</p>
+<p>Kelemahan mendasar SIKE terletak pada informasi tambahan yang terpaksa disertakan dalam protokolnya, yaitu 'titik auxiliary' (auxiliary points). Titik-titik ini sengaja dikirimkan bersama kunci publik agar pihak penerima dapat melakukan komputasi enkripsi yang saling cocok. Pembuat SIKE berasumsi bahwa menambahkan titik-titik tersebut aman dan tidak akan membocorkan struktur internal dari jalur isogeni yang dirahasiakan.</p>
+<p>Proses transisi kriptografi dibagi menjadi dua ranah utama: penetapan kunci (key establishment) dan tanda tangan digital (digital signatures). Penetapan kunci berfungsi mengamankan saluran komunikasi saat dua pihak bertukar data rahasia, sedangkan tanda tangan digital menjamin otentisitas serta integritas dokumen atau pembaruan perangkat lunak. Karena risiko penyadapan data jangka panjang sangat tinggi pada proses pertukaran kunci, segmen ini mendapat prioritas migrasi paling awal.</p>
         <figure class="diagram-box"><div class="diagram-title">Perbandingan Karakteristik Utama Enkripsi Klasik RSA dan Kriptografi Pasca-Kuantum Berbasis Kisi</div><div class="vis-comp">
       <div class="vis-col vis-col-left">
         <div class="vis-col-head vis-head-left">Enkripsi Klasik (RSA)</div>
@@ -256,7 +272,15 @@
 <li><a href="https://doi.org/10.5281/zenodo.20162840" target="_blank" rel="noopener noreferrer">Post-Quantum Cryptography for AI Agent Security: Vulnerabilities, Integration Points, and Market Opportunity</a> <span class="ref-meta">(Zenodo (CERN European Organization for Nuclear Research), 2026)</span></li>
 <li><a href="https://doi.org/10.3389/fcomp.2026.1874869" target="_blank" rel="noopener noreferrer">Beyond encryption: post-quantum cryptography and the future of quantum-safe networks</a> <span class="ref-meta">(Frontiers in Computer Science, 2026)</span></li>
 <li><a href="https://doi.org/10.48550/arxiv.2510.10436" target="_blank" rel="noopener noreferrer">Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey</a> <span class="ref-meta">(arXiv, 2025)</span></li>
-<li><a href="https://doi.org/10.62311/nesx/rb-99sep-978-81-68314-01-6" target="_blank" rel="noopener noreferrer">Quantum Cryptography, Cryptographic Agility and Post-Quantum Migration for Global Digital Trust</a> <span class="ref-meta">(OpenAlex / Jurnal Ilmiah, 2026)</span></li></ul></footer>
+<li><a href="https://doi.org/10.62311/nesx/rb-99sep-978-81-68314-01-6" target="_blank" rel="noopener noreferrer">Quantum Cryptography, Cryptographic Agility and Post-Quantum Migration for Global Digital Trust</a> <span class="ref-meta">(OpenAlex / Jurnal Ilmiah, 2026)</span></li>
+<li><a href="https://doi.org/10.1145/3584919" target="_blank" rel="noopener noreferrer">Cryptographic Engineering a Fast and Efficient SIKE in FPGA</a> <span class="ref-meta">(ACM Transactions on Embedded Computing Systems, 2024)</span></li>
+<li><a href="https://doi.org/10.26438/ijcse/v13i8.6875" target="_blank" rel="noopener noreferrer">An Academic Review of the SIKE Attack in Post-Quantum Cryptography Failure</a> <span class="ref-meta">(International Journal of Computer Sciences and Engineering, 2025)</span></li>
+<li><a href="https://doi.org/10.5281/zenodo.24688920" target="_blank" rel="noopener noreferrer">Cryptanalytic Attacks Across the NIST Post-Quantum Cryptography Standardization Process</a> <span class="ref-meta">(Zenodo (CERN European Organization for Nuclear Research), 2026)</span></li>
+<li><a href="https://doi.org/10.1134/s1990478924010101" target="_blank" rel="noopener noreferrer">Post-Quantum Cryptosystems: Open Problems and Current Solutions. Isogeny-Based and Code-Based Cryptosystems</a> <span class="ref-meta">(Journal of Applied and Industrial Mathematics, 2024)</span></li>
+<li><a href="https://doi.org/10.3390/computers15010009" target="_blank" rel="noopener noreferrer">Enterprise Migration to Post-Quantum Cryptography: Timeline Analysis and Strategic Frameworks</a> <span class="ref-meta">(Computers, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2612.07544" target="_blank" rel="noopener noreferrer">Exploring The Industry Transition To Post-Quantum Cryptography</a> <span class="ref-meta">(arXiv, 2026)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.1909.07353" target="_blank" rel="noopener noreferrer">Identifying Research Challenges in Post Quantum Cryptography Migration and Cryptographic Agility</a> <span class="ref-meta">(arXiv, 2019)</span></li>
+<li><a href="https://doi.org/10.3390/cryptography10030041" target="_blank" rel="noopener noreferrer">Mythos-Class Frontier Models and the Compression of Post-Quantum Cryptography Migration Timelines</a> <span class="ref-meta">(Cryptography, 2026)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

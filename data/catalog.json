@@ -1,5 +1,134 @@
 [
   {
+    "slug": "bagaimana-pena-digital-merekam-kecepatan-tulis-dan-sudut-kemiringan",
+    "title": "Bagaimana Pena Digital Merekam Kecepatan Tulis dan Sudut Kemiringan Tangan",
+    "summary": "Mekanisme kerja sensor gerak dan pengenalan tulisan tangan secara real-time yang mampu mendeteksi kecepatan jejak serta sudut kemiringan pen.",
+    "keywords": [
+      "Handwriting recognition",
+      "Sensor IMU",
+      "Sensor fusion",
+      "Analisis gerak pen"
+    ],
+    "lead": "Pena bukan lagi sekadar alat goresan tinta di atas kertas, melainkan perangkat perekam data biomekanik yang sangat presisi.",
+    "page1Label": "Evolusi Alat Tulis",
+    "page1Heading": "Dari Tinta Biasa Menuju Sensor Digital",
+    "page1Paragraphs": [
+      "Aktivitas menulis tangan sering kali dianggap sebagai proses manual yang sederhana. Padahal, setiap goresan melibatkan koordinasi motorik yang menghasilkan pola kecepatan dan tekanan yang unik.",
+      "Perkembangan teknologi memungkinkan integrasi sensor elektronik ke dalam bodi pena untuk menangkap dinamika fisik tersebut secara langsung."
+    ],
+    "callout": {
+      "title": "Analogi Gerakan Pena dan Pilot Pesawat",
+      "body": "Sistem sensor dalam pena bekerja seperti instrumen giroskop pada pesawat terbang, yang mencatat setiap perubahan arah, sudut, dan percepatan secara akurat.",
+      "limit": "Namun, pena berukuran sangat kecil sehingga kapasitas daya dan kompleksitas sensornya jauh lebih terbatas dibandingkan instrumen aviasi."
+    },
+    "page2Label": "Teknologi Sensor IMU",
+    "page2Heading": "Peran IMU dan Sensor Gerak dalam Pena",
+    "page2Paragraphs": [
+      "Komponen utama di balik kecerdasan pena modern adalah Inertial Measurement Unit atau IMU. Perangkat keras ini menggabungkan akselerometer dan giroskop untuk melacak orientasi serta pergerakan ruang tiga dimensi.",
+      "Ketika seseorang menggoreskan pena, IMU merekam perubahan sudut kemiringan pen terhadap permukaan secara kontinu tanpa jeda waktu yang berarti.",
+      "Data mentah dari sensor tersebut kemudian diterjemahkan oleh algoritma perangkat lunak untuk mengenali karakter huruf yang sedang dibentuk."
+    ],
+    "imageCaption": "Ilustrasi pergerakan pena digital yang dilengkapi sensor inersia untuk mendeteksi sudut kemiringan.",
+    "page3Label": "Mekanisme dan Analisis",
+    "page3Heading": "Proses Pengolahan Data Gerak Pen secara Real-Time",
+    "page3Paragraphs": [
+      "Sistem pengenalan tulisan tangan real-time mengandalkan teknik sensor fusion untuk menggabungkan informasi dari berbagai titik pengamatan. Pendekatan ini memastikan bahwa data kecepatan jejak dan tekanan pena akurat meskipun pengguna menulis dengan cepat.",
+      "Algoritma pembelajaran mesin dilatih menggunakan ribuan sampel pola tulisan untuk mengidentifikasi variasi gaya penulisan antarindividu. Setiap karakter dipecah menjadi urutan vektor koordinat waktu dan ruang.",
+      "Integrasi ini memungkinkan perangkat mengenali tulisan tangan tidak hanya dari bentuk visual akhirnya saja, tetapi juga dari ritme dan cara pena digerakkan di atas permukaan."
+    ],
+    "diagramCaption": "Alur Kerja Sistem Pengenalan Tulisan Tangan Berbasis Sensor IMU",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penangkapan Gerak",
+          "desc": "Sensor IMU merekam akselerasi, kecepatan jejak, dan sudut kemiringan pen secara real-time."
+        },
+        {
+          "title": "Sensor Fusion",
+          "desc": "Data dari berbagai sensor digabungkan untuk menyaring gangguan dan memastikan presisi."
+        },
+        {
+          "title": "Pengenalan Karakter",
+          "desc": "Model machine learning memproses vektor gerakan menjadi teks digital yang dapat dibaca."
+        }
+      ]
+    },
+    "page4Label": "Aplikasi dan Masa Depan",
+    "page4Heading": "Integrasi Antarmuka Augmented Reality",
+    "page4Paragraphs": [
+      "Penerapan teknologi pelacakan gerak pen kini meluas melampaui pencatatan tanda tangan digital standar. Integrasi dengan antarmuka augmented reality memungkinkan visualisasi data tulisan muncul secara langsung di ruang visual pengguna.",
+      "Dengan kemampuan melacak sudut kemiringan dan kecepatan jejak secara akurat, sistem ini membuka jalan bagi interaksi perangkat komputasi yang jauh lebih natural dan intuitif di masa depan."
+    ],
+    "references": [
+      {
+        "title": "Beyond Signatures: Leveraging Sensor Fusion for Contextual Handwriting Recognition",
+        "publisher": "Sensors",
+        "year": "2025",
+        "url": "https://doi.org/10.3390/s25072290"
+      },
+      {
+        "title": "The OnHW Dataset: Online Handwriting Recognition from IMU-Enhanced Ballpoint Pens with Machine Learning",
+        "publisher": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+        "year": "2020",
+        "url": "https://doi.org/10.1145/3411842"
+      },
+      {
+        "title": "Deep-Learning-Based Character Recognition from Handwriting Motion Data Captured Using IMU and Force Sensors",
+        "publisher": "Sensors",
+        "year": "2022",
+        "url": "https://doi.org/10.3390/s22207840"
+      },
+      {
+        "title": "A Sensor-Fusion-Based Experimental Apparatus for Collecting Touchscreen Handwriting Biometric Features",
+        "publisher": "Applied Sciences",
+        "year": "2024",
+        "url": "https://doi.org/10.3390/app142311234"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pengenalan tulisan tangan secara real-time",
+        "Analisis gerakan pen dan pelacakan sudut kemiringan"
+      ],
+      "supporting": [
+        "Integrasi sensor gerak dan perangkat pengendali",
+        "Antarmuka augmented reality untuk visualisasi data tulisan"
+      ],
+      "excluded": [
+        "Pemeriksaan keamanan data privasi digital",
+        "Studi mendalam tentang privasi siber"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sistem dapat melacak kecepatan jejak, sudut kemiringan pen, dan mengenali tulisan tangan secara real-time.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teknologi sensor inersia (IMU) dan visi komputer modern mampu melacak orientasi dan kecepatan objek tulis secara real-time."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/832944ac-9068-4bd5-92a0-02868031dafb/thumb/",
+    "illustrationCredit": "EirePreneur",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/37996642319@N01/3962870549",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "g072SxPjyJ8",
+        "title": "Even pen and paper aren’t safe from AI? #Astra #ChatGPT #OpenAI #claude  #Gemini",
+        "channel": "Tony",
+        "publishedAt": "2026-12-21T20:56:21Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
     "slug": "mengapa-siasat-zhuge-liang-meminjam-panah-dengan-perahu-jerami-hanyalah",
     "title": "Mengapa Siasat Zhuge Liang Meminjam Panah dengan Perahu Jerami Hanyalah Mitos Sastra",
     "summary": "Episode terkenal Zhuge Liang meminjam panah menggunakan perahu berisi boneka jerami pada Pertempuran Tebing Merah sebenarnya tidak pernah terjadi dalam sejarah resmi, melainkan rekaan sastra abad ke-14.",

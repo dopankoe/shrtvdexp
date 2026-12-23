@@ -13,5 +13,10 @@
     "attempts": 1,
     "lastError": "Gemini API (gemini-3.5-flash-lite) error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
     "lastAt": "2026-12-07T13:52:54.993Z"
+  },
+  "AWj9Jeu9WVQ": {
+    "attempts": 3,
+    "lastError": "SKIP: Materi adalah meme komedi internet yang menyandingkan ukiran runic kuno dengan sirkuit mikro (silikon) secara satir dan tidak menyampaikan informasi ilmiah faktual.",
+    "lastAt": "2026-12-23T08:19:50.699Z"
   }
 }

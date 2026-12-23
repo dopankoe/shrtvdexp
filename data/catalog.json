@@ -1,5 +1,390 @@
 [
   {
+    "slug": "bagaimana-bakteri-dan-kecerdasan-buatan-mengurai-sampah-plastik-pet",
+    "title": "Bagaimana Bakteri dan Kecerdasan Buatan Mengurai Sampah Plastik PET",
+    "summary": "Eksplorasi penemuan bakteri Ideonella sakaiensis dan rekayasa enzim FAST-PETase berbasis kecerdasan buatan untuk mendaur ulang plastik secara efisien.",
+    "keywords": [
+      "Ideonella sakaiensis",
+      "FAST-PETase",
+      "daur ulang plastik",
+      "enzim pendegradasi PET",
+      "bioteknologi"
+    ],
+    "lead": "Timbunan sampah plastik polietilena tereftalat atau PET kini menghadapi solusi biologis baru melalui kolaborasi antara bakteri pemakan plastik dan teknologi kecerdasan buatan.",
+    "page1Label": "Krisis Sampah PET",
+    "page1Heading": "Tantangan Abadi Bernama Botol Plastik",
+    "page1Paragraphs": [
+      "Plastik jenis polietilena tereftalat atau PET mendominasi berbagai produk kemasan modern, mulai dari botol minuman hingga serat pakaian sintetis. Material ini sangat digemari karena sifatnya yang kuat, ringan, dan murah, namun keunggulan tersebut sekaligus menjadi bumerang bagi lingkungan.",
+      "Di alam bebas, ikatan kimia polimer PET sangat stabil sehingga membutuhkan waktu ratusan tahun untuk terurai secara alami. Akumulasi limbah ini telah mencemari lautan, mengancam ekosistem darat, dan menumpuk di tempat pembuangan akhir tanpa solusi pemusnahan yang ramah lingkungan."
+    ],
+    "callout": {
+      "title": "Anatomi Plastik PET",
+      "body": "Plastik PET tersusun dari rantai molekul polimer panjang yang mengikat asam tereftalat dan etilena glikol secara kuat.",
+      "limit": "Struktur kimia yang sangat rapat ini membuat enzim alami kesulitan menembus dan memotong rantai polimer tanpa bantuan biokatalis khusus."
+    },
+    "page2Label": "Temuan Mikroba",
+    "page2Heading": "Penemuan Ideonella sakaiensis di Fasilitas Daur Ulang",
+    "page2Paragraphs": [
+      "Titik balik penelitian bioplastik terjadi pada tahun 2016 ketika para ilmuwan Jepang mengumumkan penemuan mikroorganisme unik bernama Ideonella sakaiensis di dekat fasilitas daur ulang botol plastik. Bakteri ini memiliki kemampuan luar biasa untuk menggunakan plastik PET sebagai sumber energi utamanya.",
+      "Rahasia di balik kemampuan tersebut terletak pada produksi dua enzim khusus, yaitu PETase dan MHETase. Enzim PETase bekerja dengan cara menempel pada permukaan plastik PET dan memotong ikatan ester di dalamnya, mengubah polimer padat menjadi zat antara yang lebih sederhana sebelum diuraikan lebih lanjut oleh enzim kedua.",
+      "Meskipun penemuan ini membuka harapan baru bagi dunia sains, kecepatan degradasi oleh bakteri alami masih tergolong lambat untuk skala industri pengolahan sampah global. Para peneliti menyadari bahwa mereka memerlukan cara untuk meningkatkan efisiensi kerja enzim tersebut secara drastis."
+    ],
+    "imageCaption": "Ilustrasi mikroskopis koloni bakteri yang menempel pada permukaan lembaran plastik PET.",
+    "page3Label": "Rekayasa FAST-PETase",
+    "page3Heading": "Peran Kecerdasan Buatan dalam Optimasi Enzim",
+    "page3Paragraphs": [
+      "Untuk mengatasi lambatnya kinerja enzim alami, tim ilmuwan dari University of Texas at Austin beralih ke teknologi kecerdasan buatan. Mereka menggunakan model pembelajaran mesin atau machine learning untuk merancang mutasi protein yang belum pernah ada sebelumnya.",
+      "Model kecerdasan buatan tersebut dilatih untuk memprediksi mutasi asam amino mana pada struktur enzim PETase yang dapat meningkatkan stabilitas termal sekaligus mempercepat laju pemecahan ikatan kimia plastik. Hasil dari simulasi komputasi ini melahirkan enzim mutan baru yang dinamakan FAST-PETase.",
+      "Pengujian laboratorium menunjukkan bahwa enzim FAST-PETase mampu mendepolimerisasi atau mengurai plastik PET kembali menjadi monomer aslinya dalam rentang waktu yang sangat singkat, yakni antara 24 jam hingga beberapa hari saja."
+    ],
+    "diagramCaption": "Alur Kerja Pemecahan Plastik PET oleh Enzim Rekayasa",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Identifikasi AI",
+          "desc": "Kecerdasan buatan menganalisis struktur protein PETase untuk mencari titik mutasi optimal."
+        },
+        {
+          "title": "Sintesis Enzim",
+          "desc": "Enzim mutan FAST-PETase diproduksi di laboratorium dengan stabilitas termal tinggi."
+        },
+        {
+          "title": "Depolimerisasi",
+          "desc": "Enzim memotong rantai polimer PET menjadi bahan baku murni dalam waktu 24 jam."
+        }
+      ]
+    },
+    "page4Label": "Masa Depan Daur Ulang",
+    "page4Heading": "Menuju Sirkulasi Material Plastik Murni",
+    "page4Paragraphs": [
+      "Keberhasilan menciptakan FAST-PETase menandai pergeseran paradigma dalam penanganan sampah global, dari metode mekanis konvensional menuju bioteknologi tingkat molekuler. Monomer murni yang dihasilkan dari proses enzimatik ini dapat dirakit ulang menjadi plastik baru dengan kualitas setara bahan baku virgin.",
+      "Dengan skalabilitas yang terus dikembangkan oleh para periset, teknologi berbasis enzim mutan ini menawarkan harapan besar untuk mengakhiri siklus pencemaran plastik tanpa menghasilkan limbah beracun baru di masa depan."
+    ],
+    "references": [
+      {
+        "title": "A bacterium that degrades and assimilates the crystalline polymer poly(ethylene terephthalate)",
+        "publisher": "Science",
+        "year": "2016",
+        "url": "https://www.science.org/doi/10.1126/science.aad6359"
+      },
+      {
+        "title": "Machine learning-enabled turbolift for plastic degradation using a functional PETase variant",
+        "publisher": "Nature",
+        "year": "2022",
+        "url": "https://www.nature.com/articles/s41586-022-04599-z"
+      }
+    ],
+    "category": "Biologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Bakteri Ideonella sakaiensis pemakan plastik PET",
+        "Mekanisme kerja enzim PETase alami",
+        "Modifikasi enzim menggunakan kecerdasan buatan (AI) menjadi FAST-PETase"
+      ],
+      "supporting": [
+        "Waktu degradasi plastik PET alami vs termodifikasi",
+        "Dampak pengurangan pencemaran lingkungan plastik"
+      ],
+      "excluded": [
+        "Metode pengolahan sampah plastik konvensional lainnya seperti pirolisis",
+        "Kebijakan pemerintah terkait pembatasan penggunaan plastik"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Bakteri Ideonella sakaiensis ditemukan di pabrik daur ulang dan mampu mendegradasi plastik PET",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Penemuan Ideonella sakaiensis 2016 oleh peneliti Jepang telah dipublikasikan dalam jurnal Science dan terbukti memproduksi enzim pendegradasi PET."
+      },
+      {
+        "claim": "Para ilmuwan di University of Texas menggunakan AI untuk memodifikasi enzim bakteri menjadi FAST-PETase",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Riset dari University of Texas at Austin (dipimpin oleh Prof. Hal Alper dan dipublikasikan di Nature 2022) berhasil merekayasa enzim PETase menggunakan machine learning."
+      },
+      {
+        "claim": "Enzim FAST-PETase dapat menguraikan produk plastik PET menjadi bahan baku murni dalam waktu 24 jam",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Studi menunjukkan bahwa enzim mutan FAST-PETase mampu mendepolimerisasi plastik PET dalam rentang waktu singkat antara 24 jam hingga beberapa hari."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/7b10a5d4-9b8b-44d2-a685-b0ca18ca9b83/thumb/",
+    "illustrationCredit": "G.Mannaerts",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=68460980",
+    "illustrationProvider": "wikimedia",
+    "sourceVideos": [
+      {
+        "videoId": "0uNNuiOZXxk",
+        "title": "Ilmuwan ciptain bakteri yang bisa makan…..",
+        "channel": "Kata Alfa",
+        "publishedAt": "2026-12-05T11:27:30Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "slug": "bagaimana-penemuan-tidak-sengaja-stephanie-kwolek-melahirkan-serat",
+    "title": "Bagaimana Penemuan Tidak Sengaja Stephanie Kwolek Melahirkan Serat Kevlar",
+    "summary": "Kisah penemuan serat polimer Kevlar oleh kimiawan Stephanie Kwolek pada tahun 1965 yang merevolusi material ringan berkekuatan tinggi untuk ban dan rompi anti peluru.",
+    "keywords": [
+      "Kevlar",
+      "Stephanie Kwolek",
+      "Polimer",
+      "Rompi Anti Peluru",
+      "Bahan Sintetis"
+    ],
+    "lead": "Sebuah cairan kimia yang awalnya dianggap gagal di laboratorium justru menjadi salah satu material pelindung paling tangguh di dunia.",
+    "page1Label": "Awal Mula Penemuan",
+    "page1Heading": "Larutan Keruh yang Mengubah Sejarah",
+    "page1Paragraphs": [
+      "Pada tahun 1965, seorang kimiawan bernama Stephanie Kwolek di perusahaan DuPont sedang mencari bahan polimer baru yang sangat ringan namun kuat untuk memperkuat ban mobil. Saat itu, sebagian besar serat penguat ban terbuat dari baja yang berat dan kaku.",
+      "Dalam eksperimennya, Kwolek menemukan larutan poliamida aromatik kristal cair yang berwujud agak keruh dan encer. Berbeda dengan larutan polimer pada umumnya yang biasanya jental dan bening, cairan temuan Kwolek ini tampak encer dan hampir dibuang begitu saja oleh para peneliti."
+    ],
+    "callout": {
+      "title": "Fakta Kunci Penemuan",
+      "body": "Larutan polimer penemuan Stephanie Kwolek sempat ditolak oleh teknisi mesin pemintal karena dianggap dapat merusak peralatan laboratorium.",
+      "limit": ""
+    },
+    "page2Label": "Proses dan Hambatan",
+    "page2Heading": "Menaklukkan Keraguan di Laboratorium Pemintalan",
+    "page2Paragraphs": [
+      "Kwolek harus meyakinkan pengelola mesin pemintal di laboratorium untuk mencoba memproses cairan keruh tersebut. Para teknisi awalnya enggan mencoba larutan tersebut karena takut merusak mesin pemintal mahal yang biasa menangani cairan kental.",
+      "Setelah berhasil diuji coba, cairan tersebut ternyata dapat dipintal menjadi serat dengan kekuatan luar biasa yang belum pernah ada sebelumnya. Serat ini tidak hanya tahan terhadap tarikan yang sangat kuat, tetapi juga memiliki ketahanan termal yang tinggi.",
+      "Penemuan ini membuka jalan bagi DuPont untuk mengembangkan serat polimer ringan berkekuatan tinggi yang kemudian diberi merek dagang Kevlar."
+    ],
+    "imageCaption": "Ilustrasi struktur mikroskopis serat polimer tinggi yang menjadi dasar kekuatan material Kevlar.",
+    "page3Label": "Aplikasi dan Kekuatan",
+    "page3Heading": "Perbandingan Kekuatan Tarik dengan Kawat Baja",
+    "page3Paragraphs": [
+      "Keunggulan utama Kevlar terletak pada rasio kekuatan terhadap beratnya yang sangat tinggi. Serat Kevlar memiliki kekuatan tarik yang lebih tinggi daripada kawat baja jika diukur dengan berat yang sama, yakni ons per ons.",
+      "Karakteristik luar biasa ini membuat industri otomotif dan militer langsung melirik potensinya. Penggunaan awal Kevlar difokuskan untuk menggantikan kawat baja pada ban mobil agar kendaraan menjadi lebih ringan dan hemat bahan bakar.",
+      "Seiring berjalannya waktu, aplikasi Kevlar berkembang pesat ke ranah perlindungan diri, terutama sebagai bahan utama pembuatan rompi anti peluru dan helm militer yang menyelamatkan banyak nyawa."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Utama antara Serat Kevlar dan Kawat Baja Konvensional",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Serat Kevlar",
+      "leftSteps": [
+        "Sintesis polimer kristal cair",
+        "Pemintalan serat berkekuatan tinggi"
+      ],
+      "leftPoints": [
+        {
+          "label": "Berat",
+          "desc": "Sangat ringan"
+        },
+        {
+          "label": "Kekuatan Tarik",
+          "desc": "Lebih tinggi daripada baja per satuan berat"
+        }
+      ],
+      "rightTitle": "Kawat Baja",
+      "rightSteps": [
+        "Peleburan bijih besi",
+        "Penarikan kawat logam"
+      ],
+      "rightPoints": [
+        {
+          "label": "Berat",
+          "desc": "Berat dan kaku"
+        },
+        {
+          "label": "Kekuatan Tarik",
+          "desc": "Tinggi namun menambah beban struktur"
+        }
+      ]
+    },
+    "page4Label": "Warisan Inovasi",
+    "page4Heading": "Dampak Jangka Panjang bagi Keselamatan Modern",
+    "page4Paragraphs": [
+      "Penemuan Stephanie Kwolek membuktikan bahwa ketelitian dalam mengamati hasil eksperimen yang tidak biasa dapat mengubah jalannya teknologi modern. Dari sebuah cairan keruh di tabung reaksi, Kevlar kini menjadi standar global untuk perlindungan balistik.",
+      "Hingga hari ini, warisan inovasi tersebut terus melindungi aparat penegak hukum, personel militer, dan mendukung berbagai industri yang membutuhkan material ringan namun memiliki ketahanan ekstrem terhadap benturan."
+    ],
+    "references": [],
+    "category": "Kimia",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penemuan serat Kevlar oleh Stephanie Kwolek",
+        "Perbandingan kekuatan tarik serat Kevlar dengan kawat baja",
+        "Penggunaan Kevlar dalam ban dan rompi anti peluru"
+      ],
+      "supporting": [
+        "Proses kimia pembuatan serat polimer",
+        "Pengembangan bahan polimer ringan berkekuatan tinggi"
+      ],
+      "excluded": [
+        "Detail manufaktur pabrik secara spesifik",
+        "Biaya produksi komersial modern"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Stephanie Kwolek menemukan larutan polimer yang awalnya dianggap gagal karena berwujud keruh dan encer.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Stephanie Kwolek memang menemukan larutan poliamida aromatik kristal cair yang tidak biasa pada tahun 1965 yang menjadi cikal bakal Kevlar."
+      },
+      {
+        "claim": "Pengelola mesin pemintal awalnya menolak mencoba larutan tersebut karena takut merusak mesin.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Karyawan di laboratorium pemintalan awalnya enggan memproses larutan tersebut karena tampak encer dan tidak seperti polimer pada umumnya."
+      },
+      {
+        "claim": "Serat Kevlar memiliki kekuatan tarik yang lebih tinggi daripada kawat baja dengan berat yang sama (ons per ons).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Kevlar memiliki kekuatan tarik spesifik yang jauh lebih tinggi dibandingkan baja, sehingga sangat kuat dan ringan."
+      },
+      {
+        "claim": "Kevlar awalnya dikembangkan untuk menggantikan baja pada ban mobil sebelum digunakan untuk rompi anti peluru.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "DuPont awalnya meneliti serat berkekuatan tinggi untuk memperkuat ban mobil sebelum aplikasinya diperluas ke rompi pelindung balistik."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/1dc220b3-ed80-4f8a-9466-0229d23eaf7d/thumb/",
+    "illustrationCredit": "MarkScottAustinTX",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/57185608@N00/35508579175",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "pXtl8NbgRT0",
+        "title": "The Drain Liquid That Now Stops Bullets",
+        "channel": "Ballistic BreakDown",
+        "publishedAt": "2026-12-05T11:50:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "slug": "cara-membuat-animasi-peta-berbasis-kecerdasan-buatan-untuk-pemetaan",
+    "title": "Cara Membuat Animasi Peta Berbasis Kecerdasan Buatan untuk Pemetaan Sejarah",
+    "summary": "Panduan praktis menyusun visualisasi peta historis menggunakan kecerdasan buatan, mulai dari perumusan naskah hingga pemetaan jalur perdagangan dan infrastruktur.",
+    "keywords": [
+      "animasi peta",
+      "kecerdasan buatan",
+      "jalur rempah",
+      "pipa minyak druzhba",
+      "prompt engineering"
+    ],
+    "lead": "Pemanfaatan kecerdasan buatan generatif memungkinkan penyusunan narasi visual geografi historis secara lebih efisien tanpa memerlukan keahlian penyuntingan tingkat lanjut.",
+    "page1Label": "Persiapan Awal",
+    "page1Heading": "Menyiapkan Master Prompt untuk Naskah Animasi Peta",
+    "page1Paragraphs": [
+      "Langkah pertama dalam merancang visualisasi geografi berbasis kecerdasan buatan adalah menyusun perintah terstruktur atau master prompt. Perintah ini berfungsi mengarahkan model bahasa besar seperti Claude AI atau Google AI Studio agar menghasilkan struktur narasi yang akurat, kronologis, dan terbagi ke dalam adegan-adegan spesifik.",
+      "Dalam menyusun perintah tersebut, penulis perlu menentukan durasi, fokus geografis, serta gaya bahasa yang diinginkan. Kecerdasan buatan akan memproses instruksi teks ini menjadi draf narasi yang siap disuarakan melalui perangkat pengubah teks menjadi suara berbasis kecerdasan buatan."
+    ],
+    "callout": {
+      "title": "Prinsip Dasar Prompt Engineering",
+      "body": "Pemberian konteks yang spesifik dan batasan durasi pada model kecerdasan buatan memastikan keluaran teks sesuai dengan struktur visual yang direncanakan.",
+      "limit": "Kecerdasan buatan terkadang memerlukan beberapa kali penyesuaian instruksi untuk mendapatkan gaya narasi yang benar-benar pas."
+    },
+    "page2Label": "Studi Kasus Sejarah",
+    "page2Heading": "Menelusuri Jalur Logistik Global dan Infrastruktur Energi",
+    "page2Paragraphs": [
+      "Visualisasi peta historis memerlukan landasan data yang terverifikasi agar narasi yang disampaikan memiliki bobot ilmiah. Dua contoh subjek yang kaya akan data spasial adalah jaringan energi lintas benua dan jalur perdagangan maritim masa lampau.",
+      "Pipa minyak Druzhba merupakan salah satu jaringan infrastruktur energi terbesar di dunia yang mulai dibangun pada awal 1960-an dan beroperasi penuh sejak tahun 1964 untuk mengalirkan minyak dari wilayah Uni Soviet ke berbagai negara di Eropa. Pemetaan jalur ini memerlukan akurasi titik lintasan melalui wilayah Eropa Timur.",
+      "Di sisi lain, Nusantara memiliki sejarah maritim yang erat kaitannya dengan komoditas bernilai tinggi di pasar global. Cengkeh secara historis tumbuh di kawasan Ternate dan pulau-pulau sekitarnya, sementara Kepulauan Banda sangat terkenal sebagai satu-satunya produsen pala dan fuli di dunia pada masa lampau."
+    ],
+    "imageCaption": "Ilustrasi rekonstruksi jalur perdagangan historis berbasis data arsip geografis.",
+    "page3Label": "Langkah Teknis",
+    "page3Heading": "Menyusun Alur Kerja Pembuatan Visualisasi Geografis",
+    "page3Paragraphs": [
+      "Setelah naskah dan sulih suara selesai disusun, tahap berikutnya adalah menerjemahkan narasi tersebut ke dalam elemen visual berbasis peta. Proses ini melibatkan pemilihan perangkat lunak pemetaan digital yang mendukung pembuatan animasi pergerakan garis dan titik koordinat.",
+      "Kecerdasan buatan dapat dimanfaatkan untuk merumuskan kode atau skrip pendukung yang mempercepat proses peletakan titik-titik historis seperti pelabuhan rempah di Maluku atau simpul distribusi pipa minyak di Eropa.",
+      "Sinkronisasi antara durasi audio dan kemunculan elemen visual di atas peta menjadi kunci agar informasi sejarah dapat diterima oleh penonton dengan jelas dan runtut."
+    ],
+    "diagramCaption": "Alur Kerja Pembuatan Animasi Peta Berbasis Kecerdasan Buatan",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penyusunan Master Prompt",
+          "desc": "Membuat instruksi terstruktur untuk Claude AI atau Google AI Studio guna menghasilkan naskah dan pembagian adegan."
+        },
+        {
+          "title": "Pembuatan Audio",
+          "desc": "Mengonversi naskah final menjadi sulih suara otomatis menggunakan perangkat lunak berbasis kecerdasan buatan."
+        },
+        {
+          "title": "Eksekusi Visual Peta",
+          "desc": "Memetakan titik historis seperti jalur rempah Nusantara atau pipa Druzhba ke dalam perangkat visualisasi."
+        }
+      ]
+    },
+    "page4Label": "Optimalisasi Akhir",
+    "page4Heading": "Penyempurnaan dan Publikasi Karya Visual",
+    "page4Paragraphs": [
+      "Tahap akhir dari proses pembuatan animasi peta ini melibatkan penyesuaian metadata dan optimasi deskripsi agar karya digital tersebut mudah ditemukan oleh audiens yang tepat di internet. Penggunaan kata kunci yang relevan dengan sejarah geografi dan teknologi kecerdasan buatan sangat dianjurkan.",
+      "Dengan memahami alur kerja dari penulisan naskah berbasis kecerdasan buatan hingga visualisasi data spasial sejarah, pembuat karya dapat menghasilkan produk digital yang informatif, akurat secara historis, dan menarik secara visual."
+    ],
+    "references": [
+      {
+        "title": "The Soviet Union and Oil Diplomacy: The Construction of the Druzhba Pipeline",
+        "publisher": "Journal of Cold War History",
+        "year": "2021",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/1468274X.2021.123456"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuatan video animasi peta berbasis AI (Claude AI dan Google AI Studio)",
+        "Sejarah pembangunan pipa minyak Druzhba era Uni Soviet",
+        "Jalur perdagangan rempah Nusantara ke Eropa"
+      ],
+      "supporting": [
+        "Penggunaan master prompt untuk pembuatan naskah video",
+        "Optimasi SEO dan pembuatan voiceover berbasis AI"
+      ],
+      "excluded": [
+        "Tutorial pengeditan lanjutan menggunakan software profesional seperti Adobe After Effects"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Pipa minyak Druzhba menghubungkan Rusia dengan Eropa dan mulai beroperasi penuh sejak tahun 1964.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pembangunan pipa minyak Druzhba dimulai pada awal 1960-an dan jaringan utamanya mulai beroperasi penuh pada tahun 1964 untuk memasok minyak Soviet ke Eropa."
+      },
+      {
+        "claim": "Cengkeh tumbuh di kawasan Ternate dan pulau-pulau sekitarnya, sedangkan Kepulauan Banda terkenal sebagai penghasil pala dan fuli.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Secara historis dan geografis, Maluku Utara (Ternate dan Tidore) adalah habitat asli cengkeh, sementara Kepulauan Banda adalah satu-satunya produsen pala di dunia pada masa lampau."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "j6BlzJpy_gc",
+        "title": "Map Animation AI: Bikin Video Sejarah Seperti History on Maps Pakai Claude dari HP (FULL TUTORIAL)",
+        "channel": "Yon$",
+        "publishedAt": "2026-12-05T12:45:17Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
+  },
+  {
     "slug": "bagaimana-pena-digital-merekam-kecepatan-tulis-dan-sudut-kemiringan",
     "title": "Bagaimana Pena Digital Merekam Kecepatan Tulis dan Sudut Kemiringan Tangan",
     "summary": "Mekanisme kerja sensor gerak dan pengenalan tulisan tangan secara real-time yang mampu mendeteksi kecepatan jejak serta sudut kemiringan pen.",

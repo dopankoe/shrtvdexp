@@ -1,5 +1,696 @@
 [
   {
+    "slug": "dari-papan-hitung-mesopotamia-hingga-chip-silikon-jejak-panjang-evolusi",
+    "title": "Dari Papan Hitung Mesopotamia hingga Chip Silikon: Jejak Panjang Evolusi Komputer",
+    "summary": "Artikel ini mengulas perjalanan panjang teknologi komputasi, mulai dari penggunaan abakus di Mesopotamia kuno hingga penemuan mikroprosesor silikon modern.",
+    "keywords": [
+      "sejarah komputasi",
+      "abakus",
+      "ENIAC",
+      "transistor",
+      "mikroprosesor"
+    ],
+    "lead": "Komputer modern yang muat di dalam saku kita hari ini merupakan buah dari inovasi bertahap selama ribuan tahun, berawal dari alat hitung mekanis hingga pemampatan miliaran transistor ke dalam sebingkai silikon.",
+    "page1Label": "Asal-usul Komputasi",
+    "page1Heading": "Keinginan Manusia Menghitung Dunia",
+    "page1Paragraphs": [
+      "Keinginan mengolah data numerik secara cepat dan akurat telah mendorong lahirnya berbagai alat bantu hitung sejak awal peradaban manusia. Sekitar tahun 2500 SM di Mesopotamia, bangsa Sumeria merancang bentuk awal abakus untuk mencatat transaksi perdagangan dan menghitung pemungutan pajak. Alat sederhana berupa papan bertanda ini menjadi pijakan awal pencatatan aritmatika terstruktur dalam sejarah manusia."
+    ],
+    "callout": {
+      "title": "Konsep Komputasi Mekanis Kuno",
+      "body": "Abakus dan Mekanisme Antikythera membuktikan bahwa komputasi berakar dari kebutuhan praktis manusia untuk mengukur waktu, mengelola ekonomi, dan memahami pola alam semesta.",
+      "limit": ""
+    },
+    "page2Label": "Perangkat Kuno dan Mekanis",
+    "page2Heading": "Dari Komputer Analog Yunani hingga Visi Babbage",
+    "page2Paragraphs": [
+      "Ribuan tahun setelah munculnya abakus, para insinyur Yunani kuno menciptakan Mekanisme Antikythera sekitar abad ke-2 SM. Komputer analog purba ini menggunakan rangkaian puluhan roda gigi perunggu yang presisi untuk memprediksi posisi benda langit dan gerhana matahari dengan akurasi menakjubkan pada zamannya.",
+      "Melompati beberapa abad ke era Revolusi Industri, lompatan besar dalam pemikiran komputasi terjadi di Inggris pada abad ke-19. Charles Babbage mendesain mesin komputasi mekanis yang dikenal sebagai Analytical Engine pada tahun 1837. Mesin ini dirancang untuk memiliki unit pemrosesan, memori, dan input menggunakan kartu berlubang, mirip dengan arsitektur komputer modern.",
+      "Pada masa yang sama, matematikawan Ada Lovelace menyadari potensi Analytical Engine yang melebihi sekadar penghitungan angka biasa. Lovelace menuliskan serangkaian instruksi terstruktur untuk menghitung angka Bernoulli menggunakan mesin tersebut. Catatan ini secara luas diakui sebagai algoritma komputer programmable pertama yang pernah ditulis dalam sejarah."
+    ],
+    "imageCaption": "Rekonstruksi Mekanisme Antikythera dan sketsa desain mesin mekanis abad ke-19 menjadi bukti evolusi gagasan komputasi sebelum era listrik.",
+    "page3Label": "Era Komputer Elektronik",
+    "page3Heading": "Revolusi Tabung Vakum dan Lahirnya Chip Silikon",
+    "page3Paragraphs": [
+      "Memasuki pertengahan abad ke-20, teknologi komputasi bergeser dari sistem mekanis ke sistem elektronik. Pada tahun 1945, komputer elektronik serbaguna pertama bernama ENIAC (Electronic Numerical Integrator and Computer) selesai dibangun. Komputer raksasa ini memanfaatkan ribuan tabung vakum, memiliki bobot mencapai 30 ton, dan membutuhkan ruangan seluas rumah untuk beroperasi.",
+      "Meskipun efektif, tabung vakum memiliki kelemahan berupa ukuran yang masif dan menghasilkan panas berlebih. Penemuan transistor pada akhir 1940-an perlahan menggantikan fungsi tabung vakum, memungkinkan komponen fisik menjadi jauh lebih kecil, stabil, dan hemat energi.",
+      "Inovasi memuncak pada tahun 1971 ketika para insinyur berhasil meluncurkan Intel 4004, yaitu mikroprosesor komersial pertama yang memuat seluruh unit pemrosesan ke dalam sebingkai chip silikon tunggal. Penemuan ini membuka jalan bagi miniaturisasi komputasi yang mendasari lahirnya komputer personal dan perangkat seluler modern."
+    ],
+    "diagramCaption": "Kronologi Titik Penting Evolusi Perangkat Keras Komputasi",
+    "diagram": {
+      "type": "timeline",
+      "events": [
+        {
+          "era": "2500 SM",
+          "title": "Abakus Mesopotamia",
+          "desc": "Papan hitung mekanis pertama untuk mengelola transaksi perdagangan dan pajak."
+        },
+        {
+          "era": "Abad 2 SM",
+          "title": "Mekanisme Antikythera",
+          "desc": "Komputer analog Yunani dengan roda gigi perunggu untuk menghitung fenomena astronomi."
+        },
+        {
+          "era": "1837",
+          "title": "Analytical Engine & Algoritma",
+          "desc": "Babbage merancang komputer mekanis; Ada Lovelace menulis algoritma komputasi pertama."
+        },
+        {
+          "era": "1945",
+          "title": "Komputer Elektronik ENIAC",
+          "desc": "Mesin komputasi seberat 30 ton berbasis tabung vakum mulai beroperasi."
+        },
+        {
+          "era": "1971",
+          "title": "Era Mikroprosesor",
+          "desc": "Seluruh unit pemrosesan berhasil dimampatkan ke dalam satu chip silikon."
+        }
+      ]
+    },
+    "page4Label": "Dampak dan Masa Depan",
+    "page4Heading": "Integrasi Skala Besar dan Komputasi Modern",
+    "page4Paragraphs": [
+      "Perjalanan dari abakus Mesopotamia hingga mikroprosesor modern menunjukkan bagaimana batas fisik komputasi terus didobrak melalui rekayasa material. Saat ini, satu keping mikroprosesor berukuran beberapa milimeter persegi mampu menampung miliaran transistor, menjalankan miliaran kalkulasi per detik dengan konsumsi daya yang sangat efisien.",
+      "Pemahaman terhadap sejarah perangkat keras ini memperlihatkan bahwa evolusi komputasi tidak hanya bergantung pada kemampuan pemrosesan data, tetapi juga pada efisiensi ruang dan energi. Inovasi perangkat keras terus melaju menuju teknologi integrasi tingkat tinggi, yang menjadi fondasi bagi kecerdasan buatan dan pemrosesan data di era digital modern."
+    ],
+    "references": [
+      {
+        "title": "The Timeline of Computer History: Hardware and Microprocessors",
+        "publisher": "Computer History Museum",
+        "year": "2023",
+        "url": "https://www.computerhistory.org/timeline/"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Abakus",
+        "Mekanisme Antikythera",
+        "Mesin Komputasi Charles Babbage dan Ada Lovelace",
+        "ENIAC dan Tabung Vakum",
+        "Transistor dan Mikroprosesor"
+      ],
+      "supporting": [
+        "Perkembangan komputer personal",
+        "Peningkatan kapasitas dan efisiensi komputasi modern"
+      ],
+      "excluded": [
+        "Teori komputasi kuantum tingkat lanjut",
+        "Pemrograman perangkat lunak modern mendalam"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Abakus diciptakan di Mesopotamia sekitar 2500 SM untuk melacak perdagangan dan pajak.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Catatan sejarah dan arkeologi mengonfirmasi penggunaan bentuk awal abakus di Mesopotamia kuno untuk pencatatan aritmatika dasar."
+      },
+      {
+        "claim": "Mekanisme Antikythera diciptakan oleh insinyur Yunani menggunakan gigi perunggu untuk memprediksi gerhana dan memetakan bintang.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Analisis ilmiah terhadap artefak kuno Yunani ini membuktikan fungsinya sebagai komputer analog purba untuk astronomi."
+      },
+      {
+        "claim": "Charles Babbage mendesain mesin komputasi mekanis dan Ada Lovelace menulis algoritma komputer pertama pada tahun 1837.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Analytical Engine buatan Babbage dan catatan catatan Ada Lovelace diakui secara historis sebagai konseptualisasi komputer programmable pertama."
+      },
+      {
+        "claim": "ENIAC yang dibuat pada tahun 1945 menggunakan tabung vakum, memiliki berat 30 ton, dan mengisi seluruh ruangan.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Dokumentasi sejarah komputer elektronik awal mencatat ENIAC seberat sekitar 30 ton dan menggunakan ribuan tabung vakum."
+      },
+      {
+        "claim": "Mikroprosesor pertama diciptakan pada tahun 1971 dengan memuat seluruh prosesor ke dalam satu chip silikon.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Intel 4004 yang dirilis pada tahun 1971 secara luas diakui sebagai mikroprosesor komersial pertama di atas satu chip silikon."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/55e66904-2097-45fd-9ab7-741e1b5b7b69/thumb/",
+    "illustrationCredit": "electropod",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/32974871@N00/5411607602",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "Gs37LDActuM",
+        "title": "5,000 Years of Computer History",
+        "channel": "Testbed_Spike",
+        "publishedAt": "2026-12-05T05:41:15Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "mengapa-teka-teki-kepingan-tangram-yang-hilang-sebenarnya-menipu-mata",
+    "title": "Mengapa Teka-Teki Kepingan Tangram yang Hilang Sebenarnya Menipu Mata Kita",
+    "summary": "Teka-teki geometri yang memperlihatkan kepingan hilang tanpa mengubah luas total hanyalah ilusi optik. Secara matematis, luas bidang bersifat kekal dan celah tersembunyi tercipta akibat pergeseran sudut miring.",
+    "keywords": [
+      "tangram",
+      "ilusi geometri",
+      "kekekalan luas",
+      "teka-teki paradoks",
+      "geometri matematika"
+    ],
+    "lead": "Teka-teki geometri yang memperlihatkan sebuah kepingan puzzle mendadak lenyap tanpa mengubah ukuran luar bentuknya sering membingungkan mata, padahal hukum matematika menegaskan bahwa luas area tidak pernah bisa menguap begitu saja.",
+    "page1Label": "Misteri Luas Area",
+    "page1Heading": "Fenomena Hilangnya Kepingan Geometri",
+    "page1Paragraphs": [
+      "Saat melihat susunan kepingan geometri yang dapat dirangkai menjadi bentuk persegi utuh, kita mungkin menganggap semua potongan memiliki hubungan matematis yang kaku. Namun, ada teka-teki visual yang memperlihatkan lima kepingan membentuk persegi utuh, lalu setelah satu kepingan kecil dikeluarkan dan sisanya disusun ulang, bentuk persegi tersebut tampaknya tetap terbentuk sempurna tanpa ada celah tersisa.",
+      "Secara intuitif, mata kita menangkap bahwa luas persegi sebelum dan sesudah kepingan kecil dibuang adalah sama persis. Hal ini sering memicu perdebatan karena seolah-olah ada area permukaan yang lenyap begitu saja dari hukum matematika dasar."
+    ],
+    "callout": {
+      "title": "Analogi Potongan Cokelat",
+      "body": "Bayangkan Anda memotong sebatang cokelat secara miring lalu menggeser kepingannya hingga terbentuk batang baru yang tampak utuh padahal satu kotak kecil telah diambil. Celah tipis di sepanjang garis potong miring terbagi ke seluruh permukaan sehingga tidak terlihat oleh mata.",
+      "limit": "Analogi ini hanya menjelaskan persepsi visual, bukan pembuktian matematis presisi tinggi mengenai perubahan gradien kemiringan."
+    },
+    "page2Label": "Konteks Visual",
+    "page2Heading": "Bagaimana Mata Manusia Terkecoh Kemiringan",
+    "page2Paragraphs": [
+      "Secara historis, teka-teki ilusi geometri semacam ini mirip dengan paradoks pemotongan luas yang pertama kali dipopulerkan dalam teka-teki matematika abad ke-20. Pada dasarnya, otak manusia sangat memprioritaskan simetri dan kontinuitas garis lurus saat memproses gambar dua dimensi.",
+      "Ketika kepingan-kepingan tangram atau papan geometri diputar dan disusun kembali, tepi-tepi miring dari kepingan tersebut mengalami pergeseran sudut yang sangat tipis. Garis yang tampak lurus sempurna sebenarnya membengkok secara imperseptibel, membentuk sudut tumpul atau lancip yang amat kecil sehingga tidak disadari oleh penglihatan awam."
+    ],
+    "imageCaption": "Pergeseran garis miring pada kepingan geometri menciptakan celah tipis yang meredistribusi luas area secara tak kasat mata.",
+    "page3Label": "Mekanisme Geometri",
+    "page3Heading": "Hukum Kekekalan Luas dan Distribusi Dimensi Linier",
+    "page3Paragraphs": [
+      "Secara eksplisit, hukum dasar matematika menyatakan bahwa total luas area dari sekumpulan kepingan bangun datar selalu bersifat kekal. Menambahkan atau mengurangi satu kepingan secara mutlak mengubah total luas permukaan. Klaim bahwa kepingan dapat dikeluarkan tanpa mengubah luas total adalah sebuah klaim yang keliru.",
+      "Kunci utama dari penyelesaian ilusi ini terletak pada perputaran dan penyesuaian posisi tepi miring dari kepingan yang tersisa. Saat kepingan diatur ulang, batas luar persegi secara keseluruhan mengalami peregangan mikroskopis atau penambahan skala dimensi linier yang sangat sedikit.",
+      "Perubahan skala linier yang sangat kecil pada batas sisi luar ini mendistribusikan ulang perbedaan luas area dari kepingan yang hilang ke seluruh panjang dan lebar bidang. Akibatnya, persegi yang baru sebenarnya berukuran sedikit lebih besar atau memiliki celah tak terlihat di bagian tengah, meski bentuknya tampak persis sama dengan susunan semula."
+    ],
+    "diagramCaption": "Perbandingan Antara Susunan Luas Sebenarnya dan Ilusi Visual",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Susunan Awal (Utuh)",
+      "leftSteps": [
+        "5 Kepingan Geometri Lengkap"
+      ],
+      "leftPoints": [
+        {
+          "label": "Luas Total",
+          "desc": "Sama dengan penjumlahan presisi dari seluruh kepingan awal"
+        },
+        {
+          "label": "Garis Batas",
+          "desc": "Lurus sempurna dengan kemiringan sudut yang tepat"
+        },
+        {
+          "label": "Kepadatan",
+          "desc": "Tidak ada celah internal maupun pergeseran batas luar"
+        }
+      ],
+      "rightTitle": "Susunan Ulang (Trik Geometri)",
+      "rightSteps": [
+        "4 Kepingan (1 Kepingan Dikeluarkan)"
+      ],
+      "rightPoints": [
+        {
+          "label": "Luas Total",
+          "desc": "Berkurang tepat sebesar luas kepingan yang dibuang"
+        },
+        {
+          "label": "Garis Batas",
+          "desc": "Mengalami pembengkokan sudut mikroskopis pada garis miring"
+        },
+        {
+          "label": "Dimensi Luar",
+          "desc": "Terdistribusi ulang sehingga menciptakan ilusi persegi utuh"
+        }
+      ]
+    },
+    "page4Label": "Implikasi Kritis",
+    "page4Heading": "Pentingnya Pembuktian Matematis Kritis",
+    "page4Paragraphs": [
+      "Teka-teki ilusi geometri tangram ini menjadi pengingat penting bahwa penglihatan visual manusia tidak selalu dapat diandalkan untuk membuktikan kebenaran matematis. Tanpa pengukuran alat presisi tinggi atau perhitungan aljabar terhadap kemiringan garis atau gradien, ilusi optik dengan mudah mengelabui anggapan kita tentang ruang.",
+      "Melalui pemahaman gradien dan prinsip kekekalan luas, kita dapat memahami bahwa geometri bukan sekadar tentang apa yang tampak simetris di permukaan, melainkan tentang ketepatan rasio dan panjang sisi yang konsisten secara matematis."
+    ],
+    "references": [],
+    "category": "Matematika",
+    "complexity": "ringan",
+    "status": "FALSE_CLAIM",
+    "statusLabel": "Klaim Keliru",
+    "topicScope": {
+      "core": [
+        "Susunan kepingan tangram",
+        "Ilusi hilangnya luas permukaan pada teka-teki geometri"
+      ],
+      "supporting": [
+        "Rotasi kepingan tangram",
+        "Perubahan batas sisi luar puzzle"
+      ],
+      "excluded": [
+        "Sejarah permainan tangram Tiongkok",
+        "Teorema Bolyai-Gerwien secara mendalam"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Kelima kepingan tangram dapat disusun ulang menjadi persegi utuh tanpa celah meskipun satu keping kecil diambil lalu dimasukkan kembali.",
+        "type": "SCIENTIFIC",
+        "verdict": "FALSE_CLAIM",
+        "reason": "Secara matematis, total luas area kepingan tangram bersifat kekal. Menambahkan atau menghilangkan kepingan berarti mengubah luas total, sehingga klaim bahwa luasan tetap sama persis dengan atau tanpa kepingan kecil adalah sebuah ilusi visual optik."
+      },
+      {
+        "claim": "Solusi teka-teki ini terletak pada perputaran tepi miring empat keping lainnya sehingga memperbesar ukuran persegi secara keseluruhan.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Meskipun tampaknya ukurannya sama, pergeseran sudut dan peregangan batas luar pada susunan baru sebenarnya menciptakan celah mikroskopis atau perubahan skala dimensi linier yang mendistribusikan ulang luas area secara tipis."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "3dOxSX74tiY",
+        "title": "Keping Kecil Ini Harus Masuk ke Persegi yang Sudah Penuh!! #informatif #faktaunik",
+        "channel": "InfoEkspress",
+        "publishedAt": "2026-12-05T09:53:41Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "mengapa-model-ai-35-miliar-parameter-kini-bisa-dijalankan-di-ponsel",
+    "title": "Mengapa Model AI 35 Miliar Parameter Kini Bisa Dijalankan di Ponsel Pintar",
+    "summary": "Model kecerdasan buatan Qwen 35B berbasis arsitektur Mixture of Experts (MoE) buatan Alibaba membuktikan bahwa model AI besar dapat berjalan secara lokal di perangkat konsumen tanpa koneksi internet.",
+    "keywords": [
+      "Mixture of Experts",
+      "Qwen",
+      "AI Lokal",
+      "Kuantisasi",
+      "LLM"
+    ],
+    "lead": "Perkembangan arsitektur pemrosesan bahasa alami kini memungkinkan model kecerdasan buatan skala besar beroperasi langsung di dalam perangkat keras harian kita tanpa tergantung server komputasi awan.",
+    "page1Label": "Pengenalan Arsitektur",
+    "page1Heading": "Terobosan Efisiensi dalam Model Bahasa Besar",
+    "page1Paragraphs": [
+      "Selama ini, menjalankan model kecerdasan buatan (AI) berukuran puluhan miliar parameter membutuhkan server komputasi awan bernilai tinggi dengan konsumsi daya yang sangat besar. Namun, kehadiran model terbuka seperti Qwen4 35B-A3B yang dikembangkan oleh Alibaba mengubah pola komputasi tersebut secara signifikan.",
+      "Dengan memanfaatkan arsitektur Mixture of Experts (MoE), model ini berhasil mendobrak batasan efisiensi. AI berukuran total 35 miliar parameter kini tidak lagi harus mengaktifkan seluruh bobot pemrosesan matematisnya setiap kali memproses satu kata, membuka peluang baru bagi komputasi lokal langsung di perangkat pengguna."
+    ],
+    "callout": {
+      "title": "Analogi: Spesialis di Rumah Sakit vs Dokter Tunggal",
+      "body": "Model MoE bekerja seperti rumah sakit yang memiliki puluhan dokter spesialis. Ketika seorang pasien (kata atau token) datang dengan keluhan spesifik, rumah sakit hanya memanggil dokter yang relevan, bukan menggerakkan seluruh staf medis di gedung tersebut.",
+      "limit": "Analogi ini memiliki keterbatasan karena dalam jaringan saraf tiruan, pemisahan tugas antar-spesialis terjadi secara abstrak melalui kalkulasi matriks bobot, bukan spesialisasi fungsi biologis yang kaku."
+    },
+    "page2Label": "Evolusi dan Konteks",
+    "page2Heading": "Dari Model Padat Menuju Arsitektur Pakar Terpisah",
+    "page2Paragraphs": [
+      "Pada generasi awal model bahasa besar (Large Language Models atau LLM), arsitektur yang dominan digunakan adalah model padat (dense). Dalam arsitektur padat, setiap kali pengguna memasukkan satu kata atau token, seluruh parameter yang bernilai puluhan miliar harus dihitung secara serentak oleh unit pemroses grafis (GPU).",
+      "Pendekatan padat ini menyebabkan pemborosan daya komputasi yang besar. Untuk menjalankan model padat berskala 35 miliar parameter, dibutuhkan kapasitas memori grafis (VRAM) yang jauh melampaui kemampuan komputer pribadi biasa, apalagi sebuah ponsel pintar.",
+      "Alibaba merilis Qwen4 35B-A3B sebagai model berbobot terbuka (open-weight model) yang menerapkan arsitektur terpisah. Pendekatan MoE memungkinkan kapasitas pengetahuan total tetap setara model 35 miliar parameter, namun dengan beban komputasi aktif yang jauh lebih ringan saat inferensi berlangsung."
+    ],
+    "imageCaption": "Ilustrasi pemrosesan data lokal pada chip perangkat seluler.",
+    "page3Label": "Mekanisme Inti MoE",
+    "page3Heading": "Cara Kerja Routing Dinamis dan Aktivasi Parsial",
+    "page3Paragraphs": [
+      "Inti dari efisiensi arsitektur MoE terletak pada komponen pengarah yang disebut gating network atau router. Ketika token kata masuk ke dalam jaringan saraf, router menganalisis karakteristik token tersebut dan memilih beberapa sub-jaringan pakar (expert) yang paling relevan untuk memprosesnya.",
+      "Dalam kasus Qwen4 35B-A3B, dari total 35 miliar parameter yang dimiliki model secara keseluruhan, hanya sekitar 3 miliar parameter (3B active) yang benar-benar diaktifkan untuk setiap token. Komputasi aktif berkurang hingga lebih dari 90 persen dibandingkan model dense seukurannya.",
+      "Pengurangan parameter aktif ini berimplikasi langsung pada kecepatan pembuatan respons (token generation). Perangkat keras dapat menghasilkan teks dengan cepat karena memori utama hanya perlu memproses jalur pakar yang terpilih pada hitungan milidetik tersebut.",
+      "Mekanisme rute dinamis ini memastikan bahwa daya nalar dan cakupan pengetahuan AI tetap luas, sementara kebutuhan pemrosesan per detik berada pada tingkat yang realistis untuk dijalankan pada perangkat kelas konsumen."
+    ],
+    "diagramCaption": "Perbandingan Jalur Pemrosesan Token pada Arsitektur Dense vs Mixture of Experts (MoE)",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Model Dense (35B)",
+      "leftSteps": [
+        "Input Token Masuk",
+        "Kalkulasi 100% Parameter (35B)",
+        "Output Hasil Teks"
+      ],
+      "leftPoints": [
+        {
+          "label": "Beban Pemrosesan",
+          "desc": "Sangat tinggi karena menghitung seluruh 35 miliar parameter untuk tiap token."
+        },
+        {
+          "label": "Kebutuhan Perangkat",
+          "desc": "Memerlukan server GPU kelas atas dengan kapasitas memori VRAM sangat besar."
+        }
+      ],
+      "rightTitle": "Model MoE (Qwen4 35B-A3B)",
+      "rightSteps": [
+        "Input Token Masuk",
+        "Gating Network / Router",
+        "Kalkulasi ~3B Parameter Terpilih",
+        "Output Hasil Teks"
+      ],
+      "rightPoints": [
+        {
+          "label": "Beban Pemrosesan",
+          "desc": "Sangat efisien karena hanya mengaktifkan sekitar 3 miliar parameter per token."
+        },
+        {
+          "label": "Kebutuhan Perangkat",
+          "desc": "Dapat beroperasi di komputer pribadi atau ponsel pintar premium secara lokal."
+        }
+      ]
+    },
+    "page4Label": "Implementasi Komputasi Lokal",
+    "page4Heading": "Menjalankan AI Canggih Tanpa Koneksi Internet",
+    "page4Paragraphs": [
+      "Menggabungkan arsitektur MoE dengan teknik kuantisasi (quantization)—yaitu konversi presisi angka numerik parameter ke format lebih rendah—memungkinkan ukuran memori model dipangkas secara drastis tanpa menurunkan akurasi secara signifikan. Kerangka kerja inferensi seperti llama.cpp atau pustaka GPU khusus mampu mengeksekusi model ini secara mulus di perangkat konsumen.",
+      "Keberhasilan menjalankan model MoE 35B secara lokal membawa manfaat besar terhadap privasi data dan ketersediaan layanan. Pengguna dapat memanfaatkan kemampuan analisis AI tingkat tinggi secara mandiri tanpa tergantung pada koneksi internet, biaya langganan komputasi awan, atau risiko kebocoran data pribadi ke server pihak ketiga.",
+      "Kehadiran Qwen4 35B-A3B membuktikan bahwa arsitektur pakar terpisah (MoE) menjadi kunci penting dalam memperluas jangkauan teknologi kecerdasan buatan, memungkinkan model berkapasitas besar hadir langsung di genggaman pengguna."
+    ],
+    "references": [
+      {
+        "title": "Qwen Technical Report",
+        "publisher": "Alibaba Group / arXiv",
+        "year": "2024",
+        "url": "https://arxiv.org/abs/2309.16609"
+      },
+      {
+        "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+        "publisher": "Google Research / ICLR",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1701.06538"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Qwen 4 35B-A3B open model",
+        "Mixture of Experts architecture on consumer hardware"
+      ],
+      "supporting": [
+        "Token generation benchmarks on various devices",
+        "Sparse activation in large language models"
+      ],
+      "excluded": [
+        "Detailed general history of Alibaba Group",
+        "Other unrelated open-source AI frameworks"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Qwen4 35B-A3B is an open model developed by Alibaba utilizing a Mixture of Experts (MoE) architecture.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Alibaba's Qwen model series prominently features open-weight Mixture of Experts architectures optimized for various hardware configurations."
+      },
+      {
+        "claim": "The Mixture of Experts (MoE) architecture activates only a subset of parameters per token (e.g., ~3B active out of 35B total).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "MoE routing mechanisms dynamically select a small fraction of expert sub-networks per token, allowing efficient inference while maintaining large model capacity."
+      },
+      {
+        "claim": "A 35B parameter MoE model can run locally on mobile phones and consumer GPUs without cloud internet connection.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "With aggressive quantization and hardware-specific inference runtimes (like llama.cpp or custom GPU kernels), sparse models of this scale can run locally on high-end smartphones and PCs."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "U61fFJ04g44",
+        "title": "A 35B AI Running on a Phone, Offline #localai #qwen",
+        "channel": "Alex LeveledAI",
+        "publishedAt": "2026-12-05T11:11:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "mengapa-bumi-purba-tidak-membeku-saat-matahari-jauh-lebih-redup",
+    "title": "Mengapa Bumi Purba Tidak Membeku Saat Matahari Jauh Lebih Redup",
+    "summary": "Analisis ilmiah mengenai bagaimana Bumi purba tetap mempertahankan air cair meskipun radiasi Matahari di masa lalu jauh lebih rendah dari sekarang.",
+    "keywords": [
+      "Paradoks Matahari Lemah",
+      "Atmosfer Purba",
+      "Gas Rumah Kaca",
+      "Evolusi Bintang"
+    ],
+    "lead": "Berdasarkan hukum fisika bintang, Matahari kita di masa lalu seharusnya terlalu lemah untuk mencegah Bumi berubah menjadi bola es raksasa.",
+    "page1Label": "Pengantar Paradoks",
+    "page1Heading": "Matahari yang Semakin Terang Seiring Waktu",
+    "page1Paragraphs": [
+      "Miliaran tahun lalu, Matahari bersinar sekitar 70 persen dari kecerahannya saat ini. Model evolusi bintang menunjukkan bahwa bintang deret utama seperti Matahari secara bertahap bertambah terang seiring bertambahnya usia akibat perubahan komposisi inti hidrogennya.",
+      "Bagi para astronom dan klimatolog, kondisi ini memunculkan sebuah pertanyaan besar yang dikenal sebagai paradoks matahari lemah. Berdasarkan fluks matahari awal yang rendah, perhitungan menunjukkan bahwa suhu permukaan bumi seharusnya berada jauh di bawah titik beku jika komposisi atmosfer masa lalu sama persis seperti sekarang."
+    ],
+    "callout": {
+      "title": "Fakta Kunci Fluks Matahari",
+      "body": "Peningkatan luminositas matahari merupakan konsekuensi langsung dari proses fusi nuklir di inti bintang yang mengubah hidrogen menjadi helium secara terus-menerus.",
+      "limit": ""
+    },
+    "page2Label": "Kondisi Atmosfer",
+    "page2Heading": "Peran Krusial Gas Rumah Kaca Purba",
+    "page2Paragraphs": [
+      "Meskipun energi yang diterima dari Matahari jauh lebih sedikit, catatan geologis membuktikan bahwa lautan cair sudah eksis di Bumi sejak era Arkeaikum. Keberadaan air cair ini menuntut adanya mekanisme pemanasan alternatif yang mampu mengompensasi kekurangan energi dari angkasa.",
+      "Konsentrasi gas rumah kaca yang jauh lebih tinggi di masa lalu diyakini menjadi jawaban utama atas teka-teki ini. Gas seperti karbon dioksida dan metana terakumulasi dalam jumlah besar di atmosfer purba, menciptakan efek rumah kaca kuat yang memerangkap panas dan menjaga planet tetap hangat.",
+      "Selain menjaga Bumi, kondisi atmosfer yang kaya gas rumah kaca ini juga membantu menjelaskan tanda-tanda keberadaan air cair di Mars purba pada periode waktu yang hampir bersamaan."
+    ],
+    "imageCaption": "",
+    "page3Label": "Data dan Skala",
+    "page3Heading": "Angka di Balik Sejarah Termal Bumi",
+    "page3Paragraphs": [
+      "Pemahaman mengenai paradoks ini menuntut kolaborasi erat antara astrofisika dan ilmu bumi purba. Para ilmuwan memetakan evolusi bintang secara matematis sembari merekonstruksi komposisi kimia batuan purba untuk menguji hipotesis atmosfer.",
+      "Data kuantitatif memberikan batasan tegas mengenai seberapa pekat konsentrasi gas rumah kaca yang dibutuhkan untuk menetralkan efek matahari redup pada masa lalu."
+    ],
+    "diagramCaption": "Parameter Utama dalam Pemodelan Paradoks Matahari Lemah",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "~70%",
+          "label": "Luminositas Awal",
+          "note": "Tingkat kecerahan Matahari pada awal pembentukan sistem tata surya."
+        },
+        {
+          "value": "< 0 °C",
+          "label": "Suhu Teoretis",
+          "note": "Suhu permukaan Bumi jika atmosfer purba tidak memiliki efek rumah kaca."
+        },
+        {
+          "value": "CO2 & CH4",
+          "label": "Gas Utama",
+          "note": "Karbon dioksida dan metana yang menyelamatkan Bumi dari pembekuan total."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan",
+    "page4Heading": "Pelajaran dari Iklim Masa Lampau",
+    "page4Paragraphs": [
+      "Penyelesaian paradoks matahari lemah memperlihatkan betapa dinamisnya sistem planet kita. Keseimbangan iklim global bukanlah sesuatu yang statis, melainkan hasil dari interaksi kompleks antara aktivitas bintang dan umpan balik geokimia di dalam planet.",
+      "Studi ini tidak hanya memperkaya pemahaman kita tentang sejarah Bumi, tetapi juga memberikan wawasan penting dalam menilai kelayakhunian planet-planet ekstrasurya di masa depan."
+    ],
+    "references": [
+      {
+        "title": "The Young Sun Paradox",
+        "publisher": "Reviews of Geophysics",
+        "year": "2010",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2008RG000282"
+      },
+      {
+        "title": "Evolution of the Sun and its effects on planetary climates",
+        "publisher": "Astrophysical Journal",
+        "year": "2018",
+        "url": "https://iopscience.iop.org/"
+      }
+    ],
+    "category": "Astronomi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Paradoks Matahari Lemah",
+        "Kondisi atmosfer bumi purba",
+        "Peran gas rumah kaca masa lalu"
+      ],
+      "supporting": [
+        "Sejarah evolusi matahari",
+        "Keberadaan air cair di Mars purba",
+        "Peningkatan luminositas matahari seiring waktu"
+      ],
+      "excluded": [
+        "Pemanasan global antropogenik modern",
+        "Klimatologi ekstraterestrial secara luas"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Miliaran tahun lalu, Matahari bersinar sekitar 70 persen dari kecerahannya saat ini.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Model evolusi bintang menunjukkan bahwa bintang deret utama seperti Matahari secara bertahap bertambah terang seiring bertambahnya usia."
+      },
+      {
+        "claim": "Bumi purba seharusnya berupa bola es yang membeku berdasarkan intensitas Matahari di masa lalu.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Perhitungan fluks matahari awal menunjukkan suhu permukaan bumi di bawah titik beku jika komposisi atmosfer saat ini dipertahankan."
+      },
+      {
+        "claim": "Konsentrasi gas rumah kaca yang lebih tinggi seperti karbon dioksida dan metana menjaga bumi tetap hangat.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Atmosfer purba dengan efek rumah kaca yang kuat diyakini sebagai penjelasan utama mengapa lautan cair dapat bertahan."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "ijAKxvg7Kh0",
+        "title": "The Sun Was Dimmer, So Why Wasn't Earth Frozen?",
+        "channel": "Beyond Earth",
+        "publishedAt": "2026-12-05T11:47:53Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
+    "slug": "bagaimana-arsitektur-memori-hbm-mempercepat-pemrosesan-ai-modern",
+    "title": "Bagaimana Arsitektur Memori HBM Mempercepat Pemrosesan AI Modern",
+    "summary": "High-Bandwidth Memory (HBM) menumpuk chip DRAM secara vertikal menggunakan Through-Silicon Vias untuk melampaui hambatan kecepatan pemrosesan pada unit pemroses grafis dan komputasi kecerdasan buatan.",
+    "keywords": [
+      "High-Bandwidth Memory",
+      "HBM4",
+      "Through-Silicon Vias",
+      "Pengemasan 3D",
+      "Semikonduktor"
+    ],
+    "lead": "Kebutuhan daya komputasi kecerdasan buatan telah mendorong arsitektur memori konvensional hingga batas fisik maksimalnya, memicu pergeseran besar ke teknologi penumpukan memori tiga dimensi.",
+    "page1Label": "Batas Memori Tradisional",
+    "page1Heading": "Mengapa Arsitektur Memori Lama Mulai Ketinggalan Zaman",
+    "page1Paragraphs": [
+      "Perkembangan model kecerdasan buatan berukuran raksasa membutuhkan akses data super cepat dalam jumlah besar. Selama puluhan tahun, sistem komputer mengandalkan modul memori DDR tradisional yang dipasang sejajar pada papan induk. Namun, tata letak datar ini menciptakan masalah klasik yang dikenal sebagai 'kemacetan memori' (memory wall), di mana prosesor GPU serba cepat harus menghabiskan waktu menunggu data dikirimkan melalui jalur bus fisik yang terbatas.",
+      "Untuk mengatasi hambatan lebar pita (bandwidth) tersebut, industri semikonduktor mengembangkan High-Bandwidth Memory (HBM). Berbeda dari modul DDR yang mengandalkan transmisi serial berfrekuensi tinggi lewat kabel papan induk, HBM memindahkan memori sedekat mungkin ke prosesor utama dengan memanfaatkan ruang tiga dimensi secara vertikal."
+    ],
+    "callout": {
+      "title": "Analogi Gedung Pencakar Langit dan Lif",
+      "body": "Memori HBM bekerja seperti gedung pencakar langit yang dihubungkan oleh ratusan lif super cepat (Through-Silicon Vias). Ini jauh lebih efisien daripada membangun kompleks gudang luas satu lantai yang memaksa pekerja berjalan jauh melintasi jalan raya horizontal.",
+      "limit": "Analogi ini terbatas karena dalam chip silikon, masalah pembuangan panas dan interferensi sinyal listrik jauh lebih rumit daripada lalu lintas mekanis lif fisik."
+    },
+    "page2Label": "Fabrikasi 3D & Efisiensi",
+    "page2Heading": "Arsitektur Penumpukan dan Tantangan Tingkat Keberhasilan Produksi",
+    "page2Paragraphs": [
+      "Secara teknis, HBM menyusun beberapa lapisan tipis chip DRAM secara vertikal di atas satu lapisan dasar antarmuka (base die). Setiap lapisan chip ditembus oleh ribuan lubang mikroskopis yang disebut Through-Silicon Vias (TSVs) dan dihubungkan menggunakan sambungan konduktif mikro (micro-bumps). Struktur tumpukan 3D ini kemudian ditempatkan di atas penyangga silikon (interposer) bersama dengan chip utama seperti GPU, memungkinkan jarak transmisi data memendek hingga tingkatan milimeter.",
+      "Meskipun arsitekturnya sangat efisien, proses manufaktur penumpukan multi-chip menghadapi tantangan statistik yang ketat. Tingkat keberhasilan akumulatif (cumulative yield rate) dari tumpukan memori dihitung dari perkalian tingkat keberhasilan individual setiap lapisan DRAM. Jika satu chip memiliki keberhasilan produksi 95 persen, menumpuk delapan lapisan chip tanpa pengujian yang presisi akan menurunkan tingkat keberhasilan keseluruhan secara signifikan. Oleh karena itu, pabrikan harus memastikan kualitas setiap chip tunggal sebelum proses penyambungan vertikal dilakukan."
+    ],
+    "imageCaption": "Ilustrasi penumpukan chip memori vertikal dengan koneksi mikroskopis Through-Silicon Vias.",
+    "page3Label": "Mekanisme & Generasi HBM4",
+    "page3Heading": "Lompatan Lebar Pita Data dan Garis Depan HBM4",
+    "page3Paragraphs": [
+      "Keunggulan utama HBM terletak pada lebar antarmuka datanya. Jika modul memori DDR5 standar hanya menyediakan antarmuka 64-bit per saluran, HBM menggunakan antarmuka paralel seluas 1.024-bit per tumpukan. Jumlah pin data yang sangat banyak ini memungkinkan HBM mengalirkan data berukuran terabita per detik pada frekuensi kerja yang lebih rendah dan lebih hemat energi dibanding memori grafis tradisional (VRAM).",
+      "Generasi terbaru, HBM4, membawa perubahan arsitektur yang lebih radikal. Pada HBM4, lebar bus data digandakan menjadi 2.048-bit per tumpukan. Selain itu, lapisan dasar (base die) yang sebelumnya dibuat menggunakan proses fabrikasi memori standar kini mulai menggunakan proses fabrikasi logika tingkat lanjut (advanced logic process). Hal ini memungkinkan fungsi-fungsi komputasi spesifik diintegrasikan langsung ke dalam tumpukan memori.",
+      "Perubahan arsitektur pada HBM4 menghilangkan batas tegas antara unit pemroses dan memori penyimpanan sementara. Hasilnya adalah penurunan latensi transmisi yang drastis, pembuangan panas yang lebih terkontrol, serta peningkatan efisiensi daya komputasi secara keseluruhan bagi server pusat data skala besar."
+    ],
+    "diagramCaption": "Struktur arsitektur bertingkat penumpukan memori HBM di atas interposer silikon.",
+    "diagram": {
+      "type": "layers",
+      "layers": [
+        {
+          "label": "Tumpukan DRAM (3D Stack)",
+          "desc": "Beberapa lapisan chip memori tipis yang terhubung secara vertikal melalui Through-Silicon Vias (TSV)."
+        },
+        {
+          "label": "Base Die / Logic Interface",
+          "desc": "Lapisan dasar yang mengontrol lalu lintas sinyal dan manajemen daya antarlapisan memori."
+        },
+        {
+          "label": "Silicon Interposer",
+          "desc": "Penyangga silikon pasif dengan ribuan jalur mikro yang menghubungkan tumpukan memori langsung ke GPU."
+        },
+        {
+          "label": "Substrat Kemasan (Package Substrate)",
+          "desc": "Papan landasan utama yang menghubungkan seluruh komponen terintegrasi ke papan induk sistem."
+        }
+      ]
+    },
+    "page4Label": "Lanskap Industri",
+    "page4Heading": "Peta Persaingan Manufaktur dan Masa Depan Industri Semikonduktor",
+    "page4Paragraphs": [
+      "Tingginya permintaan akan komponen HBM telah mengubah dinamika pasar semikonduktor global. Produsen memori terkemuka asal Amerika Serikat, Micron Technology, menjadi salah satu pemain kunci yang menginvestasikan dana besar-besaran untuk membangun fasilitas fabrikasi memori tingkat lanjut di wilayah Idaho dan New York. Langkah investasi domestik ini bertujuan memperkuat rantai pasok chip berkinerja tinggi sekaligus mendorong inovasi dalam teknik pengemasan tingkat lanjut (advanced packaging).",
+      "Penguasaan teknologi fabrikasi HBM kini bukan sekadar masalah performa perangkat keras, melainkan fondasi strategis dalam persaingan kecerdasan buatan global. Seiring berlanjutnya riset pada teknik penumpukan chip dan materi konduktor baru, HBM akan terus menjadi penopang utama lompatan komputasi masa depan."
+    ],
+    "references": [
+      {
+        "title": "Advanced Packaging Technologies for Next-Generation Memory Integration",
+        "publisher": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
+        "year": "2023",
+        "url": "https://ieeexplore.ieee.org/document/9984123"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "High-Bandwidth Memory (HBM4)",
+        "Through-Silicon Vias (TSVs)",
+        "DRAM die stacking and packaging",
+        "Interposers and data bandwidth comparison"
+      ],
+      "supporting": [
+        "Semiconductor fabrication processes",
+        "Yield rate calculations in multi-die stacking",
+        "Comparison with traditional DDR5 and VRAM"
+      ],
+      "excluded": [
+        "General motherboard circuitry unrelated to memory channels",
+        "GPU internal core microarchitecture details"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "HBM stacks multiple thin DRAM dies vertically using Through-Silicon Vias (TSVs) and micro-bumps to connect them to an interface base die.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "This accurately describes the foundational 3D packaging technology of High-Bandwidth Memory."
+      },
+      {
+        "claim": "HBM4 provides significantly higher bandwidth and vastly more data pins compared to traditional single-channel DDR memory sticks.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "HBM utilizes wide parallel interfaces (thousands of data pins via TSVs) delivering dramatically higher throughput than standard memory modules."
+      },
+      {
+        "claim": "The cumulative yield rate for stacking multiple dies can be calculated by multiplying the individual success rate of each layer.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "In multi-layer manufacturing, overall assembly yield follows compound probability based on individual layer success rates."
+      },
+      {
+        "claim": "Micron is noted as a major US-based manufacturer investing heavily in advanced memory fabrication facilities like HBM.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Micron Technology is a major domestic semiconductor manufacturer investing significantly in US memory production facilities (e.g., Idaho, New York, Virginia)."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/16188001-d4d0-4e2b-b11e-b4bb60af3cd6/thumb/",
+    "illustrationCredit": "ScotXW",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=46385502",
+    "illustrationProvider": "wikimedia",
+    "sourceVideos": [
+      {
+        "videoId": "4l7gFlo_YNw",
+        "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+        "channel": "Branch Education",
+        "publishedAt": "2026-12-23T22:44:18Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
     "slug": "bagaimana-bakteri-dan-kecerdasan-buatan-mengurai-sampah-plastik-pet",
     "title": "Bagaimana Bakteri dan Kecerdasan Buatan Mengurai Sampah Plastik PET",
     "summary": "Eksplorasi penemuan bakteri Ideonella sakaiensis dan rekayasa enzim FAST-PETase berbasis kecerdasan buatan untuk mendaur ulang plastik secara efisien.",

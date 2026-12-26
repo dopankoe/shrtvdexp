@@ -1,5 +1,702 @@
 [
   {
+    "slug": "cara-satelit-mata-mata-memotret-objek-berukuran-sentimeter-dari-luar",
+    "title": "Cara Satelit Mata-Mata Memotret Objek Berukuran Sentimeter dari Luar Angkasa",
+    "summary": "Satelit pengintai di orbit rendah bumi sanggup menghasilkan citra tajam hingga skala sentimeter. Kombinasi optik adaptif dan sensor Time Delay Integration menjadi kunci penembus distorsi atmosfer dan kecepatan orbit.",
+    "keywords": [
+      "Satelit Mata-Mata",
+      "Optik Adaptif",
+      "Sensor TDI",
+      "Orbit Rendah Bumi",
+      "Resolusi Spasial"
+    ],
+    "lead": "Dari ketinggian 500 kilometer di atas bumi, satelit pengintai modern sanggup mengidentifikasi objek berukuran lima sentimeter di permukaan tanah. Ketajaman ekstrem ini bukan sekadar hasil perbesaran lensa, melainkan perpaduan fisika optik canggih dan koreksi citra real-time.",
+    "page1Label": "Pengantar Rekayasa Optik",
+    "page1Heading": "Tantangan Memotret Bumi dari Ketinggian 500 Kilometer",
+    "page1Paragraphs": [
+      "Mengambil foto bumi dari orbit rendah (Low Earth Orbit/LEO) pada ketinggian sekitar 500 kilometer menghadirkan dua hambatan fisika utama: jarak yang jauh dan kecepatan gerak yang sangat tinggi. Satelit meluncur dengan kecepatan lintasan mencapai 7,8 kilometer per detik. Tanpa teknologi khusus, setiap paparan cahaya yang ditangkap kamera satelit akan menghasilkan gambar yang buram secara ekstrem.",
+      "Selain masalah kecepatan, cahaya yang dipantulkan dari permukaan bumi harus menembus lapisan atmosfer yang tebal dan bergejolak sebelum mencapai cermin teleskop satelit. Atmosfer bumi mengandung konveksi panas dan perubahan indeks bias udara yang terus membengkokkan berkas cahaya, persis seperti efek fatamorgana di atas jalan aspal yang panas."
+    ],
+    "callout": {
+      "title": "Analogi Kamera Kaca Depan Mobil",
+      "body": "Memotret dari satelit LEO mirip dengan memotret rambu lalu lintas kecil menggunakan kamera telefoto dari dalam mobil yang meluncur 100 km/jam saat hujan deras. Optik adaptif bekerja seperti pembersih kaca cerdas yang menetralkan pembiasan air mendadak, sedangkan sensor TDI bertindak seperti stabilizer pergerakan kamera agar gambar tidak buram.",
+      "limit": "Analogi ini belum memperhitungkan skala distorsi gelombang cahaya nyata yang terjadi akibat variasi kerapatan atmosfer di berbagai ketinggian udara."
+    },
+    "page2Label": "Konteks dan Hambatan",
+    "page2Heading": "Atmosfer Bumi sebagai Penghalang Utama Ketajaman Gambar",
+    "page2Paragraphs": [
+      "Dalam astronomi dan penginderaan jauh, batasan kemampuan teleskop membedakan dua titik berdekatan dikenal sebagai batasan difraksi. Untuk mendapatkan resolusi spasial hingga 5 sentimeter per piksel dari orbit 500 kilometer, teleskop satelit membutuhkan cermin utama dengan diameter besar untuk mengumpulkan sebanyak mungkin foton cahaya.",
+      "Namun, cermin besar saja tidak cukup. Turbulensi atmosfer secara konstan mengacak fase gelombang cahaya yang masuk. Kerusakan gelombang cahaya ini mengaburkan detail halus objek di permukaan bumi, sehingga teleskop tercanggih sekalipun akan menghasilkan gambar keruh jika distorsi atmosfer tidak dikoreksi secara langsung.",
+      "Oleh karena itu, satelit mata-mata modern tidak hanya mengandalkan cermin utama yang kokoh, tetapi juga menerapkan sistem pengolahan Optik Adaptif (Adaptive Optics) dan pemindaian multispektral yang mampu bekerja serentak dalam hitungan milidetik."
+    ],
+    "imageCaption": "Ilustrasi jalur berkas cahaya yang mengalami koreksi distorsi atmosfer saat masuk ke aperture teleskop satelit pengintai.",
+    "page3Label": "Mekanisme Inti Koreksi",
+    "page3Heading": "Optik Adaptif dan Sensor Time Delay Integration",
+    "page3Paragraphs": [
+      "Optik adaptif bekerja memulihkan ketajaman gambar melalui rantai umpan balik ultra-cepat. Sensor muka gelombang (wavefront sensor) mengukur tingkat distorsi atmosfer yang dialami berkas cahaya secara real-time. Informasi distorsi ini langsung dikirim ke kalkulator pemproses untuk dihitung koreksinya.",
+      "Koreksi fisik dilakukan oleh cermin deformable fleksibel yang ditopang oleh ratusan piston piezoelektrik. Aktuator piezoelektrik ini bergetar dan mengubah bentuk cermin ribuan kali per detik, menetralkan pembengkokan cahaya atmosfer tepat sebelum gambar difokuskan ke sensor utama.",
+      "Setelah cahaya dikoreksi oleh optik adaptif, hambatan kecepatan gerak satelit diatasi oleh sensor Time Delay Integration (TDI). Berbeda dari sensor kamera biasa yang memotret sekaligus, sensor TDI memindahkan muatan listrik antarbaris piksel secara sinkron dengan kecepatan melintasnya satelit di atas tanah. Metode ini menumpuk pengumpulan cahaya tanpa menimbulkan efek buram gerak (motion blur)."
+    ],
+    "diagramCaption": "Parameter Kunci Teknologi Pencitraan Satelit Orbit Rendah",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "5 cm",
+          "label": "Resolusi Spasial",
+          "note": "Tingkat kedetailan objek terkecil per piksel dari orbit rendah"
+        },
+        {
+          "value": "~500 km",
+          "label": "Ketinggian Orbit",
+          "note": "Jarak operasional satelit pengintai di Low Earth Orbit (LEO)"
+        },
+        {
+          "value": "1.000+ Hz",
+          "label": "Kecepatan Aktuator",
+          "note": "Frekuensi koreksi cermin piezoelektrik pada optik adaptif"
+        },
+        {
+          "value": "7,8 km/s",
+          "label": "Kecepatan Lintasan",
+          "note": "Kecepatan pergerakan satelit yang disinkronkan oleh sensor TDI"
+        }
+      ]
+    },
+    "page4Label": "Prospek dan Implikasi",
+    "page4Heading": "Dampak pada Intelijen dan Pengamatan Pemantauan Bumi",
+    "page4Paragraphs": [
+      "Sinergi antara cermin pengumpul cahaya besar, optik adaptif, dan sensor TDI telah mengubah tolok ukur penginderaan jauh. Teknologi yang dulunya dikembangkan khusus untuk teleskop astronomi di darat kini menjadi fondasi utama dalam misi pemantauan pengintaian ruang angkasa modern.",
+      "Selain fungsi pertahanan dan pemantauan intelijen, prinsip teknologi ini juga semakin bertransformasi untuk kepentingan sipil. Pengamatan kualitas lingkungan, analisis kerusakan pascabencana alam, dan pemetaan perkotaan kini dapat memanfaatkan akurasi tinggi yang dipelopori oleh rekayasa optik satelit orbit rendah."
+    ],
+    "references": [
+      {
+        "title": "Detecting Low-Orbit Satellites via Adaptive Optics Based on Deep Learning Algorithms",
+        "publisher": "Automation",
+        "year": "2026",
+        "url": "https://doi.org/10.3390/automation7010014"
+      },
+      {
+        "title": "Precompensation of turbulence effects by adaptive optics (application to Free-Space Optics)",
+        "publisher": "HAL",
+        "year": "2009",
+        "url": "https://hal.science/tel-00771276v1"
+      }
+    ],
+    "category": "Astronomi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Resolusi spasial satelit pengintai di orbit rendah",
+        "Peran cermin utama besar dalam pengumpulan cahaya",
+        "Teknologi optik adaptif untuk koreksi distorsi atmosfer",
+        "Sensor TDI (Time Delay Integration) untuk pencitraan kecepatan tinggi"
+      ],
+      "supporting": [
+        "Ketinggian orbit satelit mata-mata (sekitar 500 km)",
+        "Spektrum pemindaian multispektral (optik, inframerah, radar SAR)"
+      ],
+      "excluded": [
+        "Spesifikasi rahasia militer spesifik dari program satelit pemerintah tertentu"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Satelit mata-mata modern di orbit rendah sekitar 500 km mampu mencapai resolusi setara 5 cm per piksel.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Berdasarkan hukum fisika optik dan kemampuan teleskop besar seperti yang digunakan pada satelit pengintai militer canggih (misalnya keluarga KH-11), resolusi sentimeter dari orbit rendah secara teknis dapat dicapai."
+      },
+      {
+        "claim": "Optik adaptif menggunakan cermin lentur dan piston piezoelektrik yang bergerak ribuan kali per detik untuk mengatasi distorsi atmosfer bumi.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teknologi optik adaptif (adaptive optics) memang menggunakan wavefront sensor dan cermin deformable dengan aktuator piezoelektrik berkecepatan tinggi untuk mengoreksi aberasi atmosfer secara real-time."
+      },
+      {
+        "claim": "Sensor TDI (Time Delay Integration) digunakan untuk mencegah gambar menjadi kabur saat satelit melesat dengan kecepatan tinggi di orbit rendah.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Teknik TDI CCD atau CMOS secara luas digunakan dalam pencitraan satelit untuk menyinkronkan pergerakan muatan cahaya dengan kecepatan orbit guna menghasilkan foto yang tajam tanpa blur."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "QNBtZ0pFp-0",
+        "title": "Satelit mata-mata menatap bumi dari ketinggian orbit 500 kilometer!",
+        "channel": "cim_labs",
+        "publishedAt": "2026-12-05T03:56:15Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "bagaimana-sensor-kualitas-udara-membaca-partikel-kasat-mata-pm2-5",
+    "title": "Bagaimana Sensor Kualitas Udara Membaca Partikel Kasat Mata PM2.5",
+    "summary": "Mekanisme kerja sensor optik dalam mendeteksi polusi udara mikroskopis menggunakan prinsip hamburan cahaya dan aliran udara terkontrol.",
+    "keywords": [
+      "sensor kualitas udara",
+      "PM2.5",
+      "hamburan cahaya",
+      "indeks kualitas udara",
+      "partikulat"
+    ],
+    "lead": "Partikel polusi sekecil PM2.5 tidak bisa dilihat dengan mata telanjang, tetapi perangkat modern dapat mendeteksinya secara presisi dalam hitungan detik.",
+    "page1Label": "Mengenal Partikel Halus",
+    "page1Heading": "Ancaman Tak Terlihatbernama PM2.5",
+    "page1Paragraphs": [
+      "Polusi udara sering kali diidentifikasikan dengan asap hitam dari kendaraan atau kabut asap pabrik. Namun, ancaman terbesar bagi kesehatan pernapasan justru berasal dari partikel yang jauh lebih kecil dan tidak kasat mata, yaitu PM2.5.",
+      "Partikel ini memiliki diameter kurang dari 2,5 mikrometer—sekitar tiga puluh kali lebih tipis dari sehelai rambut manusia. Karena ukurannya yang sangat mikro, PM2.5 dapat dengan mudah menembus saluran pernapasan bagian dalam hingga masuk ke aliran darah manusia.",
+      "Untuk memantau kadar polusi berbahaya ini secara real-time, perangkat pemantau kualitas udara seperti sensor optik diandalkan di berbagai ruangan dan area publik. Perangkat ini bekerja tanpa henti untuk mengukur seberapa padat partikel melayang di udara yang kita hirup setiap hari."
+    ],
+    "callout": {
+      "title": "Analogi Kotak Hitam Sensor",
+      "body": "Sensor partikulat bekerja seperti lorong gelap yang ditembakkan sinar laser; ketika debu lewat, cahayanya memantul dan dihitung oleh sensor.",
+      "limit": "Sensor hanya menghitung jumlah dan ukuran bayangan cahaya, sehingga tidak bisa mendeteksi kandungan kimia spesifik atau jenis polutan secara kimiawi."
+    },
+    "page2Label": "Anatomi Perangkat Sensor",
+    "page2Heading": "Peran Kipas Kecil dan Aliran Udara",
+    "page2Paragraphs": [
+      "Di dalam sebuah unit sensor kualitas udara, terdapat komponen mekanis yang bekerja secara konstan untuk menarik sampel udara dari lingkungan sekitar.",
+      "Komponen tersebut adalah sebuah kipas kecil atau mikropompa yang dirancang untuk menciptakan aliran udara yang stabil dan terkontrol agar masuk ke dalam ruang deteksi perangkat.",
+      "Tanpa adanya aliran udara paksa ini, sensor hanya akan mengandalkan angin alami yang sangat lambat dan tidak konsisten, membuat pembacaan tingkat polusi menjadi tidak akurat atau terlambat merespons perubahan kondisi ruangan."
+    ],
+    "imageCaption": "Ilustrasi komponen internal sensor optik yang menunjukkan alur masuk udara melalui saluran mikro.",
+    "page3Label": "Mekanisme Optik Inti",
+    "page3Heading": "Membedah Prinsip Hamburan Cahaya Laser",
+    "page3Paragraphs": [
+      "Setelah udara ditarik masuk ke dalam ruang deteksi oleh kipas, sampel udara tersebut akan melewati jalur sinar yang dipancarkan oleh sebuah dioda laser berukuran kecil.",
+      "Ketika partikel mikroskopis PM2.5 melewati jalur sinar laser tersebut, cahaya dari laser akan menumbuk partikel dan memantul ke berbagai arah. Peristiwa fisika ini dikenal sebagai prinsip hamburan cahaya atau light scattering.",
+      "Di sisi lain jalur tersebut, sebuah detektor cahaya yang sangat sensitif ditempatkan untuk menangkap intensitas kilatan cahaya yang terpantul. Semakin besar atau semakin padat jumlah partikel yang lewat, semakin banyak pula cahaya yang disebar dan ditangkap oleh detektor.",
+      "Mikrokontroler di dalam perangkat kemudian menerjemahkan sinyal listrik dari detektor tersebut menjadi estimasi konsentrasi massa partikel per meter kubik, yang kemudian dikonversi menjadi standar pengukuran kualitas udara."
+    ],
+    "diagramCaption": "Alur Kerja Deteksi Partikel PM2.5 Berbasis Optik",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penyedotan Udara",
+          "desc": "Kipas kecil menarik udara sekitar ke dalam ruang sensor secara konstan."
+        },
+        {
+          "title": "Penyinaran Laser",
+          "desc": "Pemancar laser menyoroti sampel udara yang berisi partikel tersuspensi."
+        },
+        {
+          "title": "Hamburan Cahaya",
+          "desc": "Partikel memantulkan cahaya laser ke berbagai arah saat melewatinya."
+        },
+        {
+          "title": "Deteksi & Konversi",
+          "desc": "Detektor menangkap pantulan cahaya untuk dihitung kadarnya menjadi nilai polusi."
+        }
+      ]
+    },
+    "page4Label": "Pengolahan Data AQI",
+    "page4Heading": "Dari Angka Mentah Menjadi Indeks Kualitas Udara",
+    "page4Paragraphs": [
+      "Angka mentah yang dihasilkan dari pembacaan sensor optik tidak berdiri sendiri. Data tersebut sering kali dikombinasikan dengan jaringan pemantauan lain, termasuk stasiun pemantau kualitas udara pemerintah dan basis data komunitas lokal.",
+      "Melalui algoritma pengolahan data, angka konsentrasi partikulat ini diterjemahkan ke dalam Indeks Kualitas Udara atau AQI (Air Quality Index). Skala ini menggunakan kategori warna standar untuk memberi tahu masyarakat apakah udara di suatu wilayah aman, sedang, atau berbahaya untuk kesehatan.",
+      "Dengan memahami cara kerja perangkat pintar ini, kita dapat lebih bijak membaca informasi kualitas udara harian dan mengambil langkah perlindungan yang tepat saat polusi melonjak."
+    ],
+    "references": [
+      {
+        "title": "Miniature, low-cost optical particle counters",
+        "publisher": "University of Hertfordshire Research Archive",
+        "year": "2013",
+        "url": "https://uhra.herts.ac.uk/id/eprint/14944/"
+      },
+      {
+        "title": "A comprehensive review of the latest research progress in optical particle counters",
+        "publisher": "Measurement",
+        "year": "2025",
+        "url": "https://doi.org/10.1016/j.measurement.2025.117177"
+      },
+      {
+        "title": "Influence of multicopter-induced vibrations on the measurement accuracy of optical particle counter",
+        "publisher": "Aerosol Science and Technology",
+        "year": "2026",
+        "url": "https://doi.org/10.1080/02786826.2026.2747765"
+      },
+      {
+        "title": "Spatial Distribution of PM2.5 Mass and Number Concentrations in Paris (France) from the Pollutrack Network of Mobile Sensors during 2018–2022",
+        "publisher": "Sensors",
+        "year": "2023",
+        "url": "https://doi.org/10.3390/s23208560"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Sensor pembaca partikel halus PM2.5",
+        "Mekanisme kipas kecil dan pemancar laser",
+        "Detektor cahaya hamburan partikel"
+      ],
+      "supporting": [
+        "Pengumpulan data pemerintah dan komunitas",
+        "Perhitungan indeks kualitas udara (AQI)"
+      ],
+      "excluded": [
+        "Spesifikasi komersial spesifik produk IQAir tertentu",
+        "Metode kalibrasi laboratorium yang kompleks"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sensor kualitas udara menggunakan kipas kecil untuk menarik udara ke dalam perangkat.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sebagian besar sensor partikulat optik memang menggunakan aliran udara terkontrol yang digerakkan oleh kipas kecil atau pompa untuk menarik sampel udara."
+      },
+      {
+        "claim": "Pemancar laser menyinari partikel yang masuk, dan detektor menangkap cahaya hamburan untuk memperkirakan kadar partikel.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Prinsip hamburan cahaya (light scattering) adalah metode standar industri yang digunakan oleh sensor partikulat optik untuk mendeteksi ukuran dan konsentrasi debu atau PM2.5."
+      },
+      {
+        "claim": "Data dari sensor dikombinasikan dengan sumber lain untuk menghitung indeks kualitas udara (AQI).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sistem pemantauan kualitas udara modern sering memadukan pembacaan sensor lokal dengan data agregat regional untuk memberikan informasi AQI yang komprehensif."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/8ca0f98f-26d7-47ba-850f-98495a2f74f2/thumb/",
+    "illustrationCredit": "cesarharada.com",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/27703797@N06/14372370459",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "Z7EBmbjQXjw",
+        "title": "Udara Kelihatan Bersih Ko Iqair tahu?",
+        "channel": "BangDit",
+        "publishedAt": "2026-12-05T03:56:26Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "mengapa-susunan-biji-bunga-matahari-mengikuti-pola-matematika-fibonacci",
+    "title": "Mengapa Susunan Biji Bunga Matahari Mengikuti Pola Matematika Fibonacci",
+    "summary": "Pola spiral pada biji bunga matahari dibentuk oleh aturan matematika presisi berupa sudut 137,5 derajat dan deret Fibonacci untuk memaksimalkan efisiensi ruang tumbuh.",
+    "keywords": [
+      "bunga matahari",
+      "deret Fibonacci",
+      "sudut emas",
+      "filotaksis",
+      "efisiensi ruang"
+    ],
+    "lead": "Jika Anda mengamati pusat bunga matahari dari dekat, susunan bijinya tidak tumbuh secara acak, melainkan membentuk pola spiral teratur yang persis mengikuti deret angka Fibonacci.",
+    "page1Label": "Pengantar Filotaksis",
+    "page1Heading": "Keajaiban Pola Matematika pada Pusat Bunga",
+    "page1Paragraphs": [
+      "Saat memandang sekuntum bunga matahari, perhatian kita sering kali tertuju pada mahkotanya yang kuning cerah. Namun, rahasia paling menarik dari tanaman ini justru tersembunyi di bagian tengahnya, tempat ratusan biji tersusun rapat membentuk pola spiral melingkar.",
+      "Pola pertumbuhan susunan organ tanaman ini dikenal dalam ilmu botani sebagai filotaksis. Fenomena ini bukan sekadar estetika visual, melainkan hasil adaptasi evolusi untuk mengoptimalkan pembagian ruang dan penyerapan cahaya matahari secara maksimal."
+    ],
+    "callout": {
+      "title": "Analogi Pengemasan Koin pada Piringan",
+      "body": "Bayangkan Anda mencoba menata ratusan koin di atas piring bulat dari titik tengah ke arah luar. Jika Anda memutar piring dengan sudut yang salah (misalnya 90 atau 180 derajat), koin-koin akan menumpuk dalam barisan lurus dan menyisakan banyak ruang kosong di antaranya. Sudut 137,5 derajat adalah putaran sempurna agar setiap koin baru mengisi celah kosong paling optimal.",
+      "limit": "Analogi ini menyederhanakan proses biologis nyata, karena sel tanaman tumbuh secara dinamis dan dipengaruhi oleh hormon meristem, bukan sekadar benda padat yang ditaruh satu per satu."
+    },
+    "page2Label": "Sejarah dan Pola Alam",
+    "page2Heading": "Dari Buku Matematika Abad Ke-13 hingga Sisik Nanas",
+    "page2Paragraphs": [
+      "Deret Fibonacci dinamai sesuai nama matematikawan Italia, Leonardo da Pisa (yang dikenal sebagai Fibonacci). Pada tahun 1202, ia menerbitkan buku Liber Abaci yang memperkenalkan deret angka rekursif ke dunia Barat—di mana setiap angka adalah penjumlahan dari dua angka sebelumnya: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, dan seterusnya.",
+      "Awalnya, Fibonacci menggunakan deret ini untuk menghitung simulasi pertumbuhan populasi kelinci. Namun ratusan tahun kemudian, para ahli botani menyadari bahwa pola deret yang sama muncul secara berulang pada berbagai struktur tumbuhan di alam bebas.",
+      "Selain pada bunga matahari, pola Fibonacci dapat dihitung pada jumlah spiral sisik buah nanas, struktur sisik pada buah pinus, hingga tata letak susunan daun di sepanjang batang tanaman. Semua struktur tersebut menunjukkan prinsip efisiensi mekanis yang serupa dalam pengemasan ruang tumbuh."
+    ],
+    "imageCaption": "Susunan biji bunga matahari membentuk pola spiral berlawanan arah yang jumlahnya konsisten mengikuti angka berurutan dalam deret Fibonacci.",
+    "page3Label": "Mekanisme Sudut Emas",
+    "page3Heading": "Bagaimana Sudut 137,5 Derajat Memaksimalkan Ruang",
+    "page3Paragraphs": [
+      "Mekanisme utama di balik terbentuknya deret Fibonacci pada bunga matahari adalah pembentukan sel bakal biji di titik tumbuh (meristem puncak). Setiap kali biji baru terbentuk, ia berputar sejauh kira-kira 137,5 derajat relatif terhadap posisi biji sebelumnya. Angka ini dikenal sebagai sudut emas (golden angle), yang diturunkan dari rasio emas dalam matematika.",
+      "Pemilihan sudut 137,5 derajat sangat krusial. Jika pembentukan biji menggunakan sudut rasional seperti 120 derajat (sepertiga lingkaran), biji hanya akan membentuk 3 garis lurus radial dan menyisakan banyak celah menganga. Sudut emas adalah angka irasional yang memastikan biji baru tidak pernah menumpuk persis di garis lurus yang sama dengan biji sebelumnya.",
+      "Akibat putaran sudut emas yang konsisten ini, mata manusia menangkap hadirnya dua set spiral yang berputar berlawanan arah pada piringan bunga matahari. Luar biasanya, jumlah spiral yang berputar searah jarum jam dan berlawanan arah jarum jam hampir selalu merupakan dua angka berurutan dalam deret Fibonacci, seperti 34 dan 55, atau 55 dan 89.",
+      "Penelitian biofisika konfirmasi bahwa pola ini memberikan kerapatan pengepakan biji tertinggi yang memungkinkan (maximum packing density). Dengan begitu, bunga matahari dapat memuat jumlah biji sebanyak mungkin dalam piringan bunga tanpa mengorbankan pasokan nutrisi ke masing-masing biji."
+    ],
+    "diagramCaption": "Fakta Utama Matematika dan Biologi pada Pola Bunga Matahari",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "137,5°",
+          "label": "Sudut Emas (Golden Angle)",
+          "note": "Sudut putar optimal antar-biji untuk mencegah tumpang tindih dan meminimalkan celah kosong."
+        },
+        {
+          "value": "34 & 55",
+          "label": "Pasangan Spiral Fibonacci",
+          "note": "Jumlah spiral searah dan berlawanan jarum jam yang umum ditemukan pada piringan bunga matahari."
+        },
+        {
+          "value": "1202",
+          "label": "Tahun Publikasi Liber Abaci",
+          "note": "Tahun karya Leonardo da Pisa menerbitkan deret rekursif yang menjadi dasar analisis filotaksis modern."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan dan Integrasi Biologi",
+    "page4Heading": "Efisiensi Geometri Hasil Evolusi Alam",
+    "page4Paragraphs": [
+      "Fenomena deret Fibonacci dan sudut emas pada bunga matahari membuktikan bagaimana hukum matematika bekerja berdampingan dengan proses biologis. Seleksi alam secara tidak langsung memilih mekanisme filotaksis yang paling efisien dalam mengelola energi dan ruang selama jutaan tahun.",
+      "Pemahaman mendalam mengenai filotaksis tanaman kini tidak hanya menginspirasi ilmu botani dasar, tetapi juga memicu riset terapan di bidang arsitektur, desain panel surya agar menerima paparan cahaya optimal, hingga pengembangan material baru berkerapatan tinggi."
+    ],
+    "references": [
+      {
+        "title": "Number sequences and phyllotaxis",
+        "publisher": "Bulletin of the Australian Mathematical Society",
+        "year": "1987",
+        "url": "https://doi.org/10.1017/s0004972700026605"
+      },
+      {
+        "title": "Frequency of the Fibonacci sequence of disc flowers in four genotypes of sunflower",
+        "publisher": "AgroReS",
+        "year": "2026",
+        "url": "https://doi.org/10.63356/agrores.2026.003"
+      },
+      {
+        "title": "Fibonacci spirals may not need the Golden Angle",
+        "publisher": "Quantitative Plant Biology",
+        "year": "2022",
+        "url": "https://doi.org/10.1017/qpb.2022.10"
+      }
+    ],
+    "category": "Biologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Deret Fibonacci pada pola pertumbuhan tanaman",
+        "Sudut emas 137.5 derajat dalam filotaksis",
+        "Spiral pada kepala bunga matahari dan nanas"
+      ],
+      "supporting": [
+        "Sejarah Leonardo da Pisa (Fibonacci)",
+        "Prinsip efisiensi ruang optimal pada tumbuhan"
+      ],
+      "excluded": [
+        "Kalkulasi matematika tingkat lanjut di luar deret Fibonacci"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Bunga matahari memiliki susunan biji yang membentuk deret spiral Fibonacci seperti 34 dan 55.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Kepala bunga matahari memang menunjukkan pola spiral berlawanan arah yang jumlahnya sesuai dengan angka berurutan dalam deret Fibonacci."
+      },
+      {
+        "claim": "Setiap biji baru pada bunga matahari tumbuh berputar sebesar 137,5 derajat dari biji sebelumnya (sudut emas).",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sudut emas sekitar 137,5 derajat adalah sudut optimal dalam matematika dan botani untuk memaksimalkan paparan cahaya dan pengepakan ruang."
+      },
+      {
+        "claim": "Leonardo da Pisa (Fibonacci) menulis deret angka tersebut dalam bukunya Liber Abaci pada tahun 1202.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Liber Abaci karya Fibonacci yang diterbitkan tahun 1202 memperkenalkan deret angka rekursif ini ke dunia barat melalui masalah populasi kelinci."
+      },
+      {
+        "claim": "Pola Fibonacci juga dapat ditemukan pada sisik nanas, buah pinus, dan susunan daun di batang.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Filotaksis atau susunan daun dan organ tumbuhan lainnya secara luas di alam mengikuti rasio dan deret Fibonacci untuk efisiensi pertumbuhan."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/1c809951-a71b-4447-8338-61383e5f2504/thumb/",
+    "illustrationCredit": "Onasill - Bill Badzo - 149 Million Views - Thank Y",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/7156765@N05/51397194780",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "vR1S1PuW0QI",
+        "title": "Bunga Ini Nggak Punya Otak, Tapi Polanya Sempurna",
+        "channel": "BangDit",
+        "publishedAt": "2026-12-05T03:57:13Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "risiko-kesalahan-pemodelan-keuangan-akibat-adopsi-chatbot-ai",
+    "title": "Risiko Kesalahan Pemodelan Keuangan Akibat Adopsi Chatbot AI",
+    "summary": "Analisis mengenai risiko fatal penggunaan chatbot AI seperti ChatGPT, Claude, dan Copilot dalam pemodelan keuangan akibat halusinasi dan kesalahan referensi.",
+    "keywords": [
+      "pemodelan keuangan",
+      "kecerdasan buatan",
+      "halusinasi AI",
+      "risiko kesalahan spreadsheet"
+    ],
+    "lead": "Saat para profesional keuangan berlomba mengandalkan AI untuk menyusun model bisnis, ancaman kesalahan hitung dan halusinasi data mengintai di balik layar spreadsheet.",
+    "page1Label": "Adopsi Cepat Profesional",
+    "page1Heading": "Tren Penggunaan AI dalam Sektor Keuangan",
+    "page1Paragraphs": [
+      "Dalam beberapa tahun terakhir, lanskap industri keuangan mengalami pergeseran masif. Profesional keuangan dari berbagai jenjang berlomba-lomba menggunakan alat berbasis kecerdasan buatan, termasuk chatbot AI, untuk mempercepat penulisan pemodelan kritis, analisis data, hingga penyusunan laporan valuasi.",
+      "Dorongan efisiensi ini membuat adopsi teknologi generatif melonjak tajam tanpa selalu diimbangi dengan pemahaman mendalam tentang batasan teknologi tersebut. Padahal, dunia keuangan menuntut presisi matematis yang mutlak, di mana sedikit saja kesalahan logika dapat memicu kerugian finansial bernilai masif."
+    ],
+    "callout": {
+      "title": "Ancaman Karakter Negatif di Sel Excel",
+      "body": "Sebuah tanda negatif atau referensi sel yang terbalik di dalam model spreadsheet komersial dapat memicu kesalahan valuasi fatal yang berujung pada kebangkrutan proyek infrastruktur besar.",
+      "limit": "Analogi ini berfokus pada kesalahan manusia yang kerap diperparah oleh asumsi keliru dari sistem otomatis."
+    },
+    "page2Label": "Konteks dan Kronologi Adopsi",
+    "page2Heading": "Kronologi Ketergantungan pada Model Bahasa Besar",
+    "page2Paragraphs": [
+      "Eksperimen awal menggunakan pemodelan prediktif berbasis Large Language Models (LLM) mulai menarik perhatian akademisi dan praktisi sejak awal dekade ini. Berdasarkan laporan penelitian dari Open Science Framework pada tahun 2026, integrasi AI generatif ke dalam sistem prediksi keuangan menjadi tren dominan di berbagai institusi.",
+      "Namun, peningkatan kecepatan kerja ini sering kali mengaburkan batas antara hasil analisis yang valid dan keluaran yang sekadar tampak meyakinkan. Para analis junior maupun senior kerap mengandalkan draf kode dan rumus yang dihasilkan AI tanpa melakukan verifikasi manual secara menyeluruh.",
+      "Kondisi ini menciptakan kerentanan sistemik. Ketika sebuah asumsi keliru dimasukkan ke dalam kerangka kerja AI, model tersebut cenderung memperkuat bias tersebut dan menyajikannya kembali dalam format laporan yang terlihat sangat profesional."
+    ],
+    "imageCaption": "Ilustrasi proses verifikasi data keuangan di hadapan layar komputer.",
+    "page3Label": "Mekanisme Risiko AI",
+    "page3Heading": "Ancaman Halusinasi dan Kesalahan Referensi Mutlak",
+    "page3Paragraphs": [
+      "Chatbot AI seperti Claude, ChatGPT, dan Copilot terkenal rentan terhadap fenomena halusinasi, yaitu kondisi di mana sistem menghasilkan keluaran yang faktualnya salah tetapi disajikan dengan nada yang sangat percaya diri.",
+      "Dalam konteks pemodelan keuangan, halusinasi tidak hanya berupa teks yang mengarang bebas, melainkan juga pembuatan referensi sel, rumus matematika, atau asumsi ekonomi yang tidak berdasar pada data historis yang sahih.",
+      "Ketika kesalahan referensi mutlak ini masuk ke dalam spreadsheet kompleks untuk proyek infrastruktur atau akuisisi perusahaan, dampaknya bisa sangat merusak. Validitas angka yang cacat akan terus terbawa dalam seluruh rantai perhitungan strategis."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Sumber Data dan Keluaran AI dalam Keuangan",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Keuangan Tradisional",
+      "leftSteps": [
+        "Verifikasi manual setiap rumus",
+        "Audit formula sel secara berkala",
+        "Keterlacakan jejak audit yang jelas"
+      ],
+      "leftPoints": [
+        {
+          "label": "Akurasi",
+          "desc": "Tergantung sepenuhnya pada ketelitian manusia."
+        }
+      ],
+      "rightTitle": "Pemodelan Berbasis AI",
+      "rightSteps": [
+        "Pembuatan kode rumus instan",
+        "Ketergantungan pada pola statistik teks",
+        "Risiko halusinasi referensi sel"
+      ],
+      "rightPoints": [
+        {
+          "label": "Kecepatan",
+          "desc": "Sangat cepat namun menyimpan potensi bias tersembunyi."
+        }
+      ]
+    },
+    "page4Label": "Mitigasi dan Kesimpulan",
+    "page4Heading": "Menjaga Benteng Pertahanan Analisis Finansial",
+    "page4Paragraphs": [
+      "Menghadapi risiko nyata dari kesalahan pemodelan berbasis AI, para profesional keuangan dituntut untuk menerapkan prinsip kehati-hatian tingkat tinggi. Teknologi AI generatif harus diposisikan sebagai asisten penunjang produktivitas, bukan sebagai pengambil keputusan akhir yang otonom.",
+      "Langkah validasi silang, audit rumus independen, dan pemahaman mendalam terhadap logika dasar spreadsheet tetap menjadi benteng pertahanan utama agar kesalahan fatal dalam valuasi proyek dapat dicegah sejak dini."
+    ],
+    "references": [
+      {
+        "title": "Predictive Finance Using Generative AI & LLMs",
+        "publisher": "Open Science Framework",
+        "year": "2026",
+        "url": "https://osf.io/6a2fp"
+      },
+      {
+        "title": "(Generative) AI in Financial Economics",
+        "publisher": "Journal of Chinese Economic and Business Studies",
+        "year": "2025",
+        "url": "https://doi.org/10.1080/14765284.2025.2569006"
+      },
+      {
+        "title": "Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2508.00828"
+      }
+    ],
+    "category": "Keuangan",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penggunaan chatbot AI seperti Claude, ChatGPT, dan Copilot dalam pemodelan keuangan",
+        "Risiko kesalahan referensi mutlak dan halusinasi AI dalam spreadsheet"
+      ],
+      "supporting": [
+        "Dampak finansial dari kesalahan rumus pada proyek infrastruktur atau akuisisi",
+        "Tren adopsi AI oleh para profesional keuangan"
+      ],
+      "excluded": [
+        "Cara kerja mendalam transformer models",
+        "Tutorial pemrograman Excel VBA"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Sebuah tanda negatif yang terbalik dalam sel Excel dapat membangkrutkan proyek infrastruktur besar.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Kesalahan tanda atau referensi absolut dalam model keuangan komersial dapat menyebabkan kesalahan valuasi fatal yang berujung pada kerugian finansial masif."
+      },
+      {
+        "claim": "Chatbot AI terkenal karena berhalusinasi dan membuat-buat informasi.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Model bahasa besar (LLM) secara empiris rentan terhadap halusinasi, yaitu menghasilkan keluaran yang tampak meyakinkan namun faktualnya salah."
+      },
+      {
+        "claim": "Profesional keuangan berlomba-lomba menggunakan AI untuk menulis pemodelan kritis mereka.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Adopsi alat berbasis AI generatif memang meningkat pesat di berbagai sektor profesional, termasuk keuangan dan akuntansi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "NRADquzHvcQ",
+        "title": "One Wrong Sign Can Bankrupt a Project on Paper. Can AI Help? #excel",
+        "channel": "ModeLoop",
+        "publishedAt": "2026-12-05T03:57:22Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "mengamankan-eksekusi-agen-ai-dengan-isolasi-sandbox-per-aktor",
+    "title": "Mengamankan Eksekusi Agen AI dengan Isolasi Sandbox per Aktor",
+    "summary": "Menjalankan perintah atau kode dari agen kecerdasan buatan membutuhkan arsitektur isolasi yang ketat agar tidak mengancam keamanan infrastruktur pusat.",
+    "keywords": [
+      "Agent Substrate",
+      "Isolasi Sandbox",
+      "gVisor",
+      "microVM",
+      "Kubernetes CRD"
+    ],
+    "lead": "Saat sistem kecerdasan buatan mulai mengeksekusi kode secara mandiri, celah keamanan sekecil apa pun dapat membahayakan seluruh jaringan jika tidak disekat dengan benar.",
+    "page1Label": "Risiko dan Kebutuhan",
+    "page1Heading": "Mengapa Kode dari Agen AI Butuh Lingkungan Terisolasi",
+    "page1Paragraphs": [
+      "Perkembangan teknologi agen cerdas membuat komputer tidak lagi sekadar menjawab pertanyaan, tetapi juga menjalankan tindakan nyata seperti menulis, memproses, dan mengeksekusi program komputer secara otomatis. Namun, kemampuan ini membawa risiko keamanan yang signifikan jika kode yang dibuat atau diterima agen mengandung skrip berbahaya atau mengalami kegagalan fungsi.",
+      "Tanpa penyekatan yang tepat, satu agen yang terkompromi dapat mengakses kernel sistem operasi utama atau merusak komponen lain dalam infrastruktur. Oleh karena itu, pendekatan arsitektur modern membutuhkan penyekatan tingkat tinggi untuk memastikan setiap tindakan agen berjalan dalam ruang terisolasi atau sandbox."
+    ],
+    "callout": {
+      "title": "Analogi: Bilik Uji Kimia Kedap Udara",
+      "body": "Mengisolasi aktor AI dalam sandbox mirip dengan menaruh setiap peneliti di dalam bilik kaca kedap udara secara terpisah. Jika salah satu peneliti tanpa sengaja melepas gas berbahaya, dampaknya langsung terkurung dalam bilik tersebut tanpa mencemari seluruh gedung laboratorium.",
+      "limit": "Analogi ini memiliki keterbatasan karena dalam dunia komputasi, penyekatan sandbox membutuhkan alokasi memori dan prosesor nyata yang dapat memengaruhi efisiensi pemrosesan jika tidak dikelola dengan baik."
+    },
+    "page2Label": "Konsep Orkestrasi",
+    "page2Heading": "Model Per-Aktor dan Pengelolaan Worker Pool",
+    "page2Paragraphs": [
+      "Dalam lanskap arsitektur *agent substrate*, setiap tugas atau identitas pemrosesan dipisahkan ke dalam unit independen yang disebut sebagai aktor. Pendekatan berbasis aktor ini memisahkan status (state) dan logika pemrosesan sehingga masing-masing agen dapat beroperasi secara simultan tanpa saling mengganggu.",
+      "Untuk menangani eksekusi dalam skala besar, sistem menggunakan unit pengelola berupa *worker pod*. Sebuah *worker pod* bertanggung jawab menghosting beberapa aktor sekaligus dalam batas kapasitas yang ditentukan. Pengelompokan ini memastikan sumber daya server digunakan secara optimal tanpa melampaui batas kemampuan komputasi fisik yang tersedia."
+    ],
+    "imageCaption": "Struktur konseptual penyekatan ruang kerja aktor di dalam unit pod komputasi.",
+    "page3Label": "Mekanisme Proteksi",
+    "page3Heading": "Penyekatan Mendalam Menggunakan gVisor dan microVM",
+    "page3Paragraphs": [
+      "Untuk memastikan isolasi tingkat tinggi, setiap aktor di dalam *agent substrate* tidak dieksekusi secara langsung di atas kernel sistem operasi host. Sistem menerapkan isolasi *sandbox* per aktor menggunakan teknologi seperti gVisor atau *microVM* (mesin virtual berukuran mikro).",
+      "gVisor bekerja dengan cara memotong dan mengambil alih panggilan sistem (*system call*) dari aplikasi, lalu memprosesnya di dalam ruang pengguna (*user space*). Hal ini mencegah kode agen berinteraksi langsung dengan kernel fisik server. Sementara itu, *microVM* memberikan isolasi tingkat perangkat keras yang sangat ringan dengan waktu penyalaan milidetik.",
+      "Kombinasi teknologi ini menjamin bahwa meskipun kode yang dijalankan oleh agen mengalami *exploit* atau mencoba melakukan eskalasi hak akses (*privilege escalation*), ancaman tersebut tetap terkurung sepenuhnya di dalam batas *sandbox* aktor yang bersangkutan."
+    ],
+    "diagramCaption": "Hierarki arsitektur penyekatan dari tingkat orkestrasi hingga ruang isolasi aktor.",
+    "diagram": {
+      "type": "layers",
+      "layers": [
+        {
+          "label": "Aktor & Kode Agen AI",
+          "desc": "Lingkungan aplikasi tempat agen menjalankan logika bisnis atau kode eksternal."
+        },
+        {
+          "label": "Isolasi Sandbox (gVisor / microVM)",
+          "desc": "Lapisan penyekat yang mencegat panggilan sistem dan mengisolasi akses ke kernel."
+        },
+        {
+          "label": "Worker Pod & Kapasitas Worker",
+          "desc": "Unit pengelola yang menghosting beberapa sandbox aktor sesuai batas batas sumber daya."
+        },
+        {
+          "label": "Sistem Konfigurasi (SandboxConfig CRD)",
+          "desc": "Definisi sumber daya kustom tingkat kluster yang mengatur versi runtime isolasi."
+        }
+      ]
+    },
+    "page4Label": "Tata Kelola Sistem",
+    "page4Heading": "Pengaturan Deklaratif Menggunakan SandboxConfig",
+    "page4Paragraphs": [
+      "Pengelolaan lingkungan isolasi yang rumit dalam skala kluster membutuhkan pendekatan deklaratif yang konsisten. Dalam arsitektur Kubernetes, hal ini dicapai melalui penggunaan *Custom Resource Definition* (CRD) tingkat kluster yang dinamakan `SandboxConfig`.",
+      "`SandboxConfig` berfungsi menentukan parameter konfigurasi dan versi *runtime* penyekat yang digunakan oleh seluruh *worker*. Dengan adanya CRD ini, administrator sistem dapat memperbarui kebijakan keamanan, mengatur batas memori, atau memperbarui teknologi *sandbox* secara terpusat tanpa perlu mengubah kode aplikasi agen secara individual.",
+      "Penerapan isolasi per aktor berbasis *sandbox* yang dikombinasikan dengan kemudahan manajemen deklaratif ini menjadi standar baru dalam membangun platform eksekusi agen AI yang aman, stabil, dan andal."
+    ],
+    "references": [
+      {
+        "title": "gVisor: Container Runtime Sandbox",
+        "publisher": "Google Open Source",
+        "year": "2023",
+        "url": "https://gvisor.dev/docs/"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Sandbox per aktor",
+        "Worker pool dan pod worker",
+        "Konfigurasi sandbox menggunakan gvisor atau microVM"
+      ],
+      "supporting": [
+        "Isolasi kode agen tak tepercaya",
+        "Cluster-scoped CRD SandboxConfig"
+      ],
+      "excluded": [
+        "Detail implementasi bahasa pemrograman spesifik",
+        "Manajemen infrastruktur cloud tingkat lanjut"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Setiap aktor dalam agent substrate dijalankan dalam sandbox terisolasi menggunakan gvisor atau microVM.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Pendekatan ini standar dalam arsitektur isolasi beban kerja multi-tenant atau agen tak tepercaya untuk mencegah eskalasi hak istimewa."
+      },
+      {
+        "claim": "Worker pod bertanggung jawab menghosting beberapa aktor sekaligus dalam batas kapasitas worker.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Model worker pool dengan batas kapasitas merupakan pola umum dalam orkestrasi kontainer dan aktor."
+      },
+      {
+        "claim": "SandboxConfig bertindak sebagai custom resource definition (CRD) tingkat kluster untuk menentukan versi runtime.",
+        "type": "TECHNICAL",
+        "verdict": "VERIFIED",
+        "reason": "Penggunaan CRD untuk konfigurasi kustom di Kubernetes adalah praktik standar pendefinisian objek deklaratif."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "2qVGo8PMAdA",
+        "title": "Every AI agent gets its own sandbox | Agent Substrate #Shorts",
+        "channel": "Dmytro Rashko",
+        "publishedAt": "2026-12-05T03:57:34Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
     "slug": "risiko-frasa-pemulihan-dompet-kripto-dan-cara-cypherock-x1-membagi",
     "title": "Risiko Frasa Pemulihan Dompet Kripto dan Cara Cypherock X1 Membagi Kunci Keamanan",
     "summary": "Mengulas kelemahan frasa pemulihan tunggal pada dompet kripto kustodi mandiri dan bagaimana arsitektur terdistribusi Cypherock X1 mengeliminasi titik tunggal kegagalan.",

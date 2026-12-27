@@ -1,5 +1,358 @@
 [
   {
+    "slug": "cara-kerja-pesan-kesalahan-baris-42-dalam-pemrograman-komputer",
+    "title": "Cara Kerja Pesan Kesalahan Baris 42 dalam Pemrograman Komputer",
+    "summary": "Memahami bagaimana kompiler dan interpreter melaporkan letak masalah pada baris kode tertentu untuk memudahkan perbaikan perangkat lunak.",
+    "keywords": [
+      "kesalahan sintaks",
+      "baris kode",
+      "kompiler",
+      "pesan error"
+    ],
+    "lead": "Pesan galat dalam baris kode bukan sekadar gangguan, melainkan penunjuk jalan presisi menuju bagian program yang perlu diperbaiki.",
+    "page1Label": "Pengenalan Dasar",
+    "page1Heading": "Mengenal Pesan Galat dalam Kode",
+    "page1Paragraphs": [
+      "Saat menulis perangkat lunak, pengembang sering kali dihadapkan pada situasi ketika program menolak untuk berjalan. Komputer tidak dapat menebak maksud manusia jika ada aturan penulisan yang dilanggar atau logika yang keliru.",
+      "Dalam situasi ini, lingkungan pengembangan perangkat lunak akan mengeluarkan pesan kesalahan. Informasi ini berfungsi sebagai petunjuk awal untuk mendiagnosis bagian mana dari kode yang mengalami kendala teknis."
+    ],
+    "callout": {
+      "title": "Analogi Peta Jalan",
+      "body": "Pesan kesalahan baris kode bekerja seperti rambu penunjuk kilometer di jalan tol yang memberi tahu pengemudi secara tepat di mana kendaraan mengalami hambatan.",
+      "limit": "Rambu jalan menunjukkan lokasi fisik secara mutlak, sementara baris kode yang dilaporkan terkadang merupakan titik di mana komputer menyadari masalah, bukan selalu tempat akar masalah itu bermula."
+    },
+    "page2Label": "Konteks dan Kronologi",
+    "page2Heading": "Evolusi Pelaporan Masalah Perangkat Lunak",
+    "page2Paragraphs": [
+      "Pada masa awal komputasi, mesin sering kali hanya berhenti total atau menghasilkan keluaran acak tanpa memberikan penjelasan apa pun ketika terjadi masalah. Pengembang harus memeriksa ribuan kartu berlubang atau baris memori secara manual untuk mencari letak kekeliruan.",
+      "Seiring perkembangan sistem operasi dan bahasa pemrograman tingkat tinggi, kompiler serta interpreter dirancang jauh lebih cerdas. Mereka mulai dilengkapi kemampuan analisis teks untuk mendeteksi posisi anomali secara spesifik.",
+      "Standar pelaporan berbasis baris kemudian diadopsi secara universal dalam dunia pemrograman modern. Hal ini memangkas waktu pencarian masalah secara drastis, mengubah proses penelusuran yang dulunya memakan waktu berhari-hari menjadi hitungan detik."
+    ],
+    "imageCaption": null,
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Anatomi Pelaporan Baris Kode",
+    "page3Paragraphs": [
+      "Ketika kompiler memindai kode sumber, ia membaca teks secara berurutan dari atas ke bawah. Setiap karakter dan struktur dievaluasi berdasarkan tata bahasa atau aturan sintaks dari bahasa pemrograman yang digunakan.",
+      "Jika kompiler menemukan tanda baca yang hilang, kata kunci yang salah eja, atau struktur logika yang tidak dikenali, proses kompilasi dihentikan. Kompiler kemudian mencatat nomor baris tempat anomali tersebut terdeteksi.",
+      "Sebagai contoh universal dalam dunia pemrograman, pelaporan kesalahan berbasis baris kode seperti pesan 'Error on line 42' adalah standar umum bagi kompiler dan interpreter untuk menunjukkan letak masalah secara tepat kepada pengembang.",
+      "Informasi angka baris ini kemudian ditampilkan pada antarmuka editor teks atau lingkungan pengembangan terintegrasi. Pengembang dapat langsung melompat ke baris tersebut untuk memeriksa ulang sintaks yang ditulis."
+    ],
+    "diagramCaption": "Alur Deteksi dan Pelaporan Kesalahan oleh Kompiler",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pemindaian Kode",
+          "desc": "Kompiler membaca teks kode sumber baris demi baris."
+        },
+        {
+          "title": "Pemeriksaan Aturan",
+          "desc": "Sistem mencocokkan sintaks dengan tata bahasa pemrograman."
+        },
+        {
+          "title": "Deteksi Anomali",
+          "desc": "Sistem menemukan pelanggaran aturan atau ketidakcocokan."
+        },
+        {
+          "title": "Pelaporan Galat",
+          "desc": "Pesan kesalahan dan nomor baris spesifik dikeluarkan ke layar."
+        }
+      ]
+    },
+    "page4Label": "Praktik Penanganan",
+    "page4Heading": "Menindaklanjuti Pesan Kesalahan",
+    "page4Paragraphs": [
+      "Menerima informasi mengenai letak masalah pada baris tertentu adalah langkah awal yang krusial. Namun, pengembang tetap harus membaca konteks di sekitar baris tersebut untuk memahami akar permasalahan yang sebenarnya.",
+      "Dengan ketepatan pelaporan dari alat bantu pengembangan modern, proses perbaikan kode menjadi lebih sistematis, efisien, dan meminimalkan waktu henti dalam pengembangan aplikasi."
+    ],
+    "references": [
+      {
+        "title": "Compilers: Principles, Techniques, and Tools",
+        "publisher": "Pearson",
+        "year": "2006",
+        "url": "https://www.pearson.com"
+      },
+      {
+        "title": "The Pragmatic Programmer",
+        "publisher": "Addison-Wesley Professional",
+        "year": "2019",
+        "url": "https://www.oreilly.com"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Kesalahan baris kode",
+        "Pesan kesalahan sintaks"
+      ],
+      "supporting": [
+        "Lingkungan pengembangan perangkat lunak"
+      ],
+      "excluded": [
+        "Sejarah seni lukis"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Pesan 'Error on line 42' menunjukkan adanya kesalahan sintaks atau eksekusi pada baris ke-42 kode program.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Dalam pemrograman, pelaporan kesalahan berbasis baris kode adalah standar umum bagi kompiler dan interpreter untuk menunjukkan letak masalah."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "7mIiRVmhm4Y",
+        "title": "Error in line number 42 🤣 #error #bugs #developer #coder #developerlife #codinglife",
+        "channel": "Code with Patel",
+        "publishedAt": "2026-12-05T03:54:55Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-27",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "bagaimana-blackrock-dan-vanguard-mengelola-dana-belasan-triliun-dolar",
+    "title": "Bagaimana BlackRock dan Vanguard Mengelola Dana Belasan Triliun Dolar",
+    "summary": "Mengulas fakta di balik raksasa manajemen aset global BlackRock dan Vanguard, besaran dana kelolaannya, serta batas nyata pengaruh finansial mereka di pasar modal dunia.",
+    "keywords": [
+      "BlackRock",
+      "Vanguard",
+      "manajemen aset",
+      "dana kelolaan",
+      "pasar modal"
+    ],
+    "lead": "Di balik pergerakan saham perusahaan-perusahaan terbesar dunia, berdiri dua nama besar pengelola aset yang mengendalikan investasi triliunan dolar.",
+    "page1Label": "Raksasa Pengelola Dana",
+    "page1Heading": "Mengenal Perusahaan Manajemen Aset Terbesar",
+    "page1Paragraphs": [
+      "Setiap kali investor individual menabung dalam bentuk reksa dana atau dana indeks (index fund), uang tersebut kemungkinan besar dikelola oleh lembaga manajemen aset. Di arena keuangan global, dua nama mendominasi panggung utama dengan nilai kelolaan yang fantastis: BlackRock dan Vanguard.",
+      "Perusahaan-perusahaan ini bertindak sebagai manajer investasi yang menghimpun dana dari jutaan investor ritel serta institusi, seperti dana pensiun dan lembaga asuransi, lalu menanamkannya ke dalam saham, obligasi, dan instrumen pasar modal lainnya."
+    ],
+    "callout": {
+      "title": "Analogi Pengelola Titipan Dana",
+      "body": "Memahami BlackRock dan Vanguard seperti membayangkan sebuah dompet bersama raksasa. Keduanya memegang kunci dompet dan menentukan alokasi belanja berdasarkan aturan yang disepakati, tetapi uang di dalamnya tetap milik jutaan pemilik modal individu.",
+      "limit": "Analogi ini terbatas karena dalam praktiknya pengelola dana juga memiliki hak suara atas kepemilikan saham yang dapat memengaruhi keputusan tata kelola korporasi."
+    },
+    "page2Label": "Skala dan Portofolio",
+    "page2Heading": "Skala Dana Kelolaan di Luar Bayangan Pasar",
+    "page2Paragraphs": [
+      "BlackRock mengukuhkan posisinya sebagai manajer aset terbesar di dunia dengan nilai dana yang dikelola (Assets Under Management atau AUM) melampaui angka 10 triliun dolar AS. Nilai ini lebih besar daripada Produk Domestik Bruto (PDB) hampir semua negara di dunia, kecuali Amerika Serikat dan Tiongkok.",
+      "Mengikuti tepat di belakangnya, Vanguard menempati urutan kedua dengan AUM berkisar antara 7 hingga 8 triliun dolar AS. Keberhasilan Vanguard terutama didorong oleh popularitas reksa dana indeks berbiaya rendah yang dipelopori oleh pendirinya, John Bogle, pada dekade 1970-an.",
+      "Besarnya AUM kedua lembaga ini membuat mereka menjadi pemegang saham signifikan di hampir setiap perusahaan publik utama yang terdaftar di indeks S&P 500, mulai dari sektor teknologi, energi, hingga kesehatan."
+    ],
+    "imageCaption": "Ilustrasi transaksi instrumen pasar modal dan alokasi dana investasi institusional global.",
+    "page3Label": "Fakta vs Spekulasi",
+    "page3Heading": "Apakah Manajer Aset Benar-Benar Mengontrol Dunia?",
+    "page3Paragraphs": [
+      "Kepemilikan saham yang meluas di berbagai korporasi global sering memicu asumsi bahwa BlackRock dan Vanguard memiliki kekuasaan mutlak untuk 'mengendalikan' perekonomian atau kebijakan politik dunia. Namun, klaim semacam itu bersifat hiperbolik dan tidak menggambarkan realitas operasional industri keuangan.",
+      "Pengaruh utama kedua manajer aset ini sebenarnya terletak pada hak suara (voting rights) dalam Rapat Umum Pemegang Saham (RUPS). Sebagai wakil dari jutaan pemilik dana, mereka dapat menentukan arah tata kelola korporasi, seperti pemilihan direksi atau kebijakan pemenuhan standar keberlanjutan.",
+      "Kendati demikian, terdapat batasan ketat dalam kekuasaan mereka. BlackRock dan Vanguard tidak memiliki aset tersebut secara pribadi; aset tersebut adalah milik nasabah. Jika kinerja investasi memburuk atau keputusan tata kelola tidak disukai, pemilik dana dapat menarik modal mereka kapan saja.",
+      "Tantangan nyata yang menjadi perhatian para ekonom bukanlah narasi konspirasi, melainkan isu konsentrasi kekuatan pasar (common ownership). Ketika dua atau tiga pengelola aset memegang porsi saham besar di perusahaan-perusahaan yang saling bersaing, timbul kekhawatiran akademis mengenai dampaknya terhadap iklim kompetisi bisnis."
+    ],
+    "diagramCaption": "Pemisahan Antara Fakta Keuangan Terverifikasi dan Narasi Spekulatif Publik",
+    "diagram": {
+      "type": "evidence",
+      "confirmedTitle": "Fakta Terverifikasi Industri",
+      "confirmed": [
+        "BlackRock mengelola AUM lebih dari $10 triliun secara konsisten",
+        "Vanguard menempati posisi kedua manajer aset terbesar di dunia",
+        "Keduanya memegang porsi saham signifikan di mayoritas emiten S&P 500"
+      ],
+      "debatedTitle": "Klaim Debat & Mispersepsi",
+      "debated": [
+        "Narasi bahwa lembaga ini 'mengontrol dan menguasai tatanan dunia'",
+        "Anggapan bahwa dana triliunan dolar adalah kekayaan pribadi perusahaan",
+        "Dampak pasti kepemilikan bersama (common ownership) terhadap persaingan usaha"
+      ]
+    },
+    "page4Label": "Implikasi Masa Depan",
+    "page4Heading": "Tantangan Tata Kelola Pasar Keuangan Modern",
+    "page4Paragraphs": [
+      "Perkembangan pesat investasi pasif dan dana indeks telah mengubah lanskap pasar modal modern secara permanen. Dominasi BlackRock dan Vanguard mencerminkan pergeseran preferensi investor global menuju produk keuangan yang efisien, transparan, dan terdiversifikasi.",
+      "Ke depan, regulator pasar keuangan internasional terus memantau transparansi pelaksanaan hak suara dan potensi risiko sistemik dari konsentrasi aset ini. Diskusi publik yang sehat perlu difokuskan pada pengawasan tata kelola institusional yang akuntabel, bukan pada spekulasi tanpa dasar."
+    ],
+    "references": [
+      {
+        "title": "Asset and Wealth Management Revolution 2023: The Investment Management Landscape",
+        "publisher": "PwC",
+        "year": "2023",
+        "url": "https://www.pwc.com/gx/en/industries/financial-services/asset-wealth-management/publications.html"
+      }
+    ],
+    "category": "Ekonomi",
+    "complexity": "ringan",
+    "status": "MIXED",
+    "statusLabel": "Informasi Campuran",
+    "topicScope": {
+      "core": [
+        "Perusahaan manajemen aset terbesar di dunia",
+        "Besaran dana kelolaan (AUM) BlackRock dan Vanguard"
+      ],
+      "supporting": [
+        "Dampak perusahaan investasi institusional terhadap pasar keuangan global"
+      ],
+      "excluded": [
+        "Teori konspirasi mengenai kendali politik dunia"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "BlackRock adalah perusahaan manajemen aset terbesar di dunia dengan dana kelolaan di atas 10 triliun dolar.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Data finansial publik menunjukkan BlackRock secara konsisten memegang posisi manajer aset terbesar di dunia dengan AUM melampaui $10 triliun."
+      },
+      {
+        "claim": "Vanguard berada di urutan kedua sebagai perusahaan manajemen aset terbesar di dunia.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Laporan industri dan data pasar finansial menempatkan Vanguard di posisi kedua terbesar di bawah BlackRock dalam hal total aset di bawah manajemen."
+      },
+      {
+        "claim": "Perusahaan-perusahaan manajemen aset ini 'mengontrol dunia'.",
+        "type": "INTERPRETATIVE",
+        "verdict": "DEBATED",
+        "reason": "Meskipun mengendalikan investasi dan kepemilikan saham di banyak perusahaan publik besar, istilah 'mengontrol dunia' bersifat hiperbolik dan sering diasosiasikan dengan narasi konspirasi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "pshryl02y30",
+        "title": "These are  the Companies who Control World! 💵🌍 - Trillions Under One Roof!",
+        "channel": "Gulbahar Technical",
+        "publishedAt": "2026-12-05T03:55:18Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-27",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "cara-menyusun-dokumen-prd-aplikasi-hrd-dan-mengolahnya-menggunakan-ai",
+    "title": "Cara Menyusun Dokumen PRD Aplikasi HRD dan Mengolahnya Menggunakan AI",
+    "summary": "Panduan terstruktur menyusun Dokumen Kebutuhan Produk (PRD) untuk sistem HRIS, dari modul absensi hingga rumus lembur standar, serta cara mentranslasikannya menjadi aplikasi fungsional menggunakan Opus 5.6.",
+    "keywords": [
+      "PRD",
+      "HRIS",
+      "Opus 5.6",
+      "Penggajian",
+      "Upah Lembur"
+    ],
+    "lead": "Penyusunan Dokumen Kebutuhan Produk (PRD) yang presisi merupakan fondasi utama sebelum memanfaatkan modul AI seperti Opus 5.6 untuk mengonversi spesifikasi bisnis menjadi aplikasi sistem informasi sumber daya manusia yang siap pakai.",
+    "page1Label": "Pengantar & Konsep Utama",
+    "page1Heading": "Pentingnya Spesifikasi Terstruktur dalam Pengembangan HRIS",
+    "page1Paragraphs": [
+      "Dalam lanskap pengembangan perangkat lunak modern, pengolahan data sumber daya manusia membutuhkan ketelitian tinggi. Perancangan aplikasi HRIS (Human Resource Information System) tidak lagi dimulai dari penulisan baris kode secara manual satu per satu, melainkan diawali oleh penyusunan Dokumen Kebutuhan Produk atau Product Requirements Document (PRD) yang rinci.",
+      "Kemajuan model bahasa besar seperti Opus 5.6 memungkinkan dokumen PRD mentah diolah secara otomatis menjadi kerangka antarmuka dan struktur aplikasi fungsional. Namun, keandalan hasil sintesis aplikasi ini sangat bergantung pada kelengkapan spesifikasi bisnis, alur kerja, dan formula matematis yang tertuang di dalam dokumen awal tersebut."
+    ],
+    "callout": {
+      "title": "Analogi: PRD sebagai Cetak Biru Arsitektur",
+      "body": "PRD berfungsi persis seperti cetak biru bangunan. Tanpa dimensi ruangan dan titik instalasi listrik yang jelas, kontraktor—atau dalam hal ini sistem AI—akan merekonstruksi tata letak berdasarkan asumsi acak.",
+      "limit": "Analogi ini terbatas karena cetak biru bangunan fisik bersifat pasif, sedangkan berkas PRD yang diproses Opus 5.6 secara aktif menghasilkan komponen antarmuka dan logika pemrograman yang dapat langsung dijalankan."
+    },
+    "page2Label": "Struktur & Fitur Utama PRD",
+    "page2Heading": "Komponen Wajib dan Formulasasi Logika Bisnis",
+    "page2Paragraphs": [
+      "Dokumen PRD untuk aplikasi HRD idealnya mencakup empat modul utama: manajemen absensi, pengajuan cuti, perhitungan lembur, dan rekapitulasi penggajian (payroll). Setiap modul harus mendefinisikan batasan masukan data, peran pengguna, serta hak akses antara karyawan biasa dan penyelia.",
+      "Pada modul penggajian dan lembur, presisi rumus adalah aspek kritis yang wajib dicantumkan secara eksplisit. Spesifikasi ketenagakerjaan di Indonesia umumnya menetapkan rumus upah lembur per jam berdasar pada pembagi 173, yaitu upah bulanan dibagi 173 jam kerja standar.",
+      "Dengan memasukkan aturan baku seperti pembagi 173 ini ke dalam PRD, pengembang memastikan bahwa sistem yang dibentuk oleh Opus 5.6 tidak melakukan deviasi saat meng kalkulasi hak finansial pekerja berdasarkan akumulasi jam kerja bulanan."
+    ],
+    "imageCaption": "Konektivitas antarmuka dan logika perhitungan gaji membutuhkan penetapan variabel spesifik di dalam PRD.",
+    "page3Label": "Alur Eksekusi & Integrasi AI",
+    "page3Heading": "Mengubah PRD Menjadi Kerangka Kode Fungsional",
+    "page3Paragraphs": [
+      "Proses transmisi dari teks spesifikasi menjadi kode aplikasi diawali dengan mengunggah berkas PRD terstruktur ke dalam lingkungan kerja Opus 5.6. Pemroses AI akan melakukan ekstraksi entitas untuk mengenali entitas pengguna, alur navigasi, dan batasan validasi.",
+      "Selanjutnya, Opus 5.6 memetakan modul absensi dan cuti menjadi komponen UI (User Interface) serta tabel basis data yang saling terhubung. Logika kondisional, seperti persetujuan berjenjang untuk cuti tahunan, dikonversi langsung menjadi fungsi logika di sisi server.",
+      "Pada tahap akhir pemrosesan, fungsi perhitungan lembur berbasis pembagi 173 diuji secara otomatis menggunakan skenario data simulasi. Hal ini memastikan bahwa integrasi antara komponen absensi dan modul penggajian berjalan secara presisi tanpa eror pembulatan."
+    ],
+    "diagramCaption": "Alur konversi dokumen spesifikasi PRD menjadi kerangka aplikasi HRD fungsional.",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penyusunan PRD",
+          "desc": "Menulis dokumen spesifikasi modul absensi, cuti, dan rumus lembur (pembagi 173)."
+        },
+        {
+          "title": "Pengunggahan Berkas",
+          "desc": "Memasukkan dokumen PRD ke dalam platform Opus 5.6 sebagai acuan arsitektur."
+        },
+        {
+          "title": "Sintesis Kode AI",
+          "desc": "Opus 5.6 menerjemahkan spesifikasi teks menjadi komponen UI dan logika back-end."
+        },
+        {
+          "title": "Validasi Logika",
+          "desc": "Menguji kesesuaian kalkulasi gaji dan alur persetujuan dengan aturan bisnis PRD."
+        }
+      ]
+    },
+    "page4Label": "Evaluasi & Praktik Terbaik",
+    "page4Heading": "Pengujian Logika dan Keamanan Data Sistem HRD",
+    "page4Paragraphs": [
+      "Meskipun alat seperti Opus 5.6 mampu mempercepat pembuatan prototipe aplikasi HRD hingga taraf fungsional, pengujian manual terhadap kasus-kasus khusus (edge cases) tetap wajib dilakukan. Kasus seperti pembulatan menit lembur atau pembatalan cuti secara mendadak memerlukan aturan tambahan yang harus diperbarui secara berkala pada dokumen PRD.",
+      "Selain itu, faktor tata kelola data pribadi karyawan harus menjadi prioritas. Memastikan bahwa dokumen PRD memuat spesifikasi enkripsi data dan kontrol akses berbasis peran (Role-Based Access Control) akan menjaga aplikasi HRD yang dihasilkan tetap aman dan patuh pada regulasi perlindungan data yang berlaku."
+    ],
+    "references": [
+      {
+        "title": "Software Engineering: A Practitioner's Approach (9th ed.)",
+        "publisher": "McGraw-Hill Education",
+        "year": "2019",
+        "url": "https://www.mheducation.com/highered/product/software-engineering-practitioner-s-approach-pressman-maxim/M9781259872976.html"
+      }
+    ],
+    "category": "Tutorial",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Penyusunan PRD aplikasi HRIS",
+        "Struktur dan bagian dalam PRD",
+        "Penerapan fungsi absensi, cuti, lembur, dan penggajian"
+      ],
+      "supporting": [
+        "Penggunaan perangkat Opus 5.6 untuk pembuatan aplikasi",
+        "Aturan tampilan dan formula perhitungan gaji"
+      ],
+      "excluded": [
+        "Pengembangan aplikasi kasir",
+        "Pengembangan aplikasi klinik",
+        "Pengembangan aplikasi bengkel"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Opus 5.6 dapat membuat aplikasi HRD berdasarkan file PRD yang diunduh.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Model bahasa AI modern mampu menerjemahkan dokumen Product Requirements Document (PRD) menjadi kerangka kode atau struktur aplikasi fungsional."
+      },
+      {
+        "claim": "Perhitungan lembur menggunakan rumus dasar upah dibagi 173.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Rumus pembagi 173 jam kerja per bulan merupakan standar umum yang sering digunakan dalam regulasi ketenagakerjaan di Indonesia untuk menghitung upah lembur per jam."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "rCdTIJFfskg",
+        "title": "Isi PRD aplikasi HRD, file dan kodenya gratis",
+        "channel": "Mohammad Jailani",
+        "publishedAt": "2026-12-26T14:54:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-27",
+    "updatedAt": "2026-12-27"
+  },
+  {
     "slug": "cara-satelit-mata-mata-memotret-objek-berukuran-sentimeter-dari-luar",
     "title": "Cara Satelit Mata-Mata Memotret Objek Berukuran Sentimeter dari Luar Angkasa",
     "summary": "Satelit pengintai di orbit rendah bumi sanggup menghasilkan citra tajam hingga skala sentimeter. Kombinasi optik adaptif dan sensor Time Delay Integration menjadi kunci penembus distorsi atmosfer dan kecepatan orbit.",

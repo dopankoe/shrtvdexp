@@ -28,5 +28,15 @@
     "attempts": 1,
     "lastError": "Gemini API (gemini-3.5-flash-lite) error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
     "lastAt": "2026-12-27T08:12:47.539Z"
+  },
+  "FlbAI5jwFSk": {
+    "attempts": 1,
+    "lastError": "Gemini API (gemini-3.5-flash-lite) error 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The caller does not have permission\",\n    \"status\": \"PERMISSION_DENIED\"\n  }\n}\n",
+    "lastAt": "2026-12-28T09:19:12.602Z"
+  },
+  "2lr1B-HwEnE": {
+    "attempts": 3,
+    "lastError": "SKIP: Video ini adalah meme hiburan mengenai humor pemrograman komputer dan tidak memiliki substansi atau klaim pengetahuan ilmiah yang dapat diverifikasi.",
+    "lastAt": "2026-12-28T09:19:29.896Z"
   }
 }

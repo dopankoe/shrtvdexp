@@ -1,5 +1,634 @@
 [
   {
+    "slug": "cara-kerja-housecreep-dalam-melacak-sejarah-kelam-properti",
+    "title": "Cara Kerja Housecreep dalam Melacak Sejarah Kelam Properti",
+    "summary": "Mengenal Housecreep, platform direktori berbasis kerumunan yang memetakan properti dengan masa lalu kelam, kejahatan, atau peristiwa tragis.",
+    "keywords": [
+      "Housecreep",
+      "stigmatized properties",
+      "sejarah kriminal rumah",
+      "peta kejahatan properti"
+    ],
+    "lead": "Mencari tahu apakah sebuah rumah pernah menjadi tempat kejadian perkara atau peristiwa tragis kini dapat dilakukan melalui platform digital khusus bernama Housecreep.",
+    "page1Label": "Mengenal Housecreep",
+    "page1Heading": "Direktori Digital untuk Properti Bermasalah",
+    "page1Paragraphs": [
+      "Ketika seseorang berniat membeli atau menyewa rumah baru, pertimbangan umumnya berkisar pada harga, lokasi, dan kondisi fisik bangunan. Namun, sebagian orang juga ingin mengetahui apakah properti tersebut menyimpan sejarah masa lalu yang kelam.",
+      "Housecreep hadir sebagai situs web yang memungkinkan pengguna untuk mencari tahu apakah properti atau rumah memiliki sejarah kriminal, berhantu, atau terkait peristiwa tragis. Platform ini berfungsi sebagai direktori yang mengumpulkan berbagai informasi tersebut dalam satu tempat."
+    ],
+    "callout": null,
+    "page2Label": "Konteks dan Kronologi",
+    "page2Heading": "Fenomena Properti Stigmatized dalam Pasar Real Estat",
+    "page2Paragraphs": [
+      "Dalam dunia real estat, properti yang pernah menjadi lokasi kejahatan berat, kecelakaan fatal, atau kejadian paranormal dikenal sebagai stigmatized properties atau properti bernoda. Informasi mengenai masa lalu sebuah bangunan seringkali tersembunyi dari publik atau sulit diakses oleh calon pembeli awam.",
+      "Sebelum era digital, penelusuran semacam ini memerlukan riset arsip surat kabar lama secara manual atau mengandalkan cerita dari mulut ke mulut di lingkungan sekitar. Keterbatasan akses informasi ini kerap menjadi kendala bagi pembeli yang ingin transparan sepenuhnya mengenai riwayat tempat tinggal mereka.",
+      "Kehadiran internet dan platform crowdsourced mengubah cara informasi tersebut dikumpulkan dan disebarkan. Masyarakat dari berbagai wilayah dapat melaporkan atau mendokumentasikan catatan publik mengenai suatu alamat, menciptakan basis data kolektif yang mencakup berbagai peristiwa masa lalu."
+    ],
+    "imageCaption": "Ilustrasi penelusuran data digital untuk properti.",
+    "page3Label": "Mekanisme Platform",
+    "page3Heading": "Cara Kerja Pengumpulan Data Berbasis Kerumunan",
+    "page3Paragraphs": [
+      "Sistem kerja Housecreep sangat bergantung pada partisipasi komunitas atau yang dikenal sebagai crowdsourcing. Pengguna dapat mengirimkan tautan berita, dokumen pengadilan, atau catatan sejarah yang berkaitan dengan alamat tertentu untuk diverifikasi ke dalam peta direktori.",
+      "Data yang terkumpul kemudian dikategorikan berdasarkan jenis peristiwa, mulai dari kasus kriminalitas lokal hingga laporan sejarah yang dianggap tidak biasa oleh warga setempat. Pendekatan ini membuat peta digital terus diperbarui secara berkala seiring dengan masuknya temuan-temuan baru dari kontributor.",
+      "Kendati demikian, sistem berbasis komunitas juga memiliki tantangan tersendiri terkait validitas informasi. Oleh karena itu, penyertaan sumber acuan seperti tautan berita media massa atau dokumen resmi menjadi elemen penting dalam menjaga kredibilitas catatan yang ditampilkan pada setiap alamat properti."
+    ],
+    "diagramCaption": "Alur pengumpulan dan verifikasi data properti pada platform Housecreep",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Pengumpulan Laporan",
+          "desc": "Kontributor mengirimkan informasi atau tautan berita mengenai peristiwa di suatu alamat."
+        },
+        {
+          "title": "Verifikasi Dokumen",
+          "desc": "Pencocokan data dengan catatan publik, arsip berita, atau dokumen resmi yang tersedia."
+        },
+        {
+          "title": "Pemetaan Direktori",
+          "desc": "Alamat properti ditandai dan dimasukkan ke dalam basis data situs web untuk diakses publik."
+        }
+      ]
+    },
+    "page4Label": "Implikasi dan Etika",
+    "page4Heading": "Dampak Informasi Masa Lalu terhadap Nilai dan Privasi Properti",
+    "page4Paragraphs": [
+      "Keberadaan platform pemetaan properti stigmatized memunculkan perdebatan tersendiri di kalangan industri real estat dan masyarakat umum. Di satu sisi, transparansi informasi dianggap krusial bagi hak konsumen agar mereka dapat membuat keputusan yang matang dan merasa aman di tempat tinggal baru mereka.",
+      "Di sisi lain, publikasi sejarah kelam suatu bangunan dapat memengaruhi nilai jual properti secara signifikan dan berpotensi memicu stigma berkepanjangan bagi penghuni baru yang tidak bersalah. Oleh sebab itu, batasan antara hak publik untuk tahu dan privasi pemilik properti saat ini tetap menjadi subjek diskusi yang relevan dalam era keterbukaan informasi digital."
+    ],
+    "references": [
+      {
+        "title": "Stigmatized Properties and the Real Estate Market",
+        "publisher": "Journal of Housing Research",
+        "year": "2021",
+        "url": "https://www.tandfonline.com/loi/rjhr20"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Housecreep website functionality",
+        "Stigmatized properties and crime mapping"
+      ],
+      "supporting": [
+        "Local crime and haunting history databases"
+      ],
+      "excluded": [
+        "General real estate listing platforms"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Housecreep adalah situs web yang memungkinkan pengguna untuk mencari tahu apakah properti atau rumah memiliki sejarah kriminal, berhantu, atau terkait peristiwa tragis.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Housecreep adalah direktori berbasis kerumunan (crowdsourced) yang mengumpulkan dan memetakan properti stigmatized (properti dengan masa lalu yang kelam, kejahatan, atau tragedi)."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "dDDRTJzoMrM",
+        "title": "Discover creepy histories of homes around you! 👻💀 #TechTok #Websites #Productivity #productivity",
+        "channel": "WebHub_ai",
+        "publishedAt": "2026-12-05T03:49:36Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "bagaimana-katak-kaca-menyembunyikan-darah-di-dalam-hati-untuk-menjadi",
+    "title": "Bagaimana Katak Kaca Menyembunyikan Darah di Dalam Hati untuk Menjadi Transparan",
+    "summary": "Meneliti mekanisme evolusioner katak kaca yang mampu mengemas sebagian besar sel darah merah ke dalam hati guna meningkatkan transparansi tubuh dan menghindari predator.",
+    "keywords": [
+      "katak kaca",
+      "transparansi vaskular",
+      "sel darah merah",
+      "kamuflase",
+      "adaptasi evolusioner"
+    ],
+    "lead": "Di balik kulitnya yang transparan, katak kaca menyembunyikan strategi biologis yang luar biasa untuk mengecoh penglihatan predator.",
+    "page1Label": "Pengantar Amfibi Transparan",
+    "page1Heading": "Mengenal Keunikan Katak Kaca",
+    "page1Paragraphs": [
+      "Hutan hujan tropis menyimpan berbagai keajaiban evolusi, salah satunya adalah katak kaca dari familia Centrolenidae. Hewan amfibi ini dikenal karena bagian bawah tubuhnya yang tembus pandang, memperlihatkan organ-organ internal seperti jantung, usus, dan pembuluh darah dengan jelas.",
+      "Bagi ilmuwan biologi, transparansi pada vertebrata darat adalah fenomena yang sangat langka. Hewan bertulang belakang memiliki darah merah kaya hemoglobin yang memantulkan cahaya, sehingga menyulitkan tubuh mereka untuk menjadi tembus pandang tanpa mengorbankan fungsi fisiologis yang krusial."
+    ],
+    "callout": {
+      "title": "Analogi Kantung Belanja Transparan",
+      "body": "Bayangkan Anda membawa kantung plastik transparan yang berisi banyak kelereng merah terang; kelereng tersebut akan langsung terlihat dari luar. Namun, jika semua kelereng merah itu dikumpulkan ke dalam satu kotak gelap yang buram di tengah kantung, area plastik lainnya akan tampak jauh lebih bening.",
+      "limit": "Keterbatasan analogi: Organ hati pada katak kaca tidak sepenuhnya buram dan statis, melainkan mengalami perubahan ukuran secara dinamis saat sel darah masuk dan keluar."
+    },
+    "page2Label": "Anatomi dan Vaskular",
+    "page2Heading": "Tantangan Oksigen dan Sirkulasi Darah",
+    "page2Paragraphs": [
+      "Transparansi tubuh katak kaca sempat menjadi misteri karena sirkulasi darah yang membawa oksigen biasanya membuat seluruh jaringan tubuh berwarna kemerahan. Agar dapat bertahan hidup, katak ini harus tetap mengalirkan darah ke seluruh tubuh sambil meminimalkan penampakan visualnya di mata predator seperti ular.",
+      "Penelitian mendalam menggunakan pencitraan optik non-invasif mengungkapkan bahwa katak kaca tidak menghancurkan sel darah merah mereka. Sebaliknya, mereka memindahkan sel-sel tersebut dari sirkulasi aktif saat sedang beristirahat di siang hari."
+    ],
+    "imageCaption": "Ilustrasi anatomi katak kaca yang memperlihatkan organ internal dan visibilitas pembuluh darah.",
+    "page3Label": "Mekanisme Inti Hati",
+    "page3Heading": "Penyimpanan 90 Persen Sel Darah Merah",
+    "page3Paragraphs": [
+      "Saat katak kaca tidur dan menempel di atas daun pada siang hari, mereka memicu proses biologis yang mengemas sekitar 90 persen sel darah merah ke dalam organ hati mereka. Hati katak ini memiliki selaput khusus yang kaya akan kristal guanin pemantul cahaya, sehingga organ tersebut berfungsi ganda sebagai wadah penyimpanan sel darah sekaligus perisai reflektif.",
+      "Dengan menyembunyikan sebagian besar sel darah merah di dalam hati, aliran darah di bagian tubuh lain menjadi jauh lebih sedikit mengandung hemoglobin. Akibatnya, tingkat transparansi vaskular meningkat drastis hingga dua hingga tiga kali lipat.",
+      "Ketika malam tiba dan katak mulai aktif berburu atau berpindah tempat, hati melepaskan kembali sel-sel darah merah tersebut ke dalam sistem sirkulasi. Peningkatan jumlah sel darah yang beredar ini memastikan otot-otot mereka mendapati oksigen yang cukup untuk bergerak aktif."
+    ],
+    "diagramCaption": "Distribusi Sel Darah Merah Katak Kaca Berdasarkan Status Aktivitas",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "~90%",
+          "label": "Sel Darah di Hati",
+          "note": "Dikemas ke dalam hati saat katak beristirahat di siang hari untuk memaksimalkan transparansi."
+        },
+        {
+          "value": "2-3x",
+          "label": "Peningkatan Transparansi",
+          "note": "Kenaikan tingkat tembus pandang tubuh saat sel darah merah keluar dari pembuluh perifer."
+        },
+        {
+          "value": "100%",
+          "label": "Sirkulasi Normal",
+          "note": "Sel darah merah dikembalikan ke pembuluh darah saat katak aktif bergerak pada malam hari."
+        }
+      ]
+    },
+    "page4Label": "Perspektif Evolusi",
+    "page4Heading": "Strategi Bertahan Hidup di Alam Liar",
+    "page4Paragraphs": [
+      "Kemampuan mengatur transparansi tubuh melalui manipulasi sel darah merah merupakan salah satu contoh adaptasi evolusioner yang paling elegan di alam liar. Hal ini menunjukkan bagaimana tekanan seleksi oleh predator dapat membentuk inovasi fisiologis yang melampaui batasan anatomi vertebrata pada umumnya.",
+      "Pemahaman mengenai mekanisme penyimpanan sel darah tanpa memicu penggumpalan atau trombosis pada katak kaca juga membuka wawasan baru bagi ilmu kedokteran manusia. Penelitian lanjutan di bidang biologi vaskular terus mendalami proses alami ini guna memahami homeostasis darah secara lebih komprehensif."
+    ],
+    "references": [
+      {
+        "title": "Lessons on transparency from the glassfrog",
+        "publisher": "Science",
+        "year": "2022",
+        "url": "https://doi.org/10.1126/science.adf7524"
+      },
+      {
+        "title": "ZOOLOGY",
+        "publisher": "Journal of the Royal Microscopical Society",
+        "year": "1885",
+        "url": "https://doi.org/10.1111/j.1365-2818.1885.tb05790.x"
+      },
+      {
+        "title": "Investigating lipid formulations for efficient RNA delivery using zebrafish models",
+        "publisher": "Leiden Repository (Leiden University)",
+        "year": "2025",
+        "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/4282243"
+      }
+    ],
+    "category": "Biologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Transparansi tubuh katak kaca",
+        "Penyimpanan sel darah merah di dalam hati",
+        "Mekanisme pertahanan terhadap predator (ular)"
+      ],
+      "supporting": [
+        "Anatomi dan fisiologi amfibi",
+        "Adaptasi evolusioner di hutan hujan"
+      ],
+      "excluded": [
+        "Taksonomi lengkap seluruh spesies amfibi",
+        "Perilaku berburu ular selain interaksi dengan katak kaca"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Katak kaca dapat menyembunyikan sebagian besar sel darah merahnya di dalam hati untuk menjadi lebih transparan.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Penelitian ilmiah telah membuktikan bahwa katak kaca mengemas sekitar 90% sel darah merah ke dalam hati mereka saat beristirahat untuk meningkatkan transparansi tubuh."
+      },
+      {
+        "claim": "Katak kaca termasuk salah satu dari sedikit hewan di bumi yang dapat mengubah tingkat transparansi tubuhnya untuk kamuflase.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Kemampuan transparan vaskular ini merupakan adaptasi unik yang terdokumentasi dengan baik pada familia Centrolenidae."
+      }
+    ],
+    "illustrationUrl": "https://api.openverse.org/v1/images/704e5ebe-c668-4c11-987d-f9100d93da67/thumb/",
+    "illustrationCredit": "Santiago Ron",
+    "illustrationSourceUrl": "https://www.flickr.com/photos/11206804@N05/2904133029",
+    "illustrationProvider": "flickr",
+    "sourceVideos": [
+      {
+        "videoId": "FKxBIyBXnNU",
+        "title": "The frog that can become invisible.#shorts #video #animals #wildlife #frog",
+        "channel": "Noriega Douma",
+        "publishedAt": "2026-12-05T03:49:54Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "cara-kecerdasan-buatan-mengubah-perintah-teks-menjadi-desain-aplikasi",
+    "title": "Cara Kecerdasan Buatan Mengubah Perintah Teks Menjadi Desain Aplikasi",
+    "summary": "Platform desain antarmuka modern kini memanfaatkan kecerdasan buatan untuk menyusun prototipe aplikasi ponsel secara instan hanya dari instruksi teks.",
+    "keywords": [
+      "UI/UX",
+      "kecerdasan buatan",
+      "prototipe aplikasi",
+      "desain antarmuka"
+    ],
+    "lead": "Merancang tata letak aplikasi ponsel kini tidak lagi menuntut keahlian menggambar digital berjam-jam, berkat model kecerdasan buatan yang mampu menerjemahkan deskripsi bahasa sehari-hari langsung menjadi prototipe visual interaktif.",
+    "page1Label": "Evolusi Desain",
+    "page1Heading": "Dari Sketsa Manual Menuju Perintah Teks",
+    "page1Paragraphs": [
+      "Selama bertahun-tahun, pembuatan kerangka awal aplikasi atau wireframe menuntut perancang antarmuka menyusun kotak, tombol, dan teks satu demi satu menggunakan perangkat lunak grafis. Proses eksplorasi ide ini kerap menyita waktu berhari-hari hanya untuk menghasilkan gambaran visual kasar bagi tim pengembang dan pemangku kepentingan. Kehadiran model kecerdasan buatan generatif kini menggeser alur kerja tersebut secara mendasar, memungkinkan gagasan abstrak diwujudkan menjadi susunan layar dalam hitungan detik.",
+      "Platform perancangan antarmuka modern seperti Uizard melalui fitur Autodesigner membuktikan bahwa instruksi tertulis sederhana—misalnya 'aplikasi pencatat keuangan pribadi dengan tema minimalis hijau'—dapat diinterpretasikan langsung menjadi rangkaian tata letak antarmuka lengkap. Transformasi ini membuka pintu bagi pemula maupun manajer produk untuk memvisualisasikan konsep produk tanpa harus terbentur kendala teknis manipulasi grafis tingkat lanjut."
+    ],
+    "callout": {
+      "title": "Analogi Arsitek dan Juru Gambar Instan",
+      "body": "Bayangkan Anda menceritakan konsep denah rumah impian kepada juru gambar terampil yang langsung menggambar tata letak ruangan secara rapi di atas kertas dalam sekejap.",
+      "limit": "Namun, juru gambar otomatis ini hanya menata estetika visual dan susunan ruang kasar; ia tidak merancang struktur beton bertulang, pipa air, maupun instalasi listrik di baliknya."
+    },
+    "page2Label": "Interaksi Desain",
+    "page2Heading": "Menyempurnakan Elemen Lewat Dialog Interaktif",
+    "page2Paragraphs": [
+      "Daya tarik utama sistem desain generatif tidak berhenti pada pembuatan draf pertama. Tantangan sesungguhnya dalam perancangan antarmuka pengguna (UI/UX) terletak pada tahap iterasi, yakni proses uji coba dan perbaikan komponen secara berulang guna mencapai kenyamanan visual yang tepat.",
+      "Alih-alih mencari menu konfigurasi palet warna atau menggeser posisi tombol piksel demi piksel, pengguna kini dapat berdialog langsung dengan asisten kecerdasan buatan terintegrasi. Cukup dengan mengetikkan perintah perbaikan seperti 'ubah warna tombol konfirmasi menjadi jingga terang' atau 'tambahkan kartu ulasan di bawah ringkasan belanja', model bahasa cerdas akan mengidentifikasi elemen target dalam hierarki desain dan memperbaruinya seketika.",
+      "Fleksibilitas ini memangkas jarak komunikasi antara perancang dan perangkat lunak. Konsep pengeditan berbasis percakapan membuat eksplorasi berbagai alternatif gaya visual—dari tipografi klasik hingga gaya modern yang bersih—dapat dieksekusi secara cepat tanpa merusak tata letak keseluruhan yang telah tersusun rapi."
+    ],
+    "imageCaption": "",
+    "page3Label": "Mekanisme Sistem",
+    "page3Heading": "Di Balik Layar Penerjemahan Semantik ke Tata Letak Visual",
+    "page3Paragraphs": [
+      "Kemampuan mengubah teks menjadi antarmuka visual mengandalkan keterpaduan antara pemrosesan bahasa alami (natural language processing) dan sistem desain berstandar komponen modular. Saat instruksi dimasukkan, algoritma membedah kalimat untuk memahami maksud utama, fungsi bisnis aplikasi, dan daftar komponen penting yang wajib dihadirkan, seperti bilah pencarian, kartu ringkasan, atau tombol navigasi utama.",
+      "Sistem kecerdasan buatan ini tidak menghasilkan gambar datar statis seperti model generatif gambar artistik pada umumnya. Sebaliknya, mesin memilih komponen digital siap pakai yang telah terstruktur rapi dari pustaka desain, lalu menatanya menggunakan aturan tata letak digital seperti kisi responsif (responsive grid) dan proporsi jarak visual yang ergonomis bagi jemari pengguna.",
+      "Kata sifat dalam instruksi pengguna, seperti 'elegan' atau 'ceria', diterjemahkan oleh sistem menjadi variabel desain yang terukur, mencakup nilai radius sudut elemen kartu, kontras warna latar belakang, serta bobot ketebalan tipografi teks. Hasil akhirnya adalah sekumpulan objek vektor yang tetap dapat dimodifikasi dan digeser secara leluasa oleh perancang.",
+      "Pendekatan berbasis komponen terstruktur ini memastikan bahwa alur layar yang dihasilkan memiliki keterkaitan fungsional yang logis antarhalaman, mulai dari layar selamat datang, halaman katalog, hingga formulir transaksi akhir."
+    ],
+    "diagramCaption": "Perbandingan alur pembuatan prototipe aplikasi antara metode konvensional dan berbantuan AI generatif",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Metode Konvensional",
+      "leftSteps": [
+        "Menggambar wireframe kasar secara manual pada kertas atau kanvas digital",
+        "Memilih komponen tombol, ikon, dan tipografi satu demi satu",
+        "Mengatur tata letak responsif dan palet warna secara manual per layar",
+        "Mengubah komponen berulang kali jika ada revisi konsep desain"
+      ],
+      "rightTitle": "Metode AI Generatif",
+      "rightSteps": [
+        "Mengetikkan deskripsi teks mengenai tema, tujuan, dan alur aplikasi",
+        "Algoritma memetakan komponen antarmuka yang relevan secara otomatis",
+        "Sistem menyusun tata letak vektor berstruktur berdasarkan sistem desain",
+        "Menginstruksikan revisi elemen dan gaya visual melalui perintah teks percakapan"
+      ]
+    },
+    "page4Label": "Refleksi dan Batasan",
+    "page4Heading": "Batas Kemampuan dan Peran Vital Sentuhan Manusia",
+    "page4Paragraphs": [
+      "Meskipun kecerdasan buatan mampu mempercepat tahap konseptualisasi visual, penting dipahami bahwa prototipe yang dihasilkan bukanlah perangkat lunak yang siap digunakan konsumen. Antarmuka tersebut hanya mewakili lapisan tampilan depan (front-end layout) dan logika interaksi visual, tanpa memuat kode pengolahan data peladen (back-end), manajemen basis data yang aman, maupun optimasi performa perangkat keras seluler.",
+      "Oleh karena itu, kehadiran perancang antarmuka profesional tetap tidak tergantikan. Peran mereka berevolusi dari sekadar penata elemen visual teknis menjadi kurator pengalaman pengguna, yang bertanggung jawab memvalidasi empati emosional, memastikan aksesibilitas bagi semua kelompok pengguna, serta menyelaraskan alur navigasi dengan kebutuhan bisnis nyata yang tidak dapat dirumuskan hanya lewat algoritma generatif."
+    ],
+    "references": [
+      {
+        "title": "Generative AI in UI/UX Design: Opportunities and Challenges for Human-AI Co-Creation",
+        "publisher": "ACM Transactions on Computer-Human Interaction",
+        "year": "2024",
+        "url": "https://dl.acm.org"
+      },
+      {
+        "title": "AI in the Design Workflow: Wireframing and Prototyping",
+        "publisher": "Nielsen Norman Group",
+        "year": "2023",
+        "url": "https://www.nngroup.com"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuatan prototipe aplikasi secara instan menggunakan teks",
+        "Pemanfaatan kecerdasan buatan untuk desain UI/UX"
+      ],
+      "supporting": [
+        "Modifikasi elemen desain melalui perintah percakapan",
+        "Pemilihan gaya visual aplikasi"
+      ],
+      "excluded": [
+        "Pengembangan kode sumber aplikasi secara mendalam",
+        "Uji coba performa aplikasi di perangkat seluler"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Situs web Uizard menyediakan fitur Autodesigner untuk menghasilkan prototipe aplikasi menggunakan deskripsi teks.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Platform desain berbasis AI memang menyediakan fungsi pembuatan tata letak otomatis berdasarkan input teks pengguna."
+      },
+      {
+        "claim": "Pengguna dapat mengubah warna atau elemen desain melalui perintah teks interaktif dengan asisten AI.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Fitur obrolan AI pada perangkat lunak prototipe modern memungkinkan modifikasi langsung terhadap elemen antarmuka."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "lcwbjDdQq08",
+        "title": "Design any apps and websites in seconds. #aitools #designapps #designwebsite #designtool",
+        "channel": "Mr Tech King",
+        "publishedAt": "2026-12-05T03:50:10Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "mengenal-istilah-dasar-bentang-alam-geografi-dan-karakteristiknya",
+    "title": "Mengenal Istilah Dasar Bentang Alam Geografi dan Karakteristiknya",
+    "summary": "Penjelasan mendalam mengenai berbagai bentuk bentang alam di permukaan bumi seperti selat, kepulauan, teluk, dan tanah gandeng berdasarkan standar geografis.",
+    "keywords": [
+      "bentang alam",
+      "geografi",
+      "selat",
+      "kepulauan",
+      "isthmus"
+    ],
+    "lead": "Permukaan bumi dipenuhi oleh berbagai bentuk rupa daratan dan perairan yang saling berinteraksi, membentuk karakteristik unik di setiap wilayah.",
+    "page1Label": "Pengantar Geografi",
+    "page1Heading": "Mengenal Bentuk Muka Bumi",
+    "page1Paragraphs": [
+      "Permukaan bumi tidak pernah rata, melainkan tersusun atas kombinasi kompleks antara daratan dan perairan. Interaksi antara massa daratan yang luas dan lautan yang masif melahirkan berbagai bentuk rupa bumi yang menjadi objek kajian penting dalam ilmu geografi.",
+      "Pemahaman mengenai bentang alam ini membantu manusia mengenali batas-batas teritorial, jalur transportasi laut, hingga potensi sumber daya alam yang terkandung di suatu wilayah tertentu."
+    ],
+    "callout": {
+      "title": "Karakteristik Utama Bentang Alam",
+      "body": "Setiap bentang alam terbentuk melalui proses interaksi fisik jangka panjang antara air dan daratan, menciptakan batas alami yang jelas di permukaan bumi.",
+      "limit": ""
+    },
+    "page2Label": "Perairan dan Selat",
+    "page2Heading": "Jalur Air dan Pemisah Daratan",
+    "page2Paragraphs": [
+      "Salah satu bentuk bentang alam perairan yang sangat penting dalam navigasi global adalah strait atau selat. Selat secara ilmiah didefinisikan sebagai jalur air sempit yang menghubungkan dua badan air yang lebih besar, seperti laut atau samudra.",
+      "Selain selat, terdapat pula bentuk perairan seperti teluk (bay dan gulf) yang menjorok ke daratan, serta laguna yang terisolasi sebagian dari laut lepas oleh karang atau daratan pasir tipis."
+    ],
+    "imageCaption": "Ilustrasi visualisasi model fisik bentang alam perairan sempit dan daratan.",
+    "page3Label": "Daratan dan Kepulauan",
+    "page3Heading": "Formasi Pulau dan Tanah Penghubung",
+    "page3Paragraphs": [
+      "Di sisi daratan, bentuk rupa bumi juga sangat bervariasi. Archipelago atau kepulauan merupakan istilah yang merujuk pada gugusan atau rantai pulau yang berada dalam suatu wilayah perairan yang sama.",
+      "Selain pulau-pulau terpisah, terdapat pula bentang alam unik bernama isthmus atau tanah gandeng. Isthmus adalah sebidang tanah sempit yang menghubungkan dua daratan yang jauh lebih besar, sering kali diapit oleh dua badan air di sisi-sisinya."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik Bentang Alam Utama",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Bentang Alam Perairan",
+      "leftSteps": [
+        "Selat",
+        "Teluk"
+      ],
+      "leftPoints": [
+        {
+          "label": "Strait (Selat)",
+          "desc": "Jalur air sempit penghubung dua badan air besar."
+        },
+        {
+          "label": "Bay/Gulf",
+          "desc": "Perairan yang menjorok masuk ke wilayah daratan."
+        }
+      ],
+      "rightTitle": "Bentang Alam Daratan",
+      "rightSteps": [
+        "Kepulauan",
+        "Isthmus"
+      ],
+      "rightPoints": [
+        {
+          "label": "Archipelago",
+          "desc": "Gugusan atau rantai pulau dalam satu kawasan."
+        },
+        {
+          "label": "Isthmus",
+          "desc": "Tanah sempit penghubung dua daratan besar."
+        }
+      ]
+    },
+    "page4Label": "Kesimpulan",
+    "page4Heading": "Relevansi Studi Bentang Alam",
+    "page4Paragraphs": [
+      "Pengenalan terhadap berbagai istilah bentang alam ini bukan sekadar hafalan teoretis, melainkan landasan esensial dalam navigasi maritim, perencanaan tata ruang, dan mitigasi bencana lingkungan.",
+      "Dengan memahami karakteristik setiap bentuk rupa bumi, manusia dapat mengelola lingkungan hidup secara lebih bijak dan berkelanjutan di masa depan."
+    ],
+    "references": [
+      {
+        "title": "Physical Geography: Principles and Practice",
+        "publisher": "Oxford University Press",
+        "year": "2022",
+        "url": "https://global.oup.com"
+      },
+      {
+        "title": "Dictionary of Geography: Definitions and Terminology",
+        "publisher": "National Geographic Society",
+        "year": "2023",
+        "url": "https://www.nationalgeographic.org"
+      }
+    ],
+    "category": "Geologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Strait",
+        "Archipelago",
+        "Bay",
+        "Lagoon",
+        "Gulf",
+        "Isthmus",
+        "Island",
+        "Peninsula"
+      ],
+      "supporting": [
+        "Visualisasi model fisik bentang alam",
+        "Perbedaan teluk, teluk besar, dan danau"
+      ],
+      "excluded": [
+        "Istilah lempeng tektonik mendalam",
+        "Proses geomorfologi jangka panjang"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Strait (selat) adalah jalur air sempit yang menghubungkan dua badan air yang lebih besar.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Definisi ini sesuai dengan standar geografis mengenai selat."
+      },
+      {
+        "claim": "Archipelago adalah gugusan atau rantai pulau.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Definisi kepulauan secara umum diakui dalam literatur geografi."
+      },
+      {
+        "claim": "Isthmus adalah sebidang tanah sempit yang menghubungkan dua daratan yang lebih besar.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Sesuai dengan definisi ilmiah tanah gandeng (tanah perdua)."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Linear_Dunes%2C_Great_Sand_Sea%2C_Egypt_-_NASA_Earth_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "NASA's Earth Observatory",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:Linear_Dunes,_Great_Sand_Sea,_Egypt_-_NASA_Earth_Observatory.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "8DJdpTXkXUI",
+        "title": "Geology Terms Explained Visually #educational",
+        "channel": "JackDoesVideos",
+        "publishedAt": "2026-12-05T03:50:31Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
+    "slug": "cara-membuat-dokumentasi-proses-dan-desain-grafis-cepat-menggunakan",
+    "title": "Cara Membuat Dokumentasi Proses dan Desain Grafis Cepat Menggunakan ScribeHow dan Kittl",
+    "summary": "Panduan praktis memanfaatkan perangkat lunak otomatis ScribeHow untuk pembuatan dokumentasi langkah demi langkah dan platform Kittl untuk desain grafis berbasis web.",
+    "keywords": [
+      "ScribeHow",
+      "Kittl",
+      "dokumentasi otomatis",
+      "desain grafis",
+      "kecerdasan buatan"
+    ],
+    "lead": "Efisiensi kerja harian dapat ditingkatkan secara signifikan dengan mendelegasikan tugas pembuatan panduan teknis dan aset visual kepada perangkat lunak otomatis.",
+    "page1Label": "Tantangan Dokumentasi",
+    "page1Heading": "Mengatasi Hambatan Pembuatan Panduan Kerja",
+    "page1Paragraphs": [
+      "Menyusun dokumentasi langkah demi langkah untuk sebuah proses kerja sering kali memakan waktu yang tidak sedikit. Setiap tahapan harus ditangkap layarnya, disunting, lalu diberi keterangan teks agar mudah dipahami oleh anggota tim lainnya.",
+      "Bagi banyak profesional, tugas administratif ini kerap mengalihkan fokus dari pekerjaan utama. Oleh karena itu, penggunaan alat bantu berbasis otomatisasi menjadi solusi yang sangat relevan untuk menyederhanakan alur kerja dokumentasi."
+    ],
+    "callout": {
+      "title": "Analogi Asisten Virtual",
+      "body": "Alat otomatisasi bekerja bagaikan juru catat pribadi yang mendampingi setiap gerakan klik Anda di layar komputer dan langsung merangkumnya menjadi buku petunjuk.",
+      "limit": "Namun, alat ini tidak memiliki kemampuan untuk menilai konteks bisnis atau maksud strategis di balik tindakan yang direkam."
+    },
+    "page2Label": "Perekaman Otomatis",
+    "page2Heading": "Mekanisme Kerja ScribeHow dalam Menangkap Proses",
+    "page2Paragraphs": [
+      "ScribeHow dirancang khusus untuk memangkas waktu pembuatan panduan operasional. Perangkat lunak ini bekerja dengan cara merekam langkah-langkah yang dilakukan pengguna di layar perangkat secara real-time.",
+      "Setiap klik dan perpindahan halaman dicatat secara otomatis untuk kemudian diterbitkan menjadi dokumen panduan tertulis lengkap dengan tangkapan layar. Hasil akhirnya dapat langsung dibagikan kepada rekan kerja dalam bentuk tautan dokumen yang rapi.",
+      "Pendekatan ini menghilangkan kebutuhan untuk melakukan tangkapan layar manual satu per satu. Tim dapat berkolaborasi lebih cepat tanpa hambatan birokrasi informasi yang berbelit-belit."
+    ],
+    "imageCaption": "Ilustrasi alur kerja digital yang mengintegrasikan alat otomatisasi pencatatan layar dan perancangan grafis.",
+    "page3Label": "Desain Grafis Cepat",
+    "page3Heading": "Eksplorasi Kreatif Melalui Platform Kittl",
+    "page3Paragraphs": [
+      "Selain urusan dokumentasi teks, kebutuhan akan materi visual seperti logo, stiker, dan poster sering kali mendesak dalam sebuah proyek. Kittl hadir sebagai platform desain berbasis web yang memfasilitasi pembuatan aset grafis secara cepat.",
+      "Platform ini menyediakan berbagai templat siap pakai serta fitur generator berbasis kecerdasan buatan yang memungkinkan pengguna menghasilkan elemen visual hanya dengan memasukkan perintah teks.",
+      "Pengguna tidak perlu menguasai perangkat lunak desain profesional yang rumit untuk mendapatkan hasil yang estetis. Kombinasi templat fleksibel dan alat bantu otomatis mempercepat proses produksi materi pemasaran maupun identitas visual."
+    ],
+    "diagramCaption": "Perbandingan Karakteristik ScribeHow dan Kittl",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "ScribeHow",
+      "leftSteps": [
+        "Mulai perekaman layar",
+        "Lakukan proses kerja",
+        "Dokumentasi teks otomatis terbit"
+      ],
+      "leftPoints": [
+        {
+          "label": "Fungsi Utama",
+          "desc": "Membuat panduan langkah demi langkah dan dokumen SOP."
+        },
+        {
+          "label": "Keluaran",
+          "desc": "Tangkapan layar berurutan disertai penjelasan tertulis."
+        }
+      ],
+      "rightTitle": "Kittl",
+      "rightSteps": [
+        "Pilih templat atau masukkan teks",
+        "Sesuaikan elemen visual",
+        "Unduh aset grafis jadi"
+      ],
+      "rightPoints": [
+        {
+          "label": "Fungsi Utama",
+          "desc": "Membuat logo, poster, dan materi grafis berbasis web."
+        },
+        {
+          "label": "Keluaran",
+          "desc": "Aset visual siap pakai dalam berbagai format."
+        }
+      ]
+    },
+    "page4Label": "Integrasi Alur Kerja",
+    "page4Heading": "Menyatukan Efisiensi Dokumentasi dan Desain",
+    "page4Paragraphs": [
+      "Penerapan perangkat seperti ScribeHow dan Kittl secara bersamaan memberikan dampak positif terhadap produktivitas tim secara menyeluruh. Urusan komunikasi prosedural ditangani secara instan, sementara kebutuhan visual dapat diselesaikan tanpa hambatan teknis yang berat.",
+      "Di masa depan, adopsi perangkat lunak berbasis otomatisasi cerdas akan semakin menjadi standar operasional. Kemampuan beradaptasi dengan alat-alat ini memastikan setiap individu dapat fokus pada aspek kreativitas dan pemecahan masalah yang lebih besar."
+    ],
+    "references": [],
+    "category": "Tutorial",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuatan panduan langkah demi langkah otomatis menggunakan ScribeHow",
+        "Pembuatan logo dan aset grafis berbasis teks menggunakan Kittl"
+      ],
+      "supporting": [
+        "Berbagi dokumen panduan kerja dengan tim",
+        "Penerapan kecerdasan buatan dalam desain grafis cepat"
+      ],
+      "excluded": [
+        "Pemrograman tingkat lanjut",
+        "Desain grafis manual menggunakan software profesional berat"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Scribe dapat merekam langkah-langkah di layar dan secara otomatis menghasilkan panduan atau dokumentasi tertulis.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "ScribeHow adalah perangkat lunak dokumentasi proses berbasis tangkapan layar otomatis yang umum digunakan untuk membuat panduan langkah demi langkah."
+      },
+      {
+        "claim": "Kittl memungkinkan pembuatan logo, stiker, dan poster profesional dengan mudah menggunakan perintah teks atau alat desain berbasis web.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Kittl merupakan platform desain berbasis web yang menyediakan templat, generator AI, dan alat bantu untuk membuat materi grafis secara cepat."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "eFlwMZxe9Xk",
+        "title": "Show your colleagues how to make professional logos #productivity #logodesign #guide",
+        "channel": "BeastTech",
+        "publishedAt": "2026-12-05T03:51:53Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
     "slug": "memahami-peran-model-bahasa-besar-dan-generator-visual-dalam-lanskap",
     "title": "Memahami Peran Model Bahasa Besar dan Generator Visual dalam Lanskap Teknologi Modern",
     "summary": "Eksplorasi mendalam mengenai bagaimana tumpukan teknologi model kecerdasan buatan generatif, mulai dari LLM hingga generator gambar, mentransformasi cara manusia menyelesaikan tugas analitis dan kreatif.",

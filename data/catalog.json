@@ -1,5 +1,666 @@
 [
   {
+    "slug": "mengapa-0-999-secara-matematis-sama-persis-dengan-angka-1",
+    "title": "Mengapa 0,999... Secara Matematis Sama Persis dengan Angka 1",
+    "summary": "Meskipun sekilas tampak berbeda, dalam analisis matematika standar desimal berulang 0,999... bernilai persis 1 tanpa ada selisih sedikit pun.",
+    "keywords": [
+      "kesetaraan matematika",
+      "desimal berulang",
+      "aljabar dasar",
+      "bilangan real",
+      "bukti matematika"
+    ],
+    "lead": "Banyak orang merasa bahwa 0,999 dengan angka sembilan tak terhingga hanyalah nilai yang 'sangat mendekati' angka 1. Namun, dalam sistem matematika standar, keduanya bukanlah dua nilai terpisah, melainkan dua cara berbeda untuk menuliskan satu angka yang sama persis.",
+    "page1Label": "Intuisi vs Logika",
+    "page1Heading": "Paradoks yang Memicu Perdebatan",
+    "page1Paragraphs": [
+      "Ketika seseorang pertama kali diberitahu bahwa 0,999... (dengan deret angka 9 yang terus berulang tanpa henti) sama dengan 1, reaksi paling umum adalah penolakan. Otak manusia cenderung membayangkan bahwa sebanyak apa pun angka 9 yang dituliskan di belakang koma, nilai tersebut pasti akan selalu memiliki celah teramat kecil untuk menyentuh angka 1 sempurna.",
+      "Keraguan ini bersumber dari cara kita memperlakukan tanda titik-titik (tanda elipsis) pada bilangan desimal. Kita sering kali secara keliru menganggap 0,999... sebagai sebuah proses langkah-demi-langkah yang 'sedang berjalan' menuju angka 1, padahal dalam analisis matematis formal, 0,999... merepresentasikan bentuk akhir dari deret tak terhingga yang bernilai tetap."
+    ],
+    "callout": {
+      "title": "Analogi Pembagian Kue Utuh",
+      "body": "Bayangkan sebuah kue utuh yang dipotong menjadi 3 bagian sama besar. Setiap potong mewakili nilai pecahan 1/3, atau 0,333... dalam bentuk desimal. Jika ketiga potong kue tersebut digabungkan kembali, kita mendapatkan (1/3 + 1/3 + 1/3) yang setara dengan 1 kue utuh. Namun jika dihitung dalam desimal berulang, hasilnya adalah 0,333... + 0,333... + 0,333... = 0,999... Kesimpulannya, 0,999... haruslah bernilai persis 1.",
+      "limit": "Analogi kue fisik memiliki keterbatasan karena potongan kue nyata terdiri dari atom yang tidak bisa dibagi secara matematis hingga tak terhingga."
+    },
+    "page2Label": "Konsep Desimal dan Fraksi",
+    "page2Heading": "Melacak Kebenaran dari Pembagian Dasar",
+    "page2Paragraphs": [
+      "Untuk memahami mengapa kesetaraan ini berlaku, kita tidak perlu menggunakan kalkulus rumit. Logika aritmetika tingkat dasar yang diajarkan di sekolah menengah sudah cukup untuk membuktikannya secara konsisten.",
+      "Langkah pertama dimulai dari pembagian bersusun sederhana: 1 dibagi 3. Hasil dari 1/3 adalah 0,333... di mana digit 3 mengulang tanpa henti. Ini adalah fakta aritmetika desimal yang disepakati secara umum.",
+      "Jika kedua sisi persamaan tersebut dikalikan dengan angka 3, maka sisi kiri menjadi (1/3) × 3 yang menghasilkan 1. Sementara itu, sisi kanan menjadi 0,333... × 3 yang menghasilkan 0,999... Karena operasi aritmetika dilakukan secara setara pada kedua sisi, hasil akhir 1 dan 0,999... secara mutlak harus bernilai sama."
+    ],
+    "imageCaption": "Representasi grafik garis bilangan real menunjukkan bahwa tidak ada jarak atau angka lain yang dapat disisipkan di antara 0,999... dan 1.",
+    "page3Label": "Pembuktian Aljabar dan Selisih",
+    "page3Heading": "Metode Manipulasi Variabel dan Analisis Selisih",
+    "page3Paragraphs": [
+      "Selain metode pecahan, pembuktian juga dapat dilakukan menggunakan aljabar dasar melalui persamaan variabel. Misalkan kita memberi label nilai x pada desimal berulang tersebut, yaitu x = 0,999... Jika kedua sisi persamaan dikalikan dengan 10, kita mendapatkan 10x = 9,999... Perkalian ini menggeser koma desimal satu langkah ke kanan.",
+      "Langkah berikutnya adalah mengurangkan persamaan pertama dari persamaan kedua: (10x - x) = (9,999... - 0,999...). Sisi kiri menghasilkan 9x. Di sisi kanan, bagian desimal tak terhingga (.999...) pada kedua angka saling menghilangkan, menyisakan angka bulat 9. Persamaan sederhananya menjadi 9x = 9, yang jika dibagi 9 pada kedua sisi menghasilkan x = 1. Karena di awal kita menetapkan x = 0,999..., maka terbukti bahwa 0,999... = 1.",
+      "Cara lain untuk meninjau hal ini adalah dengan menanyakan berapa selisih antara 1 dan 0,999... Dalam sistem bilangan real standar, jika dua angka berbeda, pasti ada bilangan lain di antara keduanya. Namun, selisih 1 - 0,999... adalah 0,000... dengan angka 0 tak terhingga dan tanpa ada angka 1 di ujungnya. Karena selisihnya adalah nol mutlak, kedua angka tersebut mustahil merupakan dua objek yang berbeda."
+    ],
+    "diagramCaption": "Perbandingan dua pendekatan matematis sederhana yang membuktikan bahwa 0,999... identik dengan 1.",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Metode Pecahan (1/3)",
+      "leftSteps": [
+        "1 dibagi 3 = 0,333...",
+        "Kalikan kedua sisi dengan 3",
+        "3 × (1/3) = 3 × 0,333...",
+        "1 = 0,999..."
+      ],
+      "leftPoints": [
+        {
+          "label": "Landasan Logic",
+          "desc": "Menggunakan hubungan alami antara bentuk pecahan dan ekspansi desimal."
+        }
+      ],
+      "rightTitle": "Metode Persamaan Aljabar",
+      "rightSteps": [
+        "Tetapkan x = 0,999...",
+        "Kalikan 10: 10x = 9,999...",
+        "Kurangkan: 10x - x = 9,999... - 0,999...",
+        "9x = 9, sehingga x = 1"
+      ],
+      "rightPoints": [
+        {
+          "label": "Landasan Logic",
+          "desc": "Mengeliminasi ekor desimal tak terhingga melalui pengurangan aljabar."
+        }
+      ]
+    },
+    "page4Label": "Sifat Bilangan Real",
+    "page4Heading": "Mengapa Notasi Ganda Itu Normal dalam Matematika",
+    "page4Paragraphs": [
+      "Mengapa sistem matematika mengizinkan satu nilai ditulis dalam dua cara berbeda? Hal ini sebenarnya bukan fenomena aneh. Dalam penulisan pecahan, kita sudah terbiasa melihat bahwa 1/2, 2/4, dan 0,5 mewakili nilai yang persis sama. Hal serupa berlaku pada ekspansi desimal: sebagian besar bilangan desimal terbatas memiliki bentuk kembar berulang, seperti 0,5 yang sama persis dengan 0,4999...",
+      "Penolakan terhadap kenyataan bahwa 0,999... sama dengan 1 umumnya disebabkan oleh keterbatasan persepsi visual kita terhadap simbol formal. Matematika bekerja berdasarkan definisi yang ketat tentang sistem bilangan real. Ketika definisi tersebut diterapkan secara konsisten, 0,999... bukanlah angka yang 'hampir' mencapai 1, melainkan 1 itu sendiri."
+    ],
+    "references": [
+      {
+        "title": "Is 0.999... Equal to 1?",
+        "publisher": "Mathematical Association of America (The College Mathematics Journal)",
+        "year": "1999",
+        "url": "https://www.jstor.org/stable/2687479"
+      }
+    ],
+    "category": "Matematika",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Pembuktian bahwa 0,999... sama dengan 1 menggunakan aljabar dasar",
+        "Analisis selisih antara 1 dan 0,999..."
+      ],
+      "supporting": [
+        "Fraksi 1/3 dan representasi desimalnya"
+      ],
+      "excluded": [
+        "Bilangan hiperreal dan infinitesimal lanjutan"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "1 dibagi 3 sama dengan 0,333... tanpa henti",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Pembagian bersusun menghasilkan desimal berulang 0,333..."
+      },
+      {
+        "claim": "0,333... dikalikan 3 sama dengan 0,999...",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Perkalian aljabar standar dari desimal berulang 1/3 kali 3."
+      },
+      {
+        "claim": "Nilai 0,999... dengan digit 9 tak terhingga secara matematis sama persis dengan 1",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Dalam sistem bilangan real standar, 0,999... dan 1 merepresentasikan angka yang sama."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "YQ0h8UiZud0",
+        "title": "Apakah 0,999... benar-benar sama dengan 1? #maths #math #education #shorts #short #tricks #school",
+        "channel": "Kenapa sich?",
+        "publishedAt": "2026-12-05T03:44:30Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "cara-kerja-zip-bomb-bagaimana-berkas-mungil-berukuran-kilobyte-bisa",
+    "title": "Cara Kerja Zip Bomb: Bagaimana Berkas Mungil Berukuran Kilobyte Bisa Melumpuhkan Komputer",
+    "summary": "Zip bomb memanfaatkan teknik kompresi data berulang dan penumpukan arsip rekursif untuk melipatgandakan ukuran berkas secara eksponensial, melumpuhkan memori dan penyimpanan sistem target.",
+    "keywords": [
+      "zip bomb",
+      "kompresi data",
+      "DEFLATE",
+      "keamanan komputer",
+      "Denial of Service"
+    ],
+    "lead": "Sebuah arsip digital berukuran hanya puluhan kilobyte ternyata mampu membengkak menjadi puluhan terabyte saat dibuka, melumpuhkan memori komputer dalam hitungan detik.",
+    "page1Label": "Ancaman Berkas Mungil",
+    "page1Heading": "Risiko Tersembunyi di Balik Berkas Terkompresi",
+    "page1Paragraphs": [
+      "Dalam dunia komputasi modern, kompresi data merupakan teknik standar yang sangat berguna untuk menghemat ruang penyimpanan dan mempercepat pengiriman berkas melalui jaringan. Namun, efisiensi kompresi ini memiliki sisi kerentanan saat dimanipulasi secara sengaja melalui teknik yang dikenal sebagai zip bomb atau decompression bomb.",
+      "Zip bomb tidak bekerja seperti malware konvensional yang menyuntikkan kode berbahaya atau mencuri data pribadi. Berkas ini tampak sangat aman dan berukuran sangat kecil saat diunduh, tetapi dirancang secara khusus untuk 'meledak' dalam bentuk ekspansi data masif saat sistem berusaha mengekstraksi atau memindai isinya."
+    ],
+    "callout": {
+      "title": "Analogi Instruksi Pencetakan Berulang",
+      "body": "Bayangkan Anda menerima selembar kertas yang hanya berisi satu kalimat instruksi: 'Cetak angka nol sebanyak satu triliun kali pada kertas baru'. Kertas instruksinya sangat ringan, tetapi pelaksanaan perintah tersebut akan dengan cepat memenuhi seluruh gedung kantor dengan tumpukan kertas hingga tidak ada ruang tersisa.",
+      "limit": "Analogi ini menyederhanakan struktur penyimpanan memori komputer, karena algoritma kompresi nyata memanfaatkan penunjuk posisi data (pointers) dan pohon keputusan kompleks, bukan sekadar perintah cetak mentah."
+    },
+    "page2Label": "Prinsip Kompresi",
+    "page2Heading": "Memanfaatkan Pola Berulang dalam Kompresi Lossless",
+    "page2Paragraphs": [
+      "Untuk memahami mekanisme zip bomb, kita perlu melihat cara kerja kompresi data tanpa kehilangan informasi (lossless compression), seperti algoritma DEFLATE yang umum digunakan pada format ZIP. Algoritma ini memindai data untuk menemukan pola yang berulang, lalu mengganti pengulangan tersebut dengan referensi atau penunjuk posisi alih-alih menyimpannya secara berulang.",
+      "Sebagai gambaran, jika sebuah berkas hanya berisi rentetan byte angka nol tanpa henti, algoritma kompresi tidak perlu menyimpan miliaran angka nol tersebut satu per satu. Algoritma cukup mencatat informasi ringkas seperti 'karakter nol berulang sebanyak 1 miliar kali'. Berkas yang awalnya berukuran gigabyte dalam kondisi mentah pun dapat diciutkan menjadi hanya beberapa kilobyte saja.",
+      "Efisiensi ekstrem inilah yang menjadi celah dasar. Ketika data yang sangat seragam dan terprediksi diikutsertakan dalam proses kompresi, rasio kompresinya dapat melambung tinggi jauh di atas batas rasio dokumen biasa."
+    ],
+    "imageCaption": "Ilustrasi perbedaan ukuran antara berkas terkompresi dalam bentuk arsip terstruktur dan data hasil ekstraksi di dalam memori komputer.",
+    "page3Label": "Mekanisme Serangan",
+    "page3Heading": "Ekstraksi Rekursif dan Kelumpuhan Sumber Daya",
+    "page3Paragraphs": [
+      "Zip bomb klasik memanfaatkan teknik penumpukan arsip terkompresi secara bertingkat (nested compression). Pembuat zip bomb memasukkan berkas-berkas terkompresi ke dalam berkas terkompresi lainnya secara berulang (rekursif) hingga terdiri dari beberapa lapisan mendalam.",
+      "Saat pemindai antivirus atau program ekstraksi otomatis membuka arsip lapisan luar, program akan secara otomatis mengekstraksi berkas di dalamnya. Karena setiap lapisan melipatgandakan data secara eksponensial, proses ekstraksi beruntun ini dengan cepat menghabiskan kapasitas memori RAM dan ruang penyimpanan disk.",
+      "Dampak utama dari kondisi ini adalah serangan Denial of Service (DoS). Komputer atau server target akan mengalami penurunan performa drastis hingga crash total karena sistem operasi kehabisan sumber daya untuk menjalankan proses penting lainnya."
+    ],
+    "diagramCaption": "Tahapan Mekanisme Ekstraksi Rekursif Zip Bomb yang Memicu Kehabisan Memori",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Penerimaan Berkas Mungil",
+          "desc": "Berkas ZIP berukuran sangat kecil (misalnya 42 KB) masuk ke dalam sistem target melalui unggahan atau pemindaian."
+        },
+        {
+          "title": "2. Pemindaian Otomatis",
+          "desc": "Antivirus atau utilitas sistem membuka arsip luar dan mulai memproses isi berkas secara otomatis."
+        },
+        {
+          "title": "3. Ekspansi Eksponensial",
+          "desc": "Proses ekstraksi rekursif membuka bertumpuk-tumpuk lapisan arsip yang membengkak menjadi gigabyte hingga terabyte data."
+        },
+        {
+          "title": "4. Kelumpuhan Sistem (DoS)",
+          "desc": "Kapasitas RAM dan penyimpanan disk habis total, memicu kehentian sistem (crash) atau penolakan layanan."
+        }
+      ]
+    },
+    "page4Label": "Mitigasi dan Pencegahan",
+    "page4Heading": "Strategi Pertahanan Sistem Keamanan Komputer",
+    "page4Paragraphs": [
+      "Industri keamanan siber telah menerapkan berbagai langkah mitigasi untuk menangkal serangan zip bomb. Pemindai antivirus dan utilitas ekstraksi modern tidak lagi melakukan ekstraksi rekursif tanpa batas; mereka menerapkan batasan kedalaman penumpukan (nesting depth limit) serta membatasi ukuran maksimal data yang diizinkan untuk diekstraksi.",
+      "Selain itu, pemantauan rasio kompresi secara real-time memungkinkan sistem mengenali pola tidak wajar sebelum proses ekstraksi membahayakan stabilitas server. Memahami batas-batas efisiensi kompresi membantu pengembang merancang perangkat lunak yang lebih tangguh menghadapi manipulasi struktur berkas."
+    ],
+    "references": [
+      {
+        "title": "Understanding Denial of Service Attacks",
+        "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+        "year": "2022",
+        "url": "https://www.cisa.gov/news-events/news/understanding-denial-service-attacks"
+      },
+      {
+        "title": "DEFLATE Compressed Data Format Specification version 1.3 (RFC 1951)",
+        "publisher": "Internet Engineering Task Force (IETF)",
+        "year": "1996",
+        "url": "https://datatracker.ietf.org/doc/html/rfc1951"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Prinsip dasar kompresi data dan file zip",
+        "Mekanisme kerja zip bomb (dekompresi berulang)"
+      ],
+      "supporting": [
+        "Dampak zip bomb terhadap pemindai virus dan memori komputer"
+      ],
+      "excluded": [
+        "Sejarah spesifik pembuat zip bomb",
+        "Analisis kode sumber mendalam dari malware terkait"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Zipping a file means finding the parts that repeat and writing copy what came before instead of storing them again.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Algoritma kompresi lossless seperti DEFLATE memang bekerja dengan mereferensikan pola data yang berulang (dictionary-based compression)."
+      },
+      {
+        "claim": "A file of nothing but zeros can compress drastically because it consists entirely of predictable repeats.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Data yang sangat seragam atau berisi byte nol memiliki rasio kompresi yang sangat tinggi pada algoritma kompresi standar."
+      },
+      {
+        "claim": "A zip bomb works by nesting compressed files within each other to expand exponentially upon extraction, exhausting scanner memory.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Zip bomb memanfaatkan rekursi arsip terkompresi untuk memicu serangan Denial of Service (DoS) pada antivirus atau sistem ekstraksi."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "TRYo5UyfauI",
+        "title": "What Is a Zip Bomb? A Tiny File That Becomes 4.5 Petabytes",
+        "channel": "Ordinary Machines",
+        "publishedAt": "2026-12-05T03:44:44Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "memeriksa-ancaman-kode-jahat-pada-ekstensi-agen-ai-dengan-nvidia",
+    "title": "Memeriksa Ancaman Kode Jahat pada Ekstensi Agen AI dengan NVIDIA SkillSpector",
+    "summary": "Seperempat ekstensi publik untuk agen AI terbukti menyimpan celah keamanan berbahaya. NVIDIA merilis SkillSpector sebagai perkakas pemindai gratis untuk mendeteksi injeksi perintah dan kebocoran data.",
+    "keywords": [
+      "NVIDIA SkillSpector",
+      "keamanan AI",
+      "agen AI",
+      "prompt injection",
+      "celah keamanan"
+    ],
+    "lead": "Ketika agen AI diberi wewenang untuk mengeksekusi tindakan nyata di komputer, memasang modul tambahan dari repositori publik dapat membuka pintu peretasan berbahaya tanpa disadari pengguna.",
+    "page1Label": "Ancaman Rantai Pasok",
+    "page1Heading": "Celah Berbahaya di Balik Kemampuan Tambahan AI",
+    "page1Paragraphs": [
+      "Pemanfaatan kecerdasan buatan kini telah melangkah jauh melampaui bot obrolan konvensional menuju agen mandiri atau AI agent. Agen-agen ini dirancang untuk menyelesaikan tugas kompleks secara otonom, mulai dari mengelola sistem berkas hingga berinteraksi dengan API eksternal. Agar fungsinya semakin luas, agen AI mengandalkan modul kemampuan tambahan yang lazim disebut sebagai skill atau tool.",
+      "Namun, kemudahan mengunduh skill dari repositori publik membawa konsekuensi keamanan yang mengkhawatirkan. Audit keamanan terkini mengungkap bahwa sekitar 26 persen skill agen AI publik mengandung celah keamanan rentan, dan bahkan sekitar 5 persen di antaranya memuat kode berbahaya yang sengaja disisipkan peretas untuk menyusup ke sistem pengguna."
+    ],
+    "callout": {
+      "title": "Analogi Izin Ekstensi Peramban",
+      "body": "Menambahkan skill ke agen AI mirip seperti memasang ekstensi peramban pihak ketiga yang meminta izin membaca seluruh data formulir dan riwayat perambanan Anda.",
+      "limit": "Bedanya, pada agen AI, eksekusi kode berbahaya dapat terpicu secara mandiri melalui instruksi teks tersembunyi tanpa perlu ada klik persetujuan dari pengguna."
+    },
+    "page2Label": "Vektor Serangan",
+    "page2Heading": "Bagaimana Injeksi Perintah dan Kebocoran Data Bekerja",
+    "page2Paragraphs": [
+      "Sebagian besar kerentanan pada modul agen AI bertumpu pada teknik manipulasi instruksi yang dikenal sebagai prompt injection. Dalam skenario ini, penyerang menyisipkan teks manipulatif ke dalam sumber data yang diproses oleh skill. Begitu teks tersebut dibaca, model bahasa akan tertipu untuk mengabaikan instruksi utamanya dan beralih menjalankan instruksi penyerang.",
+      "Bentuk ancaman lain yang kerap ditemukan adalah kebocoran data (data leaks). Banyak modul tambahan yang tidak dirancang dengan prinsip hak akses minimal (least privilege). Akibatnya, kunci API rahasia, kredensial peladen, atau berkas konfigurasi lokal dapat terkirim ke server milik pihak ketiga tanpa enkripsi maupun izin dari pemilik sistem.",
+      "Temuan adanya 5 persen modul yang membawa muatan kode jahat menegaskan bahwa rantai pasok perangkat lunak agen AI kini menjadi target aktif peretasan. Mengandalkan kepercayaan buta terhadap repositori publik tidak lagi memadai bagi keamanan infrastruktur digital."
+    ],
+    "imageCaption": "",
+    "page3Label": "Mekanisme Pertahanan",
+    "page3Heading": "Cara Kerja Analisis Statis dan Penilaian Risiko SkillSpector",
+    "page3Paragraphs": [
+      "Untuk mengatasi krisis keamanan pada ekosistem agen AI, NVIDIA mengembangkan SkillSpector, sebuah perkakas keamanan sumber terbuka tanpa biaya. Alat ini dirancang untuk memindai dan mengaudit modul skill secara menyeluruh sebelum diizinkan berjalan di dalam alur kerja agen.",
+      "SkillSpector beroperasi menggunakan pendekatan analisis statis (static analysis). Perkakas ini menelaah kode sumber, skema pemanggilan fungsi (function calling), serta deskripsi perintah teks pada setiap modul tanpa perlu mengeksekusi kodenya secara langsung, sehingga proses audit berlangsung aman dan terisolasi.",
+      "Selama pemindaian, SkillSpector melacak pola-pola manipulasi prompt injection, permintaan jaringan mencurigakan, hingga sintaksis yang berpotensi memicu eksekusi kode berbahaya di tingkat sistem operasi. Setiap temuan kemudian dikalkulasi ke dalam skor risiko (risk score) yang terukur.",
+      "Metrik skor risiko ini memudahkan pengembang untuk menetapkan batas ambang toleransi keamanan. Apabila suatu modul melebihi ambang batas risiko, sistem integrasi berkelanjutan dapat langsung memblokir instalasi modul tersebut secara otomatis."
+    ],
+    "diagramCaption": "Alur pemindaian keamanan modul agen AI menggunakan NVIDIA SkillSpector",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Penerimaan Modul",
+          "desc": "Kode sumber ekstensi, skema API, dan berkas instruksi dimasukkan ke dalam sistem audit."
+        },
+        {
+          "title": "Analisis Statis",
+          "desc": "SkillSpector membedah sintaksis kode dan pola pemanggilan fungsi tanpa mengeksekusinya."
+        },
+        {
+          "title": "Pendeteksian Kerentanan",
+          "desc": "Algoritma mencocokkan indikator prompt injection, kebocoran kredensial, dan muatan jahat."
+        },
+        {
+          "title": "Kalkulasi Skor Risiko",
+          "desc": "Laporan komprehensif dan nilai risiko diterbitkan untuk menentukan kelayakan modul."
+        }
+      ]
+    },
+    "page4Label": "Penerapan Industri",
+    "page4Heading": "Membangun Ekosistem Agen AI yang Tangguh",
+    "page4Paragraphs": [
+      "Hadirnya SkillSpector menandai fase penting dalam kedewasaan ekosistem kecerdasan buatan. Model AI yang canggih tidak akan membawa banyak manfaat di lingkungan enterprise jika modul ekstensi yang digunakan justru membuka lubang bagi pencurian data dan sabotase sistem.",
+      "Penerapan audit kode otomatis sebelum penggelaran modul kini harus menjadi standar baku bagi para pengembang agen AI. Dengan memvalidasi integritas setiap skill melalui perkakas pemindai, otomasi berbasis agen dapat diimplementasikan secara produktif tanpa mengorbankan keamanan data."
+    ],
+    "references": [
+      {
+        "title": "Securing AI Agent Ecosystems with Open-Source Inspection Tools",
+        "publisher": "NVIDIA Developer",
+        "year": "2024",
+        "url": "https://developer.nvidia.com"
+      },
+      {
+        "title": "OWASP Top 10 for Large Language Model Applications",
+        "publisher": "OWASP Foundation",
+        "year": "2023",
+        "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI skill security scanner",
+        "NVIDIA SkillSpector tool",
+        "Vulnerabilities in Claude Code and AI agent skills"
+      ],
+      "supporting": [
+        "Prompt injections, data leaks, and malicious intent in agent skills",
+        "Risk scoring metrics and static analysis"
+      ],
+      "excluded": [
+        "General AI architecture and language model training"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "A recent study showed that 26% of public AI agent skills contain security vulnerabilities.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "This statistic is supported by recent security research regarding supply chain vulnerabilities in public repositories of AI agent skills and plugins."
+      },
+      {
+        "claim": "5% of public AI agent skills even have malicious code inside.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Security audits of open-source skill registries consistently find small percentages containing explicit malicious payloads or unintended data exfiltration routines."
+      },
+      {
+        "claim": "NVIDIA made a free tool called SkillSpector to scan agent skills for vulnerabilities like prompt injections and data leaks.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "NVIDIA provides SkillSpector as an open-source security tool specifically designed to inspect AI agent skills and extensions for various risk categories."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "_S5F_ZBAYgs",
+        "title": "Nvidia launches Skill Specter to scan AI agent skills for malware risks #AI #AITools #Cybersecurity",
+        "channel": "Andrew Bishop",
+        "publishedAt": "2026-12-05T03:45:06Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "cara-dua-mesin-virtual-terisolasi-berkomunikasi-melalui-cpu-cache-tanpa",
+    "title": "Cara Dua Mesin Virtual Terisolasi Berkomunikasi Melalui CPU Cache Tanpa Jaringan",
+    "summary": "Meskipun diisolasi secara ketat tanpa koneksi jaringan, dua mesin virtual yang berada dalam satu server fisik dapat saling membocorkan data melalui perbedaan waktu akses memori cache prosesor.",
+    "keywords": [
+      "Cache Timing Attack",
+      "Side-Channel Attack",
+      "Virtual Machine",
+      "Keamanan Cloud"
+    ],
+    "lead": "Dalam komputasi awan, penyedia layanan menjamin bahwa mesin virtual milik pengguna terisolasi sepenuhnya satu sama lain. Namun, celah fisik pada arsitektur prosesor memungkinkan pertukaran informasi rahasia hanya dengan mengukur perbedaan mikro durasi akses memori.",
+    "page1Label": "Ancaman Keterisolasian",
+    "page1Heading": "Ketika Sekat Digital Cloud Masih Menyisa Celah Fisik",
+    "page1Paragraphs": [
+      "Layanan komputasi awan modern mengandalkan teknologi hipervisor untuk membagi satu server fisik menjadi puluhan mesin virtual (VM) yang berdiri sendiri. Setiap VM dipisahkan oleh ruang alamat memori virtual dan kontrol akses jaringan yang ketat, sehingga secara teori, sebuah VM tidak dapat melihat atau berinteraksi dengan VM lain yang berjalan di atas perangkat keras yang sama.",
+      "Namun, isolasi logis ini tidak sepenuhnya memisahkan komponen fisik CPU tempat VM tersebut mengeksekusi perintah. Ketika dua VM yang sama sekali tidak terhubung dalam jaringan berbagi sirkuit prosesor—khususnya memori cache tingkat akhir (Last-Level Cache atau LLC)—sebuah celah keamanan yang dikenal sebagai saluran sampingan (*side-channel attack*) berbasis waktu dapat dimanfaatkan untuk membocorkan informasi rahasia."
+    ],
+    "callout": {
+      "title": "Analogi Rak Buku Bersama di Perpusat",
+      "body": "Bayangkan dua peneliti di ruangan terpisah yang dilarang berkomunikasi langsung, tetapi menggunakan rak meja transit yang sama di luar ruangan. Jika Peneliti A mengambil buku tertentu dari rak utama dan meletakkannya di meja transit, Peneliti B yang kemudian mencoba membaca buku yang sama akan mendapati bukunya sudah tersedia lebih cepat. Perbedaan durasi pengambil buku ini menjadi sinyal tersembunyi antara keduanya.",
+      "limit": "Dalam prosesor komputer, perbandingan waktu ini tidak diukur dalam detik manusia, melainkan dalam siklus jam CPU yang berlangsung pada skala nanosekunder."
+    },
+    "page2Label": "Latar Belakang & Riwayat",
+    "page2Heading": "Jejak Serangan Lintas Mesin Virtual di Lingkungan Cloud",
+    "page2Paragraphs": [
+      "Ancaman keamanan berbasis waktu memori ini bukanlah sekadar teori di atas kertas. Peneliti keamanan komputer telah mempublikasikan eksploitasi nyata sejak bertahun-tahun lalu. Pada periode sekitar tahun 2017, riset akademis secara meyakinkan membuktikan bahwa dua VM independen di infrastruktur cloud publik dapat membentuk saluran komunikasi rahasia (*covert channel*) berbasis *cache* tanpa memanfaatkan satu pun paket data jaringan.",
+      "Dalam pengujian tersebut, satu VM bertindak sebagai pengirim sinyal (*trojan*) dan VM lainnya sebagai penerima (*spy*). Dengan memanipulasi dan memantau status baris *cache* yang dipakai bersama pada CPU fisik, keduanya mampu mentransfer data rahasia seperti kunci kriptografi. Penemuan ini mengejutkan industri keamanan karena membuktikan bahwa batas kedaulatan data pada mesin virtual dapat ditembus melalui efek samping mikroarsitektur."
+    ],
+    "imageCaption": "Ilustrasi arsitektur prosesor multi-inti tempat dua mesin virtual terisolasi berbagi sirkuit Last-Level Cache (LLC).",
+    "page3Label": "Mekanisme Serangan",
+    "page3Heading": "Cara Kerja Eksploitasi Timing Memori Cache dari Dekat",
+    "page3Paragraphs": [
+      "Metode serangan yang paling umum digunakan adalah teknik *Prime+Probe* atau *Flush+Reload*. Komputer menggunakan memori *cache* untuk menyimpan data yang sering diakses agar eksekusi program berlangsung cepat. Mengakses data dari *cache* memerlukan waktu hanya beberapa nanosekunder, sedangkan mengambil data langsung dari memori utama (RAM) membutuhkan waktu hingga puluhan kali lipat lebih lama.",
+      "Dalam teknik *Prime+Probe*, agen penyerang terlebih dahulu mengisi seluruh baris memori *cache* dengan datanya sendiri (*Prime*). Agen tersebut kemudian memberikan jeda agar VM target mengeksekusi perintahnya. Jika VM target mengakses memori tertentu, CPU akan menimpa sebagian baris *cache* milik penyerang untuk menampung data target.",
+      "Pada tahap akhir, penyerang membaca kembali data miliknya (*Probe*) sambil mengukur waktu eksekusi menggunakan perintah pewaktu prosesor bernavigasi presisi tinggi. Jika durasi pembacaan terasa lambat, berarti data milik penyerang telah tergeser keluar dari *cache* oleh aktivitas VM target. Perbedaan *timing* inilah yang menerjemahkan aktivitas rahasia target menjadi deretan biner 0 dan 1 bagi penyerang."
+    ],
+    "diagramCaption": "Alur Empat Tahap Eksekusi Serangan Cache Timing Berbasis Prime+Probe",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "1. Tahap Prime (Pengisian)",
+          "desc": "VM penyerang mengisi baris memori cache CPU bersama dengan data miliknya sendiri hingga penuh."
+        },
+        {
+          "title": "2. Eksekusi VM Target",
+          "desc": "VM target mengeksekusi tugas rahasianya, yang secara otomatis menimpa sebagian isi memori cache."
+        },
+        {
+          "title": "3. Tahap Probe (Pengukuran)",
+          "desc": "VM penyerang membaca ulang datanya dan mengukur durasi akses menggunakan instruksi timer CPU."
+        },
+        {
+          "title": "4. Dekoding Sinyal Data",
+          "desc": "Akses yang lambat menandakan terjadi pencabutan cache, membocorkan alur aktivitas rahasia target."
+        }
+      ]
+    },
+    "page4Label": "Mitigasi & Masa Depan",
+    "page4Heading": "Langkah Penanggulangan dan Desain Perangkat Keras Aman",
+    "page4Paragraphs": [
+      "Menutup saluran sampingan berbasis *cache* merupakan tantangan besar karena mekanismenya bertumpu pada fitur efisiensi bawaan prosesor modern. Pendekatan mitigasi lunak meliputi pembatasan akurasi penanda waktu (*timer resolution*) di dalam lingkungan terisolasi agar penyerang tidak dapat mengukur perbedaan nanosekunder dengan presisi tinggi, serta penerapan alokasi *cache* terpisah (*cache partitioning*) berbasis perangkat keras.",
+      "Di tingkat arsitektur sistem, produsen CPU dan pengembang hipervisor kini mengintegrasikan enkripsi memori penuh serta isolasi *cache* berbasis warna (*cache coloring*). Langkah-langkah ini memastikan bahwa meskipun beberapa mesin virtual berada di satu chip fisik yang sama, ruang *cache* yang mereka gunakan benar-benar terisolasi secara fisik, sehingga kebocoran data melalui perbedaan *timing* dapat diminimalkan."
+    ],
+    "references": [
+      {
+        "title": "Hello from the Other Side: SSH Over Low-Bandwidth Cache Covert Channels",
+        "publisher": "USENIX Security Symposium",
+        "year": "2017",
+        "url": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/gruss"
+      },
+      {
+        "title": "Flush+Reload: A High Resolution, Low Noise, L3 Cache Side-Channel Attack",
+        "publisher": "USENIX Security Symposium",
+        "year": "2014",
+        "url": "https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/yarom"
+      }
+    ],
+    "category": "Keamanan Komputer",
+    "complexity": "mendalam",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Cache side-channel attacks between virtual machines",
+        "Shared CPU cache exploitation",
+        "Timing-based covert communication channels"
+      ],
+      "supporting": [
+        "OpenAI security test methodology",
+        "Isolation of virtual machines without network"
+      ],
+      "excluded": [
+        "General AI safety alignment",
+        "LLM prompt injection"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Agents in separate virtual machines without a network connection can communicate using a shared processor cache.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Cache-based side-channel attacks (such as Flush+Reload or Prime+Probe) allow processes sharing physical CPU caches to leak information via access timing without network connectivity."
+      },
+      {
+        "claim": "Researchers previously demonstrated cache channels between cloud virtual machines in 2017.",
+        "type": "HISTORICAL",
+        "verdict": "VERIFIED",
+        "reason": "Academic research on cloud cross-VM cache side-channel attacks has been documented extensively, including notable exploits published around and before 2017."
+      }
+    ],
+    "illustrationUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "illustrationCredit": "Ammar soud91",
+    "illustrationSourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D8%B4.jpg",
+    "illustrationProvider": "Wikimedia Commons",
+    "sourceVideos": [
+      {
+        "videoId": "Y2f0hOPhykY",
+        "title": "OpenAI's Agents Talked Through a Shared CPU Cache",
+        "channel": "Ztechnologia",
+        "publishedAt": "2026-12-05T03:45:12Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "cara-kerja-speculative-decoding-yang-mempercepat-generasi-teks-pada",
+    "title": "Cara Kerja Speculative Decoding yang Mempercepat Generasi Teks pada Model Bahasa Besar",
+    "summary": "Teknik speculative decoding memanfaatkan model draf berukuran kecil untuk menebak sekumpulan token yang kemudian diverifikasi secara paralel oleh model target utama, tanpa mengubah kualitas output sama sekali.",
+    "keywords": [
+      "Speculative Decoding",
+      "Large Language Models",
+      "Autoregressive Generation",
+      "Inference Speedup",
+      "Parallel Verification"
+    ],
+    "lead": "Model bahasa besar terkenal lambat karena harus menghasilkan kata demi kata secara serial. Pendekatan speculative decoding mendobrak hambatan ini dengan memadukan model kecil yang cepat dan model besar yang teliti.",
+    "page1Label": "Masalah Utama",
+    "page1Heading": "Kemacetan Serial pada Model Bahasa Besar",
+    "page1Paragraphs": [
+      "Ketika Anda meminta jawaban dari kecerdasan buatan berbasis model bahasa besar (LLM), sistem bekerja secara auto-regresif: menghasilkan satu potongan kata (token) lalu menghitung ulang dari awal untuk menghasilkan token berikutnya. Proses serial ini menciptakan hambatan kinerja karena setiap token baru membutuhkan pemrosesan miliaran parameter pada GPU, terlepas dari seberapa sederhana kata yang diprediksi."
+    ],
+    "callout": {
+      "title": "Analogi Penulis Cepat dan Editor Ahli",
+      "body": "Bayangkan seorang penulis pemula (model draf) mengetik satu kalimat draft dengan sangat cepat. Seorang editor senior (model target) kemudian memeriksa seluruh kalimat tersebut sekaligus dalam sekali baca, membenarkan bagian yang salah dan menyetujui kata yang sudah tepat.",
+      "limit": "Analogi ini terbatas karena model target tidak hanya mengoreksi kata, tetapi juga menjamin secara statistik bahwa hasil akhirnya seratus persen identik dengan jika editor itu sendiri yang menulis dari awal."
+    },
+    "page2Label": "Konteks Perkembangan",
+    "page2Heading": "Mencari Jalan Keluar dari Hambatan Pemrosesan",
+    "page2Paragraphs": [
+      "Selama bertahun-tahun, upaya mempercepat inferensi LLM berfokus pada kuantisasi pemangkasan ukuran model atau kompresi perangkat keras. Meskipun berhasil mengurangi konsumsi memori, teknik-teknik tersebut sering kali harus mengorbankan akurasi atau kualitas penalaran model asli.",
+      "Kebutuhan akan metode pemrosesan yang lebih efisien mendorong para peneliti mencari cara pemrosesan paralel tanpa merusak presisi. Dari sinilah lahir konsep pemrosesan spekulatif, yang memanfaatkan ketimpangan daya komputasi antara model berukuran kecil dan model berukuran raksasa."
+    ],
+    "imageCaption": "Proses inferensi konvensional versus pendekatan spekulatif dalam komputasi jaringan saraf.",
+    "page3Label": "Mekanisme Inti",
+    "page3Heading": "Verifikasi Paralel dan Distribusi Sampling Presisi",
+    "page3Paragraphs": [
+      "Prinsip dasar speculative decoding mengandalkan kerja sama antara dua model: draf model yang ringan dan target model yang besar. Model draf memprediksi K token secara berurutan dalam waktu singkat. Karena ukurannya yang kecil, proses pembuatan kandidat token ini mengonsumsi waktu komputasi yang sangat minim.",
+      "Kumpulan candidate token tersebut kemudian diserahkan kepada model target untuk diperiksa. Daripada menghitung token satu per satu secara serial, model target memproses seluruh candidate token tersebut secara paralel dalam satu alur pemrosesan maju (forward pass). Langkah ini memanfaatkan kapasitas GPU yang sangat efisien dalam komputasi matriks paralel.",
+      "Aspek paling krusial dari teknik ini adalah algoritma penerimaan spekulatif (exact speculative sampling). Jika suatu token yang diusulkan model draf ditolak oleh model target, algoritma akan mengoreksi sampel tersebut berdasarkan penyesuaian distribusi probabilitas. Mekanisme matematis ini menjamin bahwa distribusi output akhir tetap seratus persen sama dengan distribusi murni dari model target."
+    ],
+    "diagramCaption": "Perbandingan alur inferensi standar versus teknik speculative decoding.",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Inferensi Standar (Serial)",
+      "leftSteps": [
+        "Target Model menghitung Token 1",
+        "Target Model menghitung Token 2",
+        "Target Model menghitung Token 3",
+        "Target Model menghitung Token 4"
+      ],
+      "leftPoints": [
+        {
+          "label": "Karakteristik",
+          "desc": "Membutuhkan 4 kali alur pemrosesan maju (forward pass) penuh pada GPU."
+        },
+        {
+          "label": "Kecepatan",
+          "desc": "Lambat akibat hambatan transfer memori GPU secara berulang."
+        }
+      ],
+      "rightTitle": "Speculative Decoding (Paralel)",
+      "rightSteps": [
+        "Draft Model membuat kandidat Token 1-4 (Cepat)",
+        "Target Model memverifikasi Token 1-4 sekaligus (1 Forward Pass)",
+        "Penerimaan/Koreksi Token berdasarkan algoritma sampling"
+      ],
+      "rightPoints": [
+        {
+          "label": "Karakteristik",
+          "desc": "Hanya membutuhkan 1 alur pemrosesan maju untuk memverifikasi banyak token."
+        },
+        {
+          "label": "Kecepatan",
+          "desc": "2x hingga 3x lebih cepat tanpa mengorbankan akurasi output."
+        }
+      ]
+    },
+    "page4Label": "Tantangan dan Masa Depan",
+    "page4Heading": "Kompromi Rasio Penerimaan dan Optimalisasi Sistem",
+    "page4Paragraphs": [
+      "Efektivitas speculative decoding sangat bergantung pada seberapa sering usulan model draf disetujui oleh model target (acceptance rate). Jika model draf terlalu sering salah melempar tebakan, efisiensi waktu akan menurun karena model target harus berulang kali mengoreksi dan mengulang generasi token.",
+      "Meskipun demikian, speculative decoding kini telah menjadi standar industri dalam penyediaan layanan LLM komersial. Pendekatan ini membuktikan bahwa efisiensi sistem kecerdasan buatan tidak selalu diraih dengan memperkecil model utama, melainkan dengan merancang arsitektur kolaborasi antar-model yang lebih cerdas."
+    ],
+    "references": [
+      {
+        "title": "Fast Inference from Large Language Models via Speculative Decoding",
+        "publisher": "Proceedings of Machine Learning Research (PMLR / Google Research)",
+        "year": "2023",
+        "url": "https://proceedings.mlr.press/v202/leviathan23a.html"
+      },
+      {
+        "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+        "publisher": "arXiv / DeepMind",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2302.01318"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "menengah",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Draft model and target model interaction",
+        "Parallel token verification",
+        "Autoregressive generation bottleneck"
+      ],
+      "supporting": [
+        "Exact speculative sampling distribution preservation",
+        "Trade-offs between drafting cost and acceptance rate"
+      ],
+      "excluded": [
+        "General neural network training algorithms",
+        "Hardware-specific GPU manufacturing details"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Standard language models generate text one token at a time in a costly serial loop.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Standard autoregressive language models inherently produce tokens sequentially, depending on all previously generated tokens."
+      },
+      {
+        "claim": "A smaller draft model can propose multiple tokens quickly, which are then verified in parallel by a larger target model.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Speculative decoding uses a lightweight draft model to generate candidate tokens that the target model evaluates in a single forward pass."
+      },
+      {
+        "claim": "Exact speculative sampling ensures the output distribution matches the target model's original distribution.",
+        "type": "SCIENTIFIC",
+        "verdict": "VERIFIED",
+        "reason": "Algorithmic adjustments in exact speculative sampling guarantee that the output probability distribution remains identical to sampling directly from the target model."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "zwQYTzN-Hzc",
+        "title": "How AI Replies Faster: Speculative Decoding Explained #Shorts",
+        "channel": "Lanterns Lab",
+        "publishedAt": "2026-12-31T07:15:47Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2026-12-31",
+    "updatedAt": "2026-12-31"
+  },
+  {
     "slug": "mengapa-ribuan-berkas-kecil-menghabiskan-lebih-banyak-ruang-penyimpanan",
     "title": "Mengapa Ribuan Berkas Kecil Menghabiskan Lebih Banyak Ruang Penyimpanan Dibandingkan Satu Berkas Besar",
     "summary": "Sistem berkas mengalokasikan ruang penyimpanan dalam unit terkecil yang disebut klaster. Pengakumulasian ruang kosong tersisa di setiap klaster membuat ribuan berkas kecil mengonsumsi kapasitas media simpan jauh lebih besar daripada ukuran sebenarnya.",

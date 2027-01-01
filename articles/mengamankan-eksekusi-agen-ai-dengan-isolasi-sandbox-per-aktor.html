@@ -171,6 +171,13 @@
           <strong>Every AI agent gets its own sandbox | Agent Substrate #Shorts</strong>
           <span>Dmytro Rashko &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=buikpfnGExU&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/buikpfnGExU/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>AI Agent Sandboxes Explained | Google vs AWS vs Microsoft vs OpenAI | Rakesh Gohel</strong>
+          <span>Rakesh Gohel &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -188,6 +195,7 @@
         <p>Untuk memastikan isolasi tingkat tinggi, setiap aktor di dalam *agent substrate* tidak dieksekusi secara langsung di atas kernel sistem operasi host. Sistem menerapkan isolasi *sandbox* per aktor menggunakan teknologi seperti gVisor atau *microVM* (mesin virtual berukuran mikro).</p>
 <p>gVisor bekerja dengan cara memotong dan mengambil alih panggilan sistem (*system call*) dari aplikasi, lalu memprosesnya di dalam ruang pengguna (*user space*). Hal ini mencegah kode agen berinteraksi langsung dengan kernel fisik server. Sementara itu, *microVM* memberikan isolasi tingkat perangkat keras yang sangat ringan dengan waktu penyalaan milidetik.</p>
 <p>Kombinasi teknologi ini menjamin bahwa meskipun kode yang dijalankan oleh agen mengalami *exploit* atau mencoba melakukan eskalasi hak akses (*privilege escalation*), ancaman tersebut tetap terkurung sepenuhnya di dalam batas *sandbox* aktor yang bersangkutan.</p>
+<p>Untuk mengatasi kelemahan kernel bersama, Google menerapkan GKE Sandbox yang ditenagai oleh gVisor. Teknologi ini menempatkan sebuah kernel perantara mandiri di ruang pengguna (user-space) bernama Sentry, yang bertindak mencegat dan menyaring seluruh panggilan sistem (system calls) dari aplikasi sehingga kode agen AI tidak pernah berbicara langsung dengan kernel induk.</p>
         <figure class="diagram-box"><div class="diagram-title">Hierarki arsitektur penyekatan dari tingkat orkestrasi hingga ruang isolasi aktor.</div><div class="vis-layers">
         <div class="vis-layer vis-tier-1">
           <div class="vis-layer-tag">Aktor &amp; Kode Agen AI</div>
@@ -219,7 +227,11 @@
           <li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Setiap aktor dalam agent substrate dijalankan dalam sandbox terisolasi menggunakan gvisor atau microVM.</strong><p>Pendekatan ini standar dalam arsitektur isolasi beban kerja multi-tenant atau agen tak tepercaya untuk mencegah eskalasi hak istimewa.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>Worker pod bertanggung jawab menghosting beberapa aktor sekaligus dalam batas kapasitas worker.</strong><p>Model worker pool dengan batas kapasitas merupakan pola umum dalam orkestrasi kontainer dan aktor.</p></div></li><li><span class="mini-badge badge-ok">Terverifikasi</span><div><strong>SandboxConfig bertindak sebagai custom resource definition (CRD) tingkat kluster untuk menentukan versi runtime.</strong><p>Penggunaan CRD untuk konfigurasi kustom di Kubernetes adalah praktik standar pendefinisian objek deklaratif.</p></div></li>
         </ul>
       </div>
-        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://gvisor.dev/docs/" target="_blank" rel="noopener noreferrer">gVisor: Container Runtime Sandbox</a> <span class="ref-meta">(Google Open Source, 2023)</span></li></ul></footer>
+        <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://gvisor.dev/docs/" target="_blank" rel="noopener noreferrer">gVisor: Container Runtime Sandbox</a> <span class="ref-meta">(Google Open Source, 2023)</span></li>
+<li><a href="https://doi.org/10.5281/zenodo.23589575" target="_blank" rel="noopener noreferrer">Autonomous AI Agent Security Beyond Sandboxing: Protected Execution-Finality, Independent Validation, Micro-VM Isolation and Hardware-Enforced Control</a> <span class="ref-meta">(Zenodo (CERN European Organization for Nuclear Research), 2026)</span></li>
+<li><a href="https://doi.org/10.1109/icccbda69573.2026.11676509" target="_blank" rel="noopener noreferrer">A Secure Mechanism for Nested GPU Containers in AI Developer Sandboxes</a> <span class="ref-meta">(International Conference on Cloud Computing and Big Data Analytics (ICCCBDA), 2026)</span></li>
+<li><a href="https://doi.org/10.5281/zenodo.20535685" target="_blank" rel="noopener noreferrer">SECURING AUTONOMOUS AI AGENTS: DISTRIBUTED, SANDBOXED EXECUTION ENVIRONMENTS VIA WEBASSEMBLY AND KUBERNETES</a> <span class="ref-meta">(International Journal of Engineering Technology Research &amp; Management, 2026)</span></li>
+<li><a href="https://doi.org/10.5281/zenodo.20776024" target="_blank" rel="noopener noreferrer">WASM Sandbox Execution for Untrusted Tools in AI Agent Environments — API Gateway, AI Routing, Distributed Systems, Sovereign AI, and Post-Cloud Architecture (Api-Oss-Fixed)</a> <span class="ref-meta">(Open Science Framework, 2026)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

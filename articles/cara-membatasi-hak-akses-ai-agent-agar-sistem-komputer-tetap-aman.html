@@ -171,6 +171,13 @@
           <strong>AI agent and MCP security explained in one diagram (tokens + approvals)</strong>
           <span>Luong Dinh | Horus AI &middot; Buka di Playlist</span>
         </span>
+      </a> 
+      <a href="https://www.youtube.com/watch?v=byBGAAGhplU&list=PLX-eSdZPidM4" target="_blank" rel="noopener noreferrer" class="src-vid-card">
+        <img src="https://i.ytimg.com/vi/byBGAAGhplU/mqdefault.jpg" alt="" class="src-vid-thumb">
+        <span class="src-vid-info">
+          <strong>Sandbox workspace AI Agent</strong>
+          <span>cim_labs &middot; Buka di Playlist</span>
+        </span>
       </a></div>
         <div class="page-footer"><span>Halaman 1 dari 4</span><button class="turn-hint" type="button" data-goto="2">Lanjut ke Halaman 2 &rarr;</button></div>
       </section>
@@ -188,6 +195,7 @@
         <p>Dalam arsitektur Model Context Protocol (MCP), setiap kali agen AI ingin menjalankan tugas, agen harus meminta token dengan batasan audiens (audience claim atau aud) yang spesifik dari server otorisasi. Saat agen mengirimkan permintaan ke MCP server target, server tersebut akan memvalidasi klaim aud ini secara ketat. Jika token yang ditunjukkan dirancang untuk server lain atau memiliki cakupan yang tidak sesuai, MCP server akan serta-merta menolak permintaan tersebut.</p>
 <p>Selain validasi token yang ketat, sistem keamanan agen modern menerapkan proteksi berlapis melalui konsep pengawasan manusia (human-in-the-loop). Panggilan antarmuka pemrograman aplikasi (API) berisiko tinggi—seperti menghapus basis data, mengubah konfigurasi jaringan, atau mengirim data keluar—tidak boleh dieksekusi secara otomatis oleh agen. Sistem mewajibkan adanya konfirmasi manual dari pengguna manusia sebelum tindakan tersebut dijalankan.</p>
 <p>Dengan mengombinasikan token bertingkat berdurasi singkat dan persetujuan manusia pada aksi krusial, batas otorisasi agen tetap terjaga. Bahkan jika peretas berhasil mengendalikan logika berpikir agen melalui peretasan teks input, tindakan destruktif permanen tetap dapat dicegah sebelum berdampak pada sistem utama.</p>
+<p>Solusi utama untuk mengamankan eksekusi AI agent adalah teknologi sandbox. Lingkungan terisolasi ini membatasi ruang gerak proses perangkat lunak agar hanya beroperasi di dalam direktori kerja (workspace) tertentu. Berkas sensitif seperti direktori utama sistem (home directory) tetap terisolasi dan tidak dapat tersentuh oleh agen.</p>
         <figure class="diagram-box"><div class="diagram-title">Tahapan otorisasi aman pada agen AI menggunakan token sempit dan konfirmasi manual.</div><div class="vis-flow">
         <div class="vis-flow-item">
           <div class="vis-flow-rail">
@@ -245,7 +253,11 @@
         <footer class="refs"><h3>Sumber Referensi Kredibel</h3><ul><li><a href="https://doi.org/10.2139/ssrn.6219602" target="_blank" rel="noopener noreferrer">The Authorization Boundary: Why MCP and AI Gateways Are Necessary—But Not Sufficient—for Regulated Agentic AI</a> <span class="ref-meta">(SSRN Electronic Journal, 2026)</span></li>
 <li><a href="https://doi.org/10.36227/techrxiv.174952577.74018032/v1" target="_blank" rel="noopener noreferrer">OAuth Is Not Enough Authorization Challenges for Autonomous AI Agents</a> <span class="ref-meta">(TechRxiv, 2025)</span></li>
 <li><a href="https://doi.org/10.48550/arxiv.2603.17170" target="_blank" rel="noopener noreferrer">Beyond OAuth: Task-Scoped Authorization for AI Agents via Natural Language Slices</a> <span class="ref-meta">(arXiv, 2026)</span></li>
-<li><a href="https://doi.org/10.32628/cseit2612335" target="_blank" rel="noopener noreferrer">Zero-Trust Identity for Autonomous AI Agents: Unifying SPIFFE, OAuth 2.1 with PKCE, OIDC, and OPA in Multi-Agent Architectures</a> <span class="ref-meta">(International Journal of Scientific Research in Computer Science Engineering and Information Technology, 2026)</span></li></ul></footer>
+<li><a href="https://doi.org/10.32628/cseit2612335" target="_blank" rel="noopener noreferrer">Zero-Trust Identity for Autonomous AI Agents: Unifying SPIFFE, OAuth 2.1 with PKCE, OIDC, and OPA in Multi-Agent Architectures</a> <span class="ref-meta">(International Journal of Scientific Research in Computer Science Engineering and Information Technology, 2026)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2504.11703" target="_blank" rel="noopener noreferrer">Progent: Securing AI Agents with Privilege Control</a> <span class="ref-meta">(arXiv, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2612.38059" target="_blank" rel="noopener noreferrer">AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows</a> <span class="ref-meta">(arXiv, 2026)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2512.12806" target="_blank" rel="noopener noreferrer">Fault-Tolerant Sandboxing for AI Coding Agents: A Transactional Approach to Safe Autonomous Execution</a> <span class="ref-meta">(arXiv, 2025)</span></li>
+<li><a href="https://doi.org/10.48550/arxiv.2610.03153" target="_blank" rel="noopener noreferrer">EvoRiskBench: An Evolving Benchmark for Runtime Security Risks in Workspace Agents</a> <span class="ref-meta">(arXiv, 2026)</span></li></ul></footer>
         <div class="page-footer"><button class="turn-hint" type="button" data-goto="3">&larr; Kembali ke Halaman 3</button><span>Halaman 4 dari 4</span></div>
       </section></div>
   </main>

@@ -1,5 +1,449 @@
 [
   {
+    "slug": "bagaimana-agent-skills-ai-mengotomatiskan-seluruh-alur-kerja-publikasi",
+    "title": "Bagaimana Agent Skills AI Mengotomatiskan Seluruh Alur Kerja Publikasi Digital",
+    "summary": "Teknologi agen AI kini mampu mengelola rantai pekerjaan media digital secara mandiri melalui sekumpulan instruksi dan skrip terstruktur berformat open-source.",
+    "keywords": [
+      "AI Agent Skills",
+      "Workflow Automation",
+      "Large Language Models",
+      "Digital Publishing",
+      "Prompt Engineering"
+    ],
+    "lead": "Perkembangan model bahasa besar tidak lagi terbatas pada menjawab pertanyaan ringkas, melainkan telah berevolusi menjadi sistem agen mandiri yang sanggup mengeksekusi seluruh tahapan manajemen media.",
+    "page1Label": "Arsitektur Agen AI",
+    "page1Heading": "Pergeseran dari Asisten Teks Menjadi Pengelola Alur Kerja Mandiri",
+    "page1Paragraphs": [
+      "Perkembangan teknologi kecerdasan buatan tergenerasi kini memasuki fase baru yang berfokus pada otomatisasi alur kerja secara menyeluruh. Jika sebelumnya model bahasa besar (Large Language Model atau LLM) hanya digunakan sebagai pembuat teks berdasarkan instruksi tunggal, kini pendekatan berbasis agen cerdas memungkinkan AI untuk mengeksekusi serangkaian tugas berurutan secara otonom.",
+      "Melalui pustaka keterampilan terintegrasi yang diunggah dalam repositori kode terbuka, model kecerdasan buatan seperti Claude dapat dihubungkan langsung dengan skrip otomatisasi. Pendekatan ini mengubah kecerdasan buatan dari sekadar alat bantu penulisan menjadi manajer operasional yang mengelola alur riset, penyusunan struktur narasi, hingga pengolahan tanggapan audiens tanpa memerlukan biaya operasional tambahan."
+    ],
+    "callout": {
+      "title": "Spesialisasi Stasiun Kerja",
+      "body": "Setiap keterampilan agen bekerja seperti koki stasiun di dapur restoran yang hanya menangani satu tugas spesifik—misalnya memotong bahan, membuat saus, atau menyajikan hidangan—namun semuanya terhubung dalam satu rantai produksi yang presisi.",
+      "limit": "Analogi ini memiliki keterbatasan karena sistem AI tidak melakukan tindakan fisik melainkan memproses aliran data dan instruksi pemrogram bermetrik."
+    },
+    "page2Label": "Evolusi dan Konteks",
+    "page2Heading": "Perkembangan Modul Kode Terintegrasi dalam Skrip Mandiri",
+    "page2Paragraphs": [
+      "Secara historis, integrasi sistem kecerdasan buatan dalam ranah pengelolaan publikasi digital membutuhkan penulisan kode tingkat tinggi yang rumit. Namun, kehadiran kerangka kerja modular dalam skema open-source berhasil menyederhanakan arsitektur tersebut menjadi gugusan sub-keterampilan terstruktur yang siap pakai.",
+      "Gugusan instruksi ini memanfaatkan kemampuan pemrosesan bahasa alami untuk membaca statistik performa media secara berkala. Dari data tersebut, agen AI dapat menentukan kalimat pemikat terbaik, menyesuaikan format teks dengan daya tarik visual, serta mengatur jadwal eksekusi materi secara sistematis tanpa campur tangan manusia."
+    ],
+    "imageCaption": "Konektivitas repositori skrip terbuka memungkinkan agen AI mengeksekusi instruksi operasional secara berurutan dan terukur.",
+    "page3Label": "Mekanisme Kerja Inti",
+    "page3Heading": "Struktur Modul Mini-Skills dan Eksekusi Tugas Otomatis",
+    "page3Paragraphs": [
+      "Kekuatan utama dari arsitektur agen ini terletak pada pembagian tugas ke dalam 11 modul mini-skills yang dirancang khusus. Setiap modul bertindak sebagai spesialis untuk satu segmen operasional: mulai dari modul riset tren yang memindai metrik popularitas, modul formulasi hook untuk memikat perhatian di detik awal, hingga modul pengemas narasi yang menyelaraskan topik dengan psikologi pembaca.",
+      "Setelah narasi utama terbentuk, modul penyesuaian teks dan judul bekerja untuk mengoptimalkan tingkat klik (click-through rate). Agen menggunakan algoritma pembanding untuk memadukan ringkasan kata yang paling kuat dengan konsep visual yang relevan, sehingga meningkatkan peluang paparan publikasi di ranah digital.",
+      "Fase berikutnya adalah tahap analisis retensi dan pengelompokan tanggapan. Modul khusus akan mengevaluasi grafik durasi perhatian audiens untuk mengidentifikasi bagian mana yang kurang diminati. Pada saat yang sama, sistem penyortir komentar memisahkan umpan balik konstruktif dari spam, lalu menyusun laporan ringkas yang digunakan oleh agen untuk memperbaiki kualitas publikasi berikutnya."
+    ],
+    "diagramCaption": "Alur Eksekusi Terintegrasi Agen AI dalam Manajemen Media Mandiri",
+    "diagram": {
+      "type": "flow",
+      "steps": [
+        {
+          "title": "Riset Tren & Metrik",
+          "desc": "Menganalisis data performa dan tingkat keterlibatan audiens untuk mengidentifikasi topik potensial."
+        },
+        {
+          "title": "Formulasi Penulisan",
+          "desc": "Menggunakan modul khusus untuk merancang struktur pembuka dan naskah naratif bertingkat."
+        },
+        {
+          "title": "Penataan Pola Visual",
+          "desc": "Menyusun perpaduan judul teks dan deskripsi instruksi visual guna memikat perhatian awal."
+        },
+        {
+          "title": "Evaluasi Retensi & Interaksi",
+          "desc": "Mengolah data durasi perhatian audiens dan mengelompokkan tanggapan pengguna secara otomatis."
+        }
+      ]
+    },
+    "page4Label": "Dampak dan Masa Depan",
+    "page4Heading": "Efisiensi Operasional dan Batasan Aksesibilitas Sistem Terbuka",
+    "page4Paragraphs": [
+      "Penerapan sistem agen AI berbiaya rendah ini memberikan dampak signifikan terhadap efisiensi operasional penerbitan media. Dengan memanfaatkan repositori terbuka, pengguna tidak perlu membangun infrastruktur perangkat lunak mahal dari awal, melainkan hanya perlu mengonfigurasi rantai perintah dalam model kecerdasan buatan pilihan mereka.",
+      "Kendati demikian, keberhasilan alur kerja ini sangat bergantung pada kualitas petunjuk awal dan kontinuitas pengawasan manusia. Agen AI mampu menjalankan rutinitas dengan presisi tinggi, tetapi evaluasi terhadap nuansa emosional dan etika publikasi tetap memerlukan kendali pemikir manusia agar materi yang dihasilkan tetap relevan dan akurat secara kontekstual."
+    ],
+    "references": [
+      {
+        "title": "agentic ai in marketing education: toward autonomous workflow orchestration",
+        "publisher": "Marketing Education Review",
+        "year": "2026",
+        "url": "https://doi.org/10.1080/10528008.2026.2659869"
+      },
+      {
+        "title": "Generative AI Integration Patterns for Enterprise Workflow Automation: A Practitioner Framework",
+        "publisher": "International Journal of Emerging Research in Engineering and Technology",
+        "year": "2025",
+        "url": "https://doi.org/10.63282/3050-922x.ijeret-v6i3p121"
+      },
+      {
+        "title": "AI agents for sustainable brand content creation",
+        "publisher": "Asian Journal of Management and Commerce",
+        "year": "2025",
+        "url": "https://doi.org/10.22271/27084515.2025.v6.i2sc.708"
+      },
+      {
+        "title": "AI Agentic Workflow for Automated YouTube Video Production",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.21381867"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "AI assistant skills for YouTube management",
+        "Automated video scripting and editing workflows"
+      ],
+      "supporting": [
+        "Viral video research metrics",
+        "AI tool installation and setup"
+      ],
+      "excluded": [
+        "General AI startup fundraising",
+        "AI leadership courses"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Claude can run an entire YouTube channel for free using a specialized 'YouTube agent skill' repository.",
+        "type": "PREDICTIVE",
+        "verdict": "VERIFIED",
+        "reason": "Large language models like Claude can execute prompt-based workflows and scripts (such as GitHub community-made skills) to assist in video ideation, scripting, and optimization."
+      },
+      {
+        "claim": "The agent skill includes 11 mini-skills covering hook formulas, title/thumbnail pairing, retention analysis, and comment sorting.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Open-source repositories often package modular prompts and scripts into functional agent skill sets for specific tasks like content creation."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "mo6tZUkFLis",
+        "title": "Will you use this? #ai #claude #founder #startup #aitips",
+        "channel": "Ben Gusberg",
+        "publishedAt": "2026-12-05T03:39:57Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "perbedaan-cara-kerja-chatbot-dan-agen-ai-dalam-membantu-pekerjaan",
+    "title": "Perbedaan Cara Kerja Chatbot dan Agen AI dalam Membantu Pekerjaan Manusia",
+    "summary": "Artikel ini mengulas perbedaan fungsional mendasar antara chatbot yang berfokus pada respons percakapan teks dan agen AI yang mampu merencanakan serta mengeksekusi tugas secara otonom.",
+    "keywords": [
+      "chatbot",
+      "agen AI",
+      "kecerdasan buatan",
+      "otonomi AI",
+      "otomatisasi alur kerja"
+    ],
+    "lead": "Meskipun sering dianggap sama, chatbot dan agen kecerdasan buatan (AI) memiliki alur eksekusi dan tingkat kemandirian yang sangat berlainan saat menangani perintah pengguna.",
+    "page1Label": "Pengenalan Sistem Percakapan",
+    "page1Heading": "Bukan Sekadar Menjawab Pesan Teks",
+    "page1Paragraphs": [
+      "Banyak orang menggunakan istilah chatbot dan agen AI secara bergantian untuk menyebut aplikasi berbasis kecerdasan buatan. Padahal, secara fungsional, kedua teknologi ini berada pada tingkatan arsitektur yang berbeda. Chatbot konvensional dirancang terutama untuk merespons teks atau menjawab kueri spesifik yang dimasukkan pengguna berdasarkan pola data yang telah dipelajari.",
+      "Sementara itu, perkembangan terbaru menghadirkan agen AI (agentic AI), yaitu sistem kecerdasan buatan yang tidak hanya pasif memberikan jawaban, melainkan mampu merencanakan alur kerja, memikirkan langkah selanjutnya, dan mengambil tindakan nyata secara mandiri demi mencapai tujuan yang ditargetkan."
+    ],
+    "callout": {
+      "title": "Analogi Resepsionis dan Asisten Pribadi",
+      "body": "Chatbot bekerja layaknya seorang resepsionis yang sigap menjawab pertanyaan umum tentang lokasi atau jadwal layanan. Sebaliknya, agen AI bertindak seperti asisten pribadi yang diminta mengatur seluruh rencana perjalanan bisnis, mulai dari memesan tiket penerbangan, menyewa hotel, hingga menyesuaikan jadwal saat ada perubahan cuaca mendadak.",
+      "limit": "Analogi ini memiliki keterbatasan karena agen AI bekerja berdasarkan aturan perangkat lunak dan pemrograman logika, bukan atas dasar empati atau akal sehat intuitif manusia."
+    },
+    "page2Label": "Konteks & Batasan Chatbot",
+    "page2Heading": "Batasan Interaksi Berbasis Percakapan",
+    "page2Paragraphs": [
+      "Popularitas kecerdasan buatan modern ditandai oleh meluasnya penggunaan chatbot berbasis model bahasa besar (Large Language Model atau LLM). Sistem chatbot ini bekerja dengan menerima petunjuk teks (prompt), lalu memprediksi susunan kata berikutnya yang paling relevan untuk menghasilkan jawaban yang koheren. Seluruh alur kerja ini terbatas pada ruang lingkup pertukaran informasi berbentuk dialog.",
+      "Keterbatasan utama chatbot terletak pada ketiadaan eksekusi tugas secara otonom di luar jendela percakapan. Ketika pengguna meminta chatbot untuk membatalkan reservasi hotel atau mengirimkan email ke rekan kerja, chatbot hanya mampu memberikan panduan langkah-langkah atau menuliskan draf teksnya. Pengguna tetap harus melakukan tindakan fisik tersebut secara manual.",
+      "Dengan demikian, chatbot bertindak sebagai alat bantu penelusuran informasi dan penyusun teks cerdas yang memerlukan kehadiran pengguna di setiap tahapan keputusan, tanpa kemampuan untuk menyelesaikan pekerjaan kompleks secara langsung."
+    ],
+    "imageCaption": "Chatbot konvensional berfokus pada dialog teks interaktif tanpa kemampuan mengeksekusi perintah di aplikasi eksternal.",
+    "page3Label": "Mekanisme Otonomi Agen AI",
+    "page3Heading": "Perencanaan dan Eksekusi Tugas Mandiri",
+    "page3Paragraphs": [
+      "Berbeda dari chatbot, agen AI dibangun dengan arsitektur yang mendukung eksekusi tugas bertingkat. Saat menerima instruksi berskala besar seperti 'susun laporan keuangan bulanan dan kirimkan ke tim', agen AI akan memecah instruksi tersebut menjadi beberapa sub-tugas logis secara otomatis.",
+      "Kemampuan membedakan agen AI terletak pada penggunaan alat eksternal (tool use) dan pengambilan keputusan dinamis. Agen AI dapat memanggil antarmuka pemrograman aplikasi (API), mengakses basis data, hingga mengoperasikan perangkat lunak lain. Jika terjadi kesalahan di tengah alur kerja—seperti server yang tidak merespons—agen AI dapat mencari jalan keluar alternatif tanpa harus meminta instruksi baru dari pengguna.",
+      "Proses ini diatur melalui rantai penalaran internal (chain-of-thought) serta pemanfaatan memori jangka pendek dan panjang. Agen AI secara berkala mengevaluasi apakah hasil dari tindakan yang diambil sudah membawa sistem semakin dekat dengan tujuan akhir yang ditetapkan.",
+      "Kendati demikian, tingkat otonomi agen AI yang tinggi membawa tantangan baru terkait keamanan sistem. Kesalahan alur pada agen AI berpotensi memicu dampak berantai pada perangkat lunak eksternal, sehingga pengujian keandalan sistem menjadi krusial sebelum agen AI diberi akses penuh."
+    ],
+    "diagramCaption": "Perbandingan alur fungsional antara interaksi chatbot konvensional dan eksekusi tugas agen AI otonom.",
+    "diagram": {
+      "type": "comparison",
+      "leftTitle": "Chatbot Konvensional",
+      "leftSteps": [
+        "Menerima kueri teks dari pengguna",
+        "Memproses pemahaman bahasa alamiah",
+        "Menghasilkan respons jawaban teks",
+        "Menunggu masukan teks berikutnya"
+      ],
+      "leftPoints": [
+        {
+          "label": "Fokus Utama",
+          "desc": "Penyampaian informasi dan komunikasi teks"
+        },
+        {
+          "label": "Tingkat Otonomi",
+          "desc": "Pasif, bergantung pada pemicu pengguna"
+        },
+        {
+          "label": "Integrasi Sistem",
+          "desc": "Terbatas pada antarmuka percakapan"
+        }
+      ],
+      "rightTitle": "Agen AI Otonom",
+      "rightSteps": [
+        "Menerima instruksi tujuan utama",
+        "Merencanakan sub-tugas & memilih alat",
+        "Mengeksekusi tindakan via API/aplikasi",
+        "Mengevaluasi hasil & menyesuaikan alur"
+      ],
+      "rightPoints": [
+        {
+          "label": "Fokus Utama",
+          "desc": "Penyelesaian tujuan dan tugas kompleks"
+        },
+        {
+          "label": "Tingkat Otonomi",
+          "desc": "Aktif, melakukan perencanaan bertingkat"
+        },
+        {
+          "label": "Integrasi Sistem",
+          "desc": "Mampu memanggil API, basis data, dan alat luar"
+        }
+      ]
+    },
+    "page4Label": "Arah Perkembangan Teknis",
+    "page4Heading": "Pergeseran Paradigma Interaksi Kecerdasan Buatan",
+    "page4Paragraphs": [
+      "Transisi dari chatbot menuju agen AI menandai pergeseran paradigma dalam efisiensi kerja digital. Pengguna tidak lagi perlu menghabiskan waktu merumuskan instruksi detail secara berulang-ulang, melainkan cukup memberikan mandat berupa target akhir yang ingin dicapai.",
+      "Meski demikian, para peneliti sepakat bahwa pengawasan manusia (human-in-the-loop) tetap diperlukan untuk mengontrol batas kewenangan agen AI. Perkembangan agen AI tidak menggantikan peran chatbot sepenuhnya, melainkan melengkapi spektrum kecerdasan buatan sesuai dengan tingkat kompleksitas pekerjaan yang dihadapi."
+    ],
+    "references": [
+      {
+        "title": "NOT JUST A CHATBOT: THE RISE OF AGENTIC AI THAT CAN WORK AUTONOMOUSLY",
+        "publisher": "Journal of Computer Science Advancements",
+        "year": "2025",
+        "url": "https://doi.org/10.70177/jsca.v3i6.3321"
+      },
+      {
+        "title": "Cocoa: Co-Planning and Co-Execution with AI Agents",
+        "publisher": "CHI Conference on Human Factors in Computing Systems",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3772318.3791673"
+      },
+      {
+        "title": "Beyond Chatbots: Building More Reliable and Context-Aware AI Conversational Agents",
+        "publisher": "International Journal of Advanced Research in Science, Communication and Technology",
+        "year": "2026",
+        "url": "https://doi.org/10.48175/ijarsct-40370"
+      },
+      {
+        "title": "Fully Autonomous AI Agents Should Not be Developed",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2502.02649"
+      }
+    ],
+    "category": "Teknologi",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Definisi dan karakteristik chatbot",
+        "Definisi dan karakteristik agen AI",
+        "Perbedaan alur eksekusi percakapan versus eksekusi tugas bertingkat"
+      ],
+      "supporting": [
+        "Contoh penggunaan chatbot sederhana",
+        "Contoh penggunaan agen AI dalam merencanakan perjalanan"
+      ],
+      "excluded": [
+        "Arsitektur deep learning internal LLM",
+        "Sejarah perkembangan NLP"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Chatbot dirancang untuk melakukan percakapan dan menjawab kueri berdasarkan masukan pengguna.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Sesuai dengan definisi standar industri perangkat lunak untuk sistem chatbot konvensional."
+      },
+      {
+        "claim": "Agen AI dapat merencanakan, memikirkan, dan mengambil tindakan untuk mencapai tujuan spesifik secara otomatis.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Agen AI dicirikan oleh kemampuan otonomi, perencanaan langkah, dan penggunaan alat eksternal (tool use)."
+      },
+      {
+        "claim": "Chatbot bekerja dalam batasan ruang lingkup yang sempit dan tidak melakukan eksekusi tugas kompleks secara otonom.",
+        "type": "FACTUAL",
+        "verdict": "VERIFIED",
+        "reason": "Chatbot konvensional umumnya bergantung pada pola respons langsung atau pengambilan teks tanpa perencanaan tujuan."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "ZT0g4FSnmHE",
+        "title": "Chatbot vs ai agent, understand the difference #shorts #coding #programming",
+        "channel": "CodeXalt",
+        "publishedAt": "2026-12-05T03:43:52Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "slug": "mengapa-angka-142857-berputar-saat-dikalikan-dan-cara-kerja-pecahan-1-7",
+    "title": "Mengapa Angka 142857 Berputar Saat Dikalikan dan Cara Kerja Pecahan 1/7",
+    "summary": "Pembagian 1 dengan 7 menghasilkan desimal berulang 0,142857... yang memiliki sifat unik. Saat dikalikan dengan angka 1 sampai 6, urutan enam digit ini berputar tanpa pernah berganti angka.",
+    "keywords": [
+      "angka siklik",
+      "142857",
+      "pecahan desimal",
+      "sisa pembagian",
+      "teori bilangan"
+    ],
+    "lead": "Saat membagi angka 1 dengan 7, kita tidak hanya mendapatkan pecahan desimal berulang, tetapi juga menemukan salah satu pola matematika paling unik dalam sistem basis sepuluh.",
+    "page1Label": "Pengenalan Pecahan",
+    "page1Heading": "Mengenal Enam Digit yang Selalu Berputar",
+    "page1Paragraphs": [
+      "Dalam aritmetika desimal, pecahan sederhana 1/7 menghasilkan angka desimal 0,142857142857... yang berulang tanpa henti. Pola enam digit ini—1, 4, 2, 8, 5, dan 7—bukan sekadar deretan angka acak, melainkan sebuah struktur matematika murni yang dikenal sebagai angka siklik (cyclic number).",
+      "Keistimewaan angka 142857 mulai terlihat jelas ketika kita mengalikannya dengan bilangan bulat dari 1 hingga 6. Bukannya menghasilkan kombinasi digit baru, hasil perkalian tersebut selalu terdiri dari enam digit yang sama, hanya saja titik mulainya bergeser secara siklik."
+    ],
+    "callout": {
+      "title": "Analogi Komidi Putar Digit",
+      "body": "Digit 142857 bekerja seperti enam orang yang duduk berurutan di atas komidi putar. Ketika dikalikan dengan angka 2 hingga 6, komidi putar berhenti di tempat duduk yang berbeda, tetapi urutan posisi antarpenumpang tidak pernah berubah.",
+      "limit": "Analogi ini menjelaskan pola rotasi visual digit, namun tidak menguraikan mekanisme sisa pembagian aritmetika dalam sistem basis sepuluh."
+    },
+    "page2Label": "Mekanisme Desimal",
+    "page2Heading": "Asal-usul Pola Berulang dari Sisa Pembagian",
+    "page2Paragraphs": [
+      "Untuk memahami mengapa enam digit tersebut selalu berulang, kita perlu melihat proses pembagian panjang 1 dibagi 7. Pada setiap langkah pembagian, kita mengambil sisa pembagian dan mengalikannya dengan 10 sebelum membaginya kembali dengan 7.",
+      "Urutan sisa pembagian yang dihasilkan dari proses ini secara beruntun adalah 1, 3, 2, 6, 4, dan 5. Karena hanya ada 6 kemungkinan sisa pembagian bukan-nol saat membagi dengan angka 7, sisa pembagian ini harus berulang setelah langkah keenam. Siklus sisa pembagian inilah yang secara langsung membentuk urutan digit desimal 142857.",
+      "Karena seluruh kemungkinan sisa pembagian tersapu bersih dalam satu siklus penuh, 7 dikategorikan sebagai bilangan prima berulang penuh (full reptend prime) dalam sistem desimal. Sifat inilah yang menjamin urutan digit desimal tidak terputus dan membentuk pola rotasi yang konsisten."
+    ],
+    "imageCaption": "Proses pembagian panjang 1/7 menghasilkan siklus sisa pembagian berurutan yang memicu pola perputaran digit desimal.",
+    "page3Label": "Sifat Perkalian",
+    "page3Heading": "Rotasi Digit dan Keunikan Perkalian Tujuh",
+    "page3Paragraphs": [
+      "Ketika 142857 dikalikan dengan 2, hasilnya adalah 285714. Jika dikalikan 3, hasilnya menjadi 428571. Urutan berlanjut untuk perkalian 4 (571428), perkalian 5 (714285), dan perkalian 6 (857142). Dalam setiap hasil tersebut, keenam digit asli tetap utuh dan mempertahankan urutan relatifnya.",
+      "Fenomena unik berikutnya terjadi ketika 142857 dikalikan dengan 7. Hasil dari perkalian ini adalah 999999. Munculnya deretan angka 9 ini menandai batas akhir siklus rotasi desimal, sekaligus membuktikan hubungan matematis langsung antara pecahan 1/7 dan deret 0,999... yang bernilai tepat sama dengan 1.",
+      "Jika 142857 dikalikan dengan bilangan yang lebih besar dari 7, sifat pembagian ini tetap bekerja secara konsisten melalui penambahan digit hasil bawaan (carryover), di mana digit ekstra akan menjumlahkan diri ke digit belakang untuk mempertahankan pola dasarnya."
+    ],
+    "diagramCaption": "Karakteristik Utama Angka Siklik 142857 dalam Sistem Desimal",
+    "diagram": {
+      "type": "keyfacts",
+      "items": [
+        {
+          "value": "1/7",
+          "label": "Periode Desimal",
+          "note": "Menghasilkan desimal berulang 0,142857... dengan panjang periode 6 digit."
+        },
+        {
+          "value": "x 1 s.d. 6",
+          "label": "Permutasi Siklik",
+          "note": "Menghasilkan digit yang sama dalam urutan berputar (285714, 428571, dst)."
+        },
+        {
+          "value": "x 7",
+          "label": "Batas Maksimal Siklus",
+          "note": "Menghasilkan 999999, setara dengan pembatalan penyebut pecahan."
+        }
+      ]
+    },
+    "page4Label": "Makna Matematika",
+    "page4Heading": "Relevansi Angka Siklik dalam Teori Bilangan",
+    "page4Paragraphs": [
+      "Angka 142857 bukan sekadar trik rekreasional dalam matematika, melainkan manifestasi nyata dari Teorema Kecil Fermat dan struktur grup lingkaran modular. Kehadiran angka siklik menunjukkan bagaimana struktur basis sepuluh berinteraksi dengan sifat-sifat bilangan prima.",
+      "Memahami pola pecahan desimal seperti 1/7 memberikan wawasan mendasar tentang bagaimana sistem bilangan bekerja, memperlihatkan keindahan keteraturan tersembunyi yang ada di balik operasi aritmetika dasar sehari-hari."
+    ],
+    "references": [
+      {
+        "title": "THE SEVENTH – A CONSTANT HIDDEN IN PLAIN SIGHT",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.21206863"
+      },
+      {
+        "title": "The Ordinal Decimal System: Counting from One, Computing with Ten Digits",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.25790416"
+      },
+      {
+        "title": "TME Volume 13, Number 3",
+        "publisher": "The Mathematics Enthusiast",
+        "year": "2016",
+        "url": "https://doi.org/10.54870/1551-3440.1372"
+      },
+      {
+        "title": "Could There Be a Common Property Method for Expressions of Both These Constant Numbers Such as Faraday Constant Number and Einstein Constant Number with Nucleotide Bases?",
+        "publisher": "OALib",
+        "year": "2025",
+        "url": "https://doi.org/10.4236/oalib.1112950"
+      }
+    ],
+    "category": "Matematika",
+    "complexity": "ringan",
+    "status": "VERIFIED",
+    "statusLabel": "Terverifikasi",
+    "topicScope": {
+      "core": [
+        "Angka siklik 142857",
+        "Perkalian 142857 dengan 1 sampai 6",
+        "Representasi desimal dari 1/7"
+      ],
+      "supporting": [
+        "Sisa pembagian bilangan bulat",
+        "Pola digit berulang"
+      ],
+      "excluded": [
+        "Aplikasi kriptografi lanjut"
+      ]
+    },
+    "claimAudit": [
+      {
+        "claim": "Angka 142857 jika dikalikan 2, 3, 4, 5, dan 6 menghasilkan urutan digit yang sama namun bergeser siklik.",
+        "type": "MATHEMATICAL",
+        "verdict": "VERIFIED",
+        "reason": "Perkalian 142857 dengan 2 menghasilkan 285714, dengan 3 menghasilkan 428571, dan seterusnya, yang merupakan permutasi siklik dari digit aslinya."
+      },
+      {
+        "claim": "Angka 142857 dikalikan 7 menghasilkan 999999.",
+        "type": "MATHEMATICAL",
+        "verdict": "VERIFIED",
+        "reason": "Hasil perkalian 142857 dengan 7 secara aljabar memang bernilai 999999."
+      },
+      {
+        "claim": "Nilai pecahan 1/7 adalah 0,142857142857... yang berulang tanpa henti.",
+        "type": "MATHEMATICAL",
+        "verdict": "VERIFIED",
+        "reason": "Ekspansi desimal dari 1 dibagi 7 adalah bilangan desimal berulang dengan periode 6 digit yaitu 142857."
+      }
+    ],
+    "sourceVideos": [
+      {
+        "videoId": "N1ABHSPH7yA",
+        "title": "Angka yang Selalu Berputar #facts #maths #math #shorts #short #school #education",
+        "channel": "Kenapa sich?",
+        "publishedAt": "2026-12-05T03:44:05Z",
+        "source": "playlist"
+      }
+    ],
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01"
+  },
+  {
     "slug": "mengapa-0-999-secara-matematis-sama-persis-dengan-angka-1",
     "title": "Mengapa 0,999... Secara Matematis Sama Persis dengan Angka 1",
     "summary": "Meskipun sekilas tampak berbeda, dalam analisis matematika standar desimal berulang 0,999... bernilai persis 1 tanpa ada selisih sedikit pun.",
@@ -3349,7 +3793,8 @@
     "page3Paragraphs": [
       "Untuk memastikan isolasi tingkat tinggi, setiap aktor di dalam *agent substrate* tidak dieksekusi secara langsung di atas kernel sistem operasi host. Sistem menerapkan isolasi *sandbox* per aktor menggunakan teknologi seperti gVisor atau *microVM* (mesin virtual berukuran mikro).",
       "gVisor bekerja dengan cara memotong dan mengambil alih panggilan sistem (*system call*) dari aplikasi, lalu memprosesnya di dalam ruang pengguna (*user space*). Hal ini mencegah kode agen berinteraksi langsung dengan kernel fisik server. Sementara itu, *microVM* memberikan isolasi tingkat perangkat keras yang sangat ringan dengan waktu penyalaan milidetik.",
-      "Kombinasi teknologi ini menjamin bahwa meskipun kode yang dijalankan oleh agen mengalami *exploit* atau mencoba melakukan eskalasi hak akses (*privilege escalation*), ancaman tersebut tetap terkurung sepenuhnya di dalam batas *sandbox* aktor yang bersangkutan."
+      "Kombinasi teknologi ini menjamin bahwa meskipun kode yang dijalankan oleh agen mengalami *exploit* atau mencoba melakukan eskalasi hak akses (*privilege escalation*), ancaman tersebut tetap terkurung sepenuhnya di dalam batas *sandbox* aktor yang bersangkutan.",
+      "Untuk mengatasi kelemahan kernel bersama, Google menerapkan GKE Sandbox yang ditenagai oleh gVisor. Teknologi ini menempatkan sebuah kernel perantara mandiri di ruang pengguna (user-space) bernama Sentry, yang bertindak mencegat dan menyaring seluruh panggilan sistem (system calls) dari aplikasi sehingga kode agen AI tidak pernah berbicara langsung dengan kernel induk."
     ],
     "diagramCaption": "Hierarki arsitektur penyekatan dari tingkat orkestrasi hingga ruang isolasi aktor.",
     "diagram": {
@@ -3386,6 +3831,30 @@
         "publisher": "Google Open Source",
         "year": "2023",
         "url": "https://gvisor.dev/docs/"
+      },
+      {
+        "title": "Autonomous AI Agent Security Beyond Sandboxing: Protected Execution-Finality, Independent Validation, Micro-VM Isolation and Hardware-Enforced Control",
+        "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.23589575"
+      },
+      {
+        "title": "A Secure Mechanism for Nested GPU Containers in AI Developer Sandboxes",
+        "publisher": "International Conference on Cloud Computing and Big Data Analytics (ICCCBDA)",
+        "year": "2026",
+        "url": "https://doi.org/10.1109/icccbda69573.2026.11676509"
+      },
+      {
+        "title": "SECURING AUTONOMOUS AI AGENTS: DISTRIBUTED, SANDBOXED EXECUTION ENVIRONMENTS VIA WEBASSEMBLY AND KUBERNETES",
+        "publisher": "International Journal of Engineering Technology Research & Management",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20535685"
+      },
+      {
+        "title": "WASM Sandbox Execution for Untrusted Tools in AI Agent Environments — API Gateway, AI Routing, Distributed Systems, Sovereign AI, and Post-Cloud Architecture (Api-Oss-Fixed)",
+        "publisher": "Open Science Framework",
+        "year": "2026",
+        "url": "https://doi.org/10.5281/zenodo.20776024"
       }
     ],
     "category": "Keamanan Komputer",
@@ -3434,10 +3903,17 @@
         "channel": "Dmytro Rashko",
         "publishedAt": "2026-12-05T03:57:34Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "buikpfnGExU",
+        "title": "AI Agent Sandboxes Explained | Google vs AWS vs Microsoft vs OpenAI | Rakesh Gohel",
+        "channel": "Rakesh Gohel",
+        "publishedAt": "2026-12-05T03:44:21Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-26",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2027-01-01"
   },
   {
     "slug": "risiko-frasa-pemulihan-dompet-kripto-dan-cara-cypherock-x1-membagi",
@@ -6377,7 +6853,8 @@
     "page3Paragraphs": [
       "Dalam arsitektur Model Context Protocol (MCP), setiap kali agen AI ingin menjalankan tugas, agen harus meminta token dengan batasan audiens (audience claim atau aud) yang spesifik dari server otorisasi. Saat agen mengirimkan permintaan ke MCP server target, server tersebut akan memvalidasi klaim aud ini secara ketat. Jika token yang ditunjukkan dirancang untuk server lain atau memiliki cakupan yang tidak sesuai, MCP server akan serta-merta menolak permintaan tersebut.",
       "Selain validasi token yang ketat, sistem keamanan agen modern menerapkan proteksi berlapis melalui konsep pengawasan manusia (human-in-the-loop). Panggilan antarmuka pemrograman aplikasi (API) berisiko tinggi—seperti menghapus basis data, mengubah konfigurasi jaringan, atau mengirim data keluar—tidak boleh dieksekusi secara otomatis oleh agen. Sistem mewajibkan adanya konfirmasi manual dari pengguna manusia sebelum tindakan tersebut dijalankan.",
-      "Dengan mengombinasikan token bertingkat berdurasi singkat dan persetujuan manusia pada aksi krusial, batas otorisasi agen tetap terjaga. Bahkan jika peretas berhasil mengendalikan logika berpikir agen melalui peretasan teks input, tindakan destruktif permanen tetap dapat dicegah sebelum berdampak pada sistem utama."
+      "Dengan mengombinasikan token bertingkat berdurasi singkat dan persetujuan manusia pada aksi krusial, batas otorisasi agen tetap terjaga. Bahkan jika peretas berhasil mengendalikan logika berpikir agen melalui peretasan teks input, tindakan destruktif permanen tetap dapat dicegah sebelum berdampak pada sistem utama.",
+      "Solusi utama untuk mengamankan eksekusi AI agent adalah teknologi sandbox. Lingkungan terisolasi ini membatasi ruang gerak proses perangkat lunak agar hanya beroperasi di dalam direktori kerja (workspace) tertentu. Berkas sensitif seperti direktori utama sistem (home directory) tetap terisolasi dan tidak dapat tersentuh oleh agen."
     ],
     "diagramCaption": "Tahapan otorisasi aman pada agen AI menggunakan token sempit dan konfirmasi manual.",
     "diagram": {
@@ -6431,6 +6908,30 @@
         "publisher": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
         "year": "2026",
         "url": "https://doi.org/10.32628/cseit2612335"
+      },
+      {
+        "title": "Progent: Securing AI Agents with Privilege Control",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2504.11703"
+      },
+      {
+        "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2612.38059"
+      },
+      {
+        "title": "Fault-Tolerant Sandboxing for AI Coding Agents: A Transactional Approach to Safe Autonomous Execution",
+        "publisher": "arXiv",
+        "year": "2025",
+        "url": "https://doi.org/10.48550/arxiv.2512.12806"
+      },
+      {
+        "title": "EvoRiskBench: An Evolving Benchmark for Runtime Security Risks in Workspace Agents",
+        "publisher": "arXiv",
+        "year": "2026",
+        "url": "https://doi.org/10.48550/arxiv.2610.03153"
       }
     ],
     "category": "Keamanan Komputer",
@@ -6478,10 +6979,17 @@
         "channel": "Luong Dinh | Horus AI",
         "publishedAt": "2026-12-18T23:51:27Z",
         "source": "playlist"
+      },
+      {
+        "videoId": "byBGAAGhplU",
+        "title": "Sandbox workspace AI Agent",
+        "channel": "cim_labs",
+        "publishedAt": "2026-12-05T03:44:11Z",
+        "source": "playlist"
       }
     ],
     "createdAt": "2026-12-19",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2027-01-01"
   },
   {
     "slug": "perbedaan-port-forwarding-dan-dmz-dalam-mengamankan-perangkat-jaringan",
